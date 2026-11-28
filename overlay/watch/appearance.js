@@ -4,7 +4,7 @@
 'use strict';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const TOPICS=[['all','All'],['talks','Talks'],['clothes','Clothes'],['hair','Hair & grooming'],['shoes','Shoes'],['posture','Posture'],['walk','Walk'],['gaze','Gaze'],['smell','Smell'],['colour','Colour'],['impressions','First impressions'],['face','Face reading']];
+const TOPICS=[['all','All'],['talks','Talks'],['clothes','Clothes'],['acc','Accessories'],['hair','Hair & grooming'],['ink','Tattoos & piercings'],['shoes','Shoes'],['posture','Posture'],['walk','Walk'],['gaze','Gaze'],['body','Body language'],['mind','Mind & behaviour'],['smell','Smell'],['colour','Colour'],['impressions','First impressions'],['face','Face reading']];
 const HEAD=Object.fromEntries(TOPICS.filter(t=>t[0]!=='all'));
 const WHO={hughes:'Chase Hughes',vve:'Vanessa Van Edwards',vg:'Vinh Giang'};
 const TYPE={research:'Research',practitioner:'Practitioner',health:'Health guidance',media:'News & explainer',tool:'Tool or data'};
@@ -71,7 +71,7 @@ function card(v){
       <span class="vdur">${esc(v.dur)}</span></div>`;
   }else if(v.id==='bbc'||v.id==='cnn'){
     media=`<a class="ap-web" href="${esc(v.url)}" target="_blank" rel="noopener" aria-label="Open ${esc(v.title)} on ${esc(v.host)}"><span class="ap-webic">↗</span><span class="ap-webt">Opens on ${esc(v.host)}</span></a>`;
-  }else if(v.fmt==='interactive'&&(v.id==='bml'||v.id==='mather'||v.id==='i-bach')){
+  }else if(v.fmt==='interactive'){
     media=`<a class="ap-web" href="${esc(v.url)}" target="_blank" rel="noopener" aria-label="Open ${esc(v.title)}"><span class="ap-webic">◉</span><span class="ap-webt">Try it</span></a>`;
   }
   const label=v.kind==='yt'?'Open on YouTube ↗':v.fmt==='interactive'?'Open the interactive ↗':v.fmt==='code'||v.fmt==='video'?'Open on '+esc(v.host)+' ↗':'Read on '+esc(v.host)+' ↗';
