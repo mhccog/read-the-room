@@ -152,3 +152,22 @@
 .ap-webic{font-size:34px;line-height:1}
 .ap-webt{font-size:14px;font-weight:600;opacity:.9}
 .vframe.noimg{background:linear-gradient(135deg,#2c2c2e,#48484a)}
+
+/* Listening framework page */
+body.fw-page{padding-bottom:calc(48px + env(safe-area-inset-bottom))}
+body.fw-page .brand{color:inherit;text-decoration:none}
+body.fw-page .brand:hover{color:inherit}
+.fw-back{flex:none;color:var(--acc-ink);font-size:16px;font-weight:600;text-decoration:none;padding:8px 4px;letter-spacing:-.01em}
+.fw-back:hover{text-decoration:underline}
+.fw{padding-bottom:24px}
+.fw-lede{margin:4px 2px 8px;font-size:17px;line-height:1.45;color:var(--text);letter-spacing:-.015em}
+.fw .sec:first-of-type{margin-top:22px}
+.fw-item{background:var(--card);border-radius:var(--r);box-shadow:var(--sh);padding:16px 18px;margin:0 0 8px}
+.fw-item h3{margin:0 0 6px;font-size:17px;font-weight:650;letter-spacing:-.02em;color:var(--text)}
+.fw-item p{margin:0;font-size:15px;line-height:1.45;color:#3a3a3c}
+.fw-item p + p{margin-top:8px}
+.fw-soon{margin:22px 0 8px;padding:14px 16px;border-radius:var(--r);background:var(--card);box-shadow:var(--sh);font-size:15px;line-height:1.45;color:var(--mute)}
+.fw-enter{display:block;text-decoration:none;color:inherit;background:var(--card);border-radius:var(--r);box-shadow:var(--sh);padding:16px 18px;margin:0 0 14px}
+.fw-enter b{display:block;font-size:17px;font-weight:650;letter-spacing:-.02em;color:var(--text);margin:0 0 4px}
+.fw-enter p{margin:0;font-size:14.5px;line-height:1.4;color:var(--mute)}
+.fw-enter:hover b{color:var(--acc-ink)}
