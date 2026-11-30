@@ -1,0 +1,2459 @@
+{
+  "checked": "2026-11-30",
+  "gaps": [
+    "There is little controlled research that lets you reliably read a specific job from jargon alone. Trade language is a prompt to ask, not a decoder.",
+    "Hughes’s six needs are listening prompts used on this site. There is no direct academic test that maps those six labels onto word-choice patterns. Recurring topics are only a hunch.",
+    "A lot of vocal-emotion work uses acted lab speech. Everyday conversation is noisier, and people differ a great deal.",
+    "Evidence on face–voice mismatch in ordinary conversation is thinner than the lab work on acted emotion.",
+    "Accent and gender-linked language findings are average patterns and are easily mixed with listener bias. They are not a way to “tell” who someone is.",
+    "Teacher clips (Vanessa Van Edwards, Vinh Giang) are coaching opinion. They are tagged non-mainstream as practitioners and do not feed Ask or Learn."
+  ],
+  "items": [
+    {
+      "id": "PGsQwAu3PzU",
+      "title": "The Secret Life of Pronouns: James Pennebaker at TEDxAustin",
+      "who": "James Pennebaker",
+      "outlet": "TEDxAustin",
+      "type": "research",
+      "stream": "main",
+      "heading": "communication",
+      "primary": "thinking",
+      "topics": [
+        "thinking",
+        "gender",
+        "status",
+        "mood",
+        "personality"
+      ],
+      "get": "Pennebaker on the small words we barely notice — pronouns, articles and other function words — and what average patterns in them can suggest. Treat every pattern as a hunch, not a verdict.",
+      "dur": "17:59",
+      "date": "2011-10",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "eIho2S0ZahI",
+      "title": "How to Speak So That People Want to Listen",
+      "who": "Julian Treasure",
+      "outlet": "TED",
+      "type": "research",
+      "stream": "main",
+      "heading": "behaviour",
+      "primary": "pitch",
+      "topics": [
+        "pitch",
+        "volume",
+        "melody",
+        "pace"
+      ],
+      "get": "A short talk on how pitch, volume, melody and pace change the way speech lands, plus habits that make people stop listening. Useful as a listening guide, not a script for controlling a room.",
+      "dur": "9:59",
+      "date": "2014-06",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "cef35Fk7YD8",
+      "title": "You are contagious",
+      "who": "Vanessa Van Edwards",
+      "outlet": "TEDxLondon",
+      "teacher": "vve",
+      "type": "practitioner",
+      "stream": "non",
+      "heading": "behaviour",
+      "primary": "volume",
+      "topics": [
+        "volume",
+        "pitch",
+        "match"
+      ],
+      "get": "Vanessa on how warmth and confidence can show in voice and face together. Practitioner advice: listen for the overall impression, not a single cue.",
+      "dur": "18:17",
+      "date": "2017-06",
+      "fmt": "video",
+      "kind": "yt"
+    },
+    {
+      "id": "Jp2SBS1LTuk",
+      "title": "Speak Warmly, Present Confidently: The Ultimate Voice Hack!",
+      "who": "Vanessa Van Edwards",
+      "outlet": "Vanessa Van Edwards' channel",
+      "teacher": "vve",
+      "type": "practitioner",
+      "stream": "non",
+      "heading": "behaviour",
+      "primary": "pitch",
+      "topics": [
+        "pitch",
+        "volume"
+      ],
+      "get": "A short practitioner clip on sounding warmer and more certain. Opinion and coaching, not a test of someone else.",
+      "dur": "2:05",
+      "date": "2024",
+      "fmt": "video",
+      "kind": "yt"
+    },
+    {
+      "id": "v1qD_sRIDv0",
+      "title": "Watch this if you want to IMPROVE the way you sound...",
+      "who": "Vinh Giang",
+      "outlet": "Vinh Giang's channel",
+      "teacher": "vg",
+      "type": "practitioner",
+      "stream": "non",
+      "heading": "behaviour",
+      "primary": "pace",
+      "topics": [
+        "pace",
+        "volume",
+        "melody"
+      ],
+      "get": "Vinh on variety in pace, volume and melody. A speaking tip you can also use as a listening prompt: notice how their pace and music change.",
+      "dur": "1:57",
+      "date": "2024",
+      "fmt": "video",
+      "kind": "yt"
+    },
+    {
+      "id": "Q0yL2GezneU",
+      "title": "Vocal Fry: what it is, who does it, and why people hate it!",
+      "who": "Geoff Lindsey",
+      "outlet": "Dr Geoff Lindsey's channel",
+      "type": "research",
+      "stream": "main",
+      "heading": "behaviour",
+      "primary": "melody",
+      "topics": [
+        "melody",
+        "gender"
+      ],
+      "get": "A linguist explains vocal fry, who uses it, and why it attracts unfair judgments, especially of young women. The dislike is often a listener bias, not a measure of competence.",
+      "dur": "27:18",
+      "date": "2021",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "f1Ly5vJKwik",
+      "title": "The vocal issue that could be costing women jobs",
+      "who": "Duke University Fuqua School of Business",
+      "outlet": "Duke University",
+      "type": "research",
+      "stream": "main",
+      "heading": "behaviour",
+      "primary": "melody",
+      "topics": [
+        "melody",
+        "gender",
+        "status"
+      ],
+      "get": "A short look at the Duke study on how vocal fry can be judged in a hiring setting. Listen for other people’s snap judgments, and remember they may be unfair.",
+      "note": "This is about how listeners judge a voice, not about a person’s ability. Fry is common and not a character flaw.",
+      "dur": "3:15",
+      "date": "2014",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "FsMWbVrjucg",
+      "title": "Why do we, like, hesitate when we, um, speak?",
+      "who": "Lorenzo García-Amaya",
+      "outlet": "TED-Ed",
+      "type": "research",
+      "stream": "main",
+      "heading": "behaviour",
+      "primary": "pace",
+      "topics": [
+        "pace"
+      ],
+      "get": "A clear explainer of “um”, “uh” and other hesitations: they often mark planning or a pause, not dishonesty or a weak mind.",
+      "dur": "5:34",
+      "date": "2023",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "5ag4J2WRLoc",
+      "title": "Why Do We Say “Umm” and “Uh”? The Science of Filler Words",
+      "who": "Department of English",
+      "outlet": "Department of English",
+      "type": "research",
+      "stream": "main",
+      "heading": "behaviour",
+      "primary": "pace",
+      "topics": [
+        "pace"
+      ],
+      "get": "A short academic explainer of filled pauses. Useful alongside the idea that a pause before a hard answer is worth noticing, but is not proof of anything.",
+      "dur": "3:11",
+      "date": "2023",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "KExeBNB5wy8",
+      "title": "Howie Giles on Communication Accommodation Theory",
+      "who": "Howard Giles",
+      "outlet": "A First Look at Communication Theory",
+      "type": "research",
+      "stream": "main",
+      "heading": "communication",
+      "primary": "region",
+      "topics": [
+        "region",
+        "status",
+        "job"
+      ],
+      "get": "Giles explains how people shift their accent, pace or word choice toward or away from the person they are talking to. A change from their usual way of speaking can mark closeness, distance or status.",
+      "dur": "8:57",
+      "date": "2017",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "tUxnBZxsfoU",
+      "title": "Deborah Tannen: Gender-specific language rituals",
+      "who": "Deborah Tannen",
+      "outlet": "CSU Fullerton",
+      "type": "research",
+      "stream": "main",
+      "heading": "communication",
+      "primary": "gender",
+      "topics": [
+        "gender"
+      ],
+      "get": "Tannen on average differences in conversational habits often linked with gender, such as ritual overlap or problem-sharing. These are tendencies in some settings, never rules about a person.",
+      "dur": "8:03",
+      "date": "2014",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "c5TII8Y3l28",
+      "title": "Deborah Tannen: That's Not What I Meant! — Signals, Devices, and Rituals",
+      "who": "Deborah Tannen",
+      "outlet": "Classroom Media",
+      "type": "research",
+      "stream": "main",
+      "heading": "communication",
+      "primary": "gender",
+      "topics": [
+        "gender",
+        "thinking"
+      ],
+      "get": "Tannen on how the same remark can be meant as connection, status or something else. A prompt to check meaning, not to guess someone’s character from one line.",
+      "dur": "7:58",
+      "date": "2013",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "p_ylzGfHKOs",
+      "title": "Vocal Branding: How Your Voice Shapes Your Communication Image",
+      "who": "Wendy LeBorgne",
+      "outlet": "TEDx",
+      "type": "practitioner",
+      "stream": "main",
+      "heading": "behaviour",
+      "primary": "pitch",
+      "topics": [
+        "pitch",
+        "volume",
+        "melody"
+      ],
+      "get": "A voice specialist on how pitch, tone and pace shape the impression a voice makes. Perception, not a full profile of the speaker.",
+      "dur": "12:22",
+      "date": "2016",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "mw120Bq-RP8",
+      "title": "Laryngitis: Symptoms and treatment for a hoarse voice",
+      "who": "NHS",
+      "outlet": "NHS",
+      "type": "health",
+      "stream": "main",
+      "heading": "behaviour",
+      "primary": "baseline",
+      "topics": [
+        "baseline"
+      ],
+      "get": "Official NHS guidance on a hoarse or lost voice. A sudden or lasting change in someone’s voice is a health matter, not a personality cue.",
+      "note": "If a hoarse voice has not improved after about two weeks, or keeps coming back, it is worth suggesting they see a GP. Breathing trouble is urgent.",
+      "care": true,
+      "dur": "2:21",
+      "date": "2020",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "KldpDXddh4Y",
+      "title": "What Should I Do with Persisting Hoarseness",
+      "who": "Baylor College of Medicine",
+      "outlet": "Baylor College of Medicine",
+      "type": "health",
+      "stream": "main",
+      "heading": "behaviour",
+      "primary": "baseline",
+      "topics": [
+        "baseline"
+      ],
+      "get": "A short clinical note on when a hoarse voice that does not settle should be checked. Listen for a change from their usual voice, then suggest care, not a theory.",
+      "note": "A voice change that lasts is worth suggesting a GP or voice clinic. This is not for diagnosing anyone.",
+      "care": true,
+      "dur": "2:49",
+      "date": "2018",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "Ad4KPxK5O2U",
+      "title": "What to Know About Parkinson's and Voice",
+      "who": "Sierra Speech",
+      "outlet": "Sierra Speech",
+      "type": "health",
+      "stream": "main",
+      "heading": "behaviour",
+      "primary": "volume",
+      "topics": [
+        "volume",
+        "pace",
+        "melody",
+        "baseline"
+      ],
+      "get": "A speech-and-language therapist on how Parkinson’s can make a voice quieter, flatter or less distinct. A medical possibility to keep in mind if someone’s voice has changed, never a diagnosis from the armchair.",
+      "note": "If you are worried about a change in someone’s voice or speech, suggest they see a GP. Do not guess at a condition.",
+      "care": true,
+      "dur": "4:51",
+      "date": "2021",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "8PPcoGJB2Ho",
+      "title": "How does Parkinson's affect Speech",
+      "who": "My Voice Speech Therapy",
+      "outlet": "My Voice Speech Therapy",
+      "type": "health",
+      "stream": "main",
+      "heading": "behaviour",
+      "primary": "volume",
+      "topics": [
+        "volume",
+        "pace",
+        "baseline"
+      ],
+      "get": "A brief therapist overview of quieter, faster or less distinct speech that can come with Parkinson’s. A prompt to suggest care if something has changed.",
+      "note": "Worth suggesting a GP if you are concerned. Not a way to diagnose Parkinson’s from a conversation.",
+      "care": true,
+      "dur": "2:12",
+      "date": "2021",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "HSbYUEaAwLI",
+      "title": "Where Did Cringey Corporate Jargon Come From?",
+      "who": "Storied",
+      "outlet": "Otherwords / Storied",
+      "type": "media",
+      "stream": "main",
+      "heading": "communication",
+      "primary": "job",
+      "topics": [
+        "job"
+      ],
+      "get": "A lively look at workplace jargon and why certain trades and offices sound the way they do. Jargon is a clue to someone’s world, not a verdict on their character.",
+      "dur": "6:08",
+      "date": "2023",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "1y2JiqdyL1U",
+      "title": "What Is Accent Prestige Theory?",
+      "who": "Dictionary.com",
+      "outlet": "Dictionary.com",
+      "type": "media",
+      "stream": "main",
+      "heading": "communication",
+      "primary": "region",
+      "topics": [
+        "region",
+        "status"
+      ],
+      "get": "A short explainer of why some accents are unfairly heard as more “correct” or high-status. The judgment often sits with the listener, not with the speaker’s ability.",
+      "dur": "2:10",
+      "date": "2022",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "0YlpUgTUEHY",
+      "title": "Linguistic equality",
+      "who": "Erik Singer",
+      "outlet": "Erik Singer's channel",
+      "type": "practitioner",
+      "stream": "main",
+      "heading": "communication",
+      "primary": "region",
+      "topics": [
+        "region"
+      ],
+      "get": "A dialect coach on the idea that no accent is inherently better. A useful caution when you catch yourself ranking someone by how they sound.",
+      "dur": "3:46",
+      "date": "2020",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "rfkAv5w5r3E",
+      "title": "Sociolinguistics (and the basics of language attitudes)",
+      "who": "Snap Language",
+      "outlet": "Snap Language",
+      "type": "research",
+      "stream": "main",
+      "heading": "communication",
+      "primary": "region",
+      "topics": [
+        "region",
+        "status"
+      ],
+      "get": "An introduction to language attitudes: how we hear accent, dialect and “correctness”. Listen for your own bias as much as for their background.",
+      "dur": "15:15",
+      "date": "2021",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "NHFJXzX44Ww",
+      "title": "Accent and Prestige",
+      "who": "Leeds University Union",
+      "outlet": "Leeds University Union",
+      "type": "research",
+      "stream": "main",
+      "heading": "communication",
+      "primary": "region",
+      "topics": [
+        "region",
+        "status"
+      ],
+      "get": "A campus session on accent and prestige in Britain. Helpful colour on how region and class get heard, always as tendencies and listener habits, not labels.",
+      "dur": "23:04",
+      "date": "2021",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "BGWerIJDq7M",
+      "title": "Language & the Brain: The Hidden Psychology in Our Words",
+      "who": "James Pennebaker",
+      "outlet": "Planet Word",
+      "type": "research",
+      "stream": "main",
+      "heading": "communication",
+      "primary": "thinking",
+      "topics": [
+        "thinking",
+        "mood",
+        "personality",
+        "status"
+      ],
+      "get": "A longer conversation with Pennebaker on how word choice can track attention, mood and social stance. A library piece to sit with, not a checklist to apply in the moment.",
+      "dur": "58:33",
+      "date": "2023",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "Vv6ksFytans",
+      "title": "Using function words to understand people, groups, and culture",
+      "who": "UCLA",
+      "outlet": "UCLABEC",
+      "type": "research",
+      "stream": "main",
+      "heading": "communication",
+      "primary": "thinking",
+      "topics": [
+        "thinking",
+        "personality",
+        "status"
+      ],
+      "get": "A university talk on function words — the small glue of language — and what group and individual patterns can suggest. Averages and likelihoods, not a test of one sentence.",
+      "dur": "40:02",
+      "date": "2016",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "fjlFNOzfdPo",
+      "title": "Praat Tutorial: 1. The interface",
+      "who": "Linguistiklabor, University of Freiburg",
+      "outlet": "University of Freiburg",
+      "type": "tool",
+      "stream": "main",
+      "heading": "behaviour",
+      "primary": "pitch",
+      "topics": [
+        "pitch",
+        "melody"
+      ],
+      "get": "A one-minute start on Praat, the standard free tool for looking at pitch, intensity and other details of a recorded voice. For study, not for secretly analysing people.",
+      "dur": "1:39",
+      "date": "2018",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "UAFnlguE7Is",
+      "title": "RAVDESS Speech example",
+      "who": "Affective Data Science Lab",
+      "outlet": "Affective Data Science Lab",
+      "type": "research",
+      "stream": "main",
+      "heading": "behaviour",
+      "primary": "melody",
+      "topics": [
+        "melody",
+        "pitch",
+        "volume",
+        "match"
+      ],
+      "get": "A short official sample from the RAVDESS set of acted emotional speech (and face). Shows how the same line can be spoken in different moods — acted lab data, not a real conversation.",
+      "dur": "1:14",
+      "date": "2018",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "NlBuxrhKzv0",
+      "title": "The decoding of emotional human voices: insights from brain imaging",
+      "who": "Didier Grandjean",
+      "outlet": "Copernicus",
+      "type": "research",
+      "stream": "main",
+      "heading": "behaviour",
+      "primary": "melody",
+      "topics": [
+        "melody",
+        "mood",
+        "pitch"
+      ],
+      "get": "A research talk on how we hear emotion in the voice, including what brain studies add. Emotion in tone is a prompt, and people differ a lot.",
+      "dur": "29:36",
+      "date": "2015",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "-GsVhbmecJA",
+      "title": "Aphasia: The disorder that makes you lose your words",
+      "who": "Susan Wortman-Jutt",
+      "outlet": "TED-Ed",
+      "type": "health",
+      "stream": "main",
+      "heading": "behaviour",
+      "primary": "baseline",
+      "topics": [
+        "baseline",
+        "thinking"
+      ],
+      "get": "A clear explainer of aphasia, when finding or using words suddenly becomes hard after a brain injury or stroke. A sudden change in someone’s words is a health signal, not a personality clue.",
+      "note": "A sudden loss of words, slurred speech or a new struggle to talk needs urgent medical help. This is not something to profile.",
+      "care": true,
+      "dur": "5:11",
+      "date": "2015",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "bPi7GmQIjB8",
+      "title": "Albert Mehrabian — Rare Interview — 55-38-7 Rule vs. Myth",
+      "who": "Albert Mehrabian",
+      "outlet": "Media Training Company",
+      "type": "research",
+      "stream": "main",
+      "heading": "profiling",
+      "primary": "clusters",
+      "topics": [
+        "clusters",
+        "match"
+      ],
+      "get": "Mehrabian on what his 7–38–55 figures actually measured, and what they did not. They were never a general rule that “words are only 7% of communication”.",
+      "dur": "11:36",
+      "date": "2017",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "7dboA8cag1M",
+      "title": "Busting the Mehrabian Myth",
+      "who": "CreativityWorks",
+      "outlet": "CreativityWorks",
+      "type": "media",
+      "stream": "main",
+      "heading": "profiling",
+      "primary": "clusters",
+      "topics": [
+        "clusters",
+        "match"
+      ],
+      "get": "A short explainer of why the popular “7% words, 38% tone, 55% body” rule is a misuse of Mehrabian’s studies. Keep words, tone and body in the picture together.",
+      "dur": "3:30",
+      "date": "2014",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "SRaNj24jP7Y",
+      "title": "High Rise Terminals (HRT) / Uptalk",
+      "who": "Billie English",
+      "outlet": "Billie English's channel",
+      "type": "practitioner",
+      "stream": "non",
+      "heading": "behaviour",
+      "primary": "melody",
+      "topics": [
+        "melody",
+        "region"
+      ],
+      "get": "A clear explainer of uptalk: a rise at the end of a statement, common in some dialects and styles. It can be heard as seeking a response, and it can simply be how someone talks.",
+      "dur": "16:16",
+      "date": "2021",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "ACpyHgQs0Ew",
+      "title": "LIWC tutorial 1: Finding and using Linguistic Inquiry and Word Count",
+      "who": "James Pennebaker",
+      "outlet": "Pennebaker's channel",
+      "type": "tool",
+      "stream": "main",
+      "heading": "communication",
+      "primary": "thinking",
+      "topics": [
+        "thinking",
+        "personality"
+      ],
+      "get": "Pennebaker’s own short introduction to LIWC, the text tool behind a lot of the word-choice research on this page. It counts patterns in many words, not one remark.",
+      "dur": "3:06",
+      "date": "2015",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "5Ru7uj_HZx4",
+      "title": "Florian Eyben on openSMILE",
+      "who": "Florian Eyben",
+      "outlet": "Speech Pitch",
+      "type": "tool",
+      "stream": "main",
+      "heading": "behaviour",
+      "primary": "pitch",
+      "topics": [
+        "pitch",
+        "melody",
+        "volume"
+      ],
+      "get": "A long conversation with one of the people behind openSMILE, a widely used tool for extracting pitch, loudness and other voice features in research.",
+      "dur": "1:18:09",
+      "date": "2017",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "8Fzat0mg_-8",
+      "title": "6.3: Prosody",
+      "who": "AlumniU",
+      "outlet": "AlumniU",
+      "type": "research",
+      "stream": "main",
+      "heading": "behaviour",
+      "primary": "melody",
+      "topics": [
+        "melody",
+        "pace",
+        "pitch"
+      ],
+      "get": "A short course segment on prosody: the melody, stress and timing of speech, and how those cues help us hear attitude and structure in a sentence.",
+      "dur": "6:04",
+      "date": "2018",
+      "fmt": "video",
+      "kind": "yt",
+      "teacher": ""
+    },
+    {
+      "id": "w-newman-2008",
+      "title": "Gender Differences in Language Use: An Analysis of 14,000 Text Samples",
+      "who": "Matthew Newman, Carla Groom, Lori Handelman and James Pennebaker",
+      "outlet": "Discourse Processes",
+      "url": "https://doi.org/10.1080/01638530802073712",
+      "date": "2008",
+      "primary": "gender",
+      "heading": "communication",
+      "topics": [
+        "gender"
+      ],
+      "get": "A large study of written and spoken samples. On average, women used slightly more pronouns, social and feeling words; men used slightly more articles, numbers, object words and swearing. The effects were small, with a lot of overlap.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "doi.org"
+    },
+    {
+      "id": "w-tausczik-2010",
+      "title": "The Psychological Meaning of Words: LIWC and Computerized Text Analysis Methods",
+      "who": "Yla Tausczik and James Pennebaker",
+      "outlet": "Journal of Language and Social Psychology",
+      "url": "https://doi.org/10.1177/0261927X09351676",
+      "date": "2010",
+      "primary": "thinking",
+      "heading": "communication",
+      "topics": [
+        "thinking",
+        "mood",
+        "status",
+        "personality"
+      ],
+      "get": "The standard review of LIWC: how counting function words, emotion words and thinking words has been used to study attention, mood, relationships and thinking style. A map of the method, with all the usual limits of word counts.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "doi.org"
+    },
+    {
+      "id": "w-schwartz-2013",
+      "title": "Personality, Gender, and Age in the Language of Social Media: The Open-Vocabulary Approach",
+      "who": "H. Andrew Schwartz, Johannes Eichstaedt and colleagues",
+      "outlet": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0073791",
+      "date": "2013",
+      "primary": "personality",
+      "heading": "communication",
+      "topics": [
+        "personality",
+        "gender",
+        "age"
+      ],
+      "get": "An open study of a huge social-media sample, finding language patterns that, on average, track age, gender and personality traits such as openness. Patterns over many words, not a way to read one message.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "journals.plos.org"
+    },
+    {
+      "id": "w-yarkoni-2010",
+      "title": "Personality in 100,000 Words: A large-scale analysis of personality and word use among bloggers",
+      "who": "Tal Yarkoni",
+      "outlet": "Journal of Research in Personality",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2885844/",
+      "date": "2010",
+      "primary": "personality",
+      "heading": "communication",
+      "topics": [
+        "personality"
+      ],
+      "get": "Open-access study of 694 bloggers. Word choice showed modest links with personality, including more abstract and curious language in more open writers, and more precise, organised language in more conscientious ones.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "pmc.ncbi.nlm.nih.gov"
+    },
+    {
+      "id": "w-tackman-2019",
+      "title": "Depression, negative emotionality, and self-referential language",
+      "who": "Allison Tackman, David Sbarra and colleagues",
+      "outlet": "Journal of Personality and Social Psychology",
+      "url": "https://doi.org/10.1037/pspp0000187",
+      "date": "2019",
+      "primary": "mood",
+      "heading": "communication",
+      "topics": [
+        "mood"
+      ],
+      "get": "A multi-lab look at “I-talk”. Using more “I” was more closely tied to negative emotionality than to a depression diagnosis on its own. A lot of “I” can be a prompt to listen more carefully, not a diagnosis.",
+      "note": "This is not a test for depression. If you are worried about someone’s mood, encourage them to talk to a GP or a trusted service. Do not label them from their pronouns.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "doi.org"
+    },
+    {
+      "id": "w-kacewicz-2013",
+      "title": "Pronoun Use Reflects Standings in Social Hierarchies",
+      "who": "Ewa Kacewicz, James Pennebaker, Cindy Davis, Moongee Jeon and Arthur Graesser",
+      "outlet": "Journal of Language and Social Psychology",
+      "url": "https://doi.org/10.1177/0261927X13502654",
+      "date": "2013",
+      "primary": "status",
+      "heading": "communication",
+      "topics": [
+        "status"
+      ],
+      "get": "Across several samples, people in higher-status positions used fewer “I” words and more “we” and “you”. A tendency in some settings, never a rank you can read off one conversation.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "doi.org"
+    },
+    {
+      "id": "w-ireland-2011",
+      "title": "Language Style Matching Predicts Relationship Initiation and Stability",
+      "who": "Molly Ireland, Richard Slatcher, Paul Eastwick, Lauren Scissors, Eli Finkel and James Pennebaker",
+      "outlet": "Psychological Science",
+      "url": "https://doi.org/10.1177/0956797610392928",
+      "date": "2011",
+      "primary": "clusters",
+      "heading": "profiling",
+      "topics": [
+        "clusters",
+        "thinking"
+      ],
+      "get": "When two people’s small-word habits move into closer match, conversations and relationships often go more smoothly. A hunch about closeness and style, not a test you run on a stranger.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "doi.org"
+    },
+    {
+      "id": "w-mulac-2013",
+      "title": "The gender-linked language effect: an empirical test of a general process model",
+      "who": "Anthony Mulac, Howard Giles, James Bradac and Nicholas Palomares",
+      "outlet": "Language Sciences",
+      "url": "https://doi.org/10.1016/j.langsci.2012.12.004",
+      "date": "2013",
+      "primary": "gender",
+      "heading": "communication",
+      "topics": [
+        "gender"
+      ],
+      "get": "A test of the idea that listeners can hear “gender-linked” language styles and then form impressions. Again, average effects and impressions — not a reliable way to decide someone’s gender or worth.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "doi.org"
+    },
+    {
+      "id": "w-campbell-2003",
+      "title": "The Secret Life of Pronouns",
+      "who": "R. Sherlock Campbell and James Pennebaker",
+      "outlet": "Psychological Science",
+      "url": "https://doi.org/10.1111/1467-9280.01419",
+      "date": "2003",
+      "primary": "thinking",
+      "heading": "communication",
+      "topics": [
+        "thinking",
+        "mood"
+      ],
+      "get": "An early, short paper on how shifts in pronoun use over time can track changes in how someone is making sense of a hard experience. About writing and change, not a one-off label.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "doi.org"
+    },
+    {
+      "id": "w-pennebaker-review",
+      "title": "Psychological Aspects of Natural Language Use: Our Words, Our Selves",
+      "who": "James Pennebaker, Matthias Mehl and Kate Niederhoffer",
+      "outlet": "Annual Review of Psychology",
+      "url": "https://doi.org/10.1146/annurev.psych.54.101601.145041",
+      "date": "2003",
+      "primary": "thinking",
+      "heading": "communication",
+      "topics": [
+        "thinking",
+        "personality",
+        "mood",
+        "status"
+      ],
+      "get": "A wide review of what natural word choice has been taken to suggest about attention, emotion, social standing and thinking. A good map of the field, with all its limits still attached.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "doi.org"
+    },
+    {
+      "id": "w-kraus-2017",
+      "title": "Voice-only communication enhances empathic accuracy",
+      "who": "Michael Kraus",
+      "outlet": "American Psychologist",
+      "url": "https://doi.org/10.1037/amp0000147",
+      "date": "2017",
+      "primary": "match",
+      "heading": "body",
+      "topics": [
+        "match",
+        "melody",
+        "mood"
+      ],
+      "get": "In these studies, people were often a little more accurate about emotion when they heard a voice alone than when they also saw the face. A reminder that tone and face can pull in different directions, and that “more cues” is not always clearer.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "doi.org"
+    },
+    {
+      "id": "w-banse-1996",
+      "title": "Acoustic profiles in vocal emotion expression",
+      "who": "Rainer Banse and Klaus Scherer",
+      "outlet": "Journal of Personality and Social Psychology",
+      "url": "https://doi.org/10.1037/0022-3514.70.3.614",
+      "date": "1996",
+      "primary": "pitch",
+      "heading": "behaviour",
+      "topics": [
+        "pitch",
+        "volume",
+        "melody",
+        "mood"
+      ],
+      "get": "A classic lab study of how pitch, loudness and other voice features shift with acted emotions such as anger, fear or sadness. Strong on what a voice can sound like in the lab; weaker as a guide to one real conversation.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "doi.org"
+    },
+    {
+      "id": "w-scherer-2003",
+      "title": "Vocal communication of emotion: A review of research paradigms",
+      "who": "Klaus Scherer",
+      "outlet": "Speech Communication",
+      "url": "https://doi.org/10.1016/S0167-6393(02)00084-5",
+      "date": "2003",
+      "primary": "melody",
+      "heading": "behaviour",
+      "topics": [
+        "melody",
+        "pitch",
+        "volume",
+        "mood"
+      ],
+      "get": "Scherer’s review of how emotion shows in the voice, and of the methods used to study it. The broad picture is that activation and pleasantness have vocal clues, with a lot of overlap between emotions.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "doi.org"
+    },
+    {
+      "id": "w-juslin-2003",
+      "title": "Communication of emotions in vocal expression and music performance",
+      "who": "Patrik Juslin and Petri Laukka",
+      "outlet": "Psychological Bulletin",
+      "url": "https://doi.org/10.1037/0033-2909.129.5.770",
+      "date": "2003",
+      "primary": "melody",
+      "heading": "behaviour",
+      "topics": [
+        "melody",
+        "pitch",
+        "volume",
+        "mood"
+      ],
+      "get": "A large review of how listeners hear emotion in the voice (and in music). Some emotions are easier to hear than others; accuracy is real but far from perfect.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "doi.org"
+    },
+    {
+      "id": "w-scherer-2001",
+      "title": "Emotion Inferences from Vocal Expression Correlate Across Languages and Cultures",
+      "who": "Klaus Scherer, Rainer Banse and Harald Wallbott",
+      "outlet": "Journal of Cross-Cultural Psychology",
+      "url": "https://doi.org/10.1177/0022022101032001009",
+      "date": "2001",
+      "primary": "melody",
+      "heading": "behaviour",
+      "topics": [
+        "melody",
+        "mood",
+        "region"
+      ],
+      "get": "Listeners from several countries could often hear the intended emotion in a voice, even in a language they did not speak — with plenty of misses. A prompt, not a universal decoder.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "doi.org"
+    },
+    {
+      "id": "w-banziger-2015",
+      "title": "Path Models of Vocal Emotion Communication",
+      "who": "Tanja Bänziger, Sona Hosoya and Klaus Scherer",
+      "outlet": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0136675",
+      "date": "2015",
+      "primary": "pitch",
+      "heading": "behaviour",
+      "topics": [
+        "pitch",
+        "volume",
+        "melody",
+        "mood"
+      ],
+      "get": "Open paper modelling how vocal features carry emotion from speaker to listener. Helpful detail on pitch and loudness as clues, still in a research setting.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "journals.plos.org"
+    },
+    {
+      "id": "w-klofstad-2012",
+      "title": "Sounds like a winner: voice pitch influences perception of leadership capacity in men and women",
+      "who": "Casey Klofstad, Rindy Anderson and Susan Peters",
+      "outlet": "Proceedings of the Royal Society B",
+      "url": "https://doi.org/10.1098/rspb.2012.0311",
+      "date": "2012",
+      "primary": "pitch",
+      "heading": "behaviour",
+      "topics": [
+        "pitch",
+        "status"
+      ],
+      "get": "Voters in these experiments preferred lower-pitched voices when judging leadership. That is a listener preference, not evidence that a lower voice makes someone a better leader.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "doi.org"
+    },
+    {
+      "id": "w-puts-2019",
+      "title": "Voice pitch: a window into the communication of social power",
+      "who": "David Puts and colleagues",
+      "outlet": "Current Opinion in Psychology",
+      "url": "https://doi.org/10.1016/j.copsyc.2019.07.028",
+      "date": "2019",
+      "primary": "pitch",
+      "heading": "behaviour",
+      "topics": [
+        "pitch",
+        "status"
+      ],
+      "get": "A review of how pitch is used and heard as a cue to strength or social power. Useful background, and still only one cue among many, with a lot of cultural and individual noise.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "doi.org"
+    },
+    {
+      "id": "w-anderson-2014",
+      "title": "Vocal Fry May Undermine the Success of Young Women in the Labor Market",
+      "who": "Rindy Anderson, Casey Klofstad, William Mayew and Mohan Venkatachalam",
+      "outlet": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0097506",
+      "date": "2014",
+      "primary": "melody",
+      "heading": "behaviour",
+      "topics": [
+        "melody",
+        "gender",
+        "status"
+      ],
+      "get": "Listeners in this open study rated young women using vocal fry as less hirable and less competent. Read this as a finding about bias in the listener, not as a reason to police someone’s voice.",
+      "note": "The result is about snap judgments, which many linguists argue are unfair. Fry is a common voice quality, not a flaw.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "journals.plos.org"
+    },
+    {
+      "id": "w-clark-2002",
+      "title": "Using uh and um in spontaneous speaking",
+      "who": "Herbert Clark and Jean Fox Tree",
+      "outlet": "Cognition",
+      "url": "https://doi.org/10.1016/S0010-0277(02)00017-3",
+      "date": "2002",
+      "primary": "pace",
+      "heading": "behaviour",
+      "topics": [
+        "pace"
+      ],
+      "get": "The classic paper arguing that “uh” and “um” are not junk: they often signal a short or longer pause while the speaker plans. A hesitation is worth noticing; it is not proof of a lie or of confusion.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "doi.org"
+    },
+    {
+      "id": "w-ambady-1992",
+      "title": "Thin slices of expressive behavior as predictors of interpersonal consequences",
+      "who": "Nalini Ambady and Robert Rosenthal",
+      "outlet": "Psychological Bulletin",
+      "url": "https://doi.org/10.1037/0033-2909.111.2.256",
+      "date": "1992",
+      "primary": "clusters",
+      "heading": "profiling",
+      "topics": [
+        "clusters",
+        "match"
+      ],
+      "get": "A meta-analysis showing that short clips of speech and behaviour can, on average, predict some later impressions — better than chance, far from certain. A case for clusters and first takes, and against overconfidence.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "doi.org"
+    },
+    {
+      "id": "w-livingstone-2018",
+      "title": "The Ryerson Audio-Visual Database of Emotional Speech and Song (RAVDESS)",
+      "who": "Steven Livingstone and Frank Russo",
+      "outlet": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0196391",
+      "date": "2018",
+      "primary": "match",
+      "heading": "body",
+      "topics": [
+        "match",
+        "melody",
+        "mood"
+      ],
+      "get": "The open paper behind RAVDESS: a validated set of acted emotional faces and voices. Good for learning how voice and face can travel together or apart, and clearly acted rather than candid.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "journals.plos.org"
+    },
+    {
+      "id": "w-lapakko-myth",
+      "title": "Communication is 93% Nonverbal: An Urban Legend Proliferates",
+      "who": "David Lapakko",
+      "outlet": "Communication and Theater Association of Minnesota Journal",
+      "url": "https://cornerstone.lib.mnsu.edu/ctamj/vol34/iss1/2/",
+      "date": "2015",
+      "primary": "clusters",
+      "heading": "profiling",
+      "topics": [
+        "clusters",
+        "match"
+      ],
+      "get": "An open article tracking how Mehrabian’s narrow 7–38–55 figures turned into a general myth. Words, tone and body all matter; there is no such split for everyday conversation.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "cornerstone.lib.mnsu.edu"
+    },
+    {
+      "id": "w-mairesse-2007",
+      "title": "Using Linguistic Cues for the Automatic Recognition of Personality in Conversation and Text",
+      "who": "François Mairesse, Marilyn Walker, Matthias Mehl and Roger Moore",
+      "outlet": "Journal of Artificial Intelligence Research",
+      "url": "https://doi.org/10.1613/jair.2349",
+      "date": "2007",
+      "primary": "personality",
+      "heading": "communication",
+      "topics": [
+        "personality",
+        "thinking"
+      ],
+      "get": "An open computational paper on recognising personality from language features, with modest accuracy. A useful reminder that even a model trained on many texts only gets part of the way there.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "doi.org"
+    },
+    {
+      "id": "w-hbr-pronouns",
+      "title": "Your Use of Pronouns Reveals Your Personality",
+      "who": "James Pennebaker",
+      "outlet": "Harvard Business Review",
+      "url": "https://hbr.org/2011/12/your-use-of-pronouns-reveals-your-personality",
+      "date": "2011",
+      "primary": "status",
+      "heading": "communication",
+      "topics": [
+        "status",
+        "personality",
+        "mood"
+      ],
+      "get": "A readable Pennebaker piece on pronouns and what average patterns have been taken to suggest about focus, status and connection. Written for a general audience; still about likelihoods.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "hbr.org"
+    },
+    {
+      "id": "w-pbs-code",
+      "title": "The Secret Language Code",
+      "who": "James Pennebaker, interviewed",
+      "outlet": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/science/the-secret-language-code",
+      "date": "2011",
+      "primary": "thinking",
+      "heading": "communication",
+      "topics": [
+        "thinking",
+        "mood",
+        "status"
+      ],
+      "get": "A clear interview on function words and why the little words can be more telling than the big ones, so long as you look at patterns, not a single line.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "pbs.org"
+    },
+    {
+      "id": "w-sciam-words",
+      "title": "What Your Choice of Words Says about Your Personality",
+      "who": "Scientific American",
+      "outlet": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/you-are-what-you-say/",
+      "date": "2011",
+      "type": "media",
+      "primary": "personality",
+      "heading": "communication",
+      "topics": [
+        "personality",
+        "thinking"
+      ],
+      "get": "A magazine write-up of the word-and-personality research. A gentle way into the idea, with the same caution: modest links, many exceptions.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "stream": "main",
+      "host": "scientificamerican.com"
+    },
+    {
+      "id": "w-conversation-dep",
+      "title": "People with depression use language differently — here’s how to spot it",
+      "who": "Mohammed Al-Mosaiwi",
+      "outlet": "The Conversation",
+      "url": "https://theconversation.com/people-with-depression-use-language-differently-heres-how-to-spot-it-90877",
+      "date": "2018",
+      "type": "media",
+      "primary": "mood",
+      "heading": "communication",
+      "topics": [
+        "mood"
+      ],
+      "get": "A clear public explainer of research on language and depression, including “I-talk” and darker, more absolute wording. A prompt to care, never a way to diagnose someone.",
+      "note": "Not a screening tool. If you are worried about someone, encourage them to see a GP or talk to a trusted service.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "stream": "main",
+      "host": "theconversation.com"
+    },
+    {
+      "id": "w-liwc",
+      "title": "LIWC-22",
+      "who": "Pennebaker Conglomerates",
+      "outlet": "liwc.app",
+      "url": "https://www.liwc.app/",
+      "date": "2022",
+      "type": "tool",
+      "primary": "thinking",
+      "heading": "communication",
+      "topics": [
+        "thinking",
+        "personality",
+        "mood"
+      ],
+      "get": "The official home of LIWC, the text-analysis tool used in a great deal of the word-choice research collected here. Commercial software; the scientific idea is that word categories, counted at scale, can be psychologically meaningful.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "stream": "main",
+      "host": "liwc.app"
+    },
+    {
+      "id": "w-nhs-laryngitis",
+      "title": "Laryngitis",
+      "who": "NHS",
+      "outlet": "NHS",
+      "url": "https://www.nhs.uk/conditions/laryngitis/",
+      "date": "2024",
+      "type": "health",
+      "primary": "baseline",
+      "heading": "behaviour",
+      "topics": [
+        "baseline"
+      ],
+      "get": "Official NHS page: a hoarse or lost voice often settles in a week or two. If it does not, or it keeps coming back, they recommend seeing a GP.",
+      "note": "Worth suggesting a GP if a hoarse voice lasts more than about two weeks or keeps returning. Difficulty breathing needs urgent help.",
+      "care": true,
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "stream": "main",
+      "host": "nhs.uk"
+    },
+    {
+      "id": "w-nhs-larynx",
+      "title": "Symptoms of laryngeal cancer",
+      "who": "NHS",
+      "outlet": "NHS",
+      "url": "https://www.nhs.uk/conditions/laryngeal-cancer/symptoms/",
+      "date": "2025",
+      "type": "health",
+      "primary": "baseline",
+      "heading": "behaviour",
+      "topics": [
+        "baseline"
+      ],
+      "get": "NHS advice to see a GP about a hoarse voice or voice change that does not go away, or a new lump in the neck. Most of these symptoms have other, common causes.",
+      "note": "A voice change that does not go away is worth suggesting a GP. This page is not saying that a hoarse voice means cancer.",
+      "care": true,
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "stream": "main",
+      "host": "nhs.uk"
+    },
+    {
+      "id": "w-nidcd-hoarse",
+      "title": "What Is Hoarseness?",
+      "who": "NIDCD",
+      "outlet": "US National Institute on Deafness and Other Communication Disorders",
+      "url": "https://www.nidcd.nih.gov/health/hoarseness",
+      "date": "2017",
+      "type": "health",
+      "primary": "baseline",
+      "heading": "behaviour",
+      "topics": [
+        "baseline"
+      ],
+      "get": "US health guidance on hoarseness and when to see a doctor, including a voice that stays hoarse for more than a few weeks or a sudden complete loss of voice.",
+      "note": "A lasting or sudden serious voice change is worth suggesting a GP or an ENT clinic. Not a personality cue.",
+      "care": true,
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "stream": "main",
+      "host": "nidcd.nih.gov"
+    },
+    {
+      "id": "w-parkinsons-uk",
+      "title": "Speech and communication",
+      "who": "Parkinson's UK",
+      "outlet": "Parkinson's UK",
+      "url": "https://www.parkinsons.org.uk/information/symptoms/non-motor/speech-communication",
+      "date": "2024",
+      "type": "health",
+      "primary": "volume",
+      "heading": "behaviour",
+      "topics": [
+        "volume",
+        "pace",
+        "melody",
+        "baseline"
+      ],
+      "get": "A clear patient guide to how Parkinson’s can make speech quieter, flatter, faster or harder to start. If that is a new change, the right step is a GP or specialist, not a homemade profile.",
+      "note": "If you are concerned about a change in someone’s speech, suggest they see a GP. Do not diagnose Parkinson’s from a conversation.",
+      "care": true,
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "stream": "main",
+      "host": "parkinsons.org.uk"
+    },
+    {
+      "id": "w-accent-bias",
+      "title": "Accent Bias Britain",
+      "who": "Erez Levon, Devyani Sharma and colleagues",
+      "outlet": "Accent Bias Britain",
+      "url": "https://accentbiasbritain.org/",
+      "date": "2020",
+      "type": "research",
+      "primary": "region",
+      "heading": "communication",
+      "topics": [
+        "region",
+        "status",
+        "job"
+      ],
+      "get": "An ESRC project on how accents in Britain are heard in professional life, including hiring. Accent can cue region and background, and it also triggers unfair listener bias.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "stream": "main",
+      "host": "accentbiasbritain.org"
+    },
+    {
+      "id": "w-praat",
+      "title": "Praat: doing phonetics by computer",
+      "who": "Paul Boersma and David Weenink",
+      "outlet": "University of Amsterdam",
+      "url": "https://www.fon.hum.uva.nl/praat/",
+      "date": "2024",
+      "type": "tool",
+      "primary": "pitch",
+      "heading": "behaviour",
+      "topics": [
+        "pitch",
+        "melody",
+        "volume"
+      ],
+      "get": "The official page for Praat, the standard free tool for looking at pitch, loudness and the shape of recorded speech. For learning and research, not for covert analysis of people you meet.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "stream": "main",
+      "host": "fon.hum.uva.nl"
+    },
+    {
+      "id": "w-ted-treasure",
+      "title": "How to Speak So That People Want to Listen — official TED page",
+      "who": "Julian Treasure",
+      "outlet": "TED",
+      "url": "https://www.ted.com/talks/julian_treasure_how_to_speak_so_that_people_want_to_listen",
+      "date": "2013",
+      "type": "media",
+      "primary": "volume",
+      "heading": "behaviour",
+      "topics": [
+        "volume",
+        "pitch",
+        "melody",
+        "pace"
+      ],
+      "get": "The official TED page for Treasure’s talk, including a transcript. A handy written companion to the video on pitch, volume, melody and pace.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "stream": "main",
+      "host": "ted.com"
+    },
+    {
+      "id": "w-ravdess-lab",
+      "title": "Speech/Song Database (RAVDESS)",
+      "who": "SMART Laboratory / Affective Data Science Lab",
+      "outlet": "smartlaboratory.org",
+      "url": "https://smartlaboratory.org/resources/speech-song-database-ravdess/",
+      "type": "research",
+      "primary": "match",
+      "heading": "body",
+      "topics": [
+        "match",
+        "melody"
+      ],
+      "get": "The lab’s own page for RAVDESS, a set of acted emotional speech and song with matching faces. A place to hear how the same words can be spoken in different moods.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "stream": "main",
+      "host": "smartlaboratory.org"
+    },
+    {
+      "id": "w-opensmile-docs",
+      "title": "openSMILE documentation",
+      "who": "audEERING",
+      "outlet": "audeering.github.io",
+      "url": "https://audeering.github.io/opensmile/",
+      "type": "tool",
+      "primary": "pitch",
+      "heading": "behaviour",
+      "topics": [
+        "pitch",
+        "volume",
+        "melody"
+      ],
+      "get": "Official documentation for openSMILE, a research toolkit for extracting voice features such as pitch, loudness and voice quality.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "stream": "main",
+      "host": "audeering.github.io"
+    },
+    {
+      "id": "c-opensmile",
+      "title": "openSMILE",
+      "who": "audEERING",
+      "outlet": "GitHub",
+      "url": "https://github.com/audeering/opensmile",
+      "primary": "pitch",
+      "heading": "behaviour",
+      "topics": [
+        "pitch",
+        "volume",
+        "melody"
+      ],
+      "get": "Open-source toolkit, widely used in research, for extracting pitch, loudness and other features from recordings. For study, not for profiling people in secret.",
+      "fmt": "code",
+      "kind": "web",
+      "teacher": "",
+      "type": "tool",
+      "stream": "main",
+      "host": "github.com"
+    },
+    {
+      "id": "c-parselmouth",
+      "title": "Parselmouth",
+      "who": "Yannick Jadoul and colleagues",
+      "outlet": "GitHub",
+      "url": "https://github.com/YannickJadoul/Parselmouth",
+      "primary": "pitch",
+      "heading": "behaviour",
+      "topics": [
+        "pitch",
+        "melody"
+      ],
+      "get": "A friendly Python interface to Praat, so you can measure pitch and other voice features in a script. A learning tool for the acoustic side of this page.",
+      "fmt": "code",
+      "kind": "web",
+      "teacher": "",
+      "type": "tool",
+      "stream": "main",
+      "host": "github.com"
+    },
+    {
+      "id": "c-speechbrain",
+      "title": "SpeechBrain",
+      "who": "SpeechBrain",
+      "outlet": "GitHub",
+      "url": "https://github.com/speechbrain/speechbrain",
+      "primary": "melody",
+      "heading": "behaviour",
+      "topics": [
+        "melody",
+        "mood"
+      ],
+      "get": "A widely used open toolkit for speech, including recipes for emotion recognition from voice. Research software, with all the limits of lab emotion labels.",
+      "fmt": "code",
+      "kind": "web",
+      "teacher": "",
+      "type": "tool",
+      "stream": "main",
+      "host": "github.com"
+    },
+    {
+      "id": "c-speechbrain-docs",
+      "title": "SpeechBrain documentation",
+      "who": "SpeechBrain",
+      "outlet": "speechbrain.github.io",
+      "url": "https://speechbrain.github.io/",
+      "primary": "melody",
+      "heading": "behaviour",
+      "topics": [
+        "melody",
+        "mood"
+      ],
+      "get": "The project site for SpeechBrain, with tutorials and model cards. A starting point if you want to see how computers hear emotion or speaker traits in voice.",
+      "fmt": "code",
+      "kind": "web",
+      "teacher": "",
+      "type": "tool",
+      "stream": "main",
+      "host": "speechbrain.github.io"
+    },
+    {
+      "id": "c-ravdess",
+      "title": "RAVDESS on Zenodo",
+      "who": "Steven Livingstone and Frank Russo",
+      "outlet": "Zenodo",
+      "url": "https://zenodo.org/records/1188976",
+      "primary": "match",
+      "heading": "body",
+      "topics": [
+        "match",
+        "melody",
+        "mood"
+      ],
+      "get": "The official download for the Ryerson acted emotional speech and song set (DOI 10.5281/zenodo.1188976). Lab performances, useful for training your ear, not candid conversations.",
+      "fmt": "code",
+      "kind": "web",
+      "teacher": "",
+      "type": "tool",
+      "stream": "main",
+      "host": "zenodo.org"
+    },
+    {
+      "id": "c-crema",
+      "title": "CREMA-D",
+      "who": "Cheyney Computer Science",
+      "outlet": "GitHub",
+      "url": "https://github.com/CheyneyComputerScience/CREMA-D",
+      "primary": "match",
+      "heading": "body",
+      "topics": [
+        "match",
+        "melody",
+        "mood"
+      ],
+      "get": "Crowd-sourced Emotional Multimodal Actors Dataset: acted clips of speech and face in several emotions. Another research set for voice-and-face together.",
+      "fmt": "code",
+      "kind": "web",
+      "teacher": "",
+      "type": "tool",
+      "stream": "main",
+      "host": "github.com"
+    },
+    {
+      "id": "c-crema-site",
+      "title": "CREMA-D project page",
+      "who": "Cheyney Computer Science",
+      "outlet": "cheyneycomputerscience.github.io",
+      "url": "https://cheyneycomputerscience.github.io/CREMA-D/",
+      "primary": "match",
+      "heading": "body",
+      "topics": [
+        "match",
+        "melody"
+      ],
+      "get": "The project page for CREMA-D, with background on the acted emotional clips and how they were rated.",
+      "fmt": "code",
+      "kind": "web",
+      "teacher": "",
+      "type": "tool",
+      "stream": "main",
+      "host": "cheyneycomputerscience.github.io"
+    },
+    {
+      "id": "c-commonvoice",
+      "title": "Mozilla Common Voice",
+      "who": "Mozilla",
+      "outlet": "commonvoice.mozilla.org",
+      "url": "https://commonvoice.mozilla.org/",
+      "primary": "region",
+      "heading": "communication",
+      "topics": [
+        "region",
+        "job"
+      ],
+      "get": "A large, open, crowd-recorded speech corpus in many languages and accents. A resource for studying how people actually sound, not a personality test.",
+      "fmt": "code",
+      "kind": "web",
+      "teacher": "",
+      "type": "tool",
+      "stream": "main",
+      "host": "commonvoice.mozilla.org"
+    },
+    {
+      "id": "c-emobank",
+      "title": "EmoBank",
+      "who": "JULIE Lab",
+      "outlet": "GitHub",
+      "url": "https://github.com/JULIELab/EmoBank",
+      "primary": "mood",
+      "heading": "communication",
+      "topics": [
+        "mood"
+      ],
+      "get": "An open dataset of sentences rated for emotion on valence, arousal and dominance. About written wording and mood, for research, not for scoring a friend.",
+      "fmt": "code",
+      "kind": "web",
+      "teacher": "",
+      "type": "tool",
+      "stream": "main",
+      "host": "github.com"
+    },
+    {
+      "id": "c-disvoice",
+      "title": "DisVoice",
+      "who": "Juan Camilo Vásquez-Correa and colleagues",
+      "outlet": "GitHub",
+      "url": "https://github.com/jcvasquezc/DisVoice",
+      "primary": "baseline",
+      "heading": "behaviour",
+      "topics": [
+        "baseline",
+        "pitch",
+        "volume"
+      ],
+      "get": "Open feature-extraction code aimed at voice, including work on clinical speech changes. A research tool; health questions still belong with a GP or clinic.",
+      "note": "Voice features can have medical causes. This is not a diagnostic app.",
+      "fmt": "code",
+      "kind": "web",
+      "teacher": "",
+      "type": "tool",
+      "stream": "main",
+      "host": "github.com"
+    },
+    {
+      "id": "p-newman-gender",
+      "title": "If you hear slightly more “I”, feeling words, social words or hedges…",
+      "get": "That mix is, on average, a little more common in women’s language in large samples. The difference is small, and many people do not fit it. Listen for the overall mix, never a single word, and never treat it as a way to “tell” someone’s gender.",
+      "strength": "strong",
+      "primary": "gender",
+      "heading": "communication",
+      "topics": [
+        "gender"
+      ],
+      "sources": [
+        {
+          "t": "Newman, Groom, Handelman and Pennebaker 2008",
+          "u": "https://doi.org/10.1080/01638530802073712"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-newman-men",
+      "title": "If you hear slightly more numbers, articles (“a”, “the”), object words or swearing…",
+      "get": "That mix is, on average, a little more common in men’s language in the same large samples. Again, these are small average gaps with a great deal of overlap. Use them as a soft hunch, if at all.",
+      "strength": "strong",
+      "primary": "gender",
+      "heading": "communication",
+      "topics": [
+        "gender"
+      ],
+      "sources": [
+        {
+          "t": "Newman, Groom, Handelman and Pennebaker 2008",
+          "u": "https://doi.org/10.1080/01638530802073712"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-job-jargon",
+      "title": "If you hear jargon, acronyms, tools, units or the habits of a trade…",
+      "get": "People often carry their work into their words: a nurse may talk in shifts, a trader in levels, a builder in materials. This is a prompt to ask “what do you do?”, not a parlour game of guessing jobs.",
+      "strength": "moderate",
+      "primary": "job",
+      "heading": "communication",
+      "topics": [
+        "job"
+      ],
+      "sources": [
+        {
+          "t": "Biber, register and occupational style (overview)",
+          "u": "https://doi.org/10.1093/oso/9780195083644.003.0003"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-age-slang",
+      "title": "If the slang, references or formality feel of a generation…",
+      "get": "Age and cohort show up, on average, in the topics and informal words people use, including in large social-media studies. It is a soft clue to generation, easily thrown off by job, place and the setting.",
+      "strength": "moderate",
+      "primary": "age",
+      "heading": "communication",
+      "topics": [
+        "age"
+      ],
+      "sources": [
+        {
+          "t": "Schwartz, Eichstaedt and colleagues 2013",
+          "u": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0073791"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-region-accent",
+      "title": "If an accent, dialect word or a phrase from home stands out…",
+      "get": "That can cue region and background. It can also trigger unfair listener bias — in Britain, some accents are still heard as more “professional” than others. Notice the cue, and notice your own reaction.",
+      "strength": "moderate",
+      "primary": "region",
+      "heading": "communication",
+      "topics": [
+        "region",
+        "status"
+      ],
+      "sources": [
+        {
+          "t": "Accent Bias Britain",
+          "u": "https://accentbiasbritain.org/"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-italk-mood",
+      "title": "If you hear a lot of “I”…",
+      "get": "More “I” can go with stress, a low mood or simply talking about oneself. A large multi-lab study found “I-talk” tracked negative emotionality more tightly than a depression diagnosis. A prompt to listen, not a diagnosis.",
+      "strength": "moderate",
+      "primary": "mood",
+      "heading": "communication",
+      "topics": [
+        "mood"
+      ],
+      "care": true,
+      "note": "If you are worried about someone’s mood, encourage them to see a GP or a trusted service. Do not label them from their pronouns.",
+      "sources": [
+        {
+          "t": "Tackman, Sbarra and colleagues 2019",
+          "u": "https://doi.org/10.1037/pspp0000187"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-we-mood",
+      "title": "If you hear a lot of “we”…",
+      "get": "“We” often leans toward connection, a shared stance or a team. It can also be a polite or official “we”. Treat it as a hunch about closeness or group identity, then test it by listening.",
+      "strength": "moderate",
+      "primary": "mood",
+      "heading": "communication",
+      "topics": [
+        "mood",
+        "status"
+      ],
+      "sources": [
+        {
+          "t": "Tausczik and Pennebaker 2010",
+          "u": "https://doi.org/10.1177/0261927X09351676"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-open-words",
+      "title": "If the language is more abstract, curious or wide-ranging…",
+      "get": "Openness, in blog and social-media studies, has modest links with more abstract, curious and varied wording. A weak-to-moderate hunch about style of mind, easily confused with job and education.",
+      "strength": "moderate",
+      "primary": "personality",
+      "heading": "communication",
+      "topics": [
+        "personality"
+      ],
+      "sources": [
+        {
+          "t": "Yarkoni 2010",
+          "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2885844/"
+        },
+        {
+          "t": "Schwartz, Eichstaedt and colleagues 2013",
+          "u": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0073791"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-conscientious-words",
+      "title": "If the language is more ordered, precise or structured…",
+      "get": "Conscientiousness has modest links, in the same kinds of studies, with more precise and organised wording. Plenty of careful speakers are not “conscientious types”, and the reverse is also true.",
+      "strength": "moderate",
+      "primary": "personality",
+      "heading": "communication",
+      "topics": [
+        "personality"
+      ],
+      "sources": [
+        {
+          "t": "Yarkoni 2010",
+          "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2885844/"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-status-pronouns",
+      "title": "If you hear more “you” and “we”, and fewer hedges and “I”…",
+      "get": "In several samples, that mix was more common when people felt or held higher status. The flip side — more “I”, apologies and permission-asking — can go with feeling lower status. A tendency, never a rank.",
+      "strength": "moderate",
+      "primary": "status",
+      "heading": "communication",
+      "topics": [
+        "status"
+      ],
+      "sources": [
+        {
+          "t": "Kacewicz, Pennebaker and colleagues 2013",
+          "u": "https://doi.org/10.1177/0261927X13502654"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-because-but",
+      "title": "If you hear words like “because”, “but” and “except”…",
+      "get": "Those exclusive and causal words often show up when someone is making distinctions or spelling out reasons. They can hint at careful reasoning — and they can also just be someone’s habit. A prompt, not a score of intelligence.",
+      "strength": "moderate",
+      "primary": "thinking",
+      "heading": "communication",
+      "topics": [
+        "thinking"
+      ],
+      "sources": [
+        {
+          "t": "Tausczik and Pennebaker 2010",
+          "u": "https://doi.org/10.1177/0261927X09351676"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-sensory-story",
+      "title": "If you hear a lot of sensory detail…",
+      "get": "Sight, sound, touch and other sensory words often go with a more vivid, story-like style. That can mark a storyteller; it does not tell you whether the story is accurate.",
+      "strength": "weak",
+      "primary": "thinking",
+      "heading": "communication",
+      "topics": [
+        "thinking"
+      ],
+      "sources": [
+        {
+          "t": "Tausczik and Pennebaker 2010",
+          "u": "https://doi.org/10.1177/0261927X09351676"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-topics-needs",
+      "title": "If the same topics keep coming back…",
+      "get": "What someone returns to often shows what they care about. As a soft hunch only: achievements can lean toward Significance, teams and family toward Acceptance, facts and detail toward Intelligence, hardships toward Pity, toughness toward Strength, and checking in toward Approval. Test every hunch by listening. Never stick a need on someone.",
+      "strength": "weak",
+      "primary": "needs",
+      "heading": "communication",
+      "topics": [
+        "needs"
+      ],
+      "sources": [
+        {
+          "t": "Tausczik and Pennebaker 2010, on affiliation, achievement and power words",
+          "u": "https://doi.org/10.1177/0261927X09351676"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-rising-pitch",
+      "title": "If their pitch rises…",
+      "get": "A rising pitch often goes with excitement, nerves, emphasis or a question. In lab work, higher or more variable pitch is also common in high-activation emotions such as fear or anger. Compare it with their usual voice.",
+      "strength": "moderate",
+      "primary": "pitch",
+      "heading": "behaviour",
+      "topics": [
+        "pitch",
+        "mood"
+      ],
+      "sources": [
+        {
+          "t": "Banse and Scherer 1996",
+          "u": "https://doi.org/10.1037/0022-3514.70.3.614"
+        },
+        {
+          "t": "Scherer 2003",
+          "u": "https://doi.org/10.1016/S0167-6393(02)00084-5"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-low-pitch",
+      "title": "If their pitch is lower and steadier than usual…",
+      "get": "A lower, steadier pitch is often heard as calmer or more authoritative, and listeners in some studies preferred it in leaders. That is a perception. Sadness can also sit with a lower, flatter voice. Always compare with their baseline.",
+      "strength": "moderate",
+      "primary": "pitch",
+      "heading": "behaviour",
+      "topics": [
+        "pitch",
+        "status",
+        "mood"
+      ],
+      "sources": [
+        {
+          "t": "Klofstad, Anderson and Peters 2012",
+          "u": "https://doi.org/10.1098/rspb.2012.0311"
+        },
+        {
+          "t": "Banse and Scherer 1996",
+          "u": "https://doi.org/10.1037/0022-3514.70.3.614"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-louder",
+      "title": "If they get louder…",
+      "get": "Louder speech can go with passion, anger, a push for space, or simply a noisy room and not being heard. Loudness often rises with emotional activation in lab studies. Ask what changed, rather than jumping to “dominance”.",
+      "strength": "moderate",
+      "primary": "volume",
+      "heading": "behaviour",
+      "topics": [
+        "volume"
+      ],
+      "sources": [
+        {
+          "t": "Banse and Scherer 1996",
+          "u": "https://doi.org/10.1037/0022-3514.70.3.614"
+        },
+        {
+          "t": "Juslin and Laukka 2003",
+          "u": "https://doi.org/10.1037/0033-2909.129.5.770"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-quieter",
+      "title": "If they get quieter…",
+      "get": "Quieter speech can mean shyness, care, intimacy, tiredness, or a careful point. A new, lasting quietness or a flatter voice can also have a medical cause. If you are concerned about a change, suggest a GP.",
+      "strength": "moderate",
+      "primary": "volume",
+      "heading": "behaviour",
+      "topics": [
+        "volume",
+        "baseline"
+      ],
+      "care": true,
+      "note": "A voice that has become much quieter or flatter, and stays that way, is worth suggesting a GP. Do not guess at a condition.",
+      "sources": [
+        {
+          "t": "Parkinson's UK, speech and communication",
+          "u": "https://www.parkinsons.org.uk/information/symptoms/non-motor/speech-communication"
+        },
+        {
+          "t": "Scherer 2003",
+          "u": "https://doi.org/10.1016/S0167-6393(02)00084-5"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-uptalk",
+      "title": "If their statements rise at the end…",
+      "get": "A rise at the end can turn a statement into something that seeks a response, and some listeners hear it as uncertainty. It is also a normal feature of some dialects and styles. Do not read it as a lack of confidence on its own.",
+      "strength": "moderate",
+      "primary": "melody",
+      "heading": "behaviour",
+      "topics": [
+        "melody",
+        "region"
+      ],
+      "sources": [
+        {
+          "t": "Geoff Lindsey on related voice-quality judgments",
+          "u": "https://www.youtube.com/watch?v=Q0yL2GezneU"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-flat-melody",
+      "title": "If their melody goes flat…",
+      "get": "A flatter melody can go with tiredness, low mood, holding back, or simply a dry delivery. A new flattening, especially with a quieter voice, can also be medical. Compare with how they usually sound.",
+      "strength": "moderate",
+      "primary": "melody",
+      "heading": "behaviour",
+      "topics": [
+        "melody",
+        "mood",
+        "baseline"
+      ],
+      "sources": [
+        {
+          "t": "Juslin and Laukka 2003",
+          "u": "https://doi.org/10.1037/0033-2909.129.5.770"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-pace",
+      "title": "If they speed up or slow down…",
+      "get": "Speeding up often goes with excitement or anxiety; slowing down with thought, weight or care. Filled pauses such as “um” and “uh” often mark planning. A pause before a hard answer is worth noticing, and it is not proof of anything.",
+      "strength": "moderate",
+      "primary": "pace",
+      "heading": "behaviour",
+      "topics": [
+        "pace"
+      ],
+      "sources": [
+        {
+          "t": "Clark and Fox Tree 2002",
+          "u": "https://doi.org/10.1016/S0010-0277(02)00017-3"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-baseline-voice",
+      "title": "If their voice has changed from how they usually sound…",
+      "get": "The most useful vocal signal is a shift from that person’s own baseline, not a comparison with “how people should sound”. If the change is sudden or lasts, also consider a health cause and, if you are concerned, suggest a GP.",
+      "strength": "moderate",
+      "primary": "baseline",
+      "heading": "behaviour",
+      "topics": [
+        "baseline"
+      ],
+      "care": true,
+      "note": "A sudden or lasting voice change is worth suggesting a GP. NHS guidance is to get a hoarse voice checked if it has not improved after about two weeks.",
+      "sources": [
+        {
+          "t": "NHS, laryngitis",
+          "u": "https://www.nhs.uk/conditions/laryngitis/"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-mismatch",
+      "title": "If their tone does not match their face or gestures…",
+      "get": "A mismatch, such as a cheerful voice with a tight face, is a prompt to gently ask more. In some studies, hearing a voice alone was a little more accurate for emotion than voice plus face. Neither channel wins every time.",
+      "strength": "moderate",
+      "primary": "match",
+      "heading": "body",
+      "topics": [
+        "match"
+      ],
+      "sources": [
+        {
+          "t": "Kraus 2017",
+          "u": "https://doi.org/10.1037/amp0000147"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-together",
+      "title": "If breathing, posture and voice shift at the same moment…",
+      "get": "A cluster that arrives together, especially on a certain topic, is more useful than any one cue. Even then, treat it as a likelihood and test it with a sincere question.",
+      "strength": "moderate",
+      "primary": "match",
+      "heading": "body",
+      "topics": [
+        "match",
+        "clusters"
+      ],
+      "sources": [
+        {
+          "t": "Ambady and Rosenthal 1992",
+          "u": "https://doi.org/10.1037/0033-2909.111.2.256"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-clusters",
+      "title": "If you are putting a read together…",
+      "get": "Start from their usual way of speaking, look for clusters and for changes, form a gentle hunch, and test it. Always treat it as a likelihood. People mix cues, and context changes everything.",
+      "strength": "strong",
+      "primary": "clusters",
+      "heading": "profiling",
+      "topics": [
+        "clusters"
+      ],
+      "sources": [
+        {
+          "t": "Ambady and Rosenthal 1992",
+          "u": "https://doi.org/10.1037/0033-2909.111.2.256"
+        },
+        {
+          "t": "Lapakko, on the Mehrabian myth",
+          "u": "https://cornerstone.lib.mnsu.edu/ctamj/vol34/iss1/2/"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-mehrabian",
+      "title": "If someone quotes “7% words, 38% tone, 55% body”…",
+      "get": "That split is a myth when applied to ordinary conversation. Mehrabian’s figures came from narrow studies of inconsistent one-word attitude messages. Words, tone and body all matter; there is no such recipe.",
+      "strength": "strong",
+      "primary": "clusters",
+      "heading": "profiling",
+      "topics": [
+        "clusters",
+        "match"
+      ],
+      "sources": [
+        {
+          "t": "Lapakko, Communication is 93% Nonverbal: An Urban Legend Proliferates",
+          "u": "https://cornerstone.lib.mnsu.edu/ctamj/vol34/iss1/2/"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-lsm",
+      "title": "If their small-word style starts to match the other person’s…",
+      "get": "Language style matching — drifting toward someone’s pronouns and other function words — has been linked, on average, with smoother conversations and closer ties. It can also be politeness. A soft cue to rapport, not a score.",
+      "strength": "moderate",
+      "primary": "clusters",
+      "heading": "profiling",
+      "topics": [
+        "clusters",
+        "thinking"
+      ],
+      "sources": [
+        {
+          "t": "Ireland, Slatcher, Eastwick and colleagues 2011",
+          "u": "https://doi.org/10.1177/0956797610392928"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "p-acat",
+      "title": "If they shift their accent, pace or wording toward or away from you…",
+      "get": "Communication accommodation research treats that shift as a way people manage closeness, distance or status. A move toward you can mark warmth; a move away can mark a boundary. Ask, don’t assume.",
+      "strength": "moderate",
+      "primary": "region",
+      "heading": "communication",
+      "topics": [
+        "region",
+        "status"
+      ],
+      "sources": [
+        {
+          "t": "Giles, in A First Look at Communication Theory",
+          "u": "https://www.youtube.com/watch?v=KExeBNB5wy8"
+        }
+      ],
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "type": "research",
+      "stream": "main"
+    },
+    {
+      "id": "w-pennebaker-stone-2003",
+      "title": "Words of Wisdom: Language Use Over the Life Span",
+      "who": "James Pennebaker and Lori Stone",
+      "outlet": "Journal of Personality and Social Psychology",
+      "url": "https://doi.org/10.1037/0022-3514.85.2.291",
+      "date": "2003",
+      "primary": "age",
+      "heading": "communication",
+      "topics": [
+        "age",
+        "mood"
+      ],
+      "get": "A study of how writing changes with age. On average, older writers used more positive emotion words, fewer negative ones, and a slightly different mix of present and past focus. These are average patterns, with plenty of overlap — not a way to guess someone's age.",
+      "fmt": "written",
+      "kind": "web",
+      "teacher": "",
+      "type": "research",
+      "stream": "main",
+      "host": "doi.org",
+      "note": "The publisher page may ask you to sign in; the DOI is the stable record."
+    }
+  ]
+}

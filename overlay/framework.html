@@ -32,19 +32,47 @@
 
 <main class="fw">
   <p class="fw-lede">Here's everything from both calls in one framework, grouped like the site's sections. Treat every line as something to listen for, never a label to stick on someone.</p>
+  <p class="caveat fw-prob">These are probabilities, not certainties. A word or a change in someone's voice is a prompt to listen and ask, never a label to stick on them.</p>
 
-  <h2 class="sec">Communication: the words people choose</h2>
+  <div id="fwLibBar">
+    <details class="ap-legend">
+      <summary>What the tags mean</summary>
+      <p><b>Mainstream</b>: peer-reviewed research, universities, health services such as the NHS, major outlets and established experts on them.</p>
+      <p><b>Non-mainstream</b>: practitioner coaches and teachers (including Vanessa Van Edwards and Vinh Giang). Often useful, but opinion or experience, not tested evidence. Fringe items carry a short caution.</p>
+      <p><b>Strong / Moderate / Weak</b> on an evidence point is how solid the research behind it is, as rated in the research notes.</p>
+      <p><b>When to suggest a GP / be concerned</b> marks health items. They are not for diagnosing anyone. A sudden or lasting change in someone's voice is worth suggesting they see a GP.</p>
+      <p>Outside sources on this page do not feed Ask, Learn or the Hughes knowledge base.</p>
+    </details>
+    <input id="fwSearch" class="ap-search" type="search" placeholder="Search words, voice, papers, videos…" aria-label="Search this library" autocomplete="off">
+    <div class="fw-topics" id="fwTopics" aria-label="Topic"></div>
+    <div class="ap-filters">
+      <label class="ap-fl"><span>Heading</span><select id="fwHeading" aria-label="Framework heading"><option value="all">All headings</option><option value="communication">Communication</option><option value="behaviour">Behaviour</option><option value="body">Body language</option><option value="profiling">Profiling</option></select></label>
+      <label class="ap-fl"><span>Stream</span><select id="fwStream" aria-label="Mainstream or non-mainstream"><option value="both">Both</option><option value="main">Mainstream</option><option value="non">Non-mainstream</option></select></label>
+      <label class="ap-fl"><span>Type</span><select id="fwFmt" aria-label="Item type"><option value="any">All</option><option value="video">Video</option><option value="written">Written</option><option value="code">Code &amp; data</option><option value="point">Points</option></select></label>
+    </div>
+    <div class="wfilter"><span id="fwCount" class="caveat"></span></div>
+    <p class="caveat" id="fwOffline" hidden>You're offline. The list still works, but videos and links need a connection.</p>
+  </div>
 
+  <h2 class="sec" data-heading="communication">Communication: the words people choose</h2>
+
+  <div class="fw-block" data-heading="communication" data-line="gender">
   <article class="fw-item">
     <h3>Gender-linked words.</h3>
     <p>Research on large text samples finds small average differences between men and women, never rules. Women on average use slightly more "I", feeling words and social words, and more hedges like "maybe" or "sort of". Men on average use slightly more numbers, articles ("a", "the"), concrete object words and swearing. Listen for the overall mix rather than any single word.</p>
   </article>
+  <div class="fw-lib" id="fw-lib-gender"></div>
+  </div>
 
+  <div class="fw-block" data-heading="communication" data-line="job">
   <article class="fw-item">
     <h3>Job and world cues.</h3>
     <p>Listen for jargon, acronyms, the units people measure in, the tools they name, how precisely they describe things, and the habits of their trade. A nurse talks in shifts, a trader in levels, a builder in materials. Check by asking "what do you do?"</p>
   </article>
+  <div class="fw-lib" id="fw-lib-job"></div>
+  </div>
 
+  <div class="fw-block" data-heading="communication" data-line="holistic">
   <article class="fw-item">
     <h3>The holistic picture.</h3>
     <p>Age and generation: slang, references and how formal they are.</p>
@@ -54,55 +82,85 @@
     <p>Confidence and status: lots of "you" and "we" with few hedges tends to come from people who feel high status. Lots of "I", apologies and permission-asking tends to come from people who feel low status.</p>
     <p>How they think: words like "because", "but" and "except" suggest careful reasoning, and plenty of sensory detail suggests a vivid storyteller.</p>
   </article>
+  <div class="fw-lib" id="fw-lib-holistic"></div>
+  </div>
 
+  <div class="fw-block" data-heading="communication" data-line="needs">
   <article class="fw-item">
     <h3>What they talk about.</h3>
     <p>The topics someone keeps coming back to show what they care about, and they hint at which of the six needs they lean on. Achievements point to Significance, teams and family to Acceptance, facts and detail to Intelligence, hardships to Pity, toughness to Strength, and checking in to Approval. Treat these as hunches to test by listening.</p>
   </article>
+  <div class="fw-lib" id="fw-lib-needs"></div>
+  </div>
 
-  <h2 class="sec">Behaviour: how they say it</h2>
+  <h2 class="sec" data-heading="behaviour">Behaviour: how they say it</h2>
 
+  <div class="fw-block" data-heading="behaviour" data-line="pitch">
   <article class="fw-item">
     <h3>Pitch.</h3>
     <p>A rising pitch often goes with excitement, nerves or stress. A lower, steady pitch tends to read as calm and authoritative.</p>
   </article>
+  <div class="fw-lib" id="fw-lib-pitch"></div>
+  </div>
 
+  <div class="fw-block" data-heading="behaviour" data-line="volume">
   <article class="fw-item">
     <h3>Volume.</h3>
     <p>Getting louder can mean passion, a push for dominance, or not being heard. Getting quieter can mean shyness, discomfort, intimacy, or a careful point.</p>
   </article>
+  <div class="fw-lib" id="fw-lib-volume"></div>
+  </div>
 
+  <div class="fw-block" data-heading="behaviour" data-line="melody">
   <article class="fw-item">
     <h3>Melody.</h3>
     <p>A rise at the end turns a statement into a question and can hint at seeking approval. A flat melody can mean tiredness, low mood or holding back. Lively ups and downs suggest engagement.</p>
   </article>
+  <div class="fw-lib" id="fw-lib-melody"></div>
+  </div>
 
+  <div class="fw-block" data-heading="behaviour" data-line="pace">
   <article class="fw-item">
     <h3>Pace and pauses.</h3>
     <p>Speeding up suggests excitement or anxiety. Slowing down suggests thinking, weight or care. A pause before a hard answer is worth noticing, but it isn't proof of anything.</p>
   </article>
+  <div class="fw-lib" id="fw-lib-pace"></div>
+  </div>
 
+  <div class="fw-block" data-heading="behaviour" data-line="baseline">
   <article class="fw-item">
     <h3>Changes from their normal.</h3>
     <p>The most useful signal is a shift away from how that person usually sounds, compared with their own baseline.</p>
   </article>
+  <div class="fw-lib" id="fw-lib-baseline"></div>
+  </div>
 
-  <h2 class="sec">Body language: voice and body together</h2>
+  <h2 class="sec" data-heading="body">Body language: voice and body together</h2>
 
+  <div class="fw-block" data-heading="body" data-line="match">
   <article class="fw-item">
     <p>Notice whether their tone matches their face and gestures. A mismatch, like a cheerful voice with a tight face, is a prompt to gently ask more.</p>
     <p>Notice whether breathing, posture and voice shift at the same moment, such as when a certain topic comes up.</p>
   </article>
+  <div class="fw-lib" id="fw-lib-match"></div>
+  </div>
 
-  <h2 class="sec">Profiling: putting it together</h2>
+  <h2 class="sec" data-heading="profiling">Profiling: putting it together</h2>
 
+  <div class="fw-block" data-heading="profiling" data-line="clusters">
   <article class="fw-item">
     <p>Start with their usual way of speaking, then watch for clusters of cues rather than single ones, and for changes. Form a gentle hunch, then test it with a sincere question. Always treat it as a likelihood. People mix cues, and context changes everything.</p>
   </article>
+  <div class="fw-lib" id="fw-lib-clusters"></div>
+  </div>
 
+  <details class="ap-legend" id="fwGaps"></details>
   <p class="fw-soon">I'll keep this as the outline for Monday's research, which will fill in each line with videos, studies and code projects.</p>
+  <p class="caveat fw-updated">First library added 30 November 2026. Links were checked that day. It will grow.</p>
 </main>
 
+<script src="framework-data.js"></script>
+<script src="framework.js"></script>
 <script>
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(function(){});
 window.addEventListener('scroll',function(){document.body.classList.toggle('scrolled',scrollY>4)},{passive:true});

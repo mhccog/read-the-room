@@ -171,3 +171,20 @@ body.fw-page .brand:hover{color:inherit}
 .fw-enter b{display:block;font-size:17px;font-weight:650;letter-spacing:-.02em;color:var(--text);margin:0 0 4px}
 .fw-enter p{margin:0;font-size:14.5px;line-height:1.4;color:var(--mute)}
 .fw-enter:hover b{color:var(--acc-ink)}
+.fw-prob{margin:0 2px 14px}
+#fwLibBar{margin:0 0 8px}
+.fw-topics{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.fw-topics button{border:0;background:var(--fill);color:var(--text);border-radius:999px;padding:7px 12px;font:inherit;font-size:13px;font-weight:500;cursor:pointer}
+.fw-topics button.on{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.12),0 1px 1px rgba(0,0,0,.04);font-weight:600}
+.fw-topics button .apn{font-size:11.5px;color:var(--mute);font-weight:500;margin-left:2px}
+.fw-topics button[data-empty]{opacity:.45}
+.fw-lib{margin:0 0 18px}
+.fw-lib .vcard{margin:10px 0 0}
+.fw-lib-count{margin:2px 4px 0;font-size:13px;color:var(--mute)}
+.fw-sub{margin:16px 4px 0;font-size:15px;font-weight:650;letter-spacing:-.015em;color:var(--text)}
+.fw-sub .count{font-size:13px;font-weight:500;color:var(--mute);margin-left:4px}
+.fw-empty{margin:8px 4px 0}
+.fw-updated{margin:8px 2px 16px}
+#fwGaps{margin:18px 0 0}
+#fwGaps ul{margin:6px 0 0;padding-left:18px}
+#fwGaps li{margin:4px 0}
