@@ -188,3 +188,25 @@ body.fw-page .brand:hover{color:inherit}
 #fwGaps{margin:18px 0 0}
 #fwGaps ul{margin:6px 0 0;padding-left:18px}
 #fwGaps li{margin:4px 0}
+
+/* Watch > Appearance & movement > Clothes research (the research file, organised in its own order) */
+#apTopics button.ap-chip-cr{font-weight:600}
+#apTopics button.ap-chip-cr:not(.on){background:rgba(0,113,227,.09);color:#0b57b8}
+#apPane.cr-on .ap-fl:nth-child(n+2),#apPane.cr-on #apGaps{display:none}
+#apPane.cr-on .ap-filters{grid-template-columns:1fr}
+.ap-jump{display:flex;gap:6px;overflow-x:auto;margin:6px -2px 2px;padding:2px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.ap-jump::-webkit-scrollbar{display:none}
+.ap-jump button{flex:0 0 auto;border:0;border-radius:999px;background:var(--card);color:var(--text);font:inherit;font-size:13px;font-weight:600;padding:8px 12px;box-shadow:var(--sh)}
+.ap-jump .apn{color:var(--mute);font-weight:500;font-size:11.5px}
+.ap-rp .ap-rtext{font-size:15.5px;line-height:1.45;margin:0 0 10px}
+.ap-rp.is-care .ap-rtext{margin-top:6px}
+.ap-h2{margin:18px 4px 8px;font-size:15px;font-weight:600}
+.ap-pointer{margin:10px 2px}
+.ap-pointer .ap-pl{display:inline-block;margin:6px 6px 0 0;padding:6px 12px;font-size:13px}
+.ap-gl{margin:6px 0 0;padding-left:20px}.ap-gl li{margin:0 0 6px;font-size:15px;line-height:1.4}
+.ap-srcd .ap-sl{list-style:none;margin:8px 0 2px;padding:0}
+.ap-srcd .ap-sl li{padding:9px 0;border-top:1px solid var(--line,rgba(0,0,0,.08));font-size:14.5px;line-height:1.35}
+.ap-srcd .ap-sl li:first-child{border-top:0}
+.ap-srcd .ap-sl a{font-weight:600;color:#0071e3;text-decoration:none}
+.ap-sub{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+#apPane.cr-on .ap-rintro{margin-top:4px}
