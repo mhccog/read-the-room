@@ -1,0 +1,1200 @@
+{
+ "intro": "These are the clothes-profiling research notes, in the order they were written: Smell, Colour, Shape and fit, Wearing/doing/saying/thinking, then Related areas. Each line is a prompt to ask, not a verdict. One cue on its own is not a profile. The tag at the end of each line shows how strong the evidence is.",
+ "sections": [
+  {
+   "id": "smell",
+   "title": "Smell",
+   "points": [
+    {
+     "id": "r-smell-1",
+     "text": "If clothes or armpits smell stale or sour, it usually means skin bacteria have broken down sweat. Fresh sweat has little smell of its own.",
+     "strength": "strong",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "NHS: body odour",
+       "u": "https://www.nhs.uk/symptoms/body-odour-bo/"
+      },
+      {
+       "t": "MSD Manual: body odour",
+       "u": "https://www.msdmanuals.com/home/skin-disorders/sweating-disorders/body-odor"
+      },
+      {
+       "t": "Natsch 2003",
+       "u": "https://doi.org/10.1074/jbc.M210142200"
+      }
+     ]
+    },
+    {
+     "id": "r-smell-2",
+     "text": "If the smell is sulphury or onion-like, that matches sulphur compounds that underarm bacteria make from sweat.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Troccaz 2004",
+       "u": "https://doi.org/10.1002/cbdv.200490077"
+      }
+     ]
+    },
+    {
+     "id": "r-smell-3",
+     "text": "If a polyester top smells worse than a cotton one after the same workout, that is partly the fabric. Polyester shirts smelled stronger and less pleasant and grew different bacteria.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Callewaert 2014",
+       "u": "https://doi.org/10.1128/AEM.01422-14"
+      }
+     ]
+    },
+    {
+     "id": "r-smell-4",
+     "text": "If a synthetic garment still smells after washing, polyester holds odour even after laundering. Fabrics that absorb less water give off more odour.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "McQueen 2014",
+       "u": "https://doi.org/10.1108/ijcst-05-2013-0064"
+      },
+      {
+       "t": "McQueen 2008",
+       "u": "https://doi.org/10.1080/00405000701659774"
+      },
+      {
+       "t": "Møllebjerg 2021",
+       "u": "https://doi.org/10.1128/spectrum.01185-21"
+      }
+     ]
+    },
+    {
+     "id": "r-smell-5",
+     "text": "If clean laundry smells like a damp, dirty dishcloth, it can mean it dried slowly indoors. One bacterium (Moraxella osloensis) makes that smell and survives drying.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Kubota 2012",
+       "u": "https://doi.org/10.1128/aem.07816-11"
+      }
+     ]
+    },
+    {
+     "id": "r-smell-6",
+     "text": "If someone smells of stale smoke while not smoking, smoke chemicals travel on their clothes and body and are given off indoors.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Sheu 2020",
+       "u": "https://doi.org/10.1126/sciadv.aay4109"
+      }
+     ]
+    },
+    {
+     "id": "r-smell-7",
+     "text": "If someone has body odour, it can mean exercise, hot weather, hormone changes, being overweight, some medicines or some illnesses. The NHS says the cause is often unknown.",
+     "strength": "strong",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "NHS: body odour",
+       "u": "https://www.nhs.uk/symptoms/body-odour-bo/"
+      }
+     ]
+    },
+    {
+     "id": "r-smell-8",
+     "text": "If someone's usual smell changes, or they suddenly sweat much more, the NHS says to see a GP. A fruity smell can sometimes be a sign of diabetes; a bleach-like smell may suggest liver or kidney disease.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "gp",
+     "sources": [
+      {
+       "t": "NHS: body odour",
+       "u": "https://www.nhs.uk/symptoms/body-odour-bo/"
+      },
+      {
+       "t": "nidirect: body odour",
+       "u": "https://www.nidirect.gov.uk/conditions/body-odour-bromhidrosis"
+      }
+     ]
+    },
+    {
+     "id": "r-smell-9",
+     "text": "If someone is fighting an infection, their body odour can turn more unpleasant within hours.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Olsson 2014",
+       "u": "https://doi.org/10.1177/0956797613515681"
+      },
+      {
+       "t": "Shirasu 2011",
+       "u": "https://doi.org/10.1093/jb/mvr090"
+      }
+     ]
+    },
+    {
+     "id": "r-smell-10",
+     "text": "Some illnesses have their own smell, for example Parkinson's in skin oil, but this is lab work, not something to read by nose.",
+     "strength": "weak",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Trivedi 2019",
+       "u": "https://doi.org/10.1021/acscentsci.8b00879"
+      }
+     ]
+    },
+    {
+     "id": "r-smell-11",
+     "text": "If you smell someone's stress sweat, you may judge them as more stressed. Men rated women as less confident and competent when smelling untreated sweat.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Dalton 2013",
+       "u": "https://doi.org/10.1371/journal.pone.0077144"
+      },
+      {
+       "t": "Mujica-Parodi 2009",
+       "u": "https://doi.org/10.1371/journal.pone.0006415"
+      },
+      {
+       "t": "de Groot 2012",
+       "u": "https://doi.org/10.1177/0956797612445317"
+      }
+     ]
+    },
+    {
+     "id": "r-smell-12",
+     "text": "A greasy, grassy body smell (2-nonenal) was found only in people aged 40 and over in one study.",
+     "strength": "weak",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Haze 2001",
+       "u": "https://doi.org/10.1046/j.0022-202x.2001.01287.x"
+      }
+     ]
+    },
+    {
+     "id": "r-smell-13",
+     "text": "If someone eats a lot of red meat, their body odour may be rated less pleasant. One small study.",
+     "strength": "weak",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Havlíček 2006",
+       "u": "https://doi.org/10.1093/chemse/bjl017"
+      }
+     ]
+    },
+    {
+     "id": "r-smell-14",
+     "text": "If someone has almost no underarm smell, it can be genetic. A gene variant common among many Asian people nearly removes typical underarm odour.",
+     "strength": "strong",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Martin 2009",
+       "u": "https://doi.org/10.1038/jid.2009.254"
+      }
+     ]
+    },
+    {
+     "id": "r-smell-15",
+     "text": "Strangers guessed extraversion, neuroticism and dominance from body odour slightly better than chance.",
+     "strength": "weak",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Sorokowska 2012",
+       "u": "https://doi.org/10.1002/per.848"
+      }
+     ]
+    },
+    {
+     "id": "r-smell-16",
+     "text": "Poor personal hygiene is listed as a sign of neglect in UK safeguarding guidance, but SCIE warns against judging cleanliness or lifestyle.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "be",
+     "sources": [
+      {
+       "t": "SCIE: indicators of abuse",
+       "u": "https://www.scie.org.uk/safeguarding/adults/introduction/types-and-indicators-of-abuse/"
+      },
+      {
+       "t": "SCIE: self-neglect",
+       "u": "https://www.scie.org.uk/self-neglect/at-a-glance/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "colour",
+   "title": "Colour",
+   "points": [
+    {
+     "id": "r-colour-1",
+     "text": "If an athlete wears red, they won a bit more often across several contact sports. English football teams in red had a better home record.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Hill and Barton 2005",
+       "u": "https://doi.org/10.1038/435293a"
+      },
+      {
+       "t": "Attrill 2008",
+       "u": "https://doi.org/10.1080/02640410701736244"
+      }
+     ]
+    },
+    {
+     "id": "r-colour-2",
+     "text": "If a man wears red, people tend to rate him as more aggressive and dominant, and read his face as angrier.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Wiedemann 2015",
+       "u": "https://doi.org/10.1098/rsbl.2015.0166"
+      }
+     ]
+    },
+    {
+     "id": "r-colour-3",
+     "text": "If a team wears black, it tends to get more penalties. Referees judged black-clad players more harshly, and the players acted more aggressively.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Frank and Gilovich 1988",
+       "u": "https://doi.org/10.1037/0022-3514.54.1.74"
+      },
+      {
+       "t": "Webster 2011",
+       "u": "https://doi.org/10.1177/1948550611418535"
+      }
+     ]
+    },
+    {
+     "id": "r-colour-4",
+     "text": "If someone wears red or black, they may be rated more attractive, and part of this shows even when the colour is hidden. That suggests the colour changes the wearer's own expression and posture.",
+     "strength": "weak",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Roberts 2010",
+       "u": "https://doi.org/10.1177/147470491000800304"
+      }
+     ]
+    },
+    {
+     "id": "r-colour-5",
+     "text": "Red making women look more attractive is a small and uncertain effect (also in the topic views).",
+     "strength": "weak",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Lehmann 2018",
+       "u": "https://doi.org/10.1177/1474704918802412"
+      }
+     ]
+    },
+    {
+     "id": "r-colour-6",
+     "text": "If a woman shows red in a dating profile photo, it was linked to interest in casual sex in one set of studies.",
+     "strength": "weak",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Elliot and Pazda 2012",
+       "u": "https://doi.org/10.1371/journal.pone.0034607"
+      }
+     ]
+    },
+    {
+     "id": "r-colour-7",
+     "text": "The claim that women wear red or pink at peak fertility has not held up reliably.",
+     "strength": "weak",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Beall and Tracy 2013",
+       "u": "https://doi.org/10.1177/0956797613476045"
+      },
+      {
+       "t": "Eisenbruch 2015",
+       "u": "https://doi.org/10.1177/0956797615586403"
+      },
+      {
+       "t": "Hone and McCullough 2020",
+       "u": "https://doi.org/10.1111/bjso.12371"
+      }
+     ]
+    },
+    {
+     "id": "r-colour-8",
+     "text": "In a colour-wheel study, grey was the colour most often linked with an anxious or depressed mood, and yellow with a normal mood. This was about picking colours, not clothes.",
+     "strength": "weak",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Carruthers 2010",
+       "u": "https://doi.org/10.1186/1471-2288-10-12"
+      }
+     ]
+    },
+    {
+     "id": "r-colour-9",
+     "text": "Vanessa Van Edwards says blue reads as trustworthy, black as authority, grey as neutral or passive, and red as energy. This is coaching, not tested profiling.",
+     "strength": "weak",
+     "stream": "non",
+     "care": "",
+     "sources": [
+      {
+       "t": "Science of People: colour",
+       "u": "https://www.scienceofpeople.com/color-psychology/"
+      }
+     ]
+    },
+    {
+     "id": "r-colour-10",
+     "text": "Joe Navarro notes that in history some colours were reserved by rank, such as purple for kings.",
+     "strength": "weak",
+     "stream": "non",
+     "care": "",
+     "sources": [
+      {
+       "t": "WIRED video with Joe Navarro",
+       "u": "https://www.wired.com/video/watch/body-language-expert-breaks-how-appearance-affects-success"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fit",
+   "title": "Shape and fit",
+   "points": [
+    {
+     "id": "r-fit-1",
+     "text": "If trousers bag at the knees or sleeves at the elbows, it means repeated, long-lasting force from those joints has deformed the fabric. That points to long or repeated wear.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Şengöz 2004",
+       "u": "https://doi.org/10.1533/jotp.36.1.1.59475"
+      }
+     ]
+    },
+    {
+     "id": "r-fit-2",
+     "text": "If clothes are worn out, it can mean money is tight. Not being able to replace worn-out clothes with new ones is an official EU deprivation measure.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Eurostat: EU-SILC deprivation module",
+       "u": "https://ec.europa.eu/eurostat/documents/1012329/1012401/2014+Module+assessment.pdf"
+      }
+     ]
+    },
+    {
+     "id": "r-fit-3",
+     "text": "People also keep or drop clothes for other reasons: wear and tear, poor fit, fashion or boredom.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Laitala 2014",
+       "u": "https://doi.org/10.1111/ijcs.12088"
+      }
+     ]
+    },
+    {
+     "id": "r-fit-4",
+     "text": "If someone's clothes, belt or jewellery look looser over time, the NHS lists this as a sign of malnutrition. Unplanned weight loss can come from stress or illness.",
+     "strength": "strong",
+     "stream": "main",
+     "care": "gp",
+     "sources": [
+      {
+       "t": "NHS: malnutrition",
+       "u": "https://www.nhs.uk/conditions/malnutrition/symptoms/"
+      },
+      {
+       "t": "NHS: weight loss",
+       "u": "https://www.nhs.uk/symptoms/unintentional-weight-loss/"
+      }
+     ]
+    },
+    {
+     "id": "r-fit-5",
+     "text": "A bigger clothing size tracks a bigger waist and BMI, and higher heart and diabetes risk.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Han 2005",
+       "u": "https://doi.org/10.1111/j.1365-277X.2005.00646.x"
+      }
+     ]
+    },
+    {
+     "id": "r-fit-6",
+     "text": "If you look at someone's everyday shoes, strangers guessed their age, gender, income and attachment anxiety better than chance.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Gillath 2012",
+       "u": "https://doi.org/10.1016/j.jrp.2012.04.003"
+      }
+     ]
+    },
+    {
+     "id": "r-fit-7",
+     "text": "If clothes look \"richer\" or \"poorer\", the same face is judged more or less competent, even in a flash and even when people are told to ignore the clothes.",
+     "strength": "strong",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Oh 2019",
+       "u": "https://doi.org/10.1038/s41562-019-0782-4"
+      }
+     ]
+    },
+    {
+     "id": "r-fit-8",
+     "text": "A better-cut suit raised ratings of confidence and pay but not trust (also in the topic views).",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Howlett 2013",
+       "u": "https://doi.org/10.1108/13612021311305128"
+      }
+     ]
+    },
+    {
+     "id": "r-fit-9",
+     "text": "If someone always wears the same clothes, UK safeguarding guidance lists it among possible signs of modern slavery. It is a reason to look closer, not proof.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "be",
+     "sources": [
+      {
+       "t": "SCIE: indicators of abuse",
+       "u": "https://www.scie.org.uk/safeguarding/adults/introduction/types-and-indicators-of-abuse/"
+      }
+     ]
+    },
+    {
+     "id": "r-fit-10",
+     "text": "Stretched necklines, worn cuffs, fading and pilling: no study found that links these to a person’s traits. See Gaps.",
+     "strength": "",
+     "stream": "main",
+     "care": "",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": "wear",
+   "title": "Wearing, doing, saying and thinking",
+   "points": [
+    {
+     "id": "r-wear-1",
+     "text": "Across 109 older studies, dress was mainly read for four things: how good someone seems, how powerful, how lively, and how they think.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Damhorst 1990",
+       "u": "https://doi.org/10.1177/0887302X9000800201"
+      }
+     ]
+    },
+    {
+     "id": "r-wear-2",
+     "text": "If someone wears expensive, flashy clothes and looks neat and carefully prepared, it can mean higher narcissism. Snap judgements from full-body photos picked this up.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Vazire 2008",
+       "u": "https://doi.org/10.1016/j.jrp.2008.06.007"
+      }
+     ]
+    },
+    {
+     "id": "r-wear-3",
+     "text": "Full-body photos also let strangers judge some other traits, mostly the outgoing, visible ones (also in the topic views).",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Naumann 2009",
+       "u": "https://doi.org/10.1177/0146167209346309"
+      }
+     ]
+    },
+    {
+     "id": "r-wear-4",
+     "text": "If someone wears a suit rather than sweatpants, they may act more dominant. Suit-wearers took more profit in a negotiation; the other person grew more watchful.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Kraus and Mendes 2014",
+       "u": "https://doi.org/10.1037/xge0000023"
+      }
+     ]
+    },
+    {
+     "id": "r-wear-5",
+     "text": "If someone is dressed formally, they may think in a more big-picture way, linked to feeling powerful. A correction notice was issued for this paper in 2015.",
+     "strength": "weak",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Slepian 2015",
+       "u": "https://doi.org/10.1177/1948550615579462"
+      },
+      {
+       "t": "Slepian 2015 correction notice",
+       "u": "https://doi.org/10.1177/1948550615599778"
+      }
+     ]
+    },
+    {
+     "id": "r-wear-6",
+     "text": "Clothes changing how the wearer thinks (\"enclothed cognition\") has mixed evidence: the white-coat result failed to replicate, but studies after 2015 look more solid.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Burns 2019",
+       "u": "https://doi.org/10.1016/j.jesp.2018.10.001"
+      },
+      {
+       "t": "Horton 2023",
+       "u": "https://doi.org/10.1177/01461672231182478"
+      },
+      {
+       "t": "Adam and Galinsky 2012 (original white-coat study)",
+       "u": "https://doi.org/10.1016/j.jesp.2012.02.008"
+      }
+     ]
+    },
+    {
+     "id": "r-wear-7",
+     "text": "If someone breaks the dress code on purpose (red trainers at work, gym clothes in a luxury shop), people can see them as higher status and more competent. This only works when it looks deliberate and the observer knows the norms.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Bellezza 2014",
+       "u": "https://doi.org/10.1086/674870"
+      }
+     ]
+    },
+    {
+     "id": "r-wear-8",
+     "text": "If someone wears visible luxury labels, one study found people treated them better, but a stricter double-blind replication found no effect.",
+     "strength": "weak",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Nelissen and Meijers 2011",
+       "u": "https://doi.org/10.1016/j.evolhumbehav.2010.12.002"
+      },
+      {
+       "t": "Berger 2017",
+       "u": "https://doi.org/10.1371/journal.pone.0170216"
+      }
+     ]
+    },
+    {
+     "id": "r-wear-9",
+     "text": "If someone stands tall in smart clothes, posture and clothing combine in how competent they look, and the mix differs for men and women.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Gurney 2016",
+       "u": "https://doi.org/10.1111/bjop.12209"
+      }
+     ]
+    },
+    {
+     "id": "r-wear-10",
+     "text": "If someone dresses like their peers, the Behavior Ops guide (from Chase Hughes) reads it as a sign of a conformity driver.",
+     "strength": "weak",
+     "stream": "non",
+     "care": "",
+     "sources": [
+      {
+       "t": "Behavior Ops guide (GitHub)",
+       "u": "https://github.com/mhccog/behavior-ops"
+      }
+     ]
+    },
+    {
+     "id": "r-wear-11",
+     "text": "Joe Navarro says turning up with clean clothes, again and again, builds trust through consistency, and that people prefer the well-groomed and well-dressed.",
+     "strength": "weak",
+     "stream": "non",
+     "care": "",
+     "sources": [
+      {
+       "t": "WIRED video with Joe Navarro",
+       "u": "https://www.wired.com/video/watch/body-language-expert-breaks-how-appearance-affects-success"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "related",
+   "title": "Related areas",
+   "points": [
+    {
+     "id": "r-related-1",
+     "text": "Thin slices: very short clips of behaviour can predict some real outcomes. That is not the same as reading a whole person.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Ambady and Rosenthal 1992",
+       "u": "https://doi.org/10.1037/0033-2909.111.2.256"
+      }
+     ]
+    },
+    {
+     "id": "r-related-2",
+     "text": "Smell and judgement overlap: in one study, men rated women as less confident and competent while smelling their untreated sweat (see Smell above).",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "",
+     "sources": [
+      {
+       "t": "Dalton 2013",
+       "u": "https://doi.org/10.1371/journal.pone.0077144"
+      }
+     ]
+    },
+    {
+     "id": "r-related-3",
+     "text": "Safeguarding: hygiene, weight loss and the same clothes every day appear in UK abuse and neglect indicator lists. They are prompts to ask, not verdicts.",
+     "strength": "moderate",
+     "stream": "main",
+     "care": "be",
+     "sources": [
+      {
+       "t": "SCIE: indicators of abuse",
+       "u": "https://www.scie.org.uk/safeguarding/adults/introduction/types-and-indicators-of-abuse/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "extras": {
+  "title": "Also from the earlier notes",
+  "points": [
+   {
+    "id": "x-howlett",
+    "text": "A better-cut suit, or a neater small detail, changes first impressions quickly. In one study the same man was rated more confident and better paid; trustworthiness barely moved.",
+    "strength": "",
+    "stream": "main",
+    "care": "",
+    "sources": [
+     {
+      "t": "Howlett 2013",
+      "u": "https://doi.org/10.1108/13612021311305128"
+     }
+    ]
+   },
+   {
+    "id": "x-uniform",
+    "text": "If someone wears a uniform or formal dress, classic field studies found people complied more. That is about status and role, not a personality profile.",
+    "strength": "",
+    "stream": "main",
+    "care": "",
+    "sources": [
+     {
+      "t": "Lefkowitz 1955",
+      "u": "https://doi.org/10.1037/h0042000"
+     },
+     {
+      "t": "Bickman 1974",
+      "u": "https://doi.org/10.1111/j.1559-1816.1974.tb02599.x"
+     }
+    ]
+   },
+   {
+    "id": "x-red",
+    "text": "If someone is wearing red, don’t read much into it. An early study found red raised attractiveness ratings, but two preregistered replications found very weak, uncertain effects, and a later meta-analysis found a small effect with possible bias.",
+    "strength": "",
+    "stream": "main",
+    "care": "",
+    "sources": [
+     {
+      "t": "Elliot and Niesta 2008",
+      "u": "https://doi.org/10.1037/0022-3514.95.5.1150"
+     },
+     {
+      "t": "Lehmann and Calin-Jageman 2017",
+      "u": "https://doi.org/10.1027/1864-9335/a000296"
+     },
+     {
+      "t": "Lehmann and colleagues 2018",
+      "u": "https://doi.org/10.1177/1474704918802412"
+     }
+    ]
+   },
+   {
+    "id": "x-coat",
+    "text": "A white coat will not reliably sharpen thinking. The original study said a doctor’s coat improved attention, but a preregistered direct replication did not recover the effect.",
+    "strength": "",
+    "stream": "main",
+    "care": "",
+    "sources": [
+     {
+      "t": "Adam and Galinsky 2012",
+      "u": "https://doi.org/10.1016/j.jesp.2012.02.008"
+     },
+     {
+      "t": "Burns 2019",
+      "u": "https://doi.org/10.1016/j.jesp.2018.10.001"
+     }
+    ]
+   },
+   {
+    "id": "x-cues",
+    "text": "Vanessa Van Edwards treats colours, jewellery, hair and props as one “cue channel” of how someone comes across. This is a coaching view, not a tested method.",
+    "strength": "",
+    "stream": "non",
+    "care": "",
+    "sources": [
+     {
+      "t": "Cues, publisher page",
+      "u": "https://www.penguinrandomhouse.com/books/670685/cues-by-vanessa-van-edwards/"
+     }
+    ]
+   }
+  ]
+ },
+ "pointer": {
+  "text": "Walk, posture, hair, glasses and tattoos are covered in their own topics on this page.",
+  "topics": [
+   [
+    "walk",
+    "Walk"
+   ],
+   [
+    "posture",
+    "Posture"
+   ],
+   [
+    "hair",
+    "Hair & grooming"
+   ],
+   [
+    "ink",
+    "Tattoos & piercings"
+   ],
+   [
+    "acc",
+    "Accessories"
+   ]
+  ]
+ },
+ "gaps": [
+  "No study found linking stretched necklines, worn cuffs, fading or pilling to personality, habits or job.",
+  "No reliable source found for reading someone’s job from wear patterns.",
+  "Chase Hughes and Vanessa Van Edwards on clothes are practitioner views, not tested profiling.",
+  "Body-odour studies mostly use small samples and lab sniff tests."
+ ],
+ "check": "All 48 journal links were checked on Crossref on 27 November 2026: no retractions, and one correction (Slepian 2015). Most studies were read as abstracts only; Vazire 2008, Gillath 2012, Eisenbruch 2015 and Hone and McCullough 2020 were partly read from author or PubMed copies. The web pages were opened on 27 November 2026.",
+ "srcA": [
+  {
+   "t": "Natsch et al. 2003",
+   "sub": "A Specific Bacterial Aminoacylase Cleaves Odorant Precursors Secreted in the Human Axilla · Journal of Biological Chemistry",
+   "u": "https://doi.org/10.1074/jbc.M210142200"
+  },
+  {
+   "t": "Troccaz et al. 2004",
+   "sub": "3‐Methyl‐3‐sulfanylhexan‐1‐ol as a Major Descriptor for the Human Axilla‐Sweat Odour Profile · Chemistry & Biodiversity",
+   "u": "https://doi.org/10.1002/cbdv.200490077"
+  },
+  {
+   "t": "Callewaert et al. 2014",
+   "sub": "Microbial Odor Profile of Polyester and Cotton Clothes after a Fitness Session · Applied and Environmental Microbiology",
+   "u": "https://doi.org/10.1128/AEM.01422-14"
+  },
+  {
+   "t": "McQueen et al. 2014",
+   "sub": "Axillary odour build-up in knit fabrics following multiple use cycles · International Journal of Clothing Science and Technology",
+   "u": "https://doi.org/10.1108/ijcst-05-2013-0064"
+  },
+  {
+   "t": "McQueen et al. 2008",
+   "sub": "Retention of axillary odour on apparel fabrics · Journal of the Textile Institute",
+   "u": "https://doi.org/10.1080/00405000701659774"
+  },
+  {
+   "t": "Møllebjerg et al. 2021",
+   "sub": "The Bacterial Life Cycle in Textiles is Governed by Fiber Hydrophobicity · Microbiology Spectrum",
+   "u": "https://doi.org/10.1128/spectrum.01185-21"
+  },
+  {
+   "t": "Kubota et al. 2012",
+   "sub": "Moraxella Species Are Primarily Responsible for Generating Malodor in Laundry · Applied and Environmental Microbiology",
+   "u": "https://doi.org/10.1128/aem.07816-11"
+  },
+  {
+   "t": "Sheu et al. 2020",
+   "sub": "Human transport of thirdhand tobacco smoke: A prominent source of hazardous air pollutants into indoor… · Science Advances",
+   "u": "https://doi.org/10.1126/sciadv.aay4109"
+  },
+  {
+   "t": "Dalton et al. 2013",
+   "sub": "Chemosignals of Stress Influence Social Judgments · PLoS ONE",
+   "u": "https://doi.org/10.1371/journal.pone.0077144"
+  },
+  {
+   "t": "Mujica-Parodi et al. 2009",
+   "sub": "Chemosensory Cues to Conspecific Emotional Stress Activate Amygdala in Humans · PLoS ONE",
+   "u": "https://doi.org/10.1371/journal.pone.0006415"
+  },
+  {
+   "t": "de Groot et al. 2012",
+   "sub": "Chemosignals Communicate Human Emotions · Psychological Science",
+   "u": "https://doi.org/10.1177/0956797612445317"
+  },
+  {
+   "t": "Olsson et al. 2014",
+   "sub": "The Scent of Disease: Human Body Odor Contains an Early Chemosensory Cue of Sickness · Psychological Science",
+   "u": "https://doi.org/10.1177/0956797613515681"
+  },
+  {
+   "t": "Shirasu and Touhara 2011",
+   "sub": "The scent of disease: volatile organic compounds of the human body related to disease and disorder · The Journal of Biochemistry",
+   "u": "https://doi.org/10.1093/jb/mvr090"
+  },
+  {
+   "t": "Trivedi et al. 2019",
+   "sub": "Discovery of Volatile Biomarkers of Parkinson’s Disease from Sebum · ACS Central Science",
+   "u": "https://doi.org/10.1021/acscentsci.8b00879"
+  },
+  {
+   "t": "Haze et al. 2001",
+   "sub": "2-Nonenal Newly Found in Human Body Odor Tends to Increase with Aging · Journal of Investigative Dermatology",
+   "u": "https://doi.org/10.1046/j.0022-202x.2001.01287.x"
+  },
+  {
+   "t": "Havlíček and Lenochová 2006",
+   "sub": "The Effect of Meat Consumption on Body Odor Attractiveness · Chemical Senses",
+   "u": "https://doi.org/10.1093/chemse/bjl017"
+  },
+  {
+   "t": "Martin et al. 2009",
+   "sub": "A Functional ABCC11 Allele Is Essential in the Biochemical Formation of Human Axillary Odor · Journal of Investigative Dermatology",
+   "u": "https://doi.org/10.1038/jid.2009.254"
+  },
+  {
+   "t": "Sorokowska et al. 2012",
+   "sub": "Does Personality Smell? Accuracy of Personality Assessments Based on Body Odour · European Journal of Personality",
+   "u": "https://doi.org/10.1002/per.848"
+  },
+  {
+   "t": "Hill and Barton 2005",
+   "sub": "Red enhances human performance in contests · Nature",
+   "u": "https://doi.org/10.1038/435293a"
+  },
+  {
+   "t": "Attrill et al. 2008",
+   "sub": "Red shirt colour is associated with long-term team success in English football · Journal of Sports Sciences",
+   "u": "https://doi.org/10.1080/02640410701736244"
+  },
+  {
+   "t": "Wiedemann et al. 2015",
+   "sub": "Red clothing increases perceived dominance, aggression and anger · Biology Letters",
+   "u": "https://doi.org/10.1098/rsbl.2015.0166"
+  },
+  {
+   "t": "Elliot and Pazda 2012",
+   "sub": "Dressed for Sex: Red as a Female Sexual Signal in Humans · PLoS ONE",
+   "u": "https://doi.org/10.1371/journal.pone.0034607"
+  },
+  {
+   "t": "Beall and Tracy 2013",
+   "sub": "Women Are More Likely to Wear Red or Pink at Peak Fertility · Psychological Science",
+   "u": "https://doi.org/10.1177/0956797613476045"
+  },
+  {
+   "t": "Eisenbruch et al. 2015",
+   "sub": "Lady in Red: Hormonal Predictors of Women’s Clothing Choices · Psychological Science",
+   "u": "https://doi.org/10.1177/0956797615586403"
+  },
+  {
+   "t": "Hone and McCullough 2020",
+   "sub": "Are women more likely to wear red and pink at peak fertility? What about on cold days? Conceptual, close,… · British Journal of Social Psychology",
+   "u": "https://doi.org/10.1111/bjso.12371"
+  },
+  {
+   "t": "Frank and Gilovich 1988",
+   "sub": "The dark side of self- and social perception: Black uniforms and aggression in professional sports · Journal of Personality and Social Psychology",
+   "u": "https://doi.org/10.1037/0022-3514.54.1.74"
+  },
+  {
+   "t": "Webster et al. 2011",
+   "sub": "Can Uniform Color Color Aggression? Quasi-Experimental Evidence From Professional Ice Hockey · Social Psychological and Personality Science",
+   "u": "https://doi.org/10.1177/1948550611418535"
+  },
+  {
+   "t": "Roberts et al. 2010",
+   "sub": "Distinguishing between Perceiver and Wearer Effects in Clothing Color-Associated Attributions · Evolutionary Psychology",
+   "u": "https://doi.org/10.1177/147470491000800304"
+  },
+  {
+   "t": "Carruthers et al. 2010",
+   "sub": "The Manchester Color Wheel: development of a novel way of identifying color choice and its validation in… · BMC Medical Research Methodology",
+   "u": "https://doi.org/10.1186/1471-2288-10-12"
+  },
+  {
+   "t": "Lehmann et al. 2018",
+   "sub": "Meta-Analysis of the Effect of Red on Perceived Attractiveness · Evolutionary Psychology",
+   "u": "https://doi.org/10.1177/1474704918802412"
+  },
+  {
+   "t": "Şengöz 2004",
+   "sub": "Bagging in Textiles · Textile Progress",
+   "u": "https://doi.org/10.1533/jotp.36.1.1.59475"
+  },
+  {
+   "t": "Laitala 2014",
+   "sub": "Consumers' clothing disposal behaviour – a synthesis of research results · International Journal of Consumer Studies",
+   "u": "https://doi.org/10.1111/ijcs.12088"
+  },
+  {
+   "t": "Han et al. 2005",
+   "sub": "Clothing size as an indicator of adiposity, ischaemic heart disease and cardiovascular risks · Journal of Human Nutrition and Dietetics",
+   "u": "https://doi.org/10.1111/j.1365-277X.2005.00646.x"
+  },
+  {
+   "t": "Gillath et al. 2012",
+   "sub": "Shoes as a source of first impressions · Journal of Research in Personality",
+   "u": "https://doi.org/10.1016/j.jrp.2012.04.003"
+  },
+  {
+   "t": "Oh et al. 2019",
+   "sub": "Economic status cues from clothes affect perceived competence from faces · Nature Human Behaviour",
+   "u": "https://doi.org/10.1038/s41562-019-0782-4"
+  },
+  {
+   "t": "Damhorst 1990",
+   "sub": "In Search of a Common Thread: Classification of Information Communicated Through Dress · Clothing and Textiles Research Journal",
+   "u": "https://doi.org/10.1177/0887302X9000800201"
+  },
+  {
+   "t": "Vazire et al. 2008",
+   "sub": "Portrait of a narcissist: Manifestations of narcissism in physical appearance · Journal of Research in Personality",
+   "u": "https://doi.org/10.1016/j.jrp.2008.06.007"
+  },
+  {
+   "t": "Naumann et al. 2009",
+   "sub": "Personality Judgments Based on Physical Appearance · Personality and Social Psychology Bulletin",
+   "u": "https://doi.org/10.1177/0146167209346309"
+  },
+  {
+   "t": "Slepian et al. 2015",
+   "sub": "The Cognitive Consequences of Formal Clothing · Social Psychological and Personality Science",
+   "u": "https://doi.org/10.1177/1948550615579462"
+  },
+  {
+   "t": "Horton et al. 2023",
+   "sub": "Evaluating the Evidence for Enclothed Cognition: Z-Curve and Meta-Analyses · Personality and Social Psychology Bulletin",
+   "u": "https://doi.org/10.1177/01461672231182478"
+  },
+  {
+   "t": "Burns et al. 2019",
+   "sub": "An old task in new clothes: A preregistered direct replication attempt of enclothed cognition · Journal of Experimental Social Psychology",
+   "u": "https://doi.org/10.1016/j.jesp.2018.10.001"
+  },
+  {
+   "t": "Kraus and Mendes 2014",
+   "sub": "Sartorial symbols of social class elicit class-consistent behavioral and physiological responses: A dyadic… · Journal of Experimental Psychology General",
+   "u": "https://doi.org/10.1037/xge0000023"
+  },
+  {
+   "t": "Bellezza et al. 2014",
+   "sub": "The Red Sneakers Effect: Inferring Status and Competence from Signals of Nonconformity · Journal of Consumer Research",
+   "u": "https://doi.org/10.1086/674870"
+  },
+  {
+   "t": "Nelissen and Meijers 2011",
+   "sub": "Social benefits of luxury brands as costly signals of wealth and status · Evolution and Human Behavior",
+   "u": "https://doi.org/10.1016/j.evolhumbehav.2010.12.002"
+  },
+  {
+   "t": "Berger 2017",
+   "sub": "Are Luxury Brand Labels and “Green” Labels Costly Signals of Social Status? An Extended Replication · PLoS ONE",
+   "u": "https://doi.org/10.1371/journal.pone.0170216"
+  },
+  {
+   "t": "Gurney et al. 2016",
+   "sub": "Dressing up posture: The interactive effects of posture and clothing on competency judgements · British Journal of Psychology",
+   "u": "https://doi.org/10.1111/bjop.12209"
+  },
+  {
+   "t": "Howlett et al. 2013",
+   "sub": "The influence of clothing on first impressions · Journal of Fashion Marketing and Management",
+   "u": "https://doi.org/10.1108/13612021311305128"
+  },
+  {
+   "t": "Ambady and Rosenthal 1992",
+   "sub": "Thin slices of expressive behavior as predictors of interpersonal consequences · Psychological Bulletin",
+   "u": "https://doi.org/10.1037/0033-2909.111.2.256"
+  }
+ ],
+ "srcB": [
+  {
+   "t": "NHS: Body odour (BO)",
+   "u": "https://www.nhs.uk/symptoms/body-odour-bo/"
+  },
+  {
+   "t": "NHS: Malnutrition – symptoms",
+   "u": "https://www.nhs.uk/conditions/malnutrition/symptoms/"
+  },
+  {
+   "t": "NHS: Unintentional weight loss",
+   "u": "https://www.nhs.uk/symptoms/unintentional-weight-loss/"
+  },
+  {
+   "t": "nidirect: Body odour (bromhidrosis)",
+   "u": "https://www.nidirect.gov.uk/conditions/body-odour-bromhidrosis/"
+  },
+  {
+   "t": "MSD Manual: Body odor (bromhidrosis)",
+   "u": "https://www.msdmanuals.com/home/skin-disorders/sweating-disorders/body-odor"
+  },
+  {
+   "t": "SCIE: Types and indicators of abuse: Safeguarding adults",
+   "u": "https://www.scie.org.uk/safeguarding/adults/introduction/types-and-indicators-of-abuse/"
+  },
+  {
+   "t": "SCIE: Self-neglect at a glance",
+   "u": "https://www.scie.org.uk/self-neglect/at-a-glance/"
+  },
+  {
+   "t": "Eurostat: 2014 EU-SILC module on material deprivation (assessment PDF)",
+   "u": "https://ec.europa.eu/eurostat/documents/1012329/1012401/2014+Module+assessment.pdf"
+  },
+  {
+   "t": "Science of People: Your Brain Decodes Color 200ms Before Words—Are You Sending the Wrong Signals?",
+   "u": "https://www.scienceofpeople.com/color-psychology/"
+  },
+  {
+   "t": "WIRED: Body Language Expert Breaks Down How Appearance Affects Success",
+   "u": "https://www.wired.com/video/watch/body-language-expert-breaks-how-appearance-affects-success"
+  },
+  {
+   "t": "Behavior Ops guide (public GitHub repo)",
+   "u": "https://github.com/mhccog/behavior-ops"
+  }
+ ],
+ "srcC": [
+  {
+   "t": "Lefkowitz et al. 1955",
+   "sub": "Status and jaywalking compliance · Journal of Abnormal and Social Psychology",
+   "u": "https://doi.org/10.1037/h0042000"
+  },
+  {
+   "t": "Bickman 1974",
+   "sub": "Uniform and compliance · Journal of Applied Social Psychology",
+   "u": "https://doi.org/10.1111/j.1559-1816.1974.tb02599.x"
+  },
+  {
+   "t": "Elliot and Niesta 2008",
+   "sub": "Red and rated attractiveness · Journal of Personality and Social Psychology",
+   "u": "https://doi.org/10.1037/0022-3514.95.5.1150"
+  },
+  {
+   "t": "Lehmann and Calin-Jageman 2017",
+   "sub": "Preregistered replications of the red-attractiveness effect · Social Psychology",
+   "u": "https://doi.org/10.1027/1864-9335/a000296"
+  },
+  {
+   "t": "Adam and Galinsky 2012",
+   "sub": "Enclothed cognition / doctor's coat · Journal of Experimental Social Psychology",
+   "u": "https://doi.org/10.1016/j.jesp.2012.02.008"
+  },
+  {
+   "t": "Van Edwards: Cues (publisher page)",
+   "sub": "Portfolio / Penguin, 2022",
+   "u": "https://www.penguinrandomhouse.com/books/670685/cues-by-vanessa-van-edwards/"
+  },
+  {
+   "t": "Hannover and Kühnen 2002",
+   "sub": "\"The clothing makes the self\" via knowledge activation · Journal of Applied Social Psychology (not used for any claim)",
+   "u": "https://doi.org/10.1111/j.1559-1816.2002.tb02754.x"
+  },
+  {
+   "t": "Slepian 2015 correction notice",
+   "sub": "Correction to the formal-clothing paper · 2015",
+   "u": "https://doi.org/10.1177/1948550615599778"
+  }
+ ]
+}

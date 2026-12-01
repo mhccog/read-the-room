@@ -1,15 +1,10 @@
 {
- "checked": "2026-11-28",
+ "checked": "2026-12-01",
  "gaps": [
   "No study found linking stretched necklines, worn cuffs, fading or pilling to personality, habits or job.",
   "No reliable source found for reading someone’s job from wear patterns.",
-  "Hughes’ and Van Edwards’ views on clothes are practitioner opinion, not tested profiling.",
-  "Body-odour studies mostly use small samples and lab sniff tests.",
-  "Most nonverbal-cue studies are small lab studies with student volunteers. Real life, culture and context change what a cue means.",
-  "Power posing and enclothed cognition: the first big claims have not held up well when repeated. Effects on how you feel are the most supported.",
-  "Tattoo and hiring studies show other people’s bias. They say nothing about the people who have tattoos.",
-  "Face reading, micro-expressions and lie-spotting from body language are weak guides. Treat any sign as a reason to ask, not a verdict.",
-  "No solid research found on reading character from hats, bags or watches. Those items are style opinion."
+  "Chase Hughes and Vanessa Van Edwards on clothes are practitioner views, not tested profiling.",
+  "Body-odour studies mostly use small samples and lab sniff tests."
  ],
  "items": [
   {
@@ -2091,13 +2086,17 @@
    "fmt": "point",
    "kind": "point",
    "title": "If clothes seem to change how the wearer thinks (“enclothed cognition”)…",
-   "get": "The evidence is mixed. The famous white-coat result didn’t replicate, but studies after 2015 look more solid.",
+   "get": "The evidence is mixed. The original white-coat result didn’t replicate, but studies after 2015 look more solid.",
    "strength": "moderate",
    "topics": [
     "clothes"
    ],
    "primary": "clothes",
    "sources": [
+    {
+     "t": "Adam and Galinsky 2012 (original white-coat study)",
+     "u": "https://doi.org/10.1016/j.jesp.2012.02.008"
+    },
     {
      "t": "Burns and colleagues 2019",
      "u": "https://doi.org/10.1016/j.jesp.2018.10.001"
@@ -2192,7 +2191,7 @@
    "fmt": "point",
    "kind": "point",
    "title": "If someone dresses like their peers…",
-   "get": "A practitioner guide reads it as a sign of a conformity driver. It is a coaching view, not a tested test.",
+   "get": "A practitioner guide reads it as a sign of a conformity driver. It is a coaching view, not a tested profile.",
    "strength": "weak",
    "topics": [
     "clothes"
@@ -2262,8 +2261,8 @@
    "id": "p-dalton",
    "fmt": "point",
    "kind": "point",
-   "title": "If you smell someone’s untreated sweat…",
-   "get": "In one study, men rated women as less confident and competent while smelling it. Smell can colour judgement without you noticing.",
+   "title": "If you smell someone’s stress sweat…",
+   "get": "You may judge them as more stressed. In one study, men also rated women as less confident and competent while smelling untreated sweat. Smell can colour judgement without you noticing.",
    "strength": "moderate",
    "topics": [
     "smell",
@@ -2295,7 +2294,7 @@
    "fmt": "point",
    "kind": "point",
    "title": "If someone’s hygiene slips, they lose weight or wear the same clothes every day…",
-   "get": "These appear in UK abuse and neglect indicator lists. They are prompts to ask kindly, not verdicts. If you’re worried, suggest they speak to a GP or follow your safeguarding route. SCIE also warns against judging someone’s cleanliness or lifestyle.",
+   "get": "These appear in UK abuse and neglect indicator lists. They are prompts to ask kindly, not verdicts. If you’re worried, suggest they speak to a GP or follow your safeguarding route.",
    "strength": "moderate",
    "topics": [
     "smell",
@@ -2307,10 +2306,6 @@
     {
      "t": "SCIE indicators of abuse",
      "u": "https://www.scie.org.uk/safeguarding/adults/introduction/types-and-indicators-of-abuse/"
-    },
-    {
-     "t": "SCIE: self-neglect",
-     "u": "https://www.scie.org.uk/self-neglect/at-a-glance/"
     }
    ],
    "stream": "main",
@@ -5005,6 +5000,104 @@
    "outlet": "Evidence note",
    "care": true,
    "note": "If you’re worried about someone, suggest they see a GP. Don’t guess at causes."
+  },
+  {
+   "id": "p-hygiene",
+   "fmt": "point",
+   "kind": "point",
+   "title": "If someone’s personal hygiene looks poor…",
+   "get": "UK safeguarding guidance lists it as a possible sign of neglect, but the same guidance warns against judging cleanliness or lifestyle. Ask kindly; if you’re worried, it’s worth suggesting a GP or following your safeguarding route.",
+   "strength": "moderate",
+   "topics": [
+    "smell",
+    "clothes"
+   ],
+   "primary": "smell",
+   "sources": [
+    {
+     "t": "SCIE: indicators of abuse",
+     "u": "https://www.scie.org.uk/safeguarding/adults/introduction/types-and-indicators-of-abuse/"
+    },
+    {
+     "t": "SCIE: self-neglect",
+     "u": "https://www.scie.org.uk/self-neglect/at-a-glance/"
+    }
+   ],
+   "stream": "main",
+   "type": "research",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "care": true
+  },
+  {
+   "id": "p-sameclothes",
+   "fmt": "point",
+   "kind": "point",
+   "title": "If someone always wears the same clothes…",
+   "get": "UK safeguarding guidance lists it among possible signs of modern slavery. It is a reason to look closer, not proof. If you’re concerned, follow your safeguarding route.",
+   "strength": "moderate",
+   "topics": [
+    "clothes"
+   ],
+   "primary": "clothes",
+   "sources": [
+    {
+     "t": "SCIE: indicators of abuse",
+     "u": "https://www.scie.org.uk/safeguarding/adults/introduction/types-and-indicators-of-abuse/"
+    }
+   ],
+   "stream": "main",
+   "type": "research",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "care": true
+  },
+  {
+   "id": "p-wear-gap",
+   "fmt": "point",
+   "kind": "point",
+   "title": "If you see stretched necklines, worn cuffs, fading or pilling…",
+   "get": "No study was found that links these to a person’s traits, habits or job. Treat them as a prompt to ask, not something to read.",
+   "strength": "none",
+   "topics": [
+    "clothes"
+   ],
+   "primary": "clothes",
+   "sources": [],
+   "stream": "main",
+   "type": "research",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "note": "No evidence found. See the gaps list."
+  },
+  {
+   "id": "x-cues",
+   "fmt": "point",
+   "kind": "point",
+   "title": "If someone’s colours, jewellery, hair and props seem to be doing the talking…",
+   "get": "Vanessa Van Edwards treats them as one “cue channel” of how a person comes across. This is a coaching view, not a tested method.",
+   "strength": "",
+   "topics": [
+    "clothes",
+    "colour",
+    "acc"
+   ],
+   "primary": "clothes",
+   "sources": [
+    {
+     "t": "Cues: publisher page",
+     "u": "https://www.penguinrandomhouse.com/books/670685/cues-by-vanessa-van-edwards/"
+    }
+   ],
+   "stream": "non",
+   "type": "research",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "note": "A coaching view, not tested profiling."
   }
  ]
 }
