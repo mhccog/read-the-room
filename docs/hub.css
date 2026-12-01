@@ -210,3 +210,4 @@ body.fw-page .brand:hover{color:inherit}
 .ap-srcd .ap-sl a{font-weight:600;color:#0071e3;text-decoration:none}
 .ap-sub{display:block;color:var(--mute);font-size:13px;margin-top:2px}
 #apPane.cr-on .ap-rintro{margin-top:4px}
+#tab-watch.ap-on .wlbl-w,#tab-watch.ap-on #watchPHint,#tab-watch.ap-on .wstream-note{display:none}

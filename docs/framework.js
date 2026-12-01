@@ -38,12 +38,13 @@ const FMT={video:'Video',written:'Written',interactive:'Interactive',code:'Code 
 const FRANK={point:0,video:1,written:2,interactive:3,code:4};
 const TEACH={hughes:0,vve:1,vg:2};
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-let topic='all',heading='all',stream='both',fmt='any',q='',ready=false;
+let topic='all',person='all',heading='all',stream='both',fmt='any',q='',ready=false;
 
 const items=()=>(window.FW_LIB&&window.FW_LIB.items)||[];
 function rank(v){return [v.teacher?0:1,v.teacher?TEACH[v.teacher]:0,FRANK[v.fmt]??9]}
 function sorted(a){return a.map((v,i)=>[v,i,rank(v)]).sort((x,y)=>{for(let k=0;k<3;k++){if(x[2][k]!==y[2][k])return x[2][k]-y[2][k]}return x[1]-y[1]}).map(x=>x[0])}
 function pass(v){
+  if(person!=='all'&&!(v.pc||[]).includes(person))return false;
   if(heading!=='all'&&v.heading!==heading)return false;
   if(stream!=='both'&&v.stream!==stream)return false;
   if(fmt!=='any'&&v.fmt!==fmt)return false;
@@ -103,6 +104,11 @@ function filteredOn(){return topic!=='all'||heading!=='all'||stream!=='both'||fm
 function render(){
   if(!ready)return;
   const all=items(), shown=sorted(all.filter(pass));
+  const pb=$('#fwPeople'),PL=(window.FW_LIB.people||[]);
+  if(pb){const sv=person;person='all';const base=all.filter(pass);person=sv;
+    const cnt=k=>k==='all'?base.length:base.filter(v=>(v.pc||[]).includes(k)).length;const mn=k=>{const L=base.filter(v=>(v.pc||[]).includes(k));const m=L.filter(v=>v.stream==='main').length;return ` <span class="wmn">${m} Mainstream · ${L.length-m} Non-mainstream</span>`};
+    pb.innerHTML=[{k:'all',l:'Everyone'}].concat(PL).filter(c=>c.k==='all'||cnt(c.k)||c.k===person).map(c=>`<button type="button" class="${c.k===person?'on':''}" data-fw-p="${esc(c.k)}" title="${esc(c.d||'')}">${esc(c.l)} <span class="apn">${cnt(c.k)}</span></button>`).join('');
+    const pd=PL.find(c=>c.k===person),h=$('#fwPHint');if(h){h.hidden=!pd;h.innerHTML=pd?`<b>${esc(pd.l)}:</b> ${esc(pd.d)}`+mn(pd.k):''}}
   const topicBar=$('#fwTopics');
   if(topicBar){
     topicBar.innerHTML=TOPICS.map(([k,l])=>{
@@ -191,6 +197,7 @@ function play(frame,id){
 function init(){
   if(!$('#fwLibBar'))return;
   ready=true;
+  $('#fwPeople')&&$('#fwPeople').addEventListener('click',ev=>{const b=ev.target.closest('button[data-fw-p]');if(!b)return;person=b.dataset.fwP;render()});
   $('#fwTopics')&&$('#fwTopics').addEventListener('click',ev=>{
     const b=ev.target.closest('button[data-fw-t]');if(!b)return;
     topic=b.dataset.fwT;render();

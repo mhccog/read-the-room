@@ -13,7 +13,7 @@ const FRANK={point:0,video:1,written:2,interactive:3,code:4};
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const TEACH={hughes:0,vve:1,vg:2};
 const PER=6;
-let topic='all',stream='both',fmt='any',kind='any',q='',ready=false,loading=null;
+let topic='all',person='all',stream='both',fmt='any',kind='any',q='',ready=false,loading=null;
 function load(){
   if(ready)return Promise.resolve();if(loading)return loading;
   loading=new Promise((res,rej)=>{if(window.WATCH_AP)return res();const s=document.createElement('script');s.src='watch/appearance-data.js';s.onload=res;s.onerror=rej;document.head.appendChild(s)})
@@ -25,6 +25,7 @@ const items=()=>(window.WATCH_AP&&window.WATCH_AP.items)||[];
 function rank(v){return [v.teacher?0:1,v.teacher?TEACH[v.teacher]:0,v.teacher?0:FRANK[v.fmt]]}
 function sorted(a){return a.map((v,i)=>[v,i,rank(v)]).sort((x,y)=>{for(let k=0;k<3;k++){if(x[2][k]!==y[2][k])return x[2][k]-y[2][k]}return x[1]-y[1]}).map(x=>x[0])}
 function pass(v){
+  if(person!=='all'&&!(v.pc||[]).includes(person))return false;
   if(stream!=='both'&&v.stream!==stream)return false;
   if(fmt!=='any'&&v.fmt!==fmt)return false;
   if(kind==='teachers'&&!v.teacher)return false;
@@ -90,6 +91,7 @@ function card(v){
 const CARE_NOTE={gp:'Worth suggesting a GP if you’re concerned. A prompt to ask kindly, never a diagnosis.',be:'Worth being concerned and following your safeguarding route if it fits. A prompt to ask kindly, never a verdict.'};
 const research=()=>(window.WATCH_AP&&window.WATCH_AP.research)||null;
 function rpass(p){
+  if(person!=='all'&&!(p.pc||[]).includes(person))return false;
   if(stream!=='both'&&p.stream!==stream)return false;
   if(q){const t=(p.text+' '+p.sources.map(s=>s.t).join(' ')).toLowerCase();if(!q.split(/\s+/).every(w=>t.includes(w)))return false}
   return true;
@@ -130,6 +132,11 @@ function renderResearch(){
 function render(){
   if(!ready)return;
   const all=items(),shown=all.filter(pass);
+  const PL=(window.WATCH_AP.people||[]),pb=$('#apPeople');
+  if(pb){const sv=person;person='all';const base=all.filter(pass);const R0=research();const rps=R0?R0.sections.flatMap(x=>x.points).concat(R0.extras.points).filter(rpass):[];person=sv;
+    const pool=topic==='cr'?rps:base;const cnt=k=>k==='all'?pool.length:pool.filter(v=>(v.pc||[]).includes(k)).length;const mn=k=>{const L=pool.filter(v=>(v.pc||[]).includes(k));const m=L.filter(v=>v.stream==='main').length;return ` <span class="wmn">${m} Mainstream · ${L.length-m} Non-mainstream</span>`};
+    pb.innerHTML=[{k:'all',l:'Everyone'}].concat(PL).filter(c=>c.k==='all'||cnt(c.k)||c.k===person).map(c=>`<button class="${c.k===person?'on':''}" data-ap-p="${esc(c.k)}" title="${esc(c.d||'')}">${esc(c.l)} <span class="apn">${cnt(c.k)}</span></button>`).join('');
+    const pd=PL.find(c=>c.k===person),h=$('#apPHint');if(h){h.hidden=!pd;h.innerHTML=pd?`<b>${esc(pd.l)}:</b> ${esc(pd.d)}`+mn(pd.k):''}}
   $('#apTopics').innerHTML=TOPICS.map(([k,l])=>{const R=research(),n=k==='all'?shown.length:k==='cr'?(R?R.sections.reduce((a,x)=>a+x.points.filter(rpass).length,0)+R.extras.points.filter(rpass).length:0):shown.filter(v=>v.topics.includes(k)).length;return `<button class="${k===topic?'on':''}${k==='cr'?' ap-chip-cr':''}" data-ap-t="${k}" ${n?'':'data-empty="1"'}>${l} <span class="apn">${n}</span></button>`}).join('');
   const body=[];let total=0,crInfo=null;
   const pane=$('#apPane');if(pane)pane.classList.toggle('cr-on',topic==='cr');
@@ -159,6 +166,7 @@ function init(){
     if(b.dataset.ap!=null){setOn(true);return}
     if(b.dataset.g){setOn(false);return}          // ui.js handles the Hughes / Other analysts switch itself
     if(b.dataset.apJ){const e=document.getElementById(b.dataset.apJ);if(e)e.scrollIntoView({behavior:'smooth',block:'start'});return}
+    if(b.dataset.apP){person=b.dataset.apP;render();return}
     if(b.dataset.apT){topic=b.dataset.apT;render();if(b.classList.contains('ap-more'))$('#apTopics').scrollIntoView({block:'nearest'});return}
   });
   const sel=(id,f)=>$(id).addEventListener('change',e=>{f(e.target.value);render()});

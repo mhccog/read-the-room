@@ -102,7 +102,7 @@
     <div id="askHughes">
       <div class="ask-head">
         <div><h2 class="sec">Ask · Hughes only</h2><p class="caveat">Answers come only from Chase Hughes’ work: <i>The Behavior Ops Manual</i> plus his own videos and site. Written in my own words, with page refs and links. Runs on your device, with no AI service.</p></div>
-        <div class="ask-tools"><button class="ghost" id="askGloss">Glossary</button><button class="ghost" id="askClear">Clear</button></div>
+        <div class="ask-tools"><button class="ghost" id="askPeople">Browse</button><button class="ghost" id="askGloss">Glossary</button><button class="ghost" id="askClear">Clear</button></div>
       </div>
       <div id="askLog" class="chat" aria-live="polite"></div>
       <form id="askBar" class="askbar" autocomplete="off">
@@ -144,8 +144,11 @@
     <p class="caveat">Real-life examples of behaviour profiling, played from YouTube. Each cue moment links to the matching Body cue and Ask entry. <b>Cues are indicators, not proof.</b> Analysts are reading stress and behaviour, not handing down a verdict. Courts and investigators decide facts.</p>
     <div class="wseg" id="watchSeg" role="tablist"><i></i><button data-g="hughes" role="tab">Chase Hughes</button><button data-g="others" role="tab">Other analysts</button><button data-ap="1" role="tab">Appearance &amp; movement</button></div>
     <p class="caveat wnote" id="watchNote"></p>
-    <div class="regions" id="watchConcepts"></div>
-    <div class="wfilter"><select id="watchCue" aria-label="Filter by cue"><option value="">Any cue</option></select><span id="watchCount" class="caveat"></span></div>
+    <p class="wlbl wlbl-w">What are you noticing about the person?</p>
+    <div class="regions" id="watchConcepts" aria-label="People-profiling category"></div>
+    <p class="caveat wphint" id="watchPHint" hidden></p>
+    <div class="wfilter"><select id="watchStream" class="wstream" aria-label="Mainstream or non-mainstream"><option value="both">Both streams</option><option value="main">Mainstream</option><option value="non">Non-mainstream</option></select><select id="watchCue" aria-label="Filter by cue"><option value="">Any cue</option></select><span id="watchCount" class="caveat"></span></div>
+    <p class="caveat wstream-note">Every analyst video here is <b>Non-mainstream</b>: practitioner reading, not a research study. One cue is never proof.</p>
     <div id="watchList"></div>
     <div id="apPane">
       <p class="caveat"><b>One cue on its own is not a profile.</b> Everything here is a prompt to ask, not a verdict. Teachers come first. Outside sources are other experts and researchers, shown for comparison only. They don’t feed Ask or Learn.</p>
@@ -155,6 +158,10 @@
         <p><b>Strong / Moderate / Weak</b> on an evidence point is how solid the research behind it is, as rated in the research notes.</p>
         <p><b>When to suggest a GP / be concerned</b> marks health and safeguarding items. They are not for diagnosing anyone. If you’re worried about someone, encourage them to see a GP or follow your safeguarding route.</p></details>
       <input id="apSearch" class="ap-search" type="search" placeholder="Search clothes, gait, tattoos, body language…" aria-label="Search this view" autocomplete="off">
+      <p class="wlbl">What are you noticing about the person?</p>
+      <div class="regions" id="apPeople" aria-label="People-profiling category"></div>
+      <p class="caveat wphint" id="apPHint" hidden></p>
+      <p class="wlbl">Topic</p>
       <div class="regions" id="apTopics" aria-label="Topic"></div>
       <div class="ap-filters">
         <label class="ap-fl"><span>Stream</span><select id="apStream" aria-label="Mainstream or non-mainstream"><option value="both">Both</option><option value="main">Mainstream</option><option value="non">Non-mainstream</option></select></label>

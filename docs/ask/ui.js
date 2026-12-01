@@ -110,6 +110,17 @@ function gloss(){
   b.querySelectorAll('[data-gid]').forEach(x=>x.onclick=()=>{dlg.close();ask('What is '+x.dataset.gt+'?',x.dataset.gid)});
   dlg.showModal?dlg.showModal():dlg.setAttribute('open','');
 }
+function browse(k){
+  if(!ready){load().then(()=>browse(k));return}
+  const KB=window.ASK_KB,P=(KB.people||[]).filter(c=>KB.entries.some(e=>(e.pc||[]).includes(c.k)));
+  if(!P.length)return;if(!k||!P.some(c=>c.k===k))k=P[0].k;
+  const dlg=$('#dlg'),b=$('#dlgBody'),cat=P.find(c=>c.k===k);
+  const es=KB.entries.filter(e=>(e.pc||[]).includes(k)).sort((x,y)=>x.t.localeCompare(y.t));
+  b.innerHTML=`<h3>Browse by what you notice</h3><p class="caveat">All of these are Chase Hughes’ own teaching, so they’re <span class="ask-non">Non-mainstream</span>: practitioner ideas, not research findings. One cue is never proof.</p><div class="regions ask-pc">${P.map(c=>`<button class="${c.k===k?'on':''}" data-pk="${esc(c.k)}">${esc(c.l)} <span class="apn">${KB.entries.filter(e=>(e.pc||[]).includes(c.k)).length}</span></button>`).join('')}</div><p class="caveat"><b>${esc(cat.l)}:</b> ${esc(cat.d)}</p><div class="gloss">${es.map(e=>`<button class="chip" data-pid="${esc(e.i)}">${esc(e.t)}</button>`).join('')}</div>`;
+  b.querySelectorAll('[data-pk]').forEach(x=>x.onclick=()=>browse(x.dataset.pk));
+  b.querySelectorAll('[data-pid]').forEach(x=>x.onclick=()=>{dlg.close();const e=ASK_ENGINE.byId(x.dataset.pid);ask(e?('Tell me about '+e.t):'',x.dataset.pid)});
+  if(!dlg.open)dlg.showModal?dlg.showModal():dlg.setAttribute('open','');
+}
 function initMic(){
   const SR=window.SpeechRecognition||window.webkitSpeechRecognition;const m=$('#askMic');
   if(!SR){m.hidden=true;return}
@@ -134,6 +145,7 @@ function init(){
   });
   $('#askClear').onclick=()=>{if(!hist.length)return;if(!confirm('Clear this chat history? (Your People data is not affected.)'))return;hist=[];state={};save();try{localStorage.removeItem(KEY)}catch(e){};if(ready)restore()};
   $('#askGloss').onclick=gloss;
+  const pb=$('#askPeople');if(pb)pb.onclick=()=>browse();
   initMic();
   document.addEventListener('tabshow',e=>{if(e.detail==='ask')load()});
   if(location.hash==='#ask')load();

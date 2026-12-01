@@ -285,3 +285,14 @@ a.pill.web{background:var(--acc-t);color:var(--acc-ink)}a.pill.web:hover{backgro
 
 .offline-bar{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;background:rgba(29,29,31,.88);color:#fff;font-size:13px;padding:8px 14px;border-radius:999px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:opacity .3s,transform .3s;z-index:60;white-space:nowrap}
 .offline-bar.on{opacity:1;transform:translate(-50%,0)}
+/* People-profiling categories on Watch */
+.wlbl{margin:10px 4px 4px;font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--mute,#6e6e73)}
+.regions .apn{font-size:11.5px;font-weight:500;color:var(--mute,#6e6e73);margin-left:2px}
+.wphint{margin:2px 4px 6px}
+.wfilter .wstream{flex:0 0 auto;max-width:42%}
+.wstream-note{margin:0 4px 8px;font-size:12.5px}
+.vtags .w-main{background:#e8f1ff;color:#0a52b5}
+.vtags .w-non{background:#f0e9ff;color:#5a2fb0}
+.ask-pc{margin:8px 0;flex-wrap:wrap;overflow:visible}
+.ask-non{background:#f0e9ff;color:#5a2fb0;font-weight:600;padding:2px 8px;border-radius:999px;font-size:12px}
+.wmn{display:inline-block;margin-left:4px;font-size:12px;font-weight:600;color:#5a2fb0}

@@ -3,7 +3,7 @@
 'use strict';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let ready=false,loading=null,group='hughes',concept='All',cue='';
+let ready=false,loading=null,group='hughes',concept='All',cue='',stream='both';
 const KEY='rtr.watch.v1';
 try{const s=JSON.parse(localStorage.getItem(KEY)||'{}');if(s.g==='others')group='others'}catch(e){}
 function load(){
@@ -16,7 +16,7 @@ const secs=t=>t.split(':').reduce((a,b)=>a*60+(+b),0);
 const slug=n=>n.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 function list(){return (window.WATCH&&window.WATCH[group])||[]}
 function filtered(){
-  return list().filter(v=>(concept==='All'||v.concepts.includes(concept))&&(!cue||v.moments.some(m=>m.cue===cue)));
+  return list().filter(v=>(concept==='All'||(v.pc||[]).includes(concept))&&(stream==='both'||(v.st||'non')===stream)&&(!cue||v.moments.some(m=>m.cue===cue)));
 }
 function renderSeg(){
   document.querySelectorAll('#watchSeg button').forEach(b=>{const on=b.dataset.g===group;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)});
@@ -25,13 +25,18 @@ function renderSeg(){
   $('#watchNote').innerHTML=group==='hughes'?(W.noteHughes||''):(W.noteOthers||'');
 }
 function renderFilters(){
-  const vs=list();const cs=['All',...(window.WATCH.concepts||[]).filter(c=>vs.some(v=>v.concepts.includes(c)))];
-  if(!cs.includes(concept))concept='All';
-  $('#watchConcepts').innerHTML=cs.map(c=>`<button class="${c===concept?'on':''}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+  const vs=list().filter(v=>stream==='both'||(v.st||'non')===stream);const P=window.WATCH.people||[];
+  const cs=[{k:'All',l:'All'},...P.filter(c=>vs.some(v=>(v.pc||[]).includes(c.k)))];
+  if(!cs.some(c=>c.k===concept))concept='All';
+  $('#watchConcepts').innerHTML=cs.map(c=>{const n=c.k==='All'?vs.length:vs.filter(v=>(v.pc||[]).includes(c.k)).length;return `<button class="${c.k===concept?'on':''}" data-c="${esc(c.k)}" title="${esc(c.d||'')}">${esc(c.l)} <span class="apn">${n}</span></button>`}).join('');
+  const pd=P.find(c=>c.k===concept),hint=$('#watchPHint');
+  if(hint){hint.hidden=!pd;const L=pd?vs.filter(v=>(v.pc||[]).includes(pd.k)):[],m=L.filter(v=>v.st==='main').length;hint.innerHTML=pd?`<b>${esc(pd.l)}:</b> ${esc(pd.d)} <span class="wmn">${m} Mainstream · ${L.length-m} Non-mainstream</span>`:''}
+  const ss=$('#watchStream');if(ss)ss.value=stream;
   const cues=[...new Set(vs.flatMap(v=>v.moments.map(m=>m.cue).filter(Boolean)))].sort();
   if(cue&&!cues.includes(cue))cue='';
   $('#watchCue').innerHTML='<option value="">Any cue</option>'+cues.map(c=>`<option ${c===cue?'selected':''}>${esc(c)}</option>`).join('');
 }
+function plabel(k){const c=((window.WATCH&&window.WATCH.people)||[]).find(x=>x.k===k);return c?c.l:k}
 function card(v){
   const n=v.moments.length;
   const mom=v.moments.map(m=>`<li class="mom${cue&&m.cue===cue?' hit':''}">
@@ -50,7 +55,7 @@ function card(v){
       <p class="vby">${esc(v.by||'')}</p>
       <p class="vwho"><b>Who:</b> ${esc(v.who)}</p>
       <p class="vsum">${esc(v.sum)}</p>
-      <div class="vtags">${v.concepts.map(c=>`<span>${esc(c)}</span>`).join('')}</div>
+      <div class="vtags">${(v.st||'non')==='main'?'<span class="w-main">Mainstream</span>':'<span class="w-non">Non-mainstream</span>'}${(v.pc||[]).map(k=>`<span>${esc(plabel(k))}</span>`).join('')}</div>
       <details class="vmom" ${cue?'open':''}><summary>Cue moments <span class="count">${n}</span></summary><ol>${mom}</ol></details>
       <a class="vext" href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener">Open on YouTube ↗</a>
     </div></article>`;
@@ -83,6 +88,7 @@ function init(){
     if(b.dataset.ask){goAsk(b.dataset.ask);return}
   });
   $('#watchCue').addEventListener('change',e=>{cue=e.target.value;render()});
+  const ws=$('#watchStream');if(ws)ws.addEventListener('change',e=>{stream=e.target.value;render()});
   document.addEventListener('tabshow',e=>{if(e.detail==='watch')load()});
   if(location.hash==='#watch')load();
 }
