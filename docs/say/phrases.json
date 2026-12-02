@@ -10243,5 +10243,95 @@
   "basis": "adapted",
   "delivery": "Soft and short; then let them answer.",
   "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p714",
+  "need": "intelligence",
+  "feeling": "respected",
+  "situation": "rapport",
+  "sources": [
+   "VGYT-NzHsQ4EJy5U@0:00:40"
+  ],
+  "text": "Do you mind if I take a moment to organise my thoughts? I want to give you a useful answer.",
+  "technique": "Ask for a moment",
+  "why": "Vinh: a calm pause with a reason reads as thoughtful.",
+  "basis": "adapted",
+  "delivery": "Calm and unhurried; then jot two or three points.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p715",
+  "need": "acceptance",
+  "feeling": "comfortable",
+  "situation": "opener",
+  "sources": [
+   "VVEYT-fmP5ZzBWrAk@0:02:00"
+  ],
+  "text": "Working on anything interesting these days?",
+  "technique": "Swap 'fun' for 'interesting'",
+  "why": "Vanessa: lets quieter people define what counts, with no pressure to have big plans.",
+  "basis": "adapted",
+  "delivery": "Light and open; leave room after you ask.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p716",
+  "need": "significance",
+  "feeling": "curious",
+  "situation": "opener",
+  "sources": [
+   "VVEYT-IplkmgEQ4FM@0:02:30"
+  ],
+  "text": "Oh, where to begin? I'll skip to the good parts.",
+  "technique": "Positive qualifier",
+  "why": "Vanessa: a light qualifier before you answer 'Tell me about you' sets up highlights, not a life story.",
+  "basis": "adapted",
+  "delivery": "Playful; follow with your label and a short story.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p717",
+  "need": "pity",
+  "feeling": "reconciled",
+  "situation": "disagree",
+  "sources": [
+   "VGYT-NbBXWhpa0Pw@0:01:30"
+  ],
+  "text": "I'm sorry. I know what I did cost you, and here's what I'll do so it doesn't happen again.",
+  "technique": "Heartfelt apology",
+  "why": "Vinh: sorry with no excuse, what you did, why it hurt, and the change.",
+  "basis": "adapted",
+  "delivery": "Steady and plain; then stop and listen.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p718",
+  "need": "approval",
+  "feeling": "heard",
+  "situation": "rapport",
+  "sources": [
+   "VVEYT-BcURXP-q21M@0:02:30"
+  ],
+  "text": "That sounds really tough. Do you want to talk about it?",
+  "technique": "Instead of toxic positivity",
+  "why": "Vanessa: don't brush past the feeling with 'It'll all work out'.",
+  "basis": "adapted",
+  "delivery": "Slower and softer; don't fix.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p719",
+  "need": "acceptance",
+  "feeling": "included",
+  "situation": "opener",
+  "sources": [
+   "VVEYT-xAwNZLPF5do@0:07:00"
+  ],
+  "text": "Hey there, nice to see you! I can see and hear you perfectly.",
+  "technique": "Standard video-call opener",
+  "why": "Vanessa: an automatic first line saves energy and reassures them.",
+  "basis": "adapted",
+  "delivery": "Warm, the moment video connects.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
  }
 ]
