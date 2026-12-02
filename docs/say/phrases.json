@@ -10483,5 +10483,65 @@
   "basis": "adapted",
   "delivery": "Relaxed and curious.",
   "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p730",
+  "need": "acceptance",
+  "feeling": "understood",
+  "situation": "disagree",
+  "sources": [
+   "VGYT-9Y3k_v2XEEU@0:00:40"
+  ],
+  "text": "Yesterday it felt really full on. Was something going on? I just wanted to check in.",
+  "technique": "Next-day check-in",
+  "why": "Vinh: give intensity time and space, then ask with curiosity.",
+  "basis": "adapted",
+  "delivery": "Calm, private, low voice.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p731",
+  "need": "significance",
+  "feeling": "seen",
+  "situation": "opener",
+  "sources": [
+   "VGYT-70Yrp89XEzY@0:00:20"
+  ],
+  "text": "You seem like someone who's really adventurous. Am I right?",
+  "technique": "Kind guess as a question",
+  "why": "Vinh: every outcome is good if the guess is positive and based on something you noticed.",
+  "basis": "adapted",
+  "delivery": "Warm and tentative; be happy to be wrong.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p732",
+  "need": "intelligence",
+  "feeling": "respected",
+  "situation": "opener",
+  "sources": [
+   "VVEYT-QlucPBZBpQc@0:00:40"
+  ],
+  "text": "I've read your post on this, and I'm stuck on one thing. Could I ask you one question?",
+  "technique": "Specific ask",
+  "why": "Vanessa: a specific, researched question beats 'Can I pick your brain?'",
+  "basis": "adapted",
+  "delivery": "Brief and easy to say yes to.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p733",
+  "need": "any",
+  "feeling": "included",
+  "situation": "rapport",
+  "sources": [
+   "VVEYT-bhRU05qtlIQ@0:10:00"
+  ],
+  "text": "You two should meet. You're working on the same problem from different angles.",
+  "technique": "Bridge your circles",
+  "why": "David Burkus, a guest on Vanessa's show: linking separate groups helps everyone.",
+  "basis": "adapted",
+  "delivery": "Say why they will get on.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
  }
 ]
