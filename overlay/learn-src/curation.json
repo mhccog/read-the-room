@@ -454,7 +454,17 @@
   "vve-r-good-gossip": "ideas",
   "vg-r-kind-guess": "openers",
   "vve-r-resonance-point": "voice",
-  "vve-r-ask-for-advice": "tough"
+  "vve-r-ask-for-advice": "tough",
+  "vve-r-time-alone": "presence",
+  "vg-r-bad-news": "tough",
+  "vg-r-context-before-speaking": "tough",
+  "vve-r-signs-of-interest": "body",
+  "vg-r-challenge-network": "ideas",
+  "vve-r-dinner-party": "groups",
+  "vve-r-kind-approach": "practice",
+  "vve-r-first-date-avoid": "deeper",
+  "vve-r-connection-hour": "groups",
+  "vve-r-dating-profile": "practice"
  },
  "tech_map": {
   "'Are you lucky?'": "V53",
