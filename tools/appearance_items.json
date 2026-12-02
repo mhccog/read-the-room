@@ -5206,6 +5206,199 @@
     "care",
     "baseline"
    ]
+  },
+  {
+   "fmt": "point",
+   "kind": "point",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "stream": "main",
+   "rtr": "stress-emotion",
+   "rtrLabel": "Stress & emotion",
+   "id": "p-se-selftouch",
+   "title": "If someone keeps touching their face or neck… (self-calming)",
+   "get": "It may be self-calming. In one study, men who did more scratching and fiddling during a stressful task felt less stressed. Treat it as a change from their normal, not a sign of lying.",
+   "strength": "moderate",
+   "topics": [
+    "body",
+    "mind"
+   ],
+   "primary": "body",
+   "type": "research",
+   "sources": [
+    {
+     "t": "Mohiyeddini and Semple 2012",
+     "u": "https://doi.org/10.3109/10253890.2012.707709"
+    }
+   ],
+   "pcx": [
+    "stress",
+    "body"
+   ]
+  },
+  {
+   "fmt": "point",
+   "kind": "point",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "stream": "main",
+   "rtr": "stress-emotion",
+   "rtrLabel": "Stress & emotion",
+   "id": "p-se-naming",
+   "title": "Naming a feeling helps calm it (self-calming)",
+   "get": "Putting a feeling into words reduced the brain’s alarm response in a lab study. Gently naming what you see, “That sounds frustrating”, often helps more than “calm down”.",
+   "strength": "moderate",
+   "topics": [
+    "mind"
+   ],
+   "primary": "mind",
+   "type": "research",
+   "sources": [
+    {
+     "t": "Lieberman and colleagues 2007",
+     "u": "https://doi.org/10.1111/j.1467-9280.2007.01916.x"
+    }
+   ],
+   "pcx": [
+    "emotion",
+    "stress",
+    "rapport"
+   ]
+  },
+  {
+   "fmt": "point",
+   "kind": "point",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "stream": "main",
+   "rtr": "face-eyes",
+   "rtrLabel": "Face & eyes",
+   "id": "p-fe-gaze",
+   "title": "Looking away while answering…",
+   "get": "People look away to think. It helped both children and adults answer harder questions. It isn’t a sign of lying, and eye-direction lie rules failed when tested.",
+   "strength": "strong",
+   "topics": [
+    "gaze"
+   ],
+   "primary": "gaze",
+   "type": "research",
+   "sources": [
+    {
+     "t": "Doherty-Sneddon and Phelps 2005",
+     "u": "https://doi.org/10.3758/BF03195338"
+    },
+    {
+     "t": "Wiseman and colleagues 2012",
+     "u": "https://doi.org/10.1371/journal.pone.0040259"
+    }
+   ],
+   "pcx": [
+    "eyes",
+    "deception"
+   ]
+  },
+  {
+   "fmt": "point",
+   "kind": "point",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "stream": "main",
+   "rtr": "face-eyes",
+   "rtrLabel": "Face & eyes",
+   "id": "p-fe-duchenne",
+   "title": "A smile that reaches the eyes…",
+   "get": "Is warm, but many people can make it on purpose, so it doesn’t prove what someone feels.",
+   "strength": "moderate",
+   "topics": [
+    "face"
+   ],
+   "primary": "face",
+   "type": "research",
+   "sources": [
+    {
+     "t": "Gunnery, Hall and Ruben 2013",
+     "u": "https://doi.org/10.1007/s10919-012-0139-4"
+    },
+    {
+     "t": "Krumhuber and Manstead 2009",
+     "u": "https://doi.org/10.1037/a0017844"
+    }
+   ],
+   "pcx": [
+    "face",
+    "emotion"
+   ]
+  },
+  {
+   "fmt": "point",
+   "kind": "point",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "stream": "main",
+   "rtr": "body-movement",
+   "rtrLabel": "Body & movement",
+   "id": "p-bm-gesture",
+   "title": "Lots of hand gesture while talking…",
+   "get": "Usually means the person is thinking and explaining. Gesture helps speakers find words, and people blind from birth gesture too. It isn’t a sign of nerves or lying.",
+   "strength": "strong",
+   "topics": [
+    "body"
+   ],
+   "primary": "body",
+   "type": "research",
+   "sources": [
+    {
+     "t": "Goldin-Meadow and Alibali 2013",
+     "u": "https://doi.org/10.1146/annurev-psych-113011-143802"
+    },
+    {
+     "t": "Iverson and Goldin-Meadow 1998",
+     "u": "https://doi.org/10.1038/24300"
+    }
+   ],
+   "pcx": [
+    "body",
+    "words"
+   ]
+  },
+  {
+   "fmt": "point",
+   "kind": "point",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "stream": "main",
+   "rtr": "body-movement",
+   "rtrLabel": "Body & movement",
+   "id": "p-bm-powerpose",
+   "title": "Expansive “power” posture and gesture…",
+   "get": "Is linked with being seen as higher status, but the claimed hormone effects of power posing didn’t replicate. Effects on how people feel are debated.",
+   "strength": "moderate",
+   "topics": [
+    "posture",
+    "impressions"
+   ],
+   "primary": "posture",
+   "type": "research",
+   "sources": [
+    {
+     "t": "Hall, Coats and LeBeau 2005",
+     "u": "https://doi.org/10.1037/0033-2909.131.6.898"
+    },
+    {
+     "t": "Ranehill and colleagues 2015",
+     "u": "https://doi.org/10.1177/0956797614553946"
+    }
+   ],
+   "pcx": [
+    "posture",
+    "impressions"
+   ]
   }
  ]
 }

@@ -1405,14 +1405,29 @@
    "u": "https://doi.org/10.1111/j.1467-9280.2008.02251.x",
    "kind": "study"
   },
-  "vve-charisma": {
-   "t": "Van Edwards: charisma is warmth plus competence (Ask, Blend)",
-   "u": "ask:vve-charisma",
+  "vg-vulnerability": {
+   "t": "Vinh Giang: vulnerability builds trust (Ask, Blend)",
+   "u": "ask:vg-vulnerability",
    "kind": "teacher"
   },
-  "vg-low-status": {
-   "t": "Vinh Giang: low-status habits (Ask, Blend)",
-   "u": "ask:vg-low-status",
+  "ch-m-costly-honesty": {
+   "t": "Hughes: trust the honesty that costs them (Ask, Blend)",
+   "u": "ask:ch-m-costly-honesty",
+   "kind": "teacher"
+  },
+  "lo-needs-steering": {
+   "t": "Read the Room: using needs to steer people (left out) (Ask, Blend)",
+   "u": "ask:lo-needs-steering",
+   "kind": "teacher"
+  },
+  "all-warmth-first": {
+   "t": "Van Edwards: warmth first, then competence (Ask, Blend)",
+   "u": "ask:all-warmth-first",
+   "kind": "teacher"
+  },
+  "ch-baseline": {
+   "t": "Hughes: baseline and change (Ask, Blend)",
+   "u": "ask:ch-baseline",
    "kind": "teacher"
   },
   "all-sincerity": {
@@ -1425,39 +1440,24 @@
    "u": "ask:vve-power-cues",
    "kind": "teacher"
   },
-  "ch-baseline": {
-   "t": "Hughes: baseline and change (Ask, Blend)",
-   "u": "ask:ch-baseline",
-   "kind": "teacher"
-  },
   "vve-believe": {
    "t": "Van Edwards: “I believe in you” (Ask, Blend)",
    "u": "ask:vve-believe",
    "kind": "teacher"
   },
-  "all-warmth-first": {
-   "t": "Van Edwards: warmth first, then competence (Ask, Blend)",
-   "u": "ask:all-warmth-first",
+  "vve-charisma": {
+   "t": "Van Edwards: charisma is warmth plus competence (Ask, Blend)",
+   "u": "ask:vve-charisma",
    "kind": "teacher"
   },
-  "vg-vulnerability": {
-   "t": "Vinh Giang: vulnerability builds trust (Ask, Blend)",
-   "u": "ask:vg-vulnerability",
-   "kind": "teacher"
-  },
-  "ch-m-costly-honesty": {
-   "t": "Hughes: trust the honesty that costs them (Ask, Blend)",
-   "u": "ask:ch-m-costly-honesty",
+  "vg-low-status": {
+   "t": "Vinh Giang: low-status habits (Ask, Blend)",
+   "u": "ask:vg-low-status",
    "kind": "teacher"
   },
   "all-six-needs": {
    "t": "Hughes: the six needs as listening prompts (Ask, Blend)",
    "u": "ask:all-six-needs",
-   "kind": "teacher"
-  },
-  "lo-needs-steering": {
-   "t": "Read the Room: using needs to steer people (left out) (Ask, Blend)",
-   "u": "ask:lo-needs-steering",
    "kind": "teacher"
   }
  },

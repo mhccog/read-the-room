@@ -1,0 +1,1281 @@
+{
+ "slug": "face-eyes",
+ "short": "Face & eyes",
+ "title": "Face, smiles and eye contact",
+ "group": "Body & face",
+ "kicker": "Research",
+ "added": "2026-12-02",
+ "updated": "2026-12-02",
+ "asked": "Cyrus asked on 2 Dec 2026 (t59u) for deep research, including background, on everything already on Read the Room.",
+ "summary": "What faces, smiles and eye contact really tell you. The short answer: faces signal a lot socially, but expressions are not a reliable readout of hidden feelings, first impressions from faces are fast and often wrong, and eye contact norms vary by person and culture. Use the face to connect and to notice change, not to judge.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "Five things to carry.",
+   "items": [
+    {
+     "id": "s1",
+     "text": "Some expressions, such as smiles, are recognised widely across cultures, but recognition is far from perfect and best within your own culture.",
+     "tie": "Faces are a shared language with strong accents. Read with humility.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "emotion",
+      "background"
+     ],
+     "src": [
+      "ekman1971",
+      "elfenbein2002"
+     ]
+    },
+    {
+     "id": "s2",
+     "text": "A major review found people don’t reliably make the classic face for each emotion, and the same face can mean different things.",
+     "tie": "A frown might be concentration. Ask, don’t assume.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "emotion"
+     ],
+     "src": [
+      "barrett"
+     ]
+    },
+    {
+     "id": "s3",
+     "text": "People form impressions of trustworthiness and competence from a face in a tenth of a second, and these judgements are often inaccurate.",
+     "tie": "Your gut read of a face is fast and confident, and often wrong. Slow down.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "impressions"
+     ],
+     "src": [
+      "willis2006",
+      "todorov2015"
+     ]
+    },
+    {
+     "id": "s4",
+     "text": "Eye contact draws attention and affects how people feel, but the amount people like varies a lot from person to person.",
+     "tie": "Less eye contact isn’t lying or rudeness. Match what makes them comfortable.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "eyes",
+      "rapport"
+     ],
+     "src": [
+      "senju2009",
+      "binetti2016"
+     ]
+    },
+    {
+     "id": "s5",
+     "text": "The idea that eye direction reveals lying (the NLP “looking up-left” claim) failed when tested.",
+     "tie": "Ignore eye-direction lie rules.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "eyes",
+      "deception"
+     ],
+     "src": [
+      "wiseman2012"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "smile",
+   "title": "Smiles and expressions",
+   "blurb": "What research says.",
+   "items": [
+    {
+     "id": "f1",
+     "text": "The “genuine” Duchenne smile, with crinkled eyes, can be produced on purpose by many people, so it doesn’t prove real feeling.",
+     "tie": "Crinkly eyes are a warm signal, not a lie detector.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "emotion",
+      "deception"
+     ],
+     "src": [
+      "krumhuber2009",
+      "gunnery2013"
+     ]
+    },
+    {
+     "id": "f2",
+     "text": "Brief leaks of emotion do sometimes appear when people fake an expression, but they are rare and partial, and not specific to lying.",
+     "tie": "Microexpressions are interesting, not proof.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "deception",
+      "emotion"
+     ],
+     "src": [
+      "porter2008"
+     ]
+    },
+    {
+     "id": "f3",
+     "text": "Van Edwards teaches seven microexpressions to help you notice feelings, as a cue to ask questions.",
+     "tie": "Use them as prompts for a kind follow-up, never as verdicts.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "face",
+      "emotion"
+     ],
+     "src": [
+      "vve-decoder"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "f4",
+     "text": "Cultures shaped by long histories of diverse migration favour more open expression and use smiles more to build bonds, likely because faces had to bridge differences.",
+     "tie": "How much someone smiles is partly cultural.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "background"
+     ],
+     "src": [
+      "rychlowska2015"
+     ]
+    },
+    {
+     "id": "f5",
+     "text": "In some cultures, smiling individuals are judged less intelligent or honest.",
+     "tie": "A less smiley person may be following their culture’s rules.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "background",
+      "impressions"
+     ],
+     "src": [
+      "krys2016"
+     ]
+    },
+    {
+     "id": "f6",
+     "text": "People mimic others’ expressions more when they want to affiliate with them.",
+     "tie": "If they mirror your smile, it can signal connection. But not mirroring isn’t rejection.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "rapport"
+     ],
+     "src": [
+      "hess2013"
+     ]
+    },
+    {
+     "id": "f7",
+     "text": "Hughes teaches letting your face show the story you’re hearing, so people feel heard.",
+     "tie": "Your own face is your best rapport tool.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "face",
+      "rapport"
+     ],
+     "src": [
+      "ch-display"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "f8",
+     "text": "Van Edwards suggests checking what your face does at rest, because a neutral face can read as unhappy or cold.",
+     "tie": "Others may be misreading you too. Be generous when reading them.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "face",
+      "impressions"
+     ],
+     "src": [
+      "vve-m-face-at-rest"
+     ],
+     "who": "Vanessa Van Edwards"
+    }
+   ]
+  },
+  {
+   "id": "eyes",
+   "title": "Eye contact and gaze",
+   "blurb": "What research says.",
+   "items": [
+    {
+     "id": "y1",
+     "text": "Eye contact can signal interest, intimacy or dominance, depending on context and relationship.",
+     "tie": "Read eye contact with the situation, not alone.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "eyes",
+      "impressions"
+     ],
+     "src": [
+      "kleinke1986"
+     ]
+    },
+    {
+     "id": "y2",
+     "text": "People look away when thinking hard. Looking away helped both children and adults answer harder questions.",
+     "tie": "Gaze aversion often means thinking, not lying or disinterest.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "eyes",
+      "deception"
+     ],
+     "src": [
+      "glenberg1998",
+      "doherty2005"
+     ]
+    },
+    {
+     "id": "y3",
+     "text": "Pupils widen with mental effort, arousal and interest as well as light changes.",
+     "tie": "Not usable for reading people in normal conversation.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "eyes"
+     ],
+     "src": [
+      "mathot2018"
+     ]
+    },
+    {
+     "id": "y4",
+     "text": "Blink rates vary a lot between people and rise when talking and fall when reading.",
+     "tie": "Blinking is a poor guide to anything without a baseline.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "eyes",
+      "baseline"
+     ],
+     "src": [
+      "bentivoglio1997"
+     ]
+    },
+    {
+     "id": "y5",
+     "text": "East Asian participants saw a face making eye contact as angrier and less approachable than Western European participants did in one study.",
+     "tie": "Culture shapes comfort with eye contact.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "eyes",
+      "background"
+     ],
+     "src": [
+      "akechi2013"
+     ]
+    },
+    {
+     "id": "y6",
+     "text": "Vinh Giang teaches finishing one thought with one person before moving your eyes on.",
+     "tie": "Useful for speaking well. It doesn’t mean others should do it.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "eyes",
+      "rapport"
+     ],
+     "src": [
+      "vg-eye-contact"
+     ],
+     "who": "Vinh Giang"
+    }
+   ]
+  },
+  {
+   "id": "bias",
+   "title": "Biases to avoid",
+   "blurb": "Where face reads go wrong.",
+   "items": [
+    {
+     "id": "b1",
+     "text": "Face-based first impressions of competence predicted election results, but face-based trait judgements are often inaccurate.",
+     "tie": "Notice your gut face read, then set it aside.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "impressions"
+     ],
+     "src": [
+      "todorov2005",
+      "todorov2015"
+     ]
+    },
+    {
+     "id": "b2",
+     "text": "Autistic people may make less eye contact and use less typical facial expressions. That isn’t lying or coldness.",
+     "tie": "Don’t read eye contact as honesty.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "eyes",
+      "face",
+      "care"
+     ],
+     "src": [
+      "nhs_autism",
+      "lim2022"
+     ]
+    },
+    {
+     "id": "b3",
+     "text": "Context such as surrounding faces changes how people from different cultures read a face.",
+     "tie": "Context matters. Some cultures read it more.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "background"
+     ],
+     "src": [
+      "masuda2008"
+     ]
+    },
+    {
+     "id": "b4",
+     "text": "People from some cultures look more at the eyes to read emotion, others more at the mouth.",
+     "tie": "A different focus isn’t avoidance.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "eyes",
+      "face",
+      "background"
+     ],
+     "src": [
+      "yuki2007"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "Responding kindly",
+   "blurb": "What to do with what you see.",
+   "items": [
+    {
+     "id": "k1",
+     "text": "Show you’re listening with an encouraging face, Van Edwards’ “up face”.",
+     "tie": "Warm expression lowers others’ stress.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "face",
+      "rapport"
+     ],
+     "src": [
+      "vve-r-encouraging-listener"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "k2",
+     "text": "Let people look away. Gaze aversion helps thinking.",
+     "tie": "Don’t demand eye contact.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "eyes",
+      "rapport"
+     ],
+     "src": [
+      "doherty2005"
+     ]
+    },
+    {
+     "id": "k3",
+     "text": "A sudden drooping face, slurred speech or arm weakness may be a stroke. Call 999 straight away.",
+     "tie": "Act FAST.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "face",
+      "care"
+     ],
+     "src": [
+      "nhs_stroke"
+     ],
+     "care": "urgent"
+    },
+    {
+     "id": "k4",
+     "text": "Facial weakness on one side may be Bell’s palsy, which needs a GP or urgent check.",
+     "tie": "It’s not an expression.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "face",
+      "care"
+     ],
+     "src": [
+      "nhs_bells"
+     ],
+     "care": "gp"
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "What shapes someone’s face and gaze: temperament, early care, culture, work and health. Hypotheses to listen for, never labels.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Expressiveness has a temperament part.",
+     "read": "A hypothesis to listen for: a naturally animated or still face may run in the family.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bf1",
+       "text": "Personality traits, including extraversion, are around 40% heritable on average.",
+       "tie": "An expressive face may be temperament.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "face",
+        "personality"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      },
+      {
+       "id": "bf2",
+       "text": "No study I found links family genetics to specific facial habits in adults.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "face",
+        "background"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "Babies learn faces from carers.",
+     "read": "A hypothesis to listen for: very little in adults.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bh1",
+       "text": "Babies become distressed when a carer’s face goes still and unresponsive (the still-face experiment).",
+       "tie": "Responsive faces matter from birth.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "face",
+        "emotion"
+       ],
+       "src": [
+        "tronick1978"
+       ]
+      },
+      {
+       "id": "bh2",
+       "text": "Children whose parents talk about feelings tend to be better at understanding emotion.",
+       "tie": "Emotion-reading skills are learned at home.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "gottman1996"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "Early care shapes comfort with closeness.",
+     "read": "A hypothesis to listen for: comfort with eye contact varies. Don’t guess attachment from it.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "ba1",
+       "text": "Attachment security is moderately stable but can change.",
+       "tie": "Comfort with closeness can grow with trust.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "eyes",
+        "rapport"
+       ],
+       "src": [
+        "fraley"
+       ]
+      },
+      {
+       "id": "ba2",
+       "text": "No study I found ties adult eye contact to attachment style reliably.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "eyes"
+       ],
+       "src": [
+        "fraley"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "Birth order doesn’t shape personality.",
+     "read": "A hypothesis to listen for: none.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bs1",
+       "text": "A large study found no meaningful effect of birth order on personality.",
+       "tie": "Ignore it.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      },
+      {
+       "id": "bs2",
+       "text": "No research I found ties siblings to face or gaze style.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "face"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Newborns prefer eye contact, and early experience tunes face reading.",
+     "read": "A hypothesis to listen for: very little.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bc1",
+       "text": "Newborns prefer faces with direct gaze.",
+       "tie": "Eye contact is a deep social signal.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "eyes"
+       ],
+       "src": [
+        "farroni2002"
+       ]
+      },
+      {
+       "id": "bc2",
+       "text": "Children who were abused were quicker to see anger in faces.",
+       "tie": "Group data. Hypervigilance to anger may have reasons. Never guess.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "face",
+        "emotion",
+        "care"
+       ],
+       "src": [
+        "pollak2002"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "Social anxiety often starts in adolescence and affects eye contact.",
+     "read": "A hypothesis to listen for: avoiding eye contact in groups may be long-standing anxiety.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bsc1",
+       "text": "Social anxiety disorder usually begins in childhood or adolescence and involves fear of scrutiny.",
+       "tie": "Looking away may be anxiety, not disinterest.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "eyes",
+        "stress",
+        "care"
+       ],
+       "src": [
+        "stein"
+       ]
+      },
+      {
+       "id": "bsc2",
+       "text": "No research I found ties school experiences to adult facial style.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "face"
+       ],
+       "src": [
+        "stein"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Peers shape expression norms.",
+     "read": "A hypothesis to listen for: a guarded face may be learned in tough peer settings.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bp1",
+       "text": "People mimic expressions of those they want to affiliate with.",
+       "tie": "Friends often look alike in expression.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "face",
+        "rapport"
+       ],
+       "src": [
+        "hess2013"
+       ]
+      },
+      {
+       "id": "bp2",
+       "text": "Exclusion is distressing and threatens belonging.",
+       "tie": "A guarded face may protect against rejection.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "face",
+        "stress"
+       ],
+       "src": [
+        "ostracism"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Culture shapes smiling, eye contact and reading faces.",
+     "read": "A hypothesis to listen for: always check background before reading face or gaze.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bcu1",
+       "text": "Facial expressions of emotion are not fully universal. East Asian observers rely more on the eyes.",
+       "tie": "Read faces with cultural humility.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "face",
+        "background"
+       ],
+       "src": [
+        "jack2012",
+        "yuki2007"
+       ]
+      },
+      {
+       "id": "bcu2",
+       "text": "A remote culture didn’t sort faces into Western emotion categories.",
+       "tie": "Emotion categories are partly cultural.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "face",
+        "background"
+       ],
+       "src": [
+        "gendron2014"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "Era shapes norms like phones and screens.",
+     "read": "A hypothesis to listen for: looking at a phone may be habit, not disinterest.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "be1",
+       "text": "Having a phone visible reduced closeness and conversation quality.",
+       "tie": "Put yours away for better eye contact.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "eyes",
+        "rapport"
+       ],
+       "src": [
+        "przy"
+       ]
+      },
+      {
+       "id": "be2",
+       "text": "No research I found shows generational differences in eye contact.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "eyes"
+       ],
+       "src": [
+        "przy"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Handle with care. Trauma can affect eye contact and facial expression.",
+     "read": "A hypothesis to listen for: very little.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bl1",
+       "text": "PTSD can involve hypervigilance and emotional numbing.",
+       "tie": "A flat face or scanning eyes may be about safety. It may be worth suggesting a GP if they struggle.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "face",
+        "eyes",
+        "care"
+       ],
+       "src": [
+        "nhs_ptsd"
+       ],
+       "care": "gp"
+      },
+      {
+       "id": "bl2",
+       "text": "Most people show resilience after trauma.",
+       "tie": "Don’t assume damage.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "emotion"
+       ],
+       "src": [
+        "bonanno2004"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Many jobs require a set face.",
+     "read": "A hypothesis to listen for: a work smile may be the job.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bw1",
+       "text": "Emotional labour is linked with strain.",
+       "tie": "A constant smile may be work, not feeling.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "face",
+        "emotion"
+       ],
+       "src": [
+        "grandey"
+       ]
+      },
+      {
+       "id": "bw2",
+       "text": "Van Edwards suggests showing you’re engaged on video calls with your face and body, even on mute.",
+       "tie": "On calls, gaze cues are distorted. Don’t over-read.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "eyes",
+        "face"
+       ],
+       "src": [
+        "vve-m-mute-listening"
+       ],
+       "who": "Vanessa Van Edwards"
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "Age, health and treatments change the face.",
+     "read": "A hypothesis to listen for: reduced expression may be health or ageing, not coldness.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bst1",
+       "text": "Older adults are on average less accurate at recognising some emotions in faces.",
+       "tie": "Be clear in your expression with older people.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "face",
+        "emotion"
+       ],
+       "src": [
+        "ruffman2008"
+       ]
+      },
+      {
+       "id": "bst2",
+       "text": "Botox reduced people’s accuracy at reading others’ expressions, because mimicking helps reading. Parkinson’s can reduce facial expression.",
+       "tie": "A still face may be treatment or health.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "face",
+        "care"
+       ],
+       "src": [
+        "neal2011",
+        "nhs_parkinsons"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Expression styles pass on through families and cultures.",
+     "read": "A hypothesis to listen for: hold lightly.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bi1",
+       "text": "A culture’s migration history, centuries back, still shapes its smiling norms.",
+       "tie": "Smiling style can be inherited culturally.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "face",
+        "background"
+       ],
+       "src": [
+        "rychlowska2015"
+       ]
+      },
+      {
+       "id": "bi2",
+       "text": "Parents’ expressiveness shapes children’s.",
+       "tie": "Facial style may echo parents.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "face",
+        "background"
+       ],
+       "src": [
+        "eisenberg"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "Warm faces support people.",
+     "read": "A hypothesis to listen for: steady expressions are often a strength.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "br1",
+       "text": "Resilience comes from ordinary resources like relationships.",
+       "tie": "A calm face may be coping well.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "face",
+        "emotion"
+       ],
+       "src": [
+        "masten"
+       ]
+      },
+      {
+       "id": "br2",
+       "text": "Responsive faces from others help regulate stress from infancy.",
+       "tie": "Your warm face helps.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "face",
+        "rapport"
+       ],
+       "src": [
+        "tronick1978"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-body",
+   "label": "Body · cues",
+   "what": "Hughes only, so a “See also” link under the cue caveat (eyes and face cues).",
+   "mode": "link",
+   "go": {
+    "tab": "cues"
+   },
+   "anchor": "#tab-cues .caveat"
+  },
+  {
+   "id": "x-watch",
+   "label": "Watch · Appearance & movement",
+   "what": "2 evidence cards: eye contact and looking away, and the deliberate Duchenne smile.",
+   "mode": "content",
+   "go": {
+    "tab": "watch",
+    "ap": "Looking away"
+   }
+  },
+  {
+   "id": "x-ask",
+   "label": "Ask · Blend",
+   "what": "Teachers only, so a “See also” link.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "blend"
+   },
+   "anchor": "#blendPane .lede"
+  },
+  {
+   "id": "x-people",
+   "label": "People categories",
+   "what": "Points tagged mainly Face, Eyes, Emotion, First impressions and Background.",
+   "mode": "content",
+   "go": {
+    "scroll": "rs-pc"
+   }
+  },
+  {
+   "id": "x-peopletab",
+   "label": "People · saved people",
+   "what": "A “See also” link: note gaze and face as baseline, never traits.",
+   "mode": "link",
+   "go": {
+    "tab": "people"
+   },
+   "anchor": "#tab-people .caveat"
+  }
+ ],
+ "gaps": [
+  "Microexpression training has limited evidence for real-world accuracy.",
+  "Most face research uses posed photos, not real conversation.",
+  "Family and childhood links are group averages."
+ ],
+ "sources": {
+  "porter2008": {
+   "t": "Porter & ten Brinke 2008: Reading between the lies, emotional expressions in real and faked emotion (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2008.02116.x",
+   "kind": "study"
+  },
+  "krys2016": {
+   "t": "Krys et al. 2016: Be careful where you smile, culture shapes judgments of smiling individuals (J Nonverbal Behavior)",
+   "u": "https://doi.org/10.1007/s10919-015-0226-4",
+   "kind": "study"
+  },
+  "lim2022": {
+   "t": "Lim, Young & Brewer 2022: Autistic adults may be erroneously perceived as deceptive and lacking credibility",
+   "u": "https://doi.org/10.1007/s10803-021-04963-4",
+   "kind": "study"
+  },
+  "vg-eye-contact": {
+   "t": "Vinh Giang: Eye contact: triangle and one thought, one person (Ask, Blend)",
+   "u": "ask:vg-eye-contact",
+   "kind": "teacher"
+  },
+  "stein": {
+   "t": "Stein & Stein 2008: Social anxiety disorder (The Lancet)",
+   "u": "https://doi.org/10.1016/S0140-6736(08)60488-2",
+   "kind": "review"
+  },
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "gottman1996": {
+   "t": "Gottman, Katz & Hooven 1996: Parental meta-emotion philosophy and children’s emotional life (J Family Psychology)",
+   "u": "https://doi.org/10.1037/0893-3200.10.3.243",
+   "kind": "study"
+  },
+  "senju2009": {
+   "t": "Senju & Johnson 2009: The eye contact effect (Trends in Cognitive Sciences)",
+   "u": "https://doi.org/10.1016/j.tics.2008.11.009",
+   "kind": "review"
+  },
+  "krumhuber2009": {
+   "t": "Krumhuber & Manstead 2009: Can Duchenne smiles be feigned? (Emotion)",
+   "u": "https://doi.org/10.1037/a0017844",
+   "kind": "study"
+  },
+  "nhs_parkinsons": {
+   "t": "NHS: Parkinson’s disease symptoms",
+   "u": "https://www.nhs.uk/conditions/parkinsons-disease/symptoms/",
+   "kind": "clinical"
+  },
+  "gunnery2013": {
+   "t": "Gunnery, Hall & Ruben 2013: The deliberate Duchenne smile (J Nonverbal Behavior)",
+   "u": "https://doi.org/10.1007/s10919-012-0139-4",
+   "kind": "study"
+  },
+  "vve-r-encouraging-listener": {
+   "t": "Van Edwards: show you’re listening with an ‘up face’ (Ask, Blend)",
+   "u": "ask:vve-r-encouraging-listener",
+   "kind": "teacher"
+  },
+  "akechi2013": {
+   "t": "Akechi et al. 2013: Attention to eye contact in the West and East (PLoS ONE)",
+   "u": "https://doi.org/10.1371/journal.pone.0059312",
+   "kind": "study"
+  },
+  "nhs_ptsd": {
+   "t": "NHS: Post-traumatic stress disorder (PTSD) symptoms",
+   "u": "https://www.nhs.uk/mental-health/conditions/post-traumatic-stress-disorder-ptsd/symptoms/",
+   "kind": "clinical"
+  },
+  "rychlowska2015": {
+   "t": "Rychlowska et al. 2015: Heterogeneity of long-history migration explains cultural differences in smiles (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1413661112",
+   "kind": "study"
+  },
+  "przy": {
+   "t": "Przybylski & Weinstein 2013: Can you connect with me now? Mobile phones and face-to-face conversation quality",
+   "u": "https://doi.org/10.1177/0265407512453827",
+   "kind": "study"
+  },
+  "jack2012": {
+   "t": "Jack et al. 2012: Facial expressions of emotion are not culturally universal (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1200155109",
+   "kind": "study"
+  },
+  "barrett": {
+   "t": "Barrett et al. 2019: Emotional expressions reconsidered (Psychological Science in the Public Interest)",
+   "u": "https://doi.org/10.1177/1529100619832930",
+   "kind": "review"
+  },
+  "mathot2018": {
+   "t": "Mathôt 2018: Pupillometry, psychology, physiology and function (Journal of Cognition)",
+   "u": "https://doi.org/10.5334/joc.18",
+   "kind": "review"
+  },
+  "vve-m-face-at-rest": {
+   "t": "Van Edwards: Check what your face does at rest (Ask, Blend)",
+   "u": "ask:vve-m-face-at-rest",
+   "kind": "teacher"
+  },
+  "hess2013": {
+   "t": "Hess & Fischer 2013: Emotional mimicry as social regulation (PSPR)",
+   "u": "https://doi.org/10.1177/1088868312472607",
+   "kind": "review"
+  },
+  "neal2011": {
+   "t": "Neal & Chartrand 2011: Embodied emotion perception, amplifying and dampening facial feedback (Social Psychological and Personality Science)",
+   "u": "https://doi.org/10.1177/1948550611406138",
+   "kind": "study"
+  },
+  "ostracism": {
+   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
+   "kind": "review"
+  },
+  "ch-display": {
+   "t": "Hughes: Display: let your face show their story (Ask, Blend)",
+   "u": "ask:ch-display",
+   "kind": "teacher"
+  },
+  "elfenbein2002": {
+   "t": "Elfenbein & Ambady 2002: Universality and cultural specificity of emotion recognition, a meta-analysis (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.128.2.203",
+   "kind": "review"
+  },
+  "nhs_autism": {
+   "t": "NHS: Signs of autism in adults",
+   "u": "https://www.nhs.uk/conditions/autism/signs/adults/",
+   "kind": "clinical"
+  },
+  "farroni2002": {
+   "t": "Farroni et al. 2002: Eye contact detection in humans from birth (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.152159999",
+   "kind": "study"
+  },
+  "grandey": {
+   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
+   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
+   "kind": "review"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "ruffman2008": {
+   "t": "Ruffman et al. 2008: A meta-analytic review of emotion recognition and ageing (Neuroscience & Biobehavioral Reviews)",
+   "u": "https://doi.org/10.1016/j.neubiorev.2008.01.001",
+   "kind": "review"
+  },
+  "doherty2005": {
+   "t": "Doherty-Sneddon & Phelps 2005: Gaze aversion, a response to cognitive or social difficulty? (Memory & Cognition)",
+   "u": "https://doi.org/10.3758/BF03195338",
+   "kind": "study"
+  },
+  "nhs_bells": {
+   "t": "NHS: Bell’s palsy",
+   "u": "https://www.nhs.uk/conditions/bells-palsy/",
+   "kind": "clinical"
+  },
+  "willis2006": {
+   "t": "Willis & Todorov 2006: First impressions, making up your mind after a 100-ms exposure to a face (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2006.01750.x",
+   "kind": "study"
+  },
+  "nhs_stroke": {
+   "t": "NHS: Stroke symptoms (act FAST)",
+   "u": "https://www.nhs.uk/conditions/stroke/symptoms/",
+   "kind": "clinical"
+  },
+  "vve-m-mute-listening": {
+   "t": "Van Edwards: Look engaged on mute (Ask, Blend)",
+   "u": "ask:vve-m-mute-listening",
+   "kind": "teacher"
+  },
+  "bentivoglio1997": {
+   "t": "Bentivoglio et al. 1997: Analysis of blink rate patterns in normal subjects (Movement Disorders)",
+   "u": "https://doi.org/10.1002/mds.870120629",
+   "kind": "study"
+  },
+  "binetti2016": {
+   "t": "Binetti et al. 2016: Pupil dilation as an index of preferred mutual gaze duration (Royal Society Open Science)",
+   "u": "https://doi.org/10.1098/rsos.160086",
+   "kind": "study"
+  },
+  "ekman1971": {
+   "t": "Ekman & Friesen 1971: Constants across cultures in the face and emotion (JPSP)",
+   "u": "https://doi.org/10.1037/h0030377",
+   "kind": "study"
+  },
+  "pollak2002": {
+   "t": "Pollak & Sinha 2002: Effects of early experience on children’s recognition of facial displays of emotion (Developmental Psychology)",
+   "u": "https://doi.org/10.1037/0012-1649.38.5.784",
+   "kind": "study"
+  },
+  "todorov2005": {
+   "t": "Todorov et al. 2005: Inferences of competence from faces predict election outcomes (Science)",
+   "u": "https://doi.org/10.1126/science.1110589",
+   "kind": "study"
+  },
+  "masuda2008": {
+   "t": "Masuda et al. 2008: Placing the face in context, cultural differences in perceiving facial emotion (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.94.3.365",
+   "kind": "study"
+  },
+  "tronick1978": {
+   "t": "Tronick et al. 1978: The infant’s response to entrapment between contradictory messages, the still-face (J American Academy of Child Psychiatry)",
+   "u": "https://doi.org/10.1016/S0002-7138(09)62273-1",
+   "kind": "study"
+  },
+  "wiseman2012": {
+   "t": "Wiseman et al. 2012: The eyes don’t have it, lie detection and NLP (PLoS ONE)",
+   "u": "https://doi.org/10.1371/journal.pone.0040259",
+   "kind": "study"
+  },
+  "todorov2015": {
+   "t": "Todorov et al. 2015: Social attributions from faces, determinants, consequences, accuracy (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev-psych-113011-143831",
+   "kind": "review"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "gendron2014": {
+   "t": "Gendron et al. 2014: Perceptions of emotion from facial expressions are not culturally universal, evidence from a remote culture (Emotion)",
+   "u": "https://doi.org/10.1037/a0036052",
+   "kind": "study"
+  },
+  "eisenberg": {
+   "t": "Eisenberg, Cumberland & Spinrad 1998: Parental socialization of emotion (Psychological Inquiry)",
+   "u": "https://doi.org/10.1207/s15327965pli0904_1",
+   "kind": "review"
+  },
+  "kleinke1986": {
+   "t": "Kleinke 1986: Gaze and eye contact, a research review (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.100.1.78",
+   "kind": "review"
+  },
+  "yuki2007": {
+   "t": "Yuki, Maddux & Masuda 2007: Are the windows to the soul the same in East and West? (JESP)",
+   "u": "https://doi.org/10.1016/j.jesp.2006.02.004",
+   "kind": "study"
+  },
+  "glenberg1998": {
+   "t": "Glenberg, Schroeder & Robertson 1998: Averting the gaze disengages the environment and facilitates remembering (Memory & Cognition)",
+   "u": "https://doi.org/10.3758/BF03211385",
+   "kind": "study"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "vve-decoder": {
+   "t": "Van Edwards: The Decoder: seven microexpressions (Ask, Blend)",
+   "u": "ask:vve-decoder",
+   "kind": "teacher"
+  }
+ },
+ "order": 50
+}

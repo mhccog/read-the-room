@@ -1,0 +1,1342 @@
+{
+ "slug": "stress-emotion",
+ "short": "Stress & emotion",
+ "title": "Stress, comfort and emotion",
+ "group": "Body & face",
+ "kicker": "Research",
+ "added": "2026-12-02",
+ "updated": "2026-12-02",
+ "asked": "Cyrus asked on 2 Dec 2026 (t59u) for deep research, including background, on everything already on Read the Room.",
+ "summary": "What stress and emotion actually look like in people, what they don’t tell you, and how to respond. The short answer: stress shows as a change from someone’s normal, often self-soothing, stillness or speed, but it says nothing about why. Emotions are read from face, body, voice and situation together, and the best move is usually to name it gently and ask.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "Five things to carry.",
+   "items": [
+    {
+     "id": "s1",
+     "text": "Stress is the body getting ready to cope. Heart rate, breathing and muscle tension rise, and it can be helpful in short bursts.",
+     "tie": "A stressed person isn’t a guilty person. Their body is just working hard.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "stress"
+     ],
+     "src": [
+      "mcewen1998"
+     ]
+    },
+    {
+     "id": "s2",
+     "text": "The biggest stress responses come from tasks that are both uncontrollable and involve being judged by others.",
+     "tie": "Being watched and evaluated is stressful in itself. You being there can be the stressor.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "stress",
+      "impressions"
+     ],
+     "src": [
+      "dickerson2004"
+     ]
+    },
+    {
+     "id": "s3",
+     "text": "People rarely show emotions in the textbook way. The same face can mean different things, and context changes what an expression means.",
+     "tie": "Read face, body, voice and situation together, and treat your read as a guess.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "emotion",
+      "face",
+      "clusters"
+     ],
+     "src": [
+      "barrett",
+      "aviezer"
+     ]
+    },
+    {
+     "id": "s4",
+     "text": "Practitioners teach watching for self-soothing touch, such as rubbing the neck, hands or arms, as a sign of discomfort compared with someone’s normal.",
+     "tie": "Notice it as a change, then make the moment easier rather than pressing.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "stress",
+      "body",
+      "baseline"
+     ],
+     "src": [
+      "vve-m-self-soothing-touch",
+      "ch-baseline"
+     ],
+     "who": "Van Edwards, Hughes"
+    },
+    {
+     "id": "s5",
+     "text": "Naming a feeling in words reduces the brain’s alarm response in lab studies.",
+     "tie": "Gently naming what you see, “That sounds frustrating”, can calm things down.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "stress",
+      "rapport"
+     ],
+     "src": [
+      "lieberman2007",
+      "vve-calm"
+     ],
+     "who": "Research, Van Edwards"
+    }
+   ]
+  },
+  {
+   "id": "signs",
+   "title": "What stress can look like",
+   "blurb": "Common changes from someone’s normal, none of them proof of anything.",
+   "items": [
+    {
+     "id": "g1",
+     "text": "In men, more displacement behaviour such as scratching, face-touching and fiddling during a stressful task went with feeling less stressed. It may help people cope.",
+     "tie": "Self-touch may be the person calming themselves. Let it work and don’t point it out.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "body"
+     ],
+     "src": [
+      "mohiyeddini2013"
+     ]
+    },
+    {
+     "id": "g2",
+     "text": "Stress can show as speeding up (fidgeting, faster speech) or slowing down (going still, quieter). People differ.",
+     "tie": "Look for the direction of change from their normal, not a fixed list.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "stress",
+      "baseline",
+      "posture",
+      "voice"
+     ],
+     "src": [
+      "ch-baseline",
+      "vve-cue-cycle"
+     ],
+     "who": "Hughes, Van Edwards"
+    },
+    {
+     "id": "g3",
+     "text": "Body posture and movement carry emotion, and for intense feelings the body can be read more accurately than the face.",
+     "tie": "Watch the whole body, not just the face.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "posture",
+      "body"
+     ],
+     "src": [
+      "aviezer",
+      "degelder2006"
+     ]
+    },
+    {
+     "id": "g4",
+     "text": "Under threat, not everyone fights or flees. Many people, women more often in the research, turn to others for support (tend-and-befriend).",
+     "tie": "A stressed person reaching out or chatting more may be coping, not deflecting.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "rapport"
+     ],
+     "src": [
+      "taylor2000"
+     ]
+    },
+    {
+     "id": "g5",
+     "text": "Holding someone’s hand reduced the brain’s threat response in a lab study, most with a close partner.",
+     "tie": "Support works. Your calm presence is part of what helps.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "rapport"
+     ],
+     "src": [
+      "coan2006"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "emo",
+   "title": "Reading emotion honestly",
+   "blurb": "What research says about seeing feelings.",
+   "items": [
+    {
+     "id": "e1",
+     "text": "Feelings vary along two broad dimensions, pleasant to unpleasant and calm to activated, as well as specific emotions.",
+     "tie": "Start broad: does this person seem up or down, calm or keyed up? That’s more reliable than naming the exact emotion.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "russell1980"
+     ]
+    },
+    {
+     "id": "e2",
+     "text": "People recognise emotions from faces above chance across cultures, but best within their own culture (the in-group advantage).",
+     "tie": "You read your own group best. Be humbler reading people from other backgrounds.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "emotion",
+      "background",
+      "face"
+     ],
+     "src": [
+      "elfenbein2002",
+      "vve-m-ingroup-reading"
+     ],
+     "who": "Research, Van Edwards"
+    },
+    {
+     "id": "e3",
+     "text": "Hiding feelings (suppression) made conversations less comfortable and reduced rapport for both people in experiments.",
+     "tie": "A flat face can be someone holding it together. It also costs them, so make it safe to show.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "emotion",
+      "rapport",
+      "stress"
+     ],
+     "src": [
+      "butler2003",
+      "gross2003"
+     ]
+    },
+    {
+     "id": "e4",
+     "text": "Reappraisal, seeing a situation differently, generally works better than suppression for wellbeing and relationships.",
+     "tie": "Helping someone see another angle is kinder than telling them to calm down.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "emotion",
+      "stress"
+     ],
+     "src": [
+      "gross1998",
+      "gross2003"
+     ]
+    },
+    {
+     "id": "e5",
+     "text": "Hughes teaches noticing when face, words and body stop matching each other, and treating it as a reason to ask, not a conclusion.",
+     "tie": "A mismatch is a question: “You said fine, but you look tired. How are you really?”",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "emotion",
+      "clusters",
+      "words"
+     ],
+     "src": [
+      "ch-m-incoherence"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "e6",
+     "text": "Vinh Giang teaches listening for the undercurrent, the feeling under the words.",
+     "tie": "Respond to what they mean as well as what they say.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "emotion",
+      "rapport",
+      "voice"
+     ],
+     "src": [
+      "vg-undercurrent"
+     ],
+     "who": "Vinh Giang"
+    }
+   ]
+  },
+  {
+   "id": "bias",
+   "title": "Biases to avoid",
+   "blurb": "Where reads go wrong.",
+   "items": [
+    {
+     "id": "b1",
+     "text": "Calling a stressed person nervous because they’re “hiding something” mixes up stress with deception. Honest people under scrutiny show stress too.",
+     "tie": "Stress tells you the moment is hard, not why.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "stress",
+      "deception"
+     ],
+     "src": [
+      "vrij2019"
+     ]
+    },
+    {
+     "id": "b2",
+     "text": "Gender stereotypes shape how emotion is shown and judged. Girls show slightly more positive and internalising emotions, boys slightly more anger, and the differences depend on age and context.",
+     "tie": "Don’t read a man’s quietness or a woman’s tears through stereotypes.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "background"
+     ],
+     "src": [
+      "chaplin2013"
+     ]
+    },
+    {
+     "id": "b3",
+     "text": "Cultures differ in which emotions are ideal. For example, some value calm contentment and others excited happiness.",
+     "tie": "Low-key doesn’t mean unhappy, and high energy doesn’t mean fake.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "background"
+     ],
+     "src": [
+      "tsai2007"
+     ]
+    },
+    {
+     "id": "b4",
+     "text": "Labelling someone “anxious” or “stressed” from one moment is the fundamental attribution error: blaming character over situation.",
+     "tie": "Look at what is happening to them first.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "stress",
+      "personality"
+     ],
+     "src": [
+      "gilbert"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "Responding kindly",
+   "blurb": "What to do when you see stress or strong emotion.",
+   "items": [
+    {
+     "id": "k1",
+     "text": "Name what you notice, softly and precisely, rather than telling someone to calm down.",
+     "tie": "“You seem a bit overwhelmed. Want to take a minute?”",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "emotion",
+      "stress",
+      "rapport"
+     ],
+     "src": [
+      "vve-calm",
+      "vve-m-name-it-precisely"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "k2",
+     "text": "Vinh Giang teaches calming someone by first matching their energy and pace, then slowing down.",
+     "tie": "Meet them where they are before you lead them somewhere calmer.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "stress",
+      "voice",
+      "rapport"
+     ],
+     "src": [
+      "vg-calm-pace",
+      "vg-m-calm-isnt-universal"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "k3",
+     "text": "Hughes teaches moving more slowly than the room, which helps you stay composed and helps others settle.",
+     "tie": "Your calm is catching.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "stress",
+      "posture"
+     ],
+     "src": [
+      "ch-move-slower",
+      "ch-composure"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "k4",
+     "text": "Telling yourself nerves are excitement improved performance in experiments compared with trying to calm down.",
+     "tie": "Useful for you, and kind to suggest to a nervous friend.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress"
+     ],
+     "src": [
+      "brooks2014",
+      "jamieson2012",
+      "ch-nervous-excited"
+     ],
+     "who": "Research, Hughes"
+    },
+    {
+     "id": "k5",
+     "text": "Interpersonal emotion regulation, people helping each other with feelings, is a normal and healthy part of relationships.",
+     "tie": "Offering to listen is a real help, not intrusion.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "zaki2013"
+     ]
+    },
+    {
+     "id": "k6",
+     "text": "If stress is lasting, affecting sleep, appetite or daily life, it may be worth suggesting a GP. Never diagnose.",
+     "tie": "Signs on the NHS stress and anxiety pages include feeling on edge, poor sleep and trouble concentrating.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care",
+      "stress"
+     ],
+     "src": [
+      "nhs_stress",
+      "nhs_gad"
+     ],
+     "care": "gp"
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "What shapes how someone feels and shows stress: temperament, home, early life, culture, work and health. Hypotheses to listen for, never labels.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Stress reactivity is partly inherited, partly shaped early.",
+     "read": "A hypothesis to listen for: a quick-to-worry or very steady person may share that with family. It’s temperament, not weakness.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bf1",
+       "text": "Personality traits such as neuroticism, the tendency to feel worry and stress, are moderately heritable, around 40% on average.",
+       "tie": "Some people are wired to feel stress more. Be patient, not judgemental.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress",
+        "personality"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      },
+      {
+       "id": "bf2",
+       "text": "Shy, inhibited infants react more strongly to unfamiliar situations, with a biological basis.",
+       "tie": "A tense reaction to new people may be lifelong temperament.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "stress",
+        "personality"
+       ],
+       "src": [
+        "kagan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "How parents responded to feelings shapes how people handle them.",
+     "read": "A hypothesis to listen for: someone who brushes feelings off may come from a home where feelings weren’t discussed.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bh1",
+       "text": "Parents who notice and coach children’s emotions, rather than dismissing them, tend to have children who regulate emotions better.",
+       "tie": "People learned emotion skills at home. Some missed out, so be kind.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "gottman1996"
+       ]
+      },
+      {
+       "id": "bh2",
+       "text": "Children learn emotion regulation by watching parents, through parenting practices and through the family’s emotional climate.",
+       "tie": "How someone handles stress often echoes the home they grew up in.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "emotion",
+        "stress",
+        "background"
+       ],
+       "src": [
+        "morris2007",
+        "eisenberg"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "Attachment shapes who people turn to under stress.",
+     "read": "A hypothesis to listen for: some people seek support when stressed, others withdraw. Both are learned ways to cope.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "ba1",
+       "text": "Attachment patterns are moderately stable from infancy to adulthood but can change with experience.",
+       "tie": "Someone who withdraws under stress may open up as trust grows.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress",
+        "rapport"
+       ],
+       "src": [
+        "fraley"
+       ]
+      },
+      {
+       "id": "ba2",
+       "text": "Adult attachment styles shape how people experience love and closeness.",
+       "tie": "Stress in close relationships can look different for different people.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "stress",
+        "emotion"
+       ],
+       "src": [
+        "hazan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "Birth order doesn’t shape personality, including stress-proneness.",
+     "read": "A hypothesis to listen for: none from birth order.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bs1",
+       "text": "A large study found no meaningful birth-order effect on personality traits, including emotional stability.",
+       "tie": "Ignore “anxious eldest” stereotypes.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress",
+        "personality"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      },
+      {
+       "id": "bs2",
+       "text": "No research I found links sibling relationships to how adults show stress.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "stress",
+        "background"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Early stress can shape the stress system for years.",
+     "read": "A hypothesis to listen for: very little. A strong stress response may have early roots, but never guess someone’s childhood.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bc1",
+       "text": "Stress at different life stages, especially early childhood and adolescence, affects the developing brain and later stress responses.",
+       "tie": "Group data: a sensitive alarm system can come from early life. It isn’t a choice.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress",
+        "background"
+       ],
+       "src": [
+        "lupien2009"
+       ]
+      },
+      {
+       "id": "bc2",
+       "text": "Childhood trauma is linked with lasting changes in stress biology and higher risk of mood and anxiety problems.",
+       "tie": "Never read someone’s history from their reactions. If they share it, listen.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress",
+        "care",
+        "background"
+       ],
+       "src": [
+        "heim2001"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "Anxiety often starts in childhood and adolescence.",
+     "read": "A hypothesis to listen for: long-standing worry in groups may go back to school years.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bsc1",
+       "text": "Half of lifetime mental health conditions begin by about age 14, and anxiety disorders often begin earliest.",
+       "tie": "Lasting anxiety is common and often long-standing. It’s not about you.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress",
+        "care"
+       ],
+       "src": [
+        "kessler2005"
+       ]
+      },
+      {
+       "id": "bsc2",
+       "text": "Social anxiety usually begins in childhood or adolescence.",
+       "tie": "Nervousness around evaluation may be a long pattern.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress",
+        "care"
+       ],
+       "src": [
+        "stein"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Being left out by peers is a real stressor.",
+     "read": "A hypothesis to listen for: someone guarded in groups may have been excluded before.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bp1",
+       "text": "Being ignored or excluded causes immediate distress and threatens needs for belonging and control.",
+       "tie": "Include people. Exclusion hurts, even in small doses.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress",
+        "needs",
+        "rapport"
+       ],
+       "src": [
+        "ostracism"
+       ]
+      },
+      {
+       "id": "bp2",
+       "text": "Rejection-sensitive people anxiously expect rejection and react strongly to hints of it.",
+       "tie": "A big reaction to a small slight may be rejection sensitivity. Reassure, don’t mock.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "stress",
+        "emotion"
+       ],
+       "src": [
+        "downey"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Culture shapes which emotions people show and value.",
+     "read": "A hypothesis to listen for: check background before reading calm or animated as meaningful.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bcu1",
+       "text": "Cultures differ in display rules, how much emotion it is right to show.",
+       "tie": "Restraint may be politeness. Expressiveness may be normal.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "matsumoto"
+       ]
+      },
+      {
+       "id": "bcu2",
+       "text": "Cultures differ in ideal feelings, such as calm versus excited happiness.",
+       "tie": "What looks “flat” to you may be ideal calm to them.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "tsai2007"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "Rates of reported distress have shifted across generations.",
+     "read": "A hypothesis to listen for: younger adults may talk about anxiety more openly. That’s not weakness.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "be1",
+       "text": "US data show rising mood-disorder indicators among adolescents and young adults since the mid-2000s, more by period than age.",
+       "tie": "Many younger people carry real stress. Take it seriously.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "stress",
+        "care",
+        "background"
+       ],
+       "src": [
+        "twenge2019"
+       ]
+      },
+      {
+       "id": "be2",
+       "text": "Older adults on average report more emotional balance than younger adults.",
+       "tie": "Age changes emotional life. It isn’t just era.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion"
+       ],
+       "src": [
+        "carstensen"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Handle with care. Trauma and loss can change how people react.",
+     "read": "A hypothesis to listen for: very little. Be gentle with someone who startles easily or shuts down.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bl1",
+       "text": "Most people exposed to loss or trauma show resilience, a stable healthy path, rather than lasting distress.",
+       "tie": "Don’t assume damage. Most people cope.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress",
+        "emotion"
+       ],
+       "src": [
+        "bonanno2004"
+       ]
+      },
+      {
+       "id": "bl2",
+       "text": "PTSD can involve being easily startled, on edge and irritable.",
+       "tie": "If someone is struggling, it may be worth suggesting a GP. Never diagnose.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "stress",
+        "care"
+       ],
+       "src": [
+        "nhs_ptsd"
+       ],
+       "care": "gp"
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Work stress and emotional labour shape how people show feelings.",
+     "read": "A hypothesis to listen for: a calm or cheerful work face may be part of the job.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bw1",
+       "text": "Burnout involves exhaustion, cynicism and feeling ineffective, driven by job conditions more than personality.",
+       "tie": "A drained, cynical colleague may be burned out by the job, not a bad person.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress",
+        "care"
+       ],
+       "src": [
+        "maslach2016"
+       ]
+      },
+      {
+       "id": "bw2",
+       "text": "Emotional labour, managing feelings as part of a job, is linked with strain.",
+       "tie": "Professional calm may hide real stress. Check in off-duty.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress",
+        "emotion"
+       ],
+       "src": [
+        "grandey"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "Health and life stage change stress and mood.",
+     "read": "A hypothesis to listen for: a lasting change in mood or energy is worth a kind check-in.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bst1",
+       "text": "Depression can bring persistent low mood, loss of interest, tiredness and slowed movement or speech.",
+       "tie": "Lasting change in someone you know may be worth suggesting a GP. Never diagnose.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "care",
+        "emotion"
+       ],
+       "src": [
+        "nhs_dep"
+       ],
+       "care": "gp"
+      },
+      {
+       "id": "bst2",
+       "text": "Long-term stress wears the body down over time, which McEwen called allostatic load.",
+       "tie": "Someone under long stress may look tired and short-tempered. Kindness helps.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress",
+        "care"
+       ],
+       "src": [
+        "mcewen1998"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Effects of trauma may carry across generations.",
+     "read": "A hypothesis to listen for: none to read in a person. Family history is theirs to share.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bi1",
+       "text": "Research suggests effects of parents’ trauma can show in children’s stress biology, through parenting and possibly biological routes. Evidence is still developing.",
+       "tie": "Hold lightly. Never guess at someone’s family history.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "stress",
+        "background"
+       ],
+       "src": [
+        "yehuda2018"
+       ]
+      },
+      {
+       "id": "bi2",
+       "text": "Parents pass on emotion styles through their own expressiveness and reactions.",
+       "tie": "Someone’s way of handling stress may echo their parents’.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "eisenberg"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "Most people cope well, with ordinary resources.",
+     "read": "A hypothesis to listen for: composure is often a strength, not a mask.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "br1",
+       "text": "Resilience comes from ordinary resources: relationships, self-regulation and problem-solving.",
+       "tie": "A calm person may simply cope well.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress",
+        "emotion"
+       ],
+       "src": [
+        "masten"
+       ]
+      },
+      {
+       "id": "br2",
+       "text": "Close support lowers threat responses.",
+       "tie": "Being kind and present helps people regulate.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "stress",
+        "rapport"
+       ],
+       "src": [
+        "coan2006"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-body",
+   "label": "Body · cues",
+   "what": "Hughes only, so a “See also” link under the cue caveat (self-soothing and stress cues).",
+   "mode": "link",
+   "go": {
+    "tab": "cues"
+   },
+   "anchor": "#tab-cues .caveat"
+  },
+  {
+   "id": "x-profile",
+   "label": "Profile · six-minute read",
+   "what": "Hughes only, so a “See also” link next to the read steps.",
+   "mode": "link",
+   "go": {
+    "tab": "profile"
+   },
+   "anchor": "#tab-profile .howto"
+  },
+  {
+   "id": "x-watch",
+   "label": "Watch · Appearance & movement",
+   "what": "2 evidence cards: self-touch as self-calming, and naming feelings to calm them.",
+   "mode": "content",
+   "go": {
+    "tab": "watch",
+    "ap": "self-calming"
+   }
+  },
+  {
+   "id": "x-fw",
+   "label": "Listening framework · Mood",
+   "what": "The framework library has mood cards. This opens it filtered to “mood”.",
+   "mode": "content",
+   "go": {
+    "href": "framework.html?q=mood#fwLibBar"
+   }
+  },
+  {
+   "id": "x-ask",
+   "label": "Ask · Blend",
+   "what": "Teachers only, so a “See also” link. Their notes used here open from the source list.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "blend"
+   },
+   "anchor": "#blendPane .lede"
+  },
+  {
+   "id": "x-people",
+   "label": "People categories",
+   "what": "Points tagged mainly Stress, Emotion, Hands, Posture, Care and Background.",
+   "mode": "content",
+   "go": {
+    "scroll": "rs-pc"
+   }
+  },
+  {
+   "id": "x-peopletab",
+   "label": "People · saved people",
+   "what": "A “See also” link: note stress as change from their normal, never a trait.",
+   "mode": "link",
+   "go": {
+    "tab": "people"
+   },
+   "anchor": "#tab-people .caveat"
+  }
+ ],
+ "gaps": [
+  "No study shows a reliable list of stress cues that works for everyone. Practitioner lists are useful prompts, not tests.",
+  "Displacement-behaviour research is small and mostly in men.",
+  "Family and early-life links are group averages and can’t be read in an individual."
+ ],
+ "sources": {
+  "tsai2007": {
+   "t": "Tsai 2007: Ideal affect, cultural causes and behavioural consequences (Perspectives on Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1745-6916.2007.00043.x",
+   "kind": "review"
+  },
+  "matsumoto": {
+   "t": "Matsumoto et al. 2008: Mapping expressive differences around the world, display rules (JCCP)",
+   "u": "https://doi.org/10.1177/0022022107311854",
+   "kind": "study"
+  },
+  "eisenberg": {
+   "t": "Eisenberg, Cumberland & Spinrad 1998: Parental socialization of emotion (Psychological Inquiry)",
+   "u": "https://doi.org/10.1207/s15327965pli0904_1",
+   "kind": "review"
+  },
+  "vve-calm": {
+   "t": "Van Edwards: Calm someone down by naming, not suppressing (Ask, Blend)",
+   "u": "ask:vve-calm",
+   "kind": "teacher"
+  },
+  "ch-composure": {
+   "t": "Hughes: Composure: avoid collapse and posturing (Ask, Blend)",
+   "u": "ask:ch-composure",
+   "kind": "teacher"
+  },
+  "gottman1996": {
+   "t": "Gottman, Katz & Hooven 1996: Parental meta-emotion philosophy and children’s emotional life (J Family Psychology)",
+   "u": "https://doi.org/10.1037/0893-3200.10.3.243",
+   "kind": "study"
+  },
+  "lieberman2007": {
+   "t": "Lieberman et al. 2007: Putting feelings into words, affect labelling (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2007.01916.x",
+   "kind": "study"
+  },
+  "russell1980": {
+   "t": "Russell 1980: A circumplex model of affect (JPSP)",
+   "u": "https://doi.org/10.1037/h0077714",
+   "kind": "study"
+  },
+  "ch-nervous-excited": {
+   "t": "Hughes: Nervous = excited (Ask, Blend)",
+   "u": "ask:ch-nervous-excited",
+   "kind": "teacher"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  },
+  "mcewen1998": {
+   "t": "McEwen 1998: Protective and damaging effects of stress mediators (NEJM)",
+   "u": "https://doi.org/10.1056/NEJM199801153380307",
+   "kind": "review"
+  },
+  "nhs_stress": {
+   "t": "NHS: Stress",
+   "u": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/stress/",
+   "kind": "clinical"
+  },
+  "elfenbein2002": {
+   "t": "Elfenbein & Ambady 2002: Universality and cultural specificity of emotion recognition, a meta-analysis (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.128.2.203",
+   "kind": "review"
+  },
+  "ch-baseline": {
+   "t": "Hughes: baseline and change (Ask, Blend)",
+   "u": "ask:ch-baseline",
+   "kind": "teacher"
+  },
+  "coan2006": {
+   "t": "Coan, Schaefer & Davidson 2006: Lending a hand, social regulation of the threat response (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2006.01832.x",
+   "kind": "study"
+  },
+  "gilbert": {
+   "t": "Gilbert & Malone 1995: The correspondence bias (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.117.1.21",
+   "kind": "review"
+  },
+  "vg-undercurrent": {
+   "t": "Vinh Giang: The undercurrent: hear what they mean (Ask, Blend)",
+   "u": "ask:vg-undercurrent",
+   "kind": "teacher"
+  },
+  "brooks2014": {
+   "t": "Brooks 2014: Get excited, reappraising pre-performance anxiety as excitement (JEP: General)",
+   "u": "https://doi.org/10.1037/a0035325",
+   "kind": "study"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "maslach2016": {
+   "t": "Maslach & Leiter 2016: Understanding the burnout experience (World Psychiatry)",
+   "u": "https://doi.org/10.1002/wps.20311",
+   "kind": "review"
+  },
+  "nhs_gad": {
+   "t": "NHS: Generalised anxiety disorder in adults, symptoms",
+   "u": "https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder/symptoms/",
+   "kind": "clinical"
+  },
+  "downey": {
+   "t": "Downey & Feldman 1996: Rejection sensitivity in close relationships (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.70.6.1327",
+   "kind": "study"
+  },
+  "nhs_dep": {
+   "t": "NHS: Symptoms of depression in adults",
+   "u": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/",
+   "kind": "clinical"
+  },
+  "hazan": {
+   "t": "Hazan & Shaver 1987: Romantic love conceptualised as an attachment process (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.52.3.511",
+   "kind": "study"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "jamieson2012": {
+   "t": "Jamieson et al. 2012: Mind over matter, reappraising arousal (JEP: General)",
+   "u": "https://doi.org/10.1037/a0025719",
+   "kind": "study"
+  },
+  "barrett": {
+   "t": "Barrett et al. 2019: Emotional expressions reconsidered (Psychological Science in the Public Interest)",
+   "u": "https://doi.org/10.1177/1529100619832930",
+   "kind": "review"
+  },
+  "gross2003": {
+   "t": "Gross & John 2003: Individual differences in two emotion regulation processes (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.85.2.348",
+   "kind": "study"
+  },
+  "vg-m-calm-isnt-universal": {
+   "t": "Vinh Giang: staying calm isn’t always what they need (Ask, Blend)",
+   "u": "ask:vg-m-calm-isnt-universal",
+   "kind": "teacher"
+  },
+  "vg-calm-pace": {
+   "t": "Vinh Giang: Calm someone by matching, then slowing (Ask, Blend)",
+   "u": "ask:vg-calm-pace",
+   "kind": "teacher"
+  },
+  "yehuda2018": {
+   "t": "Yehuda & Lehrner 2018: Intergenerational transmission of trauma effects (World Psychiatry)",
+   "u": "https://doi.org/10.1002/wps.20568",
+   "kind": "review"
+  },
+  "vve-m-name-it-precisely": {
+   "t": "Van Edwards: Name the feeling precisely (Ask, Blend)",
+   "u": "ask:vve-m-name-it-precisely",
+   "kind": "teacher"
+  },
+  "degelder2006": {
+   "t": "de Gelder 2006: Towards the neurobiology of emotional body language (Nature Reviews Neuroscience)",
+   "u": "https://doi.org/10.1038/nrn1872",
+   "kind": "review"
+  },
+  "nhs_ptsd": {
+   "t": "NHS: Post-traumatic stress disorder (PTSD) symptoms",
+   "u": "https://www.nhs.uk/mental-health/conditions/post-traumatic-stress-disorder-ptsd/symptoms/",
+   "kind": "clinical"
+  },
+  "carstensen": {
+   "t": "Charles & Carstensen 2010: Social and emotional aging (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.093008.100448",
+   "kind": "review"
+  },
+  "grandey": {
+   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
+   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
+   "kind": "review"
+  },
+  "ch-m-incoherence": {
+   "t": "Hughes: When the layers stop matching (Ask, Blend)",
+   "u": "ask:ch-m-incoherence",
+   "kind": "teacher"
+  },
+  "morris2007": {
+   "t": "Morris et al. 2007: The role of the family context in the development of emotion regulation (Social Development)",
+   "u": "https://doi.org/10.1111/j.1467-9507.2007.00389.x",
+   "kind": "review"
+  },
+  "vrij2019": {
+   "t": "Vrij, Hartwig & Granhag 2019: Reading lies, nonverbal communication and deception (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev-psych-010418-103135",
+   "kind": "review"
+  },
+  "heim2001": {
+   "t": "Heim & Nemeroff 2001: The role of childhood trauma in the neurobiology of mood and anxiety disorders (Biological Psychiatry)",
+   "u": "https://doi.org/10.1016/S0006-3223(01)01157-X",
+   "kind": "review"
+  },
+  "twenge2019": {
+   "t": "Twenge et al. 2019: Age, period and cohort trends in mood disorder indicators (J Abnormal Psychology)",
+   "u": "https://doi.org/10.1037/abn0000410",
+   "kind": "study"
+  },
+  "zaki2013": {
+   "t": "Zaki & Williams 2013: Interpersonal emotion regulation (Emotion)",
+   "u": "https://doi.org/10.1037/a0033839",
+   "kind": "review"
+  },
+  "vve-m-ingroup-reading": {
+   "t": "Van Edwards: You read your own group best (Ask, Blend)",
+   "u": "ask:vve-m-ingroup-reading",
+   "kind": "teacher"
+  },
+  "taylor2000": {
+   "t": "Taylor et al. 2000: Biobehavioral responses to stress in females, tend-and-befriend (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.107.3.411",
+   "kind": "review"
+  },
+  "butler2003": {
+   "t": "Butler et al. 2003: The social consequences of expressive suppression (Emotion)",
+   "u": "https://doi.org/10.1037/1528-3542.3.1.48",
+   "kind": "study"
+  },
+  "vve-m-self-soothing-touch": {
+   "t": "Van Edwards: Calm yourself with gentle self-touch (Ask, Blend)",
+   "u": "ask:vve-m-self-soothing-touch",
+   "kind": "teacher"
+  },
+  "ostracism": {
+   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
+   "kind": "review"
+  },
+  "ch-move-slower": {
+   "t": "Hughes: Move slower than the room (Ask, Blend)",
+   "u": "ask:ch-move-slower",
+   "kind": "teacher"
+  },
+  "aviezer": {
+   "t": "Aviezer, Trope & Todorov 2012: Body cues, not facial expressions, discriminate intense positive and negative emotions (Science)",
+   "u": "https://doi.org/10.1126/science.1224313",
+   "kind": "study"
+  },
+  "vve-cue-cycle": {
+   "t": "Van Edwards: The Cue Cycle (Ask, Blend)",
+   "u": "ask:vve-cue-cycle",
+   "kind": "teacher"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "kessler2005": {
+   "t": "Kessler et al. 2005: Lifetime prevalence and age-of-onset of DSM-IV disorders (Archives of General Psychiatry)",
+   "u": "https://doi.org/10.1001/archpsyc.62.6.593",
+   "kind": "study"
+  },
+  "gross1998": {
+   "t": "Gross 1998: The emerging field of emotion regulation (Review of General Psychology)",
+   "u": "https://doi.org/10.1037/1089-2680.2.3.271",
+   "kind": "review"
+  },
+  "lupien2009": {
+   "t": "Lupien et al. 2009: Effects of stress throughout the lifespan on the brain, behaviour and cognition (Nature Reviews Neuroscience)",
+   "u": "https://doi.org/10.1038/nrn2639",
+   "kind": "review"
+  },
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "stein": {
+   "t": "Stein & Stein 2008: Social anxiety disorder (The Lancet)",
+   "u": "https://doi.org/10.1016/S0140-6736(08)60488-2",
+   "kind": "review"
+  },
+  "chaplin2013": {
+   "t": "Chaplin & Aldao 2013: Gender differences in emotion expression in children, a meta-analysis (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/a0030737",
+   "kind": "review"
+  },
+  "mohiyeddini2013": {
+   "t": "Mohiyeddini & Semple 2012: Displacement behaviour regulates the experience of stress in men (Stress)",
+   "u": "https://doi.org/10.3109/10253890.2012.707709",
+   "kind": "study"
+  },
+  "kagan": {
+   "t": "Kagan, Reznick & Snidman 1988: Biological bases of childhood shyness (Science)",
+   "u": "https://doi.org/10.1126/science.3353713",
+   "kind": "study"
+  },
+  "dickerson2004": {
+   "t": "Dickerson & Kemeny 2004: Acute stressors and cortisol responses, a meta-analysis (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.130.3.355",
+   "kind": "review"
+  }
+ },
+ "order": 40
+}

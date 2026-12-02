@@ -1,0 +1,1246 @@
+{
+ "slug": "body-movement",
+ "short": "Body & movement",
+ "title": "Hands, posture, walk and space",
+ "group": "Body & face",
+ "kicker": "Research",
+ "added": "2026-12-02",
+ "updated": "2026-12-02",
+ "asked": "Cyrus asked on 2 Dec 2026 (t59u) for deep research, including background, on everything already on Read the Room.",
+ "summary": "What hands, gestures, posture, walking and personal space can and can’t tell you. The short answer: gestures mostly help people speak and think, posture and movement carry mood and status signals, and space and touch norms vary by culture and relationship. Clusters of change from someone’s normal are worth a gentle question. Single “tells” are not.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "Five things to carry.",
+   "items": [
+    {
+     "id": "s1",
+     "text": "Most hand gestures go with speech and help the speaker think and the listener understand. People blind from birth gesture too.",
+     "tie": "Lots of gesturing usually means engaged thinking, not nerves or lying.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "body",
+      "words"
+     ],
+     "src": [
+      "goldin2013",
+      "iverson1998"
+     ]
+    },
+    {
+     "id": "s2",
+     "text": "Body posture and movement carry emotion, and people can read it, sometimes better than from the face for intense feelings.",
+     "tie": "Watch the whole body.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "posture",
+      "emotion"
+     ],
+     "src": [
+      "degelder2006",
+      "dael2012",
+      "aviezer"
+     ]
+    },
+    {
+     "id": "s3",
+     "text": "People pick up a lot from movement alone, such as recognising a walker’s sex from a few moving dots.",
+     "tie": "Movement is rich information, but it’s about bodies, not hidden thoughts.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "posture"
+     ],
+     "src": [
+      "johansson1973",
+      "kozlowski1977"
+     ]
+    },
+    {
+     "id": "s4",
+     "text": "Open, expansive postures are linked to how high-status people are seen, but many of the reported effects of “power posing” on hormones didn’t replicate.",
+     "tie": "Expansive posture affects how people are seen. Don’t expect it to change hormones.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "posture",
+      "impressions"
+     ],
+     "src": [
+      "hall2005",
+      "ranehill2015",
+      "cuddy2018"
+     ]
+    },
+    {
+     "id": "s5",
+     "text": "Preferred personal distance varies by country, gender and age.",
+     "tie": "Stepping back isn’t rejection. Let people set the distance.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "posture",
+      "background"
+     ],
+     "src": [
+      "sorokowska2017"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gesture",
+   "title": "Hands and gestures",
+   "blurb": "What research says.",
+   "items": [
+    {
+     "id": "g1",
+     "text": "Ekman and Friesen sorted body movements into emblems (gestures with set meanings, like a thumbs-up), illustrators (go with speech), regulators, affect displays and adaptors (self-touch).",
+     "tie": "Only emblems have set meanings. Others depend on context.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "body"
+     ],
+     "src": [
+      "ekman1969"
+     ]
+    },
+    {
+     "id": "g2",
+     "text": "Emblematic gestures differ across cultures. Some are shared, many are not.",
+     "tie": "A thumbs-up or OK sign can mean something rude elsewhere.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "body",
+      "background"
+     ],
+     "src": [
+      "matsumoto2013"
+     ]
+    },
+    {
+     "id": "g3",
+     "text": "How much people gesture while speaking also varies across cultures.",
+     "tie": "Big gestures may be cultural, not excitement.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "body",
+      "background"
+     ],
+     "src": [
+      "kita2009"
+     ]
+    },
+    {
+     "id": "g4",
+     "text": "Vinh Giang teaches keeping gestures in the “power sphere”, between waist and shoulders, when you speak.",
+     "tie": "For your own speaking. Don’t judge others by it.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "body",
+      "impressions"
+     ],
+     "src": [
+      "vg-power-sphere"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "g5",
+     "text": "Van Edwards teaches visible hands as a trust cue, and points out that people read hidden hands as less open.",
+     "tie": "Show yours. Don’t over-read others’.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "body",
+      "rapport"
+     ],
+     "src": [
+      "vve-triple-threat",
+      "vve-charisma-cues"
+     ],
+     "who": "Vanessa Van Edwards"
+    }
+   ]
+  },
+  {
+   "id": "posture",
+   "title": "Posture, walk and space",
+   "blurb": "What research says.",
+   "items": [
+    {
+     "id": "p1",
+     "text": "People who feel or are seen as higher status tend to take up more space and use more open postures.",
+     "tie": "Expansive posture suggests comfort or status in that setting. It’s not a fixed trait.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "posture",
+      "impressions"
+     ],
+     "src": [
+      "hall2005"
+     ]
+    },
+    {
+     "id": "p2",
+     "text": "Sitting upright rather than slumped helped people feel more confident and less fearful under stress in one trial.",
+     "tie": "For yourself, small posture changes may help.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "posture",
+      "stress"
+     ],
+     "src": [
+      "nair2015"
+     ]
+    },
+    {
+     "id": "p3",
+     "text": "Sad or depressed mood goes with slower walking, less arm swing and more slumped posture in gait studies.",
+     "tie": "A lasting change in how someone you know moves is worth a kind check-in.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "posture",
+      "emotion",
+      "care"
+     ],
+     "src": [
+      "michalak2009"
+     ]
+    },
+    {
+     "id": "p4",
+     "text": "People unconsciously mimic each other’s posture and gestures, and being mimicked increases liking.",
+     "tie": "Mirroring often reflects connection. Not mirroring isn’t rejection.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "posture",
+      "body",
+      "rapport"
+     ],
+     "src": [
+      "chartrand1999",
+      "lakin2003"
+     ]
+    },
+    {
+     "id": "p5",
+     "text": "Van Edwards teaches mirroring as a rapport tool, and Vinh Giang teaches matching, then leading.",
+     "tie": "Use it to tune in, not to steer people without them knowing.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "posture",
+      "rapport",
+      "influence"
+     ],
+     "src": [
+      "vve-mirror",
+      "vg-match-mirror-lead",
+      "all-sincerity"
+     ],
+     "who": "Van Edwards, Vinh Giang"
+    },
+    {
+     "id": "p6",
+     "text": "Who people are comfortable being touched by, and where, depends on how close the relationship is.",
+     "tie": "Touch is earned by closeness. Don’t assume.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "body",
+      "rapport"
+     ],
+     "src": [
+      "suvilehto2015"
+     ]
+    },
+    {
+     "id": "p7",
+     "text": "Van Edwards finds space, eye contact and touch are among people’s top pet peeves in conversation.",
+     "tie": "Respecting space is a quick win.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "posture",
+      "rapport"
+     ],
+     "src": [
+      "vve-m-space-touch"
+     ],
+     "who": "Vanessa Van Edwards"
+    }
+   ]
+  },
+  {
+   "id": "bias",
+   "title": "Biases to avoid",
+   "blurb": "Where body reads go wrong.",
+   "items": [
+    {
+     "id": "b1",
+     "text": "Crossed arms, fidgeting and self-touch have many causes, such as cold, comfort, habit, pain or thinking.",
+     "tie": "One cue means little. Look for clusters of change from their normal.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "body",
+      "posture",
+      "clusters"
+     ],
+     "src": [
+      "ch-baseline"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "b2",
+     "text": "Nonverbal behaviour is real but modest information. Effects are usually small and context-dependent.",
+     "tie": "Hold body reads loosely.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "body",
+      "posture"
+     ],
+     "src": [
+      "hall2019"
+     ]
+    },
+    {
+     "id": "b3",
+     "text": "Fidgeting, restlessness or unusual movement can come from ADHD, dyspraxia or tics, not nerves or lying.",
+     "tie": "Movement differences aren’t messages.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "body",
+      "posture",
+      "care"
+     ],
+     "src": [
+      "nhs_adhd",
+      "nhs_dcd",
+      "nhs_tourette"
+     ]
+    },
+    {
+     "id": "b4",
+     "text": "Body cues don’t reliably indicate lying.",
+     "tie": "Read stress, not deception.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "body",
+      "deception"
+     ],
+     "src": [
+      "depaulo2003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "Responding kindly",
+   "blurb": "What to do.",
+   "items": [
+    {
+     "id": "k1",
+     "text": "Vinh Giang teaches stillness as presence. Fewer, calmer movements help others settle too.",
+     "tie": "Your calm body helps theirs.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "posture",
+      "stress"
+     ],
+     "src": [
+      "vg-presence"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "k2",
+     "text": "Face people with your body and lean in slightly when listening.",
+     "tie": "Simple charisma and warmth cues.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "posture",
+      "rapport"
+     ],
+     "src": [
+      "vve-charisma-cues",
+      "vve-warmth-cues"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "k3",
+     "text": "If someone steps back, give them space.",
+     "tie": "Distance needs vary.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "posture",
+      "rapport"
+     ],
+     "src": [
+      "sorokowska2017"
+     ]
+    },
+    {
+     "id": "k4",
+     "text": "A new tremor, slowness or stiffness may be worth suggesting a GP.",
+     "tie": "Parkinson’s and other conditions change movement. Never diagnose.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "posture",
+      "care"
+     ],
+     "src": [
+      "nhs_parkinsons"
+     ],
+     "care": "gp"
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "What shapes how someone moves: temperament, home, culture, work, health and age. Hypotheses to listen for, never labels.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Temperament shapes energy and movement.",
+     "read": "A hypothesis to listen for: a naturally energetic or still person may share that with family.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bf1",
+       "text": "Personality traits, including activity level, are about 40% heritable.",
+       "tie": "Fidgety or still may be temperament.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "posture",
+        "personality"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      },
+      {
+       "id": "bf2",
+       "text": "No study I found links family genetics to specific gestures.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "body"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "Gesture is learned at home, and links to class.",
+     "read": "A hypothesis to listen for: very little.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bh1",
+       "text": "Children from higher-income homes gestured more at 14 months, which helped explain vocabulary gaps at school entry.",
+       "tie": "Gesture habits start at home.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "body",
+        "background"
+       ],
+       "src": [
+        "rowe2009"
+       ]
+      },
+      {
+       "id": "bh2",
+       "text": "Parents’ expressiveness shapes children’s.",
+       "tie": "Movement style may echo parents.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "body",
+        "background"
+       ],
+       "src": [
+        "eisenberg"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "Attachment shapes comfort with touch and closeness.",
+     "read": "A hypothesis to listen for: comfort with touch varies. Don’t guess attachment from it.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "ba1",
+       "text": "Attachment security is moderately stable but can change.",
+       "tie": "Comfort with touch can grow.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "body",
+        "rapport"
+       ],
+       "src": [
+        "fraley"
+       ]
+      },
+      {
+       "id": "ba2",
+       "text": "Touch maps follow emotional closeness.",
+       "tie": "Respect the relationship stage.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "body",
+        "rapport"
+       ],
+       "src": [
+        "suvilehto2015"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "Birth order doesn’t shape personality.",
+     "read": "A hypothesis to listen for: none.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bs1",
+       "text": "No meaningful birth-order effect on personality.",
+       "tie": "Ignore.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      },
+      {
+       "id": "bs2",
+       "text": "No research I found ties siblings to body language.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "body"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Motor skills develop through exploration and culture.",
+     "read": "A hypothesis to listen for: clumsiness may be lifelong, like dyspraxia.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bc1",
+       "text": "Motor development depends on body, environment and culture.",
+       "tie": "Movement style has deep roots.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "posture"
+       ],
+       "src": [
+        "adolph2017"
+       ]
+      },
+      {
+       "id": "bc2",
+       "text": "Dyspraxia affects coordination from childhood into adulthood.",
+       "tie": "Clumsiness isn’t nerves.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "posture",
+        "care"
+       ],
+       "src": [
+        "nhs_dcd"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "School years shape confidence and posture.",
+     "read": "A hypothesis to listen for: a hunched posture may reflect long-standing anxiety.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bsc1",
+       "text": "Social anxiety usually begins in childhood or adolescence.",
+       "tie": "Closed posture may be long-standing anxiety.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "posture",
+        "stress"
+       ],
+       "src": [
+        "stein"
+       ]
+      },
+      {
+       "id": "bsc2",
+       "text": "No study I found links school experiences to adult posture.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "posture"
+       ],
+       "src": [
+        "stein"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Peers shape movement through mimicry.",
+     "read": "A hypothesis to listen for: shared mannerisms show closeness.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bp1",
+       "text": "People mimic those they like.",
+       "tie": "Friends move alike.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "body",
+        "rapport"
+       ],
+       "src": [
+        "chartrand1999"
+       ]
+      },
+      {
+       "id": "bp2",
+       "text": "Mimicry increases affiliation.",
+       "tie": "Shared movement builds rapport.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "body",
+        "rapport"
+       ],
+       "src": [
+        "lakin2003"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Culture and class shape gesture, space and attentiveness.",
+     "read": "A hypothesis to listen for: check background first.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bcu1",
+       "text": "Gesture meanings and amounts vary across cultures.",
+       "tie": "Read gestures through their culture.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "body",
+        "background"
+       ],
+       "src": [
+        "matsumoto2013",
+        "kita2009"
+       ]
+      },
+      {
+       "id": "bcu2",
+       "text": "Lower-income participants showed more engagement cues, higher-income more disengagement cues.",
+       "tie": "Class shows in body attention, not interest.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "body",
+        "background"
+       ],
+       "src": [
+        "kraus"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "Era shapes norms, like phones in hand.",
+     "read": "A hypothesis to listen for: phone-checking may be habit.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "be1",
+       "text": "A visible phone reduced conversation quality.",
+       "tie": "Put yours away.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "body",
+        "rapport"
+       ],
+       "src": [
+        "przy"
+       ]
+      },
+      {
+       "id": "be2",
+       "text": "No research I found shows generational differences in gesture.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "body"
+       ],
+       "src": [
+        "przy"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Handle with care. Trauma can change movement and startle.",
+     "read": "A hypothesis to listen for: very little.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bl1",
+       "text": "PTSD can involve being easily startled and on edge.",
+       "tie": "Jumpiness may be about safety. If they struggle, it may be worth suggesting a GP.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "posture",
+        "stress",
+        "care"
+       ],
+       "src": [
+        "nhs_ptsd"
+       ],
+       "care": "gp"
+      },
+      {
+       "id": "bl2",
+       "text": "Most people are resilient after trauma.",
+       "tie": "Don’t assume damage.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress"
+       ],
+       "src": [
+        "bonanno2004"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Jobs shape posture and movement.",
+     "read": "A hypothesis to listen for: an upright stance may be training, not attitude.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bw1",
+       "text": "Hughes teaches “role application”: people move differently in their work role.",
+       "tie": "Re-baseline off-duty.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "posture",
+        "background"
+       ],
+       "src": [
+        "ch-role"
+       ],
+       "who": "Chase Hughes"
+      },
+      {
+       "id": "bw2",
+       "text": "Emotional labour shapes displays at work.",
+       "tie": "Work posture may be performance.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "posture",
+        "emotion"
+       ],
+       "src": [
+        "grandey"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "Age and health change movement.",
+     "read": "A hypothesis to listen for: slower movement may be age or health.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bst1",
+       "text": "Gait speed in older adults predicts survival, so slowing is a health marker.",
+       "tie": "Slowness in older people is health, not mood.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "posture",
+        "care"
+       ],
+       "src": [
+        "studenski2011"
+       ]
+      },
+      {
+       "id": "bst2",
+       "text": "Parkinson’s can cause tremor, slowness and stiffness.",
+       "tie": "Worth suggesting a GP if new. Never diagnose.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "posture",
+        "care"
+       ],
+       "src": [
+        "nhs_parkinsons"
+       ],
+       "care": "gp"
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Gesture styles pass on culturally.",
+     "read": "A hypothesis to listen for: hold lightly.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bi1",
+       "text": "Cultural gesture styles are learned and passed on.",
+       "tie": "Gestures may echo family culture.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "body",
+        "background"
+       ],
+       "src": [
+        "kita2009"
+       ]
+      },
+      {
+       "id": "bi2",
+       "text": "Parents’ expressiveness shapes children’s.",
+       "tie": "Movement may echo parents.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "body",
+        "background"
+       ],
+       "src": [
+        "eisenberg"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "Calm movement can reflect good coping.",
+     "read": "A hypothesis to listen for: stillness is often a strength.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "br1",
+       "text": "Resilience comes from ordinary resources.",
+       "tie": "Calm may be coping well.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "posture",
+        "stress"
+       ],
+       "src": [
+        "masten"
+       ]
+      },
+      {
+       "id": "br2",
+       "text": "Support lowers threat responses.",
+       "tie": "Being present helps.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "stress",
+        "rapport"
+       ],
+       "src": [
+        "coan2006"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-body",
+   "label": "Body · cues",
+   "what": "Hughes only, so a “See also” link under the cue caveat (hands, arms, legs and feet cues).",
+   "mode": "link",
+   "go": {
+    "tab": "cues"
+   },
+   "anchor": "#tab-cues .caveat"
+  },
+  {
+   "id": "x-watch",
+   "label": "Watch · Appearance & movement",
+   "what": "2 evidence cards: gestures help speakers think, and power posing’s mixed evidence.",
+   "mode": "content",
+   "go": {
+    "tab": "watch",
+    "ap": "gesture"
+   }
+  },
+  {
+   "id": "x-ask",
+   "label": "Ask · Blend",
+   "what": "Teachers only, so a “See also” link.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "blend"
+   },
+   "anchor": "#blendPane .lede"
+  },
+  {
+   "id": "x-people",
+   "label": "People categories",
+   "what": "Points tagged mainly Hands, Posture, Rapport, Background and Care.",
+   "mode": "content",
+   "go": {
+    "scroll": "rs-pc"
+   }
+  },
+  {
+   "id": "x-peopletab",
+   "label": "People · saved people",
+   "what": "A “See also” link: note movement as baseline, never traits.",
+   "mode": "link",
+   "go": {
+    "tab": "people"
+   },
+   "anchor": "#tab-people .caveat"
+  }
+ ],
+ "gaps": [
+  "Few studies test body-language reads in real conversations.",
+  "Power posing effects on feelings are debated; hormone effects didn’t replicate.",
+  "Family links are group averages."
+ ],
+ "sources": {
+  "cuddy2018": {
+   "t": "Cuddy, Schultz & Fosse 2018: P-curving a more comprehensive body of research on postural feedback (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797617746749",
+   "kind": "review"
+  },
+  "johansson1973": {
+   "t": "Johansson 1973: Visual perception of biological motion (Perception & Psychophysics)",
+   "u": "https://doi.org/10.3758/BF03212378",
+   "kind": "study"
+  },
+  "aviezer": {
+   "t": "Aviezer, Trope & Todorov 2012: Body cues, not facial expressions, discriminate intense positive and negative emotions (Science)",
+   "u": "https://doi.org/10.1126/science.1224313",
+   "kind": "study"
+  },
+  "nhs_dcd": {
+   "t": "NHS: Dyspraxia (developmental co-ordination disorder) in adults",
+   "u": "https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia-in-adults/",
+   "kind": "clinical"
+  },
+  "ekman1969": {
+   "t": "Ekman & Friesen 1969: The repertoire of nonverbal behaviour, categories, origins, usage and coding (Semiotica)",
+   "u": "https://doi.org/10.1515/semi.1969.1.1.49",
+   "kind": "review"
+  },
+  "przy": {
+   "t": "Przybylski & Weinstein 2013: Can you connect with me now? Mobile phones and face-to-face conversation quality",
+   "u": "https://doi.org/10.1177/0265407512453827",
+   "kind": "study"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  },
+  "nhs_adhd": {
+   "t": "NHS: ADHD in adults, symptoms",
+   "u": "https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/symptoms/",
+   "kind": "clinical"
+  },
+  "iverson1998": {
+   "t": "Iverson & Goldin-Meadow 1998: Why people gesture when they speak (Nature)",
+   "u": "https://doi.org/10.1038/24300",
+   "kind": "study"
+  },
+  "studenski2011": {
+   "t": "Studenski et al. 2011: Gait speed and survival in older adults (JAMA)",
+   "u": "https://doi.org/10.1001/jama.2010.1923",
+   "kind": "study"
+  },
+  "vve-charisma-cues": {
+   "t": "Van Edwards: Charisma cues: lean, no blocks, face them (Ask, Blend)",
+   "u": "ask:vve-charisma-cues",
+   "kind": "teacher"
+  },
+  "vg-match-mirror-lead": {
+   "t": "Vinh Giang: Match, Mirror and Lead (Ask, Blend)",
+   "u": "ask:vg-match-mirror-lead",
+   "kind": "teacher"
+  },
+  "eisenberg": {
+   "t": "Eisenberg, Cumberland & Spinrad 1998: Parental socialization of emotion (Psychological Inquiry)",
+   "u": "https://doi.org/10.1207/s15327965pli0904_1",
+   "kind": "review"
+  },
+  "kraus": {
+   "t": "Kraus & Keltner 2009: Signs of socioeconomic status, a thin-slicing approach (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2008.02251.x",
+   "kind": "study"
+  },
+  "coan2006": {
+   "t": "Coan, Schaefer & Davidson 2006: Lending a hand, social regulation of the threat response (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2006.01832.x",
+   "kind": "study"
+  },
+  "michalak2009": {
+   "t": "Michalak et al. 2009: Embodiment of sadness and depression, gait patterns (Psychosomatic Medicine)",
+   "u": "https://doi.org/10.1097/PSY.0b013e3181a2515c",
+   "kind": "study"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "degelder2006": {
+   "t": "de Gelder 2006: Towards the neurobiology of emotional body language (Nature Reviews Neuroscience)",
+   "u": "https://doi.org/10.1038/nrn1872",
+   "kind": "review"
+  },
+  "vve-warmth-cues": {
+   "t": "Van Edwards: Warmth cues (Ask, Blend)",
+   "u": "ask:vve-warmth-cues",
+   "kind": "teacher"
+  },
+  "ch-role": {
+   "t": "Hughes: Role application (Ask, Blend)",
+   "u": "ask:ch-role",
+   "kind": "teacher"
+  },
+  "vg-power-sphere": {
+   "t": "Vinh Giang: Gestures: the Power Sphere and five gestures (Ask, Blend)",
+   "u": "ask:vg-power-sphere",
+   "kind": "teacher"
+  },
+  "vve-mirror": {
+   "t": "Van Edwards: Be a mirror (mirroring) (Ask, Blend)",
+   "u": "ask:vve-mirror",
+   "kind": "teacher"
+  },
+  "nhs_tourette": {
+   "t": "NHS: Tourette’s syndrome",
+   "u": "https://www.nhs.uk/conditions/tourettes-syndrome/",
+   "kind": "clinical"
+  },
+  "sorokowska2017": {
+   "t": "Sorokowska et al. 2017: Preferred interpersonal distances, a global comparison (JCCP)",
+   "u": "https://doi.org/10.1177/0022022117698039",
+   "kind": "study"
+  },
+  "grandey": {
+   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
+   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
+   "kind": "review"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "adolph2017": {
+   "t": "Adolph & Franchak 2017: The development of motor behaviour (WIREs Cognitive Science)",
+   "u": "https://doi.org/10.1002/wcs.1430",
+   "kind": "review"
+  },
+  "vve-triple-threat": {
+   "t": "Van Edwards: The Triple Threat (Ask, Blend)",
+   "u": "ask:vve-triple-threat",
+   "kind": "teacher"
+  },
+  "all-sincerity": {
+   "t": "Read the Room: the sincerity test (Ask, Blend)",
+   "u": "ask:all-sincerity",
+   "kind": "teacher"
+  },
+  "stein": {
+   "t": "Stein & Stein 2008: Social anxiety disorder (The Lancet)",
+   "u": "https://doi.org/10.1016/S0140-6736(08)60488-2",
+   "kind": "review"
+  },
+  "dael2012": {
+   "t": "Dael, Mortillaro & Scherer 2012: Emotion expression in body action and posture (Emotion)",
+   "u": "https://doi.org/10.1037/a0025737",
+   "kind": "study"
+  },
+  "nair2015": {
+   "t": "Nair et al. 2015: Do slumped and upright postures affect stress responses? (Health Psychology)",
+   "u": "https://doi.org/10.1037/hea0000146",
+   "kind": "study"
+  },
+  "hall2019": {
+   "t": "Hall, Horgan & Murphy 2019: Nonverbal communication (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev-psych-010418-103145",
+   "kind": "review"
+  },
+  "nhs_parkinsons": {
+   "t": "NHS: Parkinson’s disease symptoms",
+   "u": "https://www.nhs.uk/conditions/parkinsons-disease/symptoms/",
+   "kind": "clinical"
+  },
+  "matsumoto2013": {
+   "t": "Matsumoto & Hwang 2013: Cultural similarities and differences in emblematic gestures (J Nonverbal Behavior)",
+   "u": "https://doi.org/10.1007/s10919-012-0143-8",
+   "kind": "study"
+  },
+  "ch-baseline": {
+   "t": "Hughes: baseline and change (Ask, Blend)",
+   "u": "ask:ch-baseline",
+   "kind": "teacher"
+  },
+  "chartrand1999": {
+   "t": "Chartrand & Bargh 1999: The chameleon effect (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.76.6.893",
+   "kind": "study"
+  },
+  "kita2009": {
+   "t": "Kita 2009: Cross-cultural variation of speech-accompanying gesture, a review (Language and Cognitive Processes)",
+   "u": "https://doi.org/10.1080/01690960802586188",
+   "kind": "review"
+  },
+  "depaulo2003": {
+   "t": "DePaulo et al. 2003: Cues to deception (meta-analysis)",
+   "u": "https://doi.org/10.1037/0033-2909.129.1.74",
+   "kind": "review"
+  },
+  "hall2005": {
+   "t": "Hall, Coats & LeBeau 2005: Nonverbal behaviour and the vertical dimension of social relations, a meta-analysis (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.131.6.898",
+   "kind": "review"
+  },
+  "ranehill2015": {
+   "t": "Ranehill et al. 2015: Assessing the robustness of power posing (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797614553946",
+   "kind": "study"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "lakin2003": {
+   "t": "Lakin & Chartrand 2003: Using nonconscious behavioural mimicry to create affiliation (Psychological Science)",
+   "u": "https://doi.org/10.1111/1467-9280.14481",
+   "kind": "study"
+  },
+  "rowe2009": {
+   "t": "Rowe & Goldin-Meadow 2009: Differences in early gesture explain SES disparities in child vocabulary (Science)",
+   "u": "https://doi.org/10.1126/science.1167025",
+   "kind": "study"
+  },
+  "nhs_ptsd": {
+   "t": "NHS: Post-traumatic stress disorder (PTSD) symptoms",
+   "u": "https://www.nhs.uk/mental-health/conditions/post-traumatic-stress-disorder-ptsd/symptoms/",
+   "kind": "clinical"
+  },
+  "vve-m-space-touch": {
+   "t": "Van Edwards: Space, eye contact and touch: the top pet peeves (Ask, Blend)",
+   "u": "ask:vve-m-space-touch",
+   "kind": "teacher"
+  },
+  "suvilehto2015": {
+   "t": "Suvilehto et al. 2015: Topography of social touching depends on emotional bonds (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1519231112",
+   "kind": "study"
+  },
+  "kozlowski1977": {
+   "t": "Kozlowski & Cutting 1977: Recognising the sex of a walker from a point-light display (Perception & Psychophysics)",
+   "u": "https://doi.org/10.3758/BF03198740",
+   "kind": "study"
+  },
+  "goldin2013": {
+   "t": "Goldin-Meadow & Alibali 2013: Gesture’s role in speaking, learning and creating language (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev-psych-113011-143802",
+   "kind": "review"
+  },
+  "vg-presence": {
+   "t": "Vinh Giang: Presence: stillness (Ask, Blend)",
+   "u": "ask:vg-presence",
+   "kind": "teacher"
+  }
+ },
+ "order": 60
+}

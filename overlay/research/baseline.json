@@ -1112,16 +1112,6 @@
    "u": "https://doi.org/10.1146/annurev.psych.093008.100448",
    "kind": "review"
   },
-  "ch-baseline": {
-   "t": "Hughes: baseline and change (Ask, Blend)",
-   "u": "ask:ch-baseline",
-   "kind": "teacher"
-  },
-  "vg-m-calm-isnt-universal": {
-   "t": "Vinh Giang: staying calm isn’t always what they need (Ask, Blend)",
-   "u": "ask:vg-m-calm-isnt-universal",
-   "kind": "teacher"
-  },
   "all-sincerity": {
    "t": "Read the Room: the sincerity test (Ask, Blend)",
    "u": "ask:all-sincerity",
@@ -1135,6 +1125,16 @@
   "vve-r-encouraging-listener": {
    "t": "Van Edwards: show you’re listening with an ‘up face’ (Ask, Blend)",
    "u": "ask:vve-r-encouraging-listener",
+   "kind": "teacher"
+  },
+  "ch-baseline": {
+   "t": "Hughes: baseline and change (Ask, Blend)",
+   "u": "ask:ch-baseline",
+   "kind": "teacher"
+  },
+  "vg-m-calm-isnt-universal": {
+   "t": "Vinh Giang: staying calm isn’t always what they need (Ask, Blend)",
+   "u": "ask:vg-m-calm-isnt-universal",
    "kind": "teacher"
   }
  },
