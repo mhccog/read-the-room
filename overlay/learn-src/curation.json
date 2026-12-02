@@ -418,7 +418,17 @@
   "vg-r-get-attention": "tough",
   "vve-r-board-of-directors": "presence",
   "vve-r-video-call-stamina": "ideas",
-  "vve-r-toxic-positivity": "warmth"
+  "vve-r-toxic-positivity": "warmth",
+  "vg-r-walls-down": "tough",
+  "vg-r-senior-respect": "presence",
+  "vve-r-network-online": "groups",
+  "vve-r-read-the-eyes": "body",
+  "vg-r-specific-compliments": "warmth",
+  "vve-r-email-tips": "ideas",
+  "vg-r-prime-loved-ones": "practice",
+  "vg-r-habits-serve-you": "practice",
+  "vve-r-better-meetings": "groups",
+  "vve-r-one-word-story": "practice"
  },
  "tech_map": {
   "'Are you lucky?'": "V53",
