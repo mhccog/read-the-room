@@ -10603,5 +10603,65 @@
   "basis": "adapted",
   "delivery": "Warm and clear.",
   "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p738",
+  "need": "any",
+  "feeling": "at ease",
+  "situation": "opener",
+  "sources": [
+   "VVEYT-y1SDB0sjABQ@0:00:40"
+  ],
+  "text": "Nice to see you!",
+  "technique": "See, not meet",
+  "why": "Vanessa: works whether or not you've met before.",
+  "basis": "adapted",
+  "delivery": "Warm smile, easy tone.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p739",
+  "need": "significance",
+  "feeling": "respected",
+  "situation": "disagree",
+  "sources": [
+   "VGYT-a0VNT5oAvEM@0:00:30"
+  ],
+  "text": "This is outside my area, so take my view lightly. What do you all think?",
+  "technique": "Name your limits",
+  "why": "Vinh: watch for the HIPPO; weigh advice by expertise, not pay.",
+  "basis": "adapted",
+  "delivery": "Relaxed, then genuinely wait.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p740",
+  "need": "acceptance",
+  "feeling": "heard",
+  "situation": "rapport",
+  "sources": [
+   "VVEYT-QDTi1AdP1pQ@0:01:00"
+  ],
+  "text": "Sorry, I cut you off. Go on.",
+  "technique": "Hand the floor back",
+  "why": "Vanessa: letting someone feel heard beats any clever comeback.",
+  "basis": "adapted",
+  "delivery": "Quick and sincere, then listen.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p741",
+  "need": "approval",
+  "feeling": "reassured",
+  "situation": "rapport",
+  "sources": [
+   "VVEYT-3eDjA63uK84@0:02:30"
+  ],
+  "text": "No worries on this one. I can come back to you this afternoon.",
+  "technique": "Treat the mood as temporary",
+  "why": "Vanessa: managing up means not catching the mood and keeping things short-term.",
+  "basis": "adapted",
+  "delivery": "Calm and light.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
  }
 ]
