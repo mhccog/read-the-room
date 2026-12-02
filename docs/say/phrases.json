@@ -10168,5 +10168,80 @@
   "basis": "adapted",
   "delivery": "Unhurried; listen without fixing.",
   "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p709",
+  "need": "intelligence",
+  "feeling": "smart",
+  "situation": "rapport",
+  "sources": [
+   "VGYT-Mfx9mU_wI64@0:00:40"
+  ],
+  "text": "In short, it's two things. Want me to go into either one?",
+  "technique": "Simple picture first",
+  "why": "Vinh: lead with a plain picture and let them ask for the detail.",
+  "basis": "adapted",
+  "delivery": "Light and clear; pause after the offer.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p710",
+  "need": "acceptance",
+  "feeling": "understood",
+  "situation": "rapport",
+  "sources": [
+   "VVEYT-_fNUQeZLGII@0:01:00"
+  ],
+  "text": "What's something that drives you crazy when it's missing?",
+  "technique": "Core values question",
+  "why": "Vanessa: if someone can't relax without it, it's probably a core value.",
+  "basis": "adapted",
+  "delivery": "Curious, not a quiz; share yours too.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p711",
+  "need": "approval",
+  "feeling": "heard",
+  "situation": "rapport",
+  "sources": [
+   "VVEYT-JCInd9YWvl4@0:01:10"
+  ],
+  "text": "Do you want me to cheer you on right now, or help you problem-solve?",
+  "technique": "Dream builder",
+  "why": "Vanessa: ask what kind of support they want before poking holes.",
+  "basis": "adapted",
+  "delivery": "Warm and open; follow their answer.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p712",
+  "need": "significance",
+  "feeling": "important",
+  "situation": "opener",
+  "sources": [
+   "VGYT-NoNDbp3ts04@0:01:00"
+  ],
+  "text": "I've read your interviews and tried a few things. Where I'm stuck is this. What would you do?",
+  "technique": "Prepared question",
+  "why": "Vinh: show you've done the work, then ask what only they can answer.",
+  "basis": "adapted",
+  "delivery": "Brief and specific; then listen.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p713",
+  "need": "pity",
+  "feeling": "reconciled",
+  "situation": "rapport",
+  "sources": [
+   "VGYT--yoEl1Zd-lo@0:00:50"
+  ],
+  "text": "I think what I just said came out wrong. I'm sorry, I didn't mean to hurt you.",
+  "technique": "Unprompted apology",
+  "why": "Vinh: when you notice hurt they haven't named, say so and apologise.",
+  "basis": "adapted",
+  "delivery": "Soft and short; then let them answer.",
+  "deliveryBy": "Vinh Giang (video)"
  }
 ]
