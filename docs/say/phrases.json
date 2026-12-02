@@ -10333,5 +10333,80 @@
   "basis": "adapted",
   "delivery": "Warm, the moment video connects.",
   "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p720",
+  "need": "acceptance",
+  "feeling": "understood",
+  "situation": "disagree",
+  "sources": [
+   "VGYT-9e4f1GBjeEg@0:01:20"
+  ],
+  "text": "Thanks for explaining. I didn't know you felt that way.",
+  "technique": "Walls down",
+  "why": "Vinh: acknowledge, empathise, validate instead of defending.",
+  "basis": "adapted",
+  "delivery": "Slower and quieter; park your side for now.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p721",
+  "need": "significance",
+  "feeling": "respected",
+  "situation": "rapport",
+  "sources": [
+   "VGYT-npLIqF8t2Lo@0:01:00"
+  ],
+  "text": "I tried what you suggested last week, and here's what happened.",
+  "technique": "Act on their advice",
+  "why": "Vinh: people senior to you value someone who listens and applies what they said.",
+  "basis": "adapted",
+  "delivery": "Calm, steady sentence endings.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p722",
+  "need": "approval",
+  "feeling": "appreciated",
+  "situation": "rapport",
+  "sources": [
+   "VGYT--yRltHwbSOQ@0:00:20"
+  ],
+  "text": "James, I love the way you check in with every student individually.",
+  "technique": "Specific, named compliment",
+  "why": "Vinh: specific, personal and sincere, with no favour attached.",
+  "basis": "adapted",
+  "delivery": "Warm and unhurried; then move on.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p723",
+  "need": "acceptance",
+  "feeling": "reassured",
+  "situation": "rapport",
+  "sources": [
+   "VGYT-AOFgZ2uuFcI@0:00:40"
+  ],
+  "text": "If I sound a bit different for a while, it's because I'm working on giving you more of me. I'd love your encouragement.",
+  "technique": "Prime loved ones",
+  "why": "Vinh: tell people close to you before you change how you talk.",
+  "basis": "adapted",
+  "delivery": "Warm and open.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p724",
+  "need": "intelligence",
+  "feeling": "curious",
+  "situation": "rapport",
+  "sources": [
+   "VVEYT-TVkrmWkDIxA@0:03:00"
+  ],
+  "text": "You looked a bit surprised just then. Did I say something unexpected?",
+  "technique": "Check what the eyes showed",
+  "why": "Vanessa: a flash in the brows or eyes is a cue to check gently, not a verdict.",
+  "basis": "adapted",
+  "delivery": "Light and curious.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
  }
 ]
