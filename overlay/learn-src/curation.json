@@ -405,7 +405,20 @@
   "vve-r-carrot-or-stick": "ideas",
   "vg-r-prepared-question": "openers",
   "vg-r-eq-listening": "listening",
-  "vg-r-shaky-voice": "presence"
+  "vg-r-shaky-voice": "presence",
+  "vg-r-jot-then-answer": "tough",
+  "vve-r-introvert-questions": "openers",
+  "vg-r-camera-friend": "ideas",
+  "vve-r-tell-me-about-you": "openers",
+  "vve-r-interview-donts": "tough",
+  "vg-r-three-words": "practice",
+  "vg-r-rehearse-with-lights": "presence",
+  "vg-r-heartfelt-apology": "tough",
+  "vg-r-neutral-ears": "practice",
+  "vg-r-get-attention": "tough",
+  "vve-r-board-of-directors": "presence",
+  "vve-r-video-call-stamina": "ideas",
+  "vve-r-toxic-positivity": "warmth"
  },
  "tech_map": {
   "'Are you lucky?'": "V53",
