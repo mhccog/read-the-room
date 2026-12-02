@@ -1,0 +1,92 @@
+{
+ "id": "background",
+ "title": "Background & development",
+ "blurb": "What may have shaped how this person got to where they are. Each angle is a hypothesis to listen for, never a label. Turn angles on or off with the chips.",
+ "_doc": "Reusable template. Every research topic JSON must contain a part with id 'background' whose subs include every id below (extra subs allowed). Each sub: title (optional, defaults here), blurb, read (For reading people note, a hypothesis), strength (overall evidence badge), items (each with id, text, tie, stream, strength, pc, src, optional who/care). If you searched and found nothing, leave items empty and set gap to say what was searched. The 'ask' line says what to research.",
+ "subs": [
+  {
+   "id": "bg-family",
+   "title": "Family history and genetics",
+   "ask": "Heritability of speech-sound disorders, generations before, inherited mouth and jaw shape, tongue-tie in families.",
+   "short": "Family & genes"
+  },
+  {
+   "id": "bg-home",
+   "title": "Parents and home",
+   "ask": "How parents responded, correction and teasing at home, whether help was sought or available.",
+   "short": "Parents & home"
+  },
+  {
+   "id": "bg-attach",
+   "title": "Attachment and early caregiving",
+   "ask": "Early bonds and responsive caregiving, and what the research does and doesn't link to speech.",
+   "short": "Attachment"
+  },
+  {
+   "id": "bg-sibs",
+   "title": "Birth order and siblings",
+   "ask": "Birth order, older siblings, twins, brothers and sisters.",
+   "short": "Siblings"
+  },
+  {
+   "id": "bg-child",
+   "title": "Childhood development and when it usually resolves",
+   "ask": "Normal development, the age most children settle it, early predictors, habits like dummies and thumb-sucking, hearing.",
+   "short": "Childhood"
+  },
+  {
+   "id": "bg-school",
+   "title": "Schooling and teachers' responses",
+   "ask": "How school and teachers treated it, and what that can leave behind.",
+   "short": "School"
+  },
+  {
+   "id": "bg-peers",
+   "title": "Peers and bullying",
+   "ask": "Classmates' reactions, teasing and bullying evidence.",
+   "short": "Peers"
+  },
+  {
+   "id": "bg-culture",
+   "title": "Culture, class and region",
+   "ask": "Class and deprivation, access to therapy, cultural beliefs about help, dialect and accent.",
+   "short": "Culture & class"
+  },
+  {
+   "id": "bg-era",
+   "title": "The era they grew up in",
+   "ask": "What services and attitudes were like when they were children.",
+   "short": "Era"
+  },
+  {
+   "id": "bg-life",
+   "title": "Big life events and ACEs (with care)",
+   "ask": "Adverse childhood experiences and other big events, handled carefully.",
+   "short": "Life events"
+  },
+  {
+   "id": "bg-work",
+   "title": "Work and occupation",
+   "ask": "Speaking-heavy jobs, career choices around speech, employment outcomes.",
+   "short": "Work"
+  },
+  {
+   "id": "bg-stage",
+   "title": "Current life stage and stressors",
+   "ask": "Teeth, dentures, braces, medication, hearing, stress and tiredness now.",
+   "short": "Life stage now"
+  },
+  {
+   "id": "bg-inter",
+   "title": "Passing patterns down the generations",
+   "ask": "Family communication habits and how they carry from grandparents to grandchildren.",
+   "short": "Generations"
+  },
+  {
+   "id": "bg-resil",
+   "title": "Resilience and protective factors",
+   "ask": "What helps people do well, and what the research says protects.",
+   "short": "Resilience"
+  }
+ ]
+}

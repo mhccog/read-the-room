@@ -734,6 +734,1340 @@
    ]
   },
   {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "What may have shaped how this person got to where they are: family, home, school, era, work and now. Each angle is a hypothesis to listen for, never a label. Use the chips to turn angles on or off.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Lisps and other speech-sound differences cluster in families. Most of the evidence is about speech-sound disorders in general, not lisps alone.",
+     "read": "A hypothesis to listen for: if they mention a relative who “talks the same way”, that’s family, not a story about them. Don’t ask, and don’t build on it.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bg-f1",
+       "text": "Speech-sound disorders run in families. In one group of children with a speech-sound disorder, about 26% of close relatives and 13.6% of wider relatives were also affected. Brothers were affected more often than sisters, and mothers and fathers about equally.",
+       "tie": "Listen for a casual “my dad’s the same” or “it runs in the family”. It’s ordinary context, not a clue to character.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "voice"
+       ],
+       "src": [
+        "lewis2006"
+       ]
+      },
+      {
+       "id": "bg-f2",
+       "text": "Twin studies point the same way. In one small study of 57 same-sex twin sets, identical twins matched on speech and language disorders far more often than non-identical twins (.95 against .22), and heritability estimates were high. Those samples are small and mix speech and language problems.",
+       "tie": "Treat “genes play a part” as the honest summary. It says nothing about who someone is.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "voice"
+       ],
+       "src": [
+        "lewisthompson1992",
+        "lewis2006"
+       ]
+      },
+      {
+       "id": "bg-f3",
+       "text": "A study of adopted and biological children found about 25% of children with a family risk of speech disorder showed disordered speech, against 9% of those without. That’s reported second-hand in a 2012 multi-generation paper.",
+       "tie": "A hypothesis only: someone may share a speech pattern with a parent for reasons that began before anyone “taught” it.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "voice"
+       ],
+       "src": [
+        "motorseq"
+       ]
+      },
+      {
+       "id": "bg-f4",
+       "text": "Family history is the most consistent risk factor for speech and language delay. A US review found it significant in 5 of 7 studies that looked. In one study of 3-year-olds, a family history of a communication disorder gave odds of 1.67. Being a boy, having a mother with less education and a family history together raised the odds of speech delay more than seven times. That study was about delay, not lisps.",
+       "tie": "Odds describe groups, never one person. Don’t guess at someone’s family from how they speak.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "ahrq",
+        "campbell2003"
+       ]
+      },
+      {
+       "id": "bg-f5",
+       "text": "Generations before: researchers have studied families across several generations. In one, a motor-sequencing difficulty tracked with speech-sound disorder. The mode of inheritance isn’t settled, and many genes probably each add a little. Family studies can’t split genes from a shared home environment.",
+       "tie": "When someone says “my grandmother said it that way too”, hear it as heritage. Nothing more is needed.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "lewis2006",
+        "motorseq"
+       ]
+      },
+      {
+       "id": "bg-f6",
+       "text": "Inherited mouth and jaw shape: dental arch widths and lengths are strongly heritable (about 0.52 to 0.76 in a meta-analysis), while how the teeth meet is less so (overbite about 0.44, crossbite 0.46, overjet about 0.22 to 0.25, with low certainty). A small twin study found identical twins matched more often on anterior open bite. An open bite is linked with s-sounds, but the bite isn’t proven to cause the lisp.",
+       "tie": "Two relatives may share both a jaw shape and a way of saying s. That’s anatomy and habit, not temperament.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "appearance",
+        "voice"
+       ],
+       "src": [
+        "dental_meta",
+        "dental_twin",
+        "turk_twins",
+        "openbite"
+       ]
+      },
+      {
+       "id": "bg-f7",
+       "text": "Tongue-tie can run in families, but it’s genetically mixed. One gene (TBX22) causes an X-linked form with cleft palate. A Finnish study found it wasn’t a major cause of isolated tongue-tie. Other families show a different pattern, sometimes with missing or extra teeth. The RCSLT says there’s no evidence tongue-tie affects speech development.",
+       "tie": "A family history of tongue-tie doesn’t explain a lisp and shouldn’t be offered as an explanation. Never comment on someone’s tongue.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "appearance",
+        "voice"
+       ],
+       "src": [
+        "tbx22",
+        "omim_cpx",
+        "tbx22fin",
+        "anky_ad",
+        "anky_br",
+        "rcslt_ssd"
+       ]
+      },
+      {
+       "id": "bg-f8",
+       "text": "Hughes’s principle applied: learn their baseline first, read change in context, and ask rather than conclude. A family-history story is context you can accept if they offer it, never something to extract.",
+       "tie": "If a family story comes up, receive it as warmth. It isn’t evidence about what they feel or hide.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "baseline",
+        "background"
+       ],
+       "src": [
+        "ch-baseline",
+        "all-sincerity"
+       ],
+       "who": "Chase Hughes"
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "What home may have looked like: how a parent may have answered a speech difference, whether help was sought, and what stood in the way. The research is mostly about help-seeking. There’s almost nothing on teasing or correction at home.",
+     "read": "A hypothesis to listen for: how comfortable they are talking about their own voice may reflect how it was met at home, kindly or not. It’s a guess to hold loosely.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bg-h1",
+       "text": "In a large UK cohort, the early signs that went with a speech-sound disorder still present at 8 were about the child’s own development: weak sucking at 4 weeks, few word combinations at 24 months, unclear speech to strangers at 38 months. Boys and children from families who didn’t own their home were more likely to be affected. None of these are about how parents behaved.",
+       "tie": "Don’t assume a parenting story behind a speech pattern. The strongest early signs are about the child’s own development.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "voice"
+       ],
+       "src": [
+        "wren2016"
+       ]
+      },
+      {
+       "id": "bg-h2",
+       "text": "A mother’s lower level of education was linked with speech delay in 3-year-olds (odds about 2.6). It’s best read as a marker of circumstances, not of love or effort.",
+       "tie": "Don’t read someone’s home from their speech. Circumstances shape access, not worth.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "impressions"
+       ],
+       "src": [
+        "campbell2003"
+       ]
+      },
+      {
+       "id": "bg-h3",
+       "text": "Parents’ concern is a strong predictor of seeking help, but concern alone doesn’t lead to a referral. Many wait for confirmation from teachers, a GP or relatives, or believe the child will grow out of it. “Wait and see” advice from professionals can delay help, and in one caregiver survey nearly half of those who raised early concerns were given it.",
+       "tie": "A lisp that stayed into adulthood can mean help was never offered, was delayed or was declined. It doesn’t mean neglect.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "help_csu",
+        "help_predict",
+        "help_path"
+       ]
+      },
+      {
+       "id": "bg-h4",
+       "text": "Barriers to getting help include waiting lists, distance, cost and availability. These shape who gets therapy as much as the child’s need does.",
+       "tie": "Ask yourself what was available to them, not why they didn’t “fix” it.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "help_access",
+        "help_path"
+       ]
+      },
+      {
+       "id": "bg-h5",
+       "text": "Correction and teasing at home: I found no study that measured this for lisps. Children who’ve described their experience say the hard part is when listeners don’t understand them. The RCSLT advises against asking children to repeat themselves.",
+       "tie": "This is a gap. If someone says they were corrected or teased at home, listen. Don’t guess, and don’t let it prompt you to probe.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "background",
+        "emotion"
+       ],
+       "src": [
+        "mccormack2009q",
+        "rcslt_ssd"
+       ]
+      },
+      {
+       "id": "bg-h6",
+       "text": "An adult residual error can also be a mild difference that a family and a clinic judged not worth therapy, or one that therapy didn’t shift. Many adults who lisp feel fine and don’t want therapy.",
+       "tie": "Absence of therapy isn’t a sign of anything. It may be a settled choice.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "personality"
+       ],
+       "src": [
+        "hitchcock2015",
+        "verissimo2012",
+        "bowen"
+       ]
+      },
+      {
+       "id": "bg-h7",
+       "text": "Vinh Giang’s idea that listening is the bigger half of communication, applied: if home history comes up, your job is to listen longer than you speak, and not to fill the gap with a theory.",
+       "tie": "Let silence do the work. They’ll tell you what they want you to know.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "rapport",
+        "background"
+       ],
+       "src": [
+        "vg-listening"
+       ],
+       "who": "Vinh Giang"
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "Early bonds and responsive caregiving link modestly to language overall. Nothing I found ties attachment style to how someone says s.",
+     "read": "A hypothesis to listen for: ease or tension around being heard may come from many things, including early experience. Don’t infer an attachment style from a voice.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bg-a1",
+       "text": "A meta-analysis of 54 studies and about 5,600 children found secure child-mother attachment was modestly linked with language (r about 0.16). Sensitive, responsive caregiving predicted language directly (about 0.13).",
+       "tie": "It’s a small average effect on language skills. It’s not a reading tool.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "attach_meta"
+       ]
+      },
+      {
+       "id": "bg-a2",
+       "text": "Children securely attached to both parents scored somewhat higher on language than children secure with only one or neither (d about 0.26).",
+       "tie": "Even this is a group difference in language, not in the sounds of s.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "attach_both"
+       ]
+      },
+      {
+       "id": "bg-a3",
+       "text": "A meta-analysis of parenting and child language found that responsive parenting behaviours are linked with children’s language. It is about language growth in general.",
+       "tie": "Responsive listening is something you can give in the moment, whatever someone’s history.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "rapport",
+        "background"
+       ],
+       "src": [
+        "parent_lang"
+       ]
+      },
+      {
+       "id": "bg-a4",
+       "text": "Attachment and lisps specifically: I found no study. The link between early caregiving and a distortion of /s/ hasn’t been tested.",
+       "tie": "Don’t read an anxious or avoidant style into a lisp. This is a gap, so hold any such idea at zero weight.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "background",
+        "personality"
+       ],
+       "src": [
+        "attach_meta"
+       ]
+      },
+      {
+       "id": "bg-a5",
+       "text": "Hughes’s six needs, as listening prompts: a person who’s unsure whether they’ll be accepted may show it in how they open a conversation. It’s a prompt to be warm, not a diagnosis.",
+       "tie": "Offer acceptance early and see whether they relax. Never label the need.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "needs",
+        "rapport"
+       ],
+       "src": [
+        "all-six-needs"
+       ],
+       "who": "Chase Hughes"
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "Birth order, older siblings and twins. The evidence is thin and mostly about language in general, not speech sounds.",
+     "read": "A hypothesis to listen for: family stories about brothers, sisters or twins are usually just family stories. Don’t build on birth order.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bg-s1",
+       "text": "Birth order alone shows no clear link with language impairment. One study found children with developmental language impairment weren’t more likely to be later-born. A US evidence review noted one study that found later birth order as a risk, so findings are mixed.",
+       "tie": "Don’t infer anything from being the youngest or eldest.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "personality"
+       ],
+       "src": [
+        "tomblin1990",
+        "ahrq"
+       ]
+      },
+      {
+       "id": "bg-s2",
+       "text": "In a French cohort of 1,154 children, those with an older sister had better language skills than those with an older brother, and the age gap didn’t matter. The overall “older siblings slow language” effect may come from older brothers. This is general language, not s-sounds.",
+       "tie": "A sibling story can be rich context. It isn’t a rule about the person.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "havron2019"
+       ]
+      },
+      {
+       "id": "bg-s3",
+       "text": "Boys are affected more than girls. In the UK cohort, persistent speech-sound disorder at age 8 was about 4.6% in boys and 2.5% in girls. Within families, brothers were affected more often than sisters.",
+       "tie": "Population rates, never an expectation about someone you’re talking to.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "voice"
+       ],
+       "src": [
+        "wren2016",
+        "lewis2006"
+       ]
+      },
+      {
+       "id": "bg-s4",
+       "text": "Siblings teasing or copying a lisp: I found no research. Sharing a mouth shape or a family habit is plausible, but unstudied.",
+       "tie": "A gap. If a sibling joke comes up and they’re laughing, follow their lead. If not, move on.",
+       "stream": "non",
+       "strength": "none",
+       "pc": [
+        "background",
+        "rapport"
+       ],
+       "src": [
+        "all-sincerity"
+       ],
+       "who": "Read the Room"
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Most children settle their s-sounds on their own. The ones who don’t are the adults who lisp. Early signs, habits and hearing all feature.",
+     "read": "A hypothesis to listen for: a childhood that included therapy, braces or a long wait may show up as ease in explaining, or as stored-up wariness. You can’t tell which by listening.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bg-c1",
+       "text": "S and z are among the last sounds children master. Across 27 languages most children have /s/ by 4 to 5. Frontal and dentalised s-sounds can be a normal stage until about four and a half. A lateral or palatal s isn’t part of typical development at any age.",
+       "tie": "A lisp that stayed past childhood is a settled habit, not a stage they forgot to finish.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "mcleod2018",
+        "bowen",
+        "rcslt_ssd"
+       ]
+      },
+      {
+       "id": "bg-c2",
+       "text": "Once a child is at school, an error that remains is called residual or persistent, and it rarely goes away without therapy. In the UK cohort, 3.6% of 8-year-olds had persistent speech-sound disorder (clear cases, not just residual distortions).",
+       "tie": "It’s common enough that “I had that as a kid” is an ordinary thing to hear.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "rcslt_ssd",
+        "asha_ssd",
+        "wren2016"
+       ]
+      },
+      {
+       "id": "bg-c3",
+       "text": "Early signs linked with persistent speech-sound disorder at 8: weak sucking at 4 weeks, not often combining words at 24 months, limited word endings at 38 months and being unintelligible to strangers at 38 months. Later signs included hearing problems, grommets and suspected coordination problems.",
+       "tie": "These describe groups of children, not a story about any one adult.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "wren2016"
+       ]
+      },
+      {
+       "id": "bg-c4",
+       "text": "Dummies and thumb-sucking: prolonged thumb and dummy use are clearly linked with anterior open bite. The link with s-sound errors is weaker: a scoping review found an association of low quality. A UK study found frequent daytime dummy use, not the total time, went with more atypical speech errors in younger children. Errors may resolve over time, and night-time-only use wasn’t linked.",
+       "tie": "Don’t ask about dummies or thumbs, and don’t suggest a cause.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "voice",
+        "appearance"
+       ],
+       "src": [
+        "nns_ob",
+        "nns_ssd",
+        "strutt2021"
+       ]
+      },
+      {
+       "id": "bg-c5",
+       "text": "A study of young children found anterior open bite was associated with errors on s, z and ch.",
+       "tie": "It supports “teeth and tongue”, not “person”.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "appearance",
+        "voice"
+       ],
+       "src": [
+        "malocc",
+        "openbite"
+       ]
+      },
+      {
+       "id": "bg-c6",
+       "text": "Hearing: in the UK cohort, hearing impairment at 7 and grommets predicted persistent speech-sound disorder. In the US study of 3-year-olds, prolonged ear infections and early hearing difficulties weren’t significant. Findings differ by study. S sits high in pitch, so reduced hearing can make it harder to hear and to say.",
+       "tie": "If s-sounds blur in someone who never lisped, ask whether they’ve had their hearing checked. Kindly, and only if appropriate.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "voice",
+        "baseline"
+       ],
+       "src": [
+        "wren2016",
+        "campbell2003",
+        "stelmachowicz"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "School is where a lisp is first judged by people outside the family. Teachers’ views and what services were on offer both matter.",
+     "read": "A hypothesis to listen for: someone who was judged less capable in school may over-explain or prove themselves. Listen for that without assuming.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bg-sc1",
+       "text": "Teachers in one study rated children with less clear speech lower on academic, social and behaviour measures. The study looked at clarity in general, not lisps alone.",
+       "tie": "If someone justifies themselves more than the topic needs, it may be an old habit from being doubted. It might also be nothing.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "impressions",
+        "background"
+       ],
+       "src": [
+        "overby2007"
+       ]
+      },
+      {
+       "id": "bg-sc2",
+       "text": "Adults with a childhood history of moderate phonological disorder had lower school grades, more remedial help and fewer years of education than matched peers, in a 28-year follow-up. That was a moderate disorder, more than a lisp.",
+       "tie": "Education level isn’t a sign of intelligence. Don’t read it into someone’s vocabulary or credentials.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "impressions"
+       ],
+       "src": [
+        "felsenfeld1994"
+       ]
+      },
+      {
+       "id": "bg-sc3",
+       "text": "Avoiding reading aloud, certain words or certain situations is something adults who lisp describe. These are strategies, often learned at school.",
+       "tie": "Dodging an introduction or a long name is baseline for many. It isn’t evasion.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "words",
+        "baseline",
+        "emotion"
+       ],
+       "src": [
+        "lockenvitz2022"
+       ]
+      },
+      {
+       "id": "bg-sc4",
+       "text": "Teachers’ response guidance comes mainly from stuttering: respond promptly to teasing, support the child privately and teach classmates. No lisp-specific guidance of the same kind turned up.",
+       "tie": "A hypothesis only: how a teacher reacted can leave a lasting sense of being safe or exposed when speaking. It’s one possibility among many.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "background",
+        "emotion"
+       ],
+       "src": [
+        "stutter_teacher"
+       ],
+       "who": "Practitioner view"
+      },
+      {
+       "id": "bg-sc5",
+       "text": "Van Edwards’s warmth-then-competence idea, applied to school: a child who sounded different may have been judged on competence first. Leading with warmth is the quickest repair.",
+       "tie": "Be warm first, then judge their competence on what they say.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "impressions",
+        "rapport"
+       ],
+       "src": [
+        "all-warmth-first",
+        "vve-charisma"
+       ],
+       "who": "Vanessa Van Edwards"
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Classmates’ reactions and bullying. The evidence for speech-sound differences is mixed, and mostly drawn from language impairment.",
+     "read": "A hypothesis to listen for: wariness early in a conversation may be about how people have reacted before. Warmth and an unhurried pace help, and you don’t need to know why.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bg-pe1",
+       "text": "Among 11-year-olds with specific language impairment, 36% were at risk of bullying, against 12% of typically developing peers. That was language impairment, not speech sounds.",
+       "tie": "Wariness can be earned. It doesn’t mean someone is closed.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "knox2003"
+       ]
+      },
+      {
+       "id": "bg-pe2",
+       "text": "A UK study of 12-year-olds with a history of speech and language difficulties found victimisation similar to matched typical peers and peers with learning difficulties. Prosocial skills mattered, particularly for those with pragmatic difficulties.",
+       "tie": "Not everyone with a lisp was bullied. Don’t assume a history.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "rapport"
+       ],
+       "src": [
+        "lindsay2008"
+       ]
+      },
+      {
+       "id": "bg-pe3",
+       "text": "Peers aged about 9 to 12 rated classmates with mild s/z or r errors lower on speaking, likeability and expected success, and boys with errors most harshly.",
+       "tie": "Peer judgments start early, and they’re about the listener.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "impressions",
+        "background"
+       ],
+       "src": [
+        "crowehall1991"
+       ]
+      },
+      {
+       "id": "bg-pe4",
+       "text": "Researchers describe “metashame”: embarrassment about a lisp, then shame about being bothered by something “minor”. That may lead people to play it down.",
+       "tie": "If someone brushes it off fast, the quickness might be a habit rather than indifference. Don’t press.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "words"
+       ],
+       "src": [
+        "lockenvitz2020",
+        "lockenvitz2022"
+       ]
+      },
+      {
+       "id": "bg-pe5",
+       "text": "Many adults with residual s or r errors report few negative reactions, so teasing in childhood isn’t universal.",
+       "tie": "Hold both ends: some carry hurt, many don’t.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "verissimo2012"
+       ]
+      },
+      {
+       "id": "bg-pe6",
+       "text": "Hughes’s need for acceptance, as a listening prompt: whether someone checks your reaction after they speak may be about acceptance. A warm, steady face answers it.",
+       "tie": "Answer it quietly, with attention and no comment.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "needs",
+        "face"
+       ],
+       "src": [
+        "all-six-needs"
+       ],
+       "who": "Chase Hughes"
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Class, region and culture shape who gets seen, who gets therapy and how a lisp is heard. Dialect and accent aren’t disorders.",
+     "read": "A hypothesis to listen for: check first language, region and accent before reading a speech pattern as “a lisp”. And don’t assume access to therapy was equal.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bg-cu1",
+       "text": "Disadvantage matters: children in deprived areas are more than twice as likely to be identified with speech and language challenges, and developmental language disorder was about 2.5 times more common in the most deprived neighbourhoods. In the UK cohort, persistent speech-sound disorder was more likely where families weren’t homeowners.",
+       "tie": "Don’t read class from speech, or character from class.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "impressions"
+       ],
+       "src": [
+        "sl_uk",
+        "scales",
+        "wren2016"
+       ]
+      },
+      {
+       "id": "bg-cu2",
+       "text": "Therapy access in the UK is unequal. Services, referral routes and outcomes vary a good deal, including across London boroughs.",
+       "tie": "If an adult never had therapy, the postcode may have decided it.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "london_slt",
+        "rcslt_ssd"
+       ]
+      },
+      {
+       "id": "bg-cu3",
+       "text": "Families new to a country or speaking more than one language may delay therapy because of limited awareness of milestones, language barriers, stigma, guilt, or beliefs about causes. Clinicians are urged to avoid blaming parents and to explain services clearly.",
+       "tie": "Cultural beliefs about speech vary. Don’t treat your own as the norm.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "multiling",
+        "immigrant_parents"
+       ]
+      },
+      {
+       "id": "bg-cu4",
+       "text": "Dialect and accent aren’t disorders. ASHA states that dialect features are differences, not deficiencies, and a person can have both a dialect and a genuine disorder. Castilian Spanish uses a th-like sound by rule, so it’s not a lisp.",
+       "tie": "Before you note a lisp, ask whether it’s simply an accent or another language’s habit.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "asha_dialects",
+        "asha_accent",
+        "spanish"
+       ]
+      },
+      {
+       "id": "bg-cu5",
+       "text": "Listeners downgrade non-native speakers’ credibility because accents are harder to process, not because the speakers are less truthful. A lisp attracts a similar listener bias.",
+       "tie": "Make a point of judging content over sound.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "impressions",
+        "voice"
+       ],
+       "src": [
+        "levari2010",
+        "mowrer1978"
+       ]
+      },
+      {
+       "id": "bg-cu6",
+       "text": "The adult studies behind most figures here are Belgian and Brazilian. Attitudes and services where your person grew up may differ.",
+       "tie": "A gap: don’t transplant these findings onto someone from elsewhere.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "vanborsel2007",
+        "verissimo2012"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "When someone was a child decides what services and attitudes they met. UK and US histories are below.",
+     "read": "A hypothesis to listen for: for older adults, a lisp that was never treated may reflect an era when help was scarce, not a choice.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bg-e1",
+       "text": "UK school speech therapy grew from the School Health Service set up by the 1944 Education Act. By the early 1970s demand far outran supply. The Quirk Report estimated about 3,400 therapists were needed for children against roughly 822 available.",
+       "tie": "A person who was a child in the 1960s or 70s likely had very little chance of therapy for a mild error.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "quirk",
+        "hansard1972",
+        "slt_timeline"
+       ]
+      },
+      {
+       "id": "bg-e2",
+       "text": "In 1974 speech therapists were brought into the NHS, even when working in schools. The Education Act 1981 brought in statutory special educational needs but didn’t itself create a duty to provide speech therapy.",
+       "tie": "Services changed, but it was patchy for a long time.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "slt_timeline"
+       ]
+      },
+      {
+       "id": "bg-e3",
+       "text": "In the US, Public Law 94-142 (1975) required a free appropriate public education, individual plans and parent participation. Therapists often kept doing pull-out, deficit-focused therapy for years. Classroom-based models came later.",
+       "tie": "US adults raised after 1975 may have had help, but the style then was often one-to-one and away from class.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "gao_94142",
+        "school_evo"
+       ]
+      },
+      {
+       "id": "bg-e4",
+       "text": "The best-known studies of how listeners judge a lisp date from 1976 to 1991. A 2012 Brazilian study found most adults with residual errors reported few negative reactions, so attitudes may have softened.",
+       "tie": "Don’t assume an older adult met the same attitudes as a younger one, or that their experience will match a study from decades ago.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "impressions",
+        "background"
+       ],
+       "src": [
+        "silverman1976",
+        "mowrer1978",
+        "crowehall1991",
+        "verissimo2012"
+       ]
+      },
+      {
+       "id": "bg-e5",
+       "text": "A 2020 review of the sociolinguistics of lisping describes how listeners attach social meanings to variation in /s/, including stereotypes about gender and sexuality that differ by time and place.",
+       "tie": "A stereotype is about the listener’s era. Keep it out of your read.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "impressions",
+        "background"
+       ],
+       "src": [
+        "lockenvitz2020",
+        "mack2012"
+       ]
+      },
+      {
+       "id": "bg-e6",
+       "text": "My inference from the dates above: adults in their 60s and over are likelier than younger adults to have grown up with little or no therapy and with blunter teasing norms. This is not a finding. It’s a prompt.",
+       "tie": "Offer older adults more patience before you assume a lisp bothers them or that they’d want help.",
+       "stream": "non",
+       "strength": "none",
+       "pc": [
+        "background",
+        "rapport"
+       ],
+       "src": [
+        "quirk",
+        "slt_timeline"
+       ],
+       "who": "Read the Room inference"
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Handle with care. A lisp is not a sign of trauma, and nothing I found links a lisp to adverse childhood experiences. The research on ACEs below is general.",
+     "read": "A hypothesis to listen for: very little. Don’t look for hardship in a lisp. If someone volunteers a hard history, listen and don’t interpret.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bg-l1",
+       "text": "Most lisps have no known cause. Nothing I found connects a lisp to trauma or adverse childhood experiences.",
+       "tie": "Never read hardship or abuse into how someone says s. That would be a mistake and could hurt.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "bowen",
+        "asha_ssd"
+       ]
+      },
+      {
+       "id": "bg-l2",
+       "text": "A 2025 scoping review of childhood trauma and language found neglect and prolonged, severe adversity are more consistently linked with language difficulties. That’s language in general, not s-sounds, and it doesn’t show cause.",
+       "tie": "If speech and language were affected by adversity, that’s a separate and much broader picture than a lisp.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "emotion"
+       ],
+       "src": [
+        "ace_trauma"
+       ]
+      },
+      {
+       "id": "bg-l3",
+       "text": "Adverse childhood experiences add up in adulthood: a systematic review links them with difficulties in communication, conflict handling and relationships. A small 2019 survey of 109 students found weak links with self-reported social communication difficulty. Both rely on self-report and don’t prove cause.",
+       "tie": "Group-level findings, never a way to guess at one person’s history. Let them tell you what they choose to.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "conflict"
+       ],
+       "src": [
+        "ace_interp",
+        "ace_social"
+       ]
+      },
+      {
+       "id": "bg-l4",
+       "text": "Other events can change speech without any hardship: new dentures, losing front teeth, dental work and braces. A sudden change in how someone speaks can also be a stroke sign, which is urgent.",
+       "tie": "A new or changed s after dental work is usually mechanical. But sudden slurred speech with other stroke signs isn’t a reading problem. It needs 999.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "voice",
+        "care"
+       ],
+       "src": [
+        "nhs_dentures",
+        "nhs_stroke"
+       ],
+       "care": "urgent"
+      },
+      {
+       "id": "bg-l5",
+       "text": "Hughes’s baseline and change, applied: big life events show up as a change across the whole person over time, not in the s-sound. Read clusters and context, then ask.",
+       "tie": "If someone’s normal shifts, the lisp is rarely the signal.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "baseline",
+        "clusters"
+       ],
+       "src": [
+        "ch-baseline"
+       ],
+       "who": "Chase Hughes"
+      },
+      {
+       "id": "bg-l6",
+       "text": "The sincerity test applies in full here: never use someone’s history, real or guessed, as leverage or to unsettle them.",
+       "tie": "If you’re tempted to bring up someone’s past to gain an edge, stop.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "needs",
+        "influence"
+       ],
+       "src": [
+        "all-sincerity"
+       ],
+       "who": "Read the Room"
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Speaking-heavy jobs, career choices around speech and employment results. The evidence is small, and mostly shows many people do well.",
+     "read": "A hypothesis to listen for: someone in a speaking-heavy role with a lisp is simply doing their job. Their comfort in the role is a better baseline than any assumption about the lisp.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bg-w1",
+       "text": "In the 28-year follow-up, employment rates didn’t differ between adults with a childhood phonological disorder and matched controls. But they were more likely to work semi-skilled or unskilled jobs. Both groups were mostly satisfied with their education and work.",
+       "tie": "Don’t judge capability or ambition from job title or speech.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "impressions"
+       ],
+       "src": [
+        "felsenfeld1994"
+       ]
+      },
+      {
+       "id": "bg-w2",
+       "text": "In one study of 80 adults with residual s or r distortions, 38.8% felt insecure in speaking situations and 18.8% said it affected their work. Most didn’t report problems.",
+       "tie": "A hesitant pause in a meeting might be about the situation, not the topic.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "stress"
+       ],
+       "src": [
+        "verissimo2012"
+       ]
+      },
+      {
+       "id": "bg-w3",
+       "text": "Among university students, humanities students lisped less than science students (23.3% of 748 overall lisped when reading aloud). That doesn’t show whether people choose or are steered towards fields, and it’s one pilot study in one language.",
+       "tie": "Don’t guess someone’s degree from their s. Don’t guess their s from their degree.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "vanborsel2007"
+       ]
+      },
+      {
+       "id": "bg-w4",
+       "text": "Childhood speech impairment is linked with later participation in work, school and relationships, across studies. These are links, not proof of cause.",
+       "tie": "When someone avoided speaking roles, think “options and confidence”, not “ability”.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "mccormack2009"
+       ]
+      },
+      {
+       "id": "bg-w5",
+       "text": "A small 2013 study found a lateral lisp didn’t generally lower how employable an applicant seemed, except for a job that’s mostly speaking. Filler-heavy powerless speech did more damage. I could only read the abstract.",
+       "tie": "Clear structure and pausing matter more to listeners than the s.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "impressions",
+        "words"
+       ],
+       "src": [
+        "powerless2013"
+       ]
+      },
+      {
+       "id": "bg-w6",
+       "text": "Vinh Giang’s “your voice is an instrument” and his work on the pause, applied: for someone with a lisp in a presenting job, pace, clarity and well-placed pauses do more for the listener than the s-sound.",
+       "tie": "Judge how well they use their voice, not whether it’s perfect.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "voice",
+        "impressions"
+       ],
+       "src": [
+        "vg-instrument",
+        "vg-pause"
+       ],
+       "who": "Vinh Giang"
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "What’s going on now matters as much as what happened then: teeth, dentures, mouth dryness, hearing, tiredness and stress.",
+     "read": "A hypothesis to listen for: a change in s-sounds now may be mechanical or medical, such as a tooth, a denture, dry mouth or hearing. Ask how they are, and don’t diagnose.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bg-st1",
+       "text": "Missing front teeth commonly distort /s/ and /z/. In older adults, front upper tooth loss or no upper teeth goes with sibilant distortions. Speech often improves once complete dentures are fitted and the person adapts. Denture design, such as too much front overjet, can reduce correct /s/.",
+       "tie": "A newly changed s in an older person may be a tooth or denture issue. Treat it as practical, and kindly.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "voice",
+        "appearance",
+        "baseline"
+       ],
+       "src": [
+        "oral_older",
+        "dentures_speech",
+        "prostho",
+        "nhs_dentures"
+       ]
+      },
+      {
+       "id": "bg-st2",
+       "text": "Braces worn behind the teeth (lingual) have been studied for their effect on speech, including how it compares with braces on the front.",
+       "tie": "A teenager or adult in braces may sound different for a while. It’s a phase, not a trait.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "voice",
+        "appearance"
+       ],
+       "src": [
+        "hohoff2003",
+        "lingual2014"
+       ]
+      },
+      {
+       "id": "bg-st3",
+       "text": "Dry mouth, often from medicines, can make lips, tongue or dentures stick, giving slurred or unclear speech. Common drying drugs include anticholinergics, antihistamines, antidepressants, antipsychotics, diuretics and some blood pressure drugs. A medication review can help.",
+       "tie": "If clarity changes and they mention dry mouth or a new tablet, suggest a chat with their GP or pharmacist. Don’t guess at drugs or conditions.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "voice",
+        "care",
+        "baseline"
+       ],
+       "src": [
+        "drymouth",
+        "afp_oral"
+       ],
+       "care": "gp"
+      },
+      {
+       "id": "bg-st4",
+       "text": "Hearing: age-related loss affects high-pitched s and z in what people hear and how precisely they say them.",
+       "tie": "See Causes. Kind questions beat assumptions.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "voice",
+        "baseline"
+       ],
+       "src": [
+        "stelmachowicz",
+        "icphs2015"
+       ]
+      },
+      {
+       "id": "bg-st5",
+       "text": "Stress changes timing and voice more reliably than articulation. Public-speaking stress raises pauses and filler. Anxiety links with higher pitch and more silence. Effects on how precisely sounds are made are less consistent.",
+       "tie": "Under pressure, expect pauses and pitch to shift before the s does. Compare to their calm baseline.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "stress",
+        "voice",
+        "baseline"
+       ],
+       "src": [
+        "stress_fluency",
+        "stress_vocal",
+        "anxiety_speech"
+       ]
+      },
+      {
+       "id": "bg-st6",
+       "text": "Hughes’s baseline principle, applied to life stage: take your baseline when they’re relaxed. Stress, tiredness and major transitions will move it temporarily.",
+       "tie": "Don’t read a bad week as a trait. Compare with a calm one.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "baseline",
+        "stress"
+       ],
+       "src": [
+        "ch-baseline"
+       ],
+       "who": "Chase Hughes"
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Family ways of talking pass down the generations, modestly. The studies are about parenting and conversation in general, not lisps.",
+     "read": "A hypothesis to listen for: the way someone talks about speaking up, or about their own voice, may echo family habits. Hold it lightly.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bg-i1",
+       "text": "A meta-analysis of 24 three-generation datasets found modest continuity in parenting from one generation to the next (r about 0.12). Continuity was stronger for acceptance and negativity than for structure.",
+       "tie": "Family patterns carry, but weakly. Don’t predict a person from their parents.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "personality"
+       ],
+       "src": [
+        "parenting_gen"
+       ]
+      },
+      {
+       "id": "bg-i2",
+       "text": "In one study, grandparents’ family communication style (how conversation-oriented and conformity-oriented the family was) predicted the parents’ and, through them, the grandchildren’s.",
+       "tie": "How openly a family talked may shape how freely someone speaks. It may.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "rapport"
+       ],
+       "src": [
+        "fam_comm"
+       ]
+      },
+      {
+       "id": "bg-i3",
+       "text": "Back-and-forth conversation in early childhood was linked with stronger left-brain language activation and better verbal skills, regardless of income. The “30 million word gap” idea is debated: another study found no consistent income-linked gap, large variation within groups and culturally important talk from other caregivers.",
+       "tie": "Home talk matters, but you can’t tell its history from an adult’s voice.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "romeo2018",
+        "sperry2019"
+       ]
+      },
+      {
+       "id": "bg-i4",
+       "text": "When a parent and child share a speech pattern, family studies can’t separate genes from a shared home. So “learned it from Dad” and “inherited it from Dad” can’t be told apart.",
+       "tie": "No need to decide which. It’s context, not a verdict.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "voice"
+       ],
+       "src": [
+        "lewis2006"
+       ]
+      },
+      {
+       "id": "bg-i5",
+       "text": "Vinh Giang’s idea that listening is the bigger half, applied: ask what they learned at home about speaking up only if they’ve invited you in.",
+       "tie": "Invitation first, curiosity second.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "rapport",
+        "background"
+       ],
+       "src": [
+        "vg-listening"
+       ],
+       "who": "Vinh Giang"
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "What helps people do well, and what the research says protects. Many people with speech differences do well.",
+     "read": "A hypothesis to listen for: ease, humour about it, or a clear sense of purpose in how they speak may signal protective factors. Don’t treat them as a verdict.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bg-r1",
+       "text": "In interviews with eleven 9-to-12-year-olds with speech and language disorders (one with a speech-sound disorder), risks to well-being were the communication difficulty, trouble with relationships and worry about school. Protective factors were hope, a sense of agency and positive relationships.",
+       "tie": "Hope, agency and good relationships are things you can strengthen in a conversation, by listening and by giving choice.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "rapport"
+       ],
+       "src": [
+        "lyons2018"
+       ]
+      },
+      {
+       "id": "bg-r2",
+       "text": "Persistent, severe preschool speech-language impairment, especially with low non-verbal IQ, raised the risk of attention and social difficulties at 15. It’s about impairment broadly, not a mild lisp.",
+       "tie": "Most lisps are mild. Don’t apply these risk figures to them.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "emotion"
+       ],
+       "src": [
+        "psychosocial15"
+       ]
+      },
+      {
+       "id": "bg-r3",
+       "text": "In a longitudinal study, children who used approach-style emotion regulation and had less worry and acting out had fewer depressive symptoms, with and without developmental language disorder.",
+       "tie": "How someone copes with an awkward moment is a better signal than the awkward moment.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "stress"
+       ],
+       "src": [
+        "emotion_reg"
+       ]
+      },
+      {
+       "id": "bg-r4",
+       "text": "A systematic review found peer problems and bullying are linked to worse mood, while good prosocial skills and supportive peers appear protective.",
+       "tie": "A friendly, easy social manner may be a strength built over years. It isn’t a mask.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "rapport",
+        "emotion"
+       ],
+       "src": [
+        "socemo"
+       ]
+      },
+      {
+       "id": "bg-r5",
+       "text": "Many adults who lisp feel fine about it. Many don’t want therapy, and that’s a valid choice. Choice is itself a form of agency.",
+       "tie": "Never push therapy. Respecting their decision is respecting their strength.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "personality",
+        "emotion"
+       ],
+       "src": [
+        "verissimo2012",
+        "bowen"
+       ]
+      },
+      {
+       "id": "bg-r6",
+       "text": "Hughes’s six needs and the sincerity test, together: meet each need honestly, and never use someone’s history as a lever.",
+       "tie": "If you can leave them feeling heard, you’ve done enough.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "needs",
+        "rapport"
+       ],
+       "src": [
+        "all-six-needs",
+        "all-sincerity"
+       ],
+       "who": "Chase Hughes"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "read",
    "title": "Reading someone who lisps: what it does and doesn’t tell you",
    "blurb": "The core of this section for Read the Room. A lisp is a fixed part of how someone sounds, and nearly every reading mistake comes from treating it as a signal.",
@@ -1553,7 +2887,10 @@
   "No study found on lisps and lie detection specifically. The deception points here come from general meta-analyses of speech errors and pauses.",
   "Adult prevalence data come mainly from Flemish (Dutch) and Brazilian Portuguese samples. There’s no good UK figure.",
   "Some studies were read as abstracts or summaries only: the 2013 hiring study, the lateral lisp impressions study and the 2022 stigma study.",
-  "As far as I could find, none of the three teachers has spoken specifically about lisps. Their part here applies their general principles."
+  "As far as I could find, none of the three teachers has spoken specifically about lisps. Their part here applies their general principles.",
+  "Background: no study I found links a lisp specifically to birth order, attachment style, home correction or teasing, or adverse childhood experiences. Those angles lean on speech-sound disorder or language studies in general, and they’re marked weak or none.",
+  "Background: much of the family and development evidence comes from children with speech-sound disorders or language impairment. Many adults with a plain lisp are a milder group.",
+  "Background: the era points (UK Quirk Report, 1974 NHS move, US Public Law 94-142) are historical records. What they meant for any one person’s lisp is my inference."
  ],
  "sources": {
   "asha_ssd": {
@@ -1865,6 +3202,316 @@
    "t": "Vinh Giang: when someone keeps interrupting you (Ask, Blend)",
    "u": "ask:vg-m-interrupted-kindly",
    "kind": "teacher"
+  },
+  "lewis2006": {
+   "t": "Lewis et al. 2006: The genetic bases of speech sound disorders (JSLHR review)",
+   "u": "https://pubs.asha.org/doi/10.1044/1092-4388%282006/093%29",
+   "kind": "review"
+  },
+  "lewisthompson1992": {
+   "t": "Lewis & Thompson 1992: A study of developmental speech and language disorders in twins",
+   "u": "https://pubs.asha.org/doi/10.1044/jshr.3505.1086",
+   "kind": "study"
+  },
+  "motorseq": {
+   "t": "Motor sequencing deficit as an endophenotype of speech sound disorder: a multigenerational family (2012)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3407825/",
+   "kind": "study"
+  },
+  "campbell2003": {
+   "t": "Campbell et al. 2003: Risk factors for speech delay of unknown origin in 3-year-old children",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/12705559/",
+   "kind": "study"
+  },
+  "ahrq": {
+   "t": "AHRQ Evidence Synthesis No. 41: Screening for speech and language delay in preschool children",
+   "u": "https://www.ahrq.gov/downloads/pub/prevent/pdfser/speechsyn.pdf",
+   "kind": "review"
+  },
+  "wren2016": {
+   "t": "Wren et al. 2016: Prevalence and predictors of persistent speech sound disorder at eight years (ALSPAC cohort)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5280061/",
+   "kind": "study"
+  },
+  "tbx22": {
+   "t": "Braybrook et al. 2001: TBX22 is mutated in X-linked cleft palate and ankyloglossia (Nature Genetics)",
+   "u": "https://www.nature.com/articles/ng730z",
+   "kind": "study"
+  },
+  "omim_cpx": {
+   "t": "OMIM: Cleft palate with or without ankyloglossia, X-linked",
+   "u": "https://omim.org/entry/303400",
+   "kind": "review"
+  },
+  "tbx22fin": {
+   "t": "TBX22 and tongue-tie: Finnish isolated tongue-tie patients (Cleft Palate-Craniofacial Journal 2011)",
+   "u": "https://doi.org/10.1597/11-114",
+   "kind": "study"
+  },
+  "anky_ad": {
+   "t": "Familial autosomal dominant severe ankyloglossia with tooth abnormalities (AJMG 2018)",
+   "u": "https://doi.org/10.1002/ajmg.a.38690",
+   "kind": "study"
+  },
+  "anky_br": {
+   "t": "Autosomal-dominant ankyloglossia and tooth number anomalies (Journal of Dental Research 2010)",
+   "u": "https://journals.sagepub.com/doi/10.1177/0022034509356401",
+   "kind": "study"
+  },
+  "dental_meta": {
+   "t": "Heritability of dental arches and occlusal characteristics: systematic review and meta-analysis (2023)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10687511/",
+   "kind": "review"
+  },
+  "dental_twin": {
+   "t": "Genetic and environmental contributions to dental arch traits: longitudinal twin study (2025)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11961300/",
+   "kind": "study"
+  },
+  "turk_twins": {
+   "t": "Genetics, caries, oral habits and occlusal traits in Turkish twins (BMC Oral Health 2023)",
+   "u": "https://link.springer.com/article/10.1186/s12903-023-03426-9",
+   "kind": "study"
+  },
+  "nns_ob": {
+   "t": "Non-nutritive sucking habits and anterior open bite: systematic review and meta-analysis (BMC Oral Health 2025)",
+   "u": "https://link.springer.com/article/10.1186/s12903-025-06040-z",
+   "kind": "review"
+  },
+  "nns_ssd": {
+   "t": "Association of non-nutritive sucking habits with speech sound disorders: scoping review",
+   "u": "https://www.sciencescholar.us/journal/index.php/ijhs/article/download/11771/7947/8066",
+   "kind": "review"
+  },
+  "strutt2021": {
+   "t": "Strutt, Khattab & Willoughby 2021: Does the duration and frequency of dummy use affect speech development? (IJLCD)",
+   "u": "https://onlinelibrary.wiley.com/doi/full/10.1111/1460-6984.12605",
+   "kind": "study"
+  },
+  "malocc": {
+   "t": "Association between malocclusion and articulation of phonemes in early childhood (2022)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9235385/",
+   "kind": "study"
+  },
+  "attach_meta": {
+   "t": "Does child-mother attachment predict and mediate language and cognitive outcomes? Meta-analyses (Developmental Review 2023)",
+   "u": "https://doi.org/10.1016/j.dr.2023.101093",
+   "kind": "review"
+  },
+  "attach_both": {
+   "t": "Mother-child and father-child attachment as predictors of child language: individual participant data meta-analysis (Child Development)",
+   "u": "https://doi.org/10.1111/cdev.13998",
+   "kind": "review"
+  },
+  "parent_lang": {
+   "t": "Parenting behavior and child language: a meta-analysis (Pediatrics 2019)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/31551396/",
+   "kind": "review"
+  },
+  "havron2019": {
+   "t": "Havron et al. 2019: The effect of older siblings on language development as a function of age difference and sex (Psychological Science)",
+   "u": "https://journals.sagepub.com/doi/abs/10.1177/0956797619861436",
+   "kind": "study"
+  },
+  "tomblin1990": {
+   "t": "Tomblin 1990: The effect of birth order on the occurrence of developmental language impairment (IJLCD)",
+   "u": "https://doi.org/10.3109/13682829009011964",
+   "kind": "study"
+  },
+  "help_csu": {
+   "t": "Sound Effects Study (Charles Sturt University): service delivery findings for children with speech impairment",
+   "u": "https://www.csu.edu.au/research/speech-impairment/findings/service-delivery",
+   "kind": "study"
+  },
+  "help_predict": {
+   "t": "Predictors of parents seeking help or advice about children’s communication development in the early years (Child: Care, Health and Development)",
+   "u": "https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2214.2010.01093.x",
+   "kind": "study"
+  },
+  "help_access": {
+   "t": "The model of access to speech-language pathology services (International Journal of Speech-Language Pathology 2024)",
+   "u": "https://www.tandfonline.com/doi/full/10.1080/17549507.2024.2363955",
+   "kind": "review"
+  },
+  "help_path": {
+   "t": "Pathways to paediatric speech pathology services in Australia",
+   "u": "https://doi.org/10.1080/2050571x.2020.1846837",
+   "kind": "study"
+  },
+  "felsenfeld1994": {
+   "t": "Felsenfeld, Broen & McGue 1994: A 28-year follow-up of adults with a history of moderate phonological disorder: educational and occupational results",
+   "u": "https://pubs.asha.org/doi/abs/10.1044/jshr.3706.1341",
+   "kind": "study"
+  },
+  "knox2003": {
+   "t": "Knox & Conti-Ramsden 2003: Bullying risks of 11-year-old children with specific language impairment",
+   "u": "https://doi.org/10.1080/13682820304817",
+   "kind": "study"
+  },
+  "lindsay2008": {
+   "t": "Lindsay, Dockrell & Mackie 2008: Vulnerability to bullying in children with a history of specific speech and language difficulties",
+   "u": "https://doi.org/10.1080/08856250701791203",
+   "kind": "study"
+  },
+  "stutter_teacher": {
+   "t": "Stuttering Foundation: Notes to the teacher, the child who stutters at school (about stuttering, not lisps)",
+   "u": "https://www.stutteringhelp.org/notes-teacher-child-who-stutters-school",
+   "kind": "practitioner"
+  },
+  "sl_uk": {
+   "t": "Speech and Language UK: Disadvantage and speech and language challenges",
+   "u": "https://speechandlanguage.org.uk/the-issue/understanding-the-issue/disadvantage-and-speech-and-language-challenges/",
+   "kind": "web"
+  },
+  "scales": {
+   "t": "SCALES: Socioeconomic disadvantage and prevalence of developmental language disorders (Surrey study, preprint)",
+   "u": "https://doi.org/10.2139/ssrn.3814832",
+   "kind": "study"
+  },
+  "london_slt": {
+   "t": "Inequalities in the provision of paediatric speech and language therapy services across London boroughs (IJLCD)",
+   "u": "https://doi.org/10.1111/1460-6984.12221",
+   "kind": "study"
+  },
+  "multiling": {
+   "t": "International aspirations for SLP practice with multilingual children with speech sound disorders (position paper)",
+   "u": "https://research-portal.uu.nl/ws/files/266342645/1-s2.0-S0021992413000130-main.pdf",
+   "kind": "review"
+  },
+  "immigrant_parents": {
+   "t": "Six immigrant parents’ perceptions of their child’s language difficulties and care (Canadian Journal of SLP and Audiology 2018)",
+   "u": "https://cjslpa.ca/files/2018_CJSLPA_Vol_42/No_02/CJSLPA_Vol_42_No_2_2018_MS_1165.pdf",
+   "kind": "study"
+  },
+  "asha_dialects": {
+   "t": "ASHA: American English dialects",
+   "u": "https://www.asha.org/policy/tr2003-00044/",
+   "kind": "clinical"
+  },
+  "asha_accent": {
+   "t": "ASHA Practice Portal: Accent modification",
+   "u": "https://www.asha.org/practice-portal/professional-issues/accent-modification/",
+   "kind": "clinical"
+  },
+  "quirk": {
+   "t": "Quirk Report (1972): speech therapy services",
+   "u": "https://www.education-uk.org/documents/quirk1972/index.html",
+   "kind": "web"
+  },
+  "hansard1972": {
+   "t": "Hansard, House of Lords, 20 Dec 1972: Children’s speech and language disorders",
+   "u": "https://api.parliament.uk/historic-hansard/lords/1972/dec/20/childrens-speech-and-language-disorders",
+   "kind": "web"
+  },
+  "slt_timeline": {
+   "t": "Timeline of the development of speech (and language) therapy in the UK and its professional body to 2010",
+   "u": "https://atom.lib.strath.ac.uk/uploads/r/null/6/2/b/62b05c9ee066e1072afe0770e391c86de85de4fc01cf3eb5bb1d3a1214134b30/0c448c12-827c-44f7-bf7d-8b7abf1a6b40-Timeline.pdf",
+   "kind": "web"
+  },
+  "gao_94142": {
+   "t": "US GAO: The Education for All Handicapped Children Act of 1975",
+   "u": "https://www.gao.gov/assets/113316.pdf",
+   "kind": "web"
+  },
+  "school_evo": {
+   "t": "The evolution of school-based speech-language services: a half century of change (Topics in Language Disorders 2002)",
+   "u": "https://journals.sagepub.com/doi/10.1177/152574010202300202",
+   "kind": "review"
+  },
+  "ace_trauma": {
+   "t": "Factors affecting language development in the context of childhood trauma: scoping review (AJSLP 2025)",
+   "u": "https://pubs.asha.org/doi/10.1044/2025_AJSLP-25-00111",
+   "kind": "review"
+  },
+  "ace_interp": {
+   "t": "Adverse childhood experiences and interpersonal functioning in adulthood: systematic review",
+   "u": "https://www.em-consulte.com/it/article/1736112/article/adverse-childhood-experiences-and-interpersonal-fu",
+   "kind": "review"
+  },
+  "ace_social": {
+   "t": "Relationship between adverse childhood experiences and social communication: a survey study (Minnesota State thesis, 2019)",
+   "u": "https://cornerstone.lib.mnsu.edu/etds/946",
+   "kind": "study"
+  },
+  "oral_older": {
+   "t": "Influence of oral health status on speech intelligibility, articulation and quality of life of older community-dwelling people (Gerodontology)",
+   "u": "https://onlinelibrary.wiley.com/doi/10.1111/ger.12420",
+   "kind": "study"
+  },
+  "dentures_speech": {
+   "t": "Assessment of speech quality and intelligibility after replacement of lost teeth with removable dentures (review)",
+   "u": "https://doi.org/10.2478/v10163-012-0014-8",
+   "kind": "review"
+  },
+  "prostho": {
+   "t": "A contemporary review of clinical factors involved in speech, a prosthodontist’s view (2023)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10385982/",
+   "kind": "review"
+  },
+  "drymouth": {
+   "t": "Dry mouth and older people (Australian Dental Journal)",
+   "u": "https://onlinelibrary.wiley.com/doi/10.1111/adj.12284",
+   "kind": "review"
+  },
+  "afp_oral": {
+   "t": "Common oral conditions in older persons (American Family Physician 2008)",
+   "u": "https://www.aafp.org/afp/2008/1001/p845",
+   "kind": "clinical"
+  },
+  "stress_fluency": {
+   "t": "Acute stress reduces speech fluency (Biological Psychology 2014)",
+   "u": "https://www.sciencedirect.com/science/article/abs/pii/S0301051114000441",
+   "kind": "study"
+  },
+  "stress_vocal": {
+   "t": "Effect of experimentally induced stress on vocal parameters (J Exp Psychol: Human Perception and Performance 1986)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/2943858/",
+   "kind": "study"
+  },
+  "anxiety_speech": {
+   "t": "How anxiety state influences speech parameters: a network analysis from a real stressed scenario (2025)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11939969/",
+   "kind": "study"
+  },
+  "parenting_gen": {
+   "t": "Intergenerational stability in parenting across two generations: multi-level meta-analytic review",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12676645/",
+   "kind": "review"
+  },
+  "fam_comm": {
+   "t": "The intergenerational transmission of family communication patterns across two generations of family",
+   "u": "https://doi.org/10.1080/15267431.2019.1683563",
+   "kind": "study"
+  },
+  "romeo2018": {
+   "t": "Romeo et al. 2018: Beyond the 30-million-word gap, children’s conversational exposure and language-related brain function",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5945324/",
+   "kind": "study"
+  },
+  "sperry2019": {
+   "t": "Sperry, Sperry & Miller 2019: Reexamining the verbal environments of children from different socioeconomic backgrounds",
+   "u": "https://academic.oup.com/chidev/article-abstract/90/4/1303/8257386",
+   "kind": "study"
+  },
+  "lyons2018": {
+   "t": "Lyons & Roulstone 2018: Well-being and resilience in children with speech and language disorders (JSLHR)",
+   "u": "https://pubs.asha.org/doi/10.1044/2017_JSLHR-L-16-0391",
+   "kind": "study"
+  },
+  "psychosocial15": {
+   "t": "Psychosocial outcomes at 15 years of children with a preschool history of speech-language impairment (J Child Psychol Psychiatry)",
+   "u": "https://doi.org/10.1111/j.1469-7610.2006.01631.x",
+   "kind": "study"
+  },
+  "emotion_reg": {
+   "t": "Depressive symptoms and emotion regulation strategies in children with and without developmental language disorder: longitudinal study (IJLCD 2018)",
+   "u": "https://discovery.ucl.ac.uk/id/eprint/10055880/10/Rieffe%20VoR%20Bedem_et_al-2018-International_Journal_of_Language_&_Communication_Disorders.pdf",
+   "kind": "study"
+  },
+  "socemo": {
+   "t": "Social-emotional functioning and quality of life in language disorders: systematic review from childhood to adolescence (2025)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12012875/",
+   "kind": "review"
   }
  }
 }

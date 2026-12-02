@@ -186,11 +186,13 @@ const PCL=Object.fromEntries(PEOPLE.map(p=>[p.k,p.l]));
 const VS=new Map();   // per-topic view state
 function vs(t){
   if(!VS.has(t.slug)){const s=get('rtr.research.'+t.slug+'.v1',{});
-    VS.set(t.slug,{q:'',stream:s.stream||'both',person:'all',closed:s.closed||[],order:s.order||[],hidden:s.hidden||[],ties:s.ties!==false,what:s.what!=null?s.what:matchMedia('(min-width:760px)').matches,arrange:false})}
+    VS.set(t.slug,{q:'',stream:s.stream||'both',person:'all',closed:s.closed||[],order:s.order||[],hidden:s.hidden||[],sopen:s.sopen||[],shidden:s.shidden||[],ties:s.ties!==false,what:s.what!=null?s.what:matchMedia('(min-width:760px)').matches,arrange:false})}
   return VS.get(t.slug);
 }
-function saveVS(t){const v=vs(t);put('rtr.research.'+t.slug+'.v1',{stream:v.stream,closed:v.closed,order:v.order,hidden:v.hidden,ties:v.ties,what:v.what})}
+function saveVS(t){const v=vs(t);put('rtr.research.'+t.slug+'.v1',{stream:v.stream,closed:v.closed,order:v.order,hidden:v.hidden,sopen:v.sopen,shidden:v.shidden,ties:v.ties,what:v.what})}
 function partsOrdered(t){const v=vs(t),ids=t.parts.map(p=>p.id);const o=v.order.filter(id=>ids.includes(id));ids.forEach(id=>{if(!o.includes(id))o.push(id)});return o.map(id=>t.parts.find(p=>p.id===id))}
+function partItems(p){return p.subs?p.subs.flatMap(x=>x.items):p.items}
+function allSubIds(t){return t.parts.flatMap(p=>(p.subs||[]).map(x=>x.id))}
 function srcNums(t){const n={};let i=0;Object.keys(t.sources).forEach(k=>{n[k]=++i});return n}
 function pass(t,it){const v=vs(t);
   if(v.stream!=='both'&&it.stream!==v.stream)return false;
@@ -216,12 +218,36 @@ function card(t,it,N){
     ${(it.src||[]).length?`<div class="ap-src rs-srcs">${it.src.map(k=>srcLink(t,k,N[k])).join('')}</div>`:''}
   </div></article>`;
 }
+function subsHtml(t,subs,N){
+  const v=vs(t),slug=esc(t.slug);
+  const chips=`<div class="rs-subbar" role="group" aria-label="Background angles: tap to show or hide">
+    <span class="rs-sublab">Angles</span>${subs.map(({sb,on,items})=>`<button type="button" class="rs-chip rs-subchip${on?' on':''}" data-rs-sub="${esc(sb.id)}" aria-pressed="${on}">${esc(sb.short||sb.title)} <span class="apn">${sb.items.length?items.length:0}</span></button>`).join('')}
+    <span class="rs-subbtns"><button type="button" class="rs-tg" data-rs-act="subs-all">All on</button><button type="button" class="rs-tg" data-rs-act="subs-none">All off</button><button type="button" class="rs-tg" data-rs-act="subs-open">Open all</button><button type="button" class="rs-tg" data-rs-act="subs-close">Close all</button></span></div>`;
+  const flt=v.q||v.stream!=='both'||v.person!=='all';
+  const on=subs.filter(x=>x.on&&(!flt||x.items.length||!x.sb.items.length));
+  if(!on.length)return chips+'<p class="caveat">'+(subs.some(x=>x.on)?'No angle matches your filters.':'All angles are switched off. Turn some on above.')+'</p>';
+  return chips+on.map(({sb,items})=>{
+    const nm=sb.items.filter(i=>i.stream==='main').length,nn=sb.items.length-nm,open=v.q||v.sopen.includes(sb.id);
+    return `<details class="rs-sub" id="rs-${slug}-s-${esc(sb.id)}" data-sub="${esc(sb.id)}" ${open?'open':''}>
+      <summary><span class="rs-ph"><span class="rs-pt">${esc(sb.title)}</span><span class="count">${items.length}${items.length!==sb.items.length?' of '+sb.items.length:''}</span></span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></span></summary>
+      <div class="rs-subbody">
+        ${sb.blurb?`<p class="caveat rs-blurb">${esc(sb.blurb)}</p>`:''}
+        ${sb.items.length?`<div class="rs-subsum"><div class="vtags ap-tags">${nm?`<span class="ap-b ap-main">Mainstream ${nm}</span>`:''}${nn?`<span class="ap-b ap-non">Non-mainstream ${nn}</span>`:''}<span class="ap-b ${SCLASS[sb.strength||'none']}">${STRENGTH[sb.strength||'none']} overall</span></div>
+          ${(sb.pc||[]).length?`<div class="rs-pcs">${sb.pc.map(k=>`<button type="button" class="rs-pc${v.person===k?' on':''}" data-rs-p="${esc(k)}">${esc(PCL[k]||k)}</button>`).join('')}</div>`:''}
+          ${sb.read&&v.ties?`<p class="rs-tie rs-subread"><b>For reading people:</b> ${esc(sb.read)}</p>`:''}</div>`:`<p class="caveat rs-gap"><b>Nothing found.</b> ${esc(sb.gap||'')}</p>`}
+        ${items.length?items.map(it=>card(t,it,N)).join(''):(sb.items.length?'<p class="caveat">Nothing in this angle matches your filters.</p>':'')}
+        ${(sb.src||[]).length?`<details class="rs-subsrc"><summary>Sources for this angle <span class="count">${sb.src.length}</span></summary><div class="ap-src rs-srcs">${sb.src.map(k=>srcLink(t,k,N[k])).join('')}</div></details>`:''}
+      </div></details>`}).join('')}
 function render(t){
   const sec=document.getElementById('tab-'+TID(t.slug));if(!sec)return;
   const v=vs(t),N=srcNums(t),parts=partsOrdered(t);
-  const all=t.parts.flatMap(p=>p.items);
+  const all=t.parts.flatMap(partItems);
   const nMain=all.filter(i=>i.stream==='main').length;
-  const shownParts=parts.filter(p=>!v.hidden.includes(p.id)).map(p=>({p,items:p.items.filter(it=>pass(t,it))}));
+  const shownParts=parts.filter(p=>!v.hidden.includes(p.id)).map(p=>{
+    if(!p.subs)return{p,items:p.items.filter(it=>pass(t,it)),all:p.items.length};
+    const subs=p.subs.map(sb=>({sb,on:!v.shidden.includes(sb.id),items:sb.items.filter(it=>pass(t,it))}));
+    return{p,subs,items:subs.filter(x=>x.on).flatMap(x=>x.items),all:subs.filter(x=>x.on).reduce((a,x)=>a+x.sb.items.length,0)}});
   const total=shownParts.reduce((a,x)=>a+x.items.length,0);
   // people chips: counts within the current stream + search
   const sv=v.person;v.person='all';const base=all.filter(it=>pass(t,it));v.person=sv;
@@ -268,11 +294,11 @@ function render(t){
     <p class="vsum">Outside research never goes into the Hughes-only parts (Profile, Body, Talk, Hughes Ask) or the teachers-only Blend. Those get a “See also” link back here instead.</p>
     <div class="rs-wgrid">${where.map(x=>`<button type="button" class="rs-wbtn" data-rs-x="${esc(x.id)}"><b>${esc(x.label)}</b><span class="rs-wmode ${x.mode==='content'?'is-c':'is-l'}">${x.mode==='content'?'Content':'See-also link'}</span><small>${esc(x.what)}</small></button>`).join('')}</div>
   </div></section>
-  ${shownParts.map(({p,items},i)=>`<details class="group rs-part" id="rs-${esc(t.slug)}-p-${esc(p.id)}" data-part="${esc(p.id)}" ${isOpen(p.id)||v.q?'open':''}>
-    <summary><span class="rs-ph"><span class="rs-pt">${esc(p.title)}</span><span class="count">${items.length}${items.length!==p.items.length?' of '+p.items.length:''}</span></span>
+  ${shownParts.map(({p,items,subs,all:pall},i)=>`<details class="group rs-part" id="rs-${esc(t.slug)}-p-${esc(p.id)}" data-part="${esc(p.id)}" ${isOpen(p.id)||v.q?'open':''}>
+    <summary><span class="rs-ph"><span class="rs-pt">${esc(p.title)}</span><span class="count">${items.length}${items.length!==pall?' of '+pall:''}</span></span>
       <span class="rs-pa"><button type="button" class="rs-pm" data-rs-pm="-1" aria-label="Move part up" ${i===0?'disabled':''}>↑</button><button type="button" class="rs-pm" data-rs-pm="1" aria-label="Move part down" ${i===shownParts.length-1?'disabled':''}>↓</button><button type="button" class="rs-pm rs-ph-hide" data-rs-ph="1" aria-label="Hide this part">Hide</button></span>
       <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></span></summary>
-    <div class="rs-pbody">${p.blurb?`<p class="caveat rs-blurb">${esc(p.blurb)}</p>`:''}${items.length?items.map(it=>card(t,it,N)).join(''):'<p class="caveat">Nothing in this part matches your filters.</p>'}</div>
+    <div class="rs-pbody">${p.blurb?`<p class="caveat rs-blurb">${esc(p.blurb)}</p>`:''}${subs?subsHtml(t,subs,N):(items.length?items.map(it=>card(t,it,N)).join(''):'<p class="caveat">Nothing in this part matches your filters.</p>')}</div>
   </details>`).join('')}
   <section class="rs-tail">
     <h3 class="ap-h">Gaps in the evidence <span class="count">${(t.gaps||[]).length}</span></h3>
@@ -298,7 +324,8 @@ function rerender(t,keepFocus){
 }
 function topicOf(el){const s=el.closest('section.rs');return s&&BYSLUG[s.dataset.slug]}
 main.addEventListener('input',e=>{const s=e.target.closest('.rs-search');if(!s)return;const t=topicOf(s);vs(t).q=s.value.trim().toLowerCase();rerender(t)});
-main.addEventListener('toggle',e=>{const d=e.target;if(!d.classList||!d.classList.contains('rs-part'))return;const t=topicOf(d),v=vs(t);if(v.q)return;
+main.addEventListener('toggle',e=>{const d=e.target;if(d.classList&&d.classList.contains('rs-sub')){const t=topicOf(d),v=vs(t);if(v.q)return;const id=d.dataset.sub;v.sopen=v.sopen.filter(x=>x!==id);if(d.open)v.sopen.push(id);saveVS(t);return}
+  if(!d.classList||!d.classList.contains('rs-part'))return;const t=topicOf(d),v=vs(t);if(v.q)return;
   const id=d.dataset.part;v.closed=v.closed.filter(x=>x!==id);if(!d.open)v.closed.push(id);saveVS(t)},true);
 main.addEventListener('click',e=>{
   const sec=e.target.closest('section.rs');if(!sec)return;const t=BYSLUG[sec.dataset.slug],v=vs(t);
@@ -308,6 +335,7 @@ main.addEventListener('click',e=>{
     if(b.dataset.rsPh){v.hidden.push(id);saveVS(t);rerender(t);toast('Part hidden.','Undo',()=>{v.hidden=v.hidden.filter(x=>x!==id);saveVS(t);rerender(t)});return}
     const o=partsOrdered(t).map(p=>p.id).filter(x=>!v.hidden.includes(x)).concat(v.hidden);const i=o.indexOf(id),j=i+(+b.dataset.rsPm);if(j<0||j>=o.length)return;
     o.splice(i,1);o.splice(j,0,id);v.order=o;saveVS(t);rerender(t);const nb=$(`[data-part="${id}"] [data-rs-pm="${b.dataset.rsPm}"]`,sec);nb&&!nb.disabled&&nb.focus();return}
+  if(b.dataset.rsSub){const id=b.dataset.rsSub;v.shidden=v.shidden.includes(id)?v.shidden.filter(x=>x!==id):v.shidden.concat(id);if(!v.shidden.includes(id)&&!v.sopen.includes(id))v.sopen.push(id);saveVS(t);rerender(t);const nb=$(`[data-rs-sub="${id}"]`,sec);nb&&nb.focus();return}
   if(b.dataset.rsStream){v.stream=b.dataset.rsStream;saveVS(t);rerender(t);return}
   if(b.dataset.rsP){v.person=v.person===b.dataset.rsP&&b.dataset.rsP!=='all'?'all':b.dataset.rsP;rerender(t);const pc=$('#rs-pc',sec);if(b.closest('.rs-item'))pc&&pc.scrollIntoView({behavior:'smooth',block:'start'});return}
   if(b.dataset.rsJ){const el=document.getElementById(b.dataset.rsJ);if(el){if(el.tagName==='DETAILS')el.open=true;el.scrollIntoView({behavior:'smooth',block:'start'})}return}
@@ -315,7 +343,9 @@ main.addEventListener('click',e=>{
   if(b.dataset.rsAsk){openAsk(b.dataset.rsAsk);return}
   if(b.dataset.rsX){goCross(t,(t.crossLinks||[]).find(x=>x.id===b.dataset.rsX));return}
   const act=b.dataset.rsAct;if(!act)return;
-  if(act==='expand'||act==='collapse'){v.closed=act==='collapse'?t.parts.map(p=>p.id):[];saveVS(t);$$('.rs-part',sec).forEach(d=>d.open=act==='expand');return}
+  if(act==='expand'||act==='collapse'){v.closed=act==='collapse'?t.parts.map(p=>p.id):[];v.sopen=act==='expand'?allSubIds(t):[];saveVS(t);$$('.rs-part,.rs-sub',sec).forEach(d=>d.open=act==='expand');return}
+  if(act==='subs-all'||act==='subs-none'){v.shidden=act==='subs-none'?allSubIds(t):[];saveVS(t);rerender(t);return}
+  if(act==='subs-open'||act==='subs-close'){v.sopen=act==='subs-open'?allSubIds(t).filter(x=>!v.shidden.includes(x)):[];saveVS(t);rerender(t);return}
   if(act==='ties'){v.ties=!v.ties;saveVS(t);rerender(t);return}
   if(act==='what'){v.what=!v.what;saveVS(t);rerender(t);return}
   if(act==='parts'){v.arrange=!v.arrange;rerender(t);if(v.arrange)toast('Use ↑ ↓ and Hide on each part. Tap “Arrange parts” again when done.');return}
