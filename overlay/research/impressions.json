@@ -1,0 +1,1227 @@
+{
+ "slug": "impressions",
+ "short": "First impressions",
+ "title": "First impressions, presence and status",
+ "group": "People",
+ "kicker": "Research",
+ "added": "2026-12-02",
+ "updated": "2026-12-02",
+ "asked": "Cyrus asked on 2 Dec 2026 (t59u) for deep research, including background, on everything already on Read the Room.",
+ "summary": "How first impressions form, what they get right and wrong, and what makes someone seem confident, warm or high-status. The short answer: people judge warmth and competence within seconds, those snap judgements are sticky and sometimes right about visible traits, but they’re skewed by looks, status and stereotypes. Read first impressions as a starting hypothesis, and expect to be wrong.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "Five things to carry.",
+   "items": [
+    {
+     "id": "s1",
+     "text": "People judge others mainly on two dimensions, warmth (are they friendly?) and competence (are they capable?), across many cultures.",
+     "tie": "When you meet someone, notice your warmth and competence read, then test it.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "impressions"
+     ],
+     "src": [
+      "fiske2007",
+      "cuddy2009"
+     ]
+    },
+    {
+     "id": "s2",
+     "text": "Impressions form within a tenth of a second of seeing a face and barely change with more time.",
+     "tie": "Your first read is fast and confident. Treat it as a guess.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "impressions",
+      "face"
+     ],
+     "src": [
+      "willis2006"
+     ]
+    },
+    {
+     "id": "s3",
+     "text": "Thin slices of behaviour, under 5 minutes, predict some outcomes above chance.",
+     "tie": "First impressions hold some truth, not the whole truth.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "impressions"
+     ],
+     "src": [
+      "ambady"
+     ]
+    },
+    {
+     "id": "s4",
+     "text": "After a first conversation, people underestimate how much the other person liked them (the liking gap).",
+     "tie": "They probably liked you more than you think. Others probably feel the same about you.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "impressions",
+      "rapport"
+     ],
+     "src": [
+      "boothby2018"
+     ]
+    },
+    {
+     "id": "s5",
+     "text": "Van Edwards teaches leading with warmth, then showing competence.",
+     "tie": "Warmth first opens the door.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "impressions",
+      "rapport"
+     ],
+     "src": [
+      "all-warmth-first",
+      "vve-charisma"
+     ],
+     "who": "Vanessa Van Edwards"
+    }
+   ]
+  },
+  {
+   "id": "form",
+   "title": "How impressions form",
+   "blurb": "What research says.",
+   "items": [
+    {
+     "id": "f1",
+     "text": "Early traits colour how later information is read. “Warm” or “cold” changed how a whole list of traits was interpreted.",
+     "tie": "One early impression can tint everything after it.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "impressions"
+     ],
+     "src": [
+      "asch1946"
+     ]
+    },
+    {
+     "id": "f2",
+     "text": "A good impression in one area spreads to others (the halo effect).",
+     "tie": "If someone seems great at one thing, check you’re not assuming the rest.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "impressions",
+      "appearance"
+     ],
+     "src": [
+      "thorndike1920"
+     ]
+    },
+    {
+     "id": "f3",
+     "text": "Impressions from a photo predicted impressions after a real meeting a month later.",
+     "tie": "First impressions stick. Give people more chances than your gut does.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "impressions"
+     ],
+     "src": [
+      "gunaydin2017"
+     ]
+    },
+    {
+     "id": "f4",
+     "text": "Accurate first impressions tended to lead to better relationships over time.",
+     "tie": "Trying to see someone accurately pays off.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "impressions",
+      "rapport"
+     ],
+     "src": [
+      "human2013"
+     ]
+    },
+    {
+     "id": "f5",
+     "text": "Groups often stereotype others as warm but incompetent, or competent but cold, which drives pity or envy.",
+     "tie": "Notice your mixed stereotypes about groups.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "impressions",
+      "background"
+     ],
+     "src": [
+      "fiske2002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "presence",
+   "title": "Presence, confidence and status",
+   "blurb": "What research says.",
+   "items": [
+    {
+     "id": "p1",
+     "text": "Dominant people gain influence in groups partly by seeming competent, whether or not they are.",
+     "tie": "Confidence isn’t competence. Check track record.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "impressions",
+      "personality"
+     ],
+     "src": [
+      "anderson2009"
+     ]
+    },
+    {
+     "id": "p2",
+     "text": "People gain status by dominance (fear) or prestige (respect for skills). Both work.",
+     "tie": "Respect is the better route, and easier to spot over time.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "impressions",
+      "needs"
+     ],
+     "src": [
+      "prestige"
+     ]
+    },
+    {
+     "id": "p3",
+     "text": "Narcissists are often liked at first sight because of their confident, flashy style, but that fades over time.",
+     "tie": "A charming first meeting isn’t a guarantee.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "impressions",
+      "personality",
+      "influence"
+     ],
+     "src": [
+      "back2010n"
+     ]
+    },
+    {
+     "id": "p4",
+     "text": "Charisma can be taught. Training in charismatic tactics improved leaders’ ratings.",
+     "tie": "Presence is a skill, not just a gift.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "impressions"
+     ],
+     "src": [
+      "antonakis2011"
+     ]
+    },
+    {
+     "id": "p5",
+     "text": "Hughes teaches authority as composure and calm rather than rank.",
+     "tie": "Calm presence earns respect.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "impressions",
+      "stress"
+     ],
+     "src": [
+      "ch-m-authority-not-rank",
+      "ch-composure"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "p6",
+     "text": "Vinh Giang teaches resetting posture at doorways before you walk in.",
+     "tie": "A simple habit for presence.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "impressions",
+      "posture"
+     ],
+     "src": [
+      "vg-posture-doorway"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "p7",
+     "text": "Van Edwards teaches power cues and warmth cues, and balancing them.",
+     "tie": "Notice which you lean on.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "impressions",
+      "body"
+     ],
+     "src": [
+      "vve-power-cues",
+      "vve-warmth-cues"
+     ],
+     "who": "Vanessa Van Edwards"
+    }
+   ]
+  },
+  {
+   "id": "bias",
+   "title": "Biases to avoid",
+   "blurb": "Where impressions go wrong.",
+   "items": [
+    {
+     "id": "b1",
+     "text": "Attractive people are seen as more socially skilled and better in many ways. Real differences are much smaller than people assume.",
+     "tie": "Beauty biases your read.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "impressions",
+      "appearance"
+     ],
+     "src": [
+      "eagly1991",
+      "langlois2000"
+     ]
+    },
+    {
+     "id": "b2",
+     "text": "Social class shows in brief behaviour and speech, and people pick it up quickly.",
+     "tie": "Class cues bias first impressions.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "impressions",
+      "background"
+     ],
+     "src": [
+      "kraus",
+      "kraus2019"
+     ]
+    },
+    {
+     "id": "b3",
+     "text": "Face-based competence judgements predicted elections, but faces are poor guides to real competence.",
+     "tie": "Don’t pick people by looks.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "impressions",
+      "face"
+     ],
+     "src": [
+      "todorov2005",
+      "todorov2015"
+     ]
+    },
+    {
+     "id": "b4",
+     "text": "Lower voices are heard as more leader-like, a bias.",
+     "tie": "Voice isn’t ability.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "impressions",
+      "voice"
+     ],
+     "src": [
+      "klofstad2012"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "Responding kindly",
+   "blurb": "What to do.",
+   "items": [
+    {
+     "id": "k1",
+     "text": "Give a second impression a chance. Ask a question that lets them show more.",
+     "tie": "Curiosity beats snap judgement.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "impressions",
+      "rapport"
+     ],
+     "src": [
+      "vve-m-assume-a-story"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "k2",
+     "text": "Hughes teaches treating everyone the same, from CEO to barista.",
+     "tie": "Status-blind warmth.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "impressions",
+      "rapport"
+     ],
+     "src": [
+      "ch-m-same-with-everyone"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "k3",
+     "text": "Vinh Giang teaches generosity of energy, giving people your full attention.",
+     "tie": "People remember how you made them feel.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "impressions",
+      "rapport"
+     ],
+     "src": [
+      "vg-generosity-energy"
+     ],
+     "who": "Vinh Giang"
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "What shapes how someone comes across: temperament, home, culture, class, work and age. Hypotheses to listen for, never labels.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Temperament shapes how people come across.",
+     "read": "A hypothesis to listen for: outgoing or reserved may run in families.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bf1",
+       "text": "Personality is about 40% heritable.",
+       "tie": "Some first-impression style is built in.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "impressions",
+        "personality"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      },
+      {
+       "id": "bf2",
+       "text": "Shy temperament shows early.",
+       "tie": "A quiet first impression may be lifelong temperament.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "impressions",
+        "personality"
+       ],
+       "src": [
+        "kagan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "Home shapes social confidence.",
+     "read": "A hypothesis to listen for: confidence can reflect early encouragement.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bh1",
+       "text": "Parents’ conditional regard is linked to fragile self-worth in children.",
+       "tie": "Over-confidence or anxiety can have roots.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "impressions",
+        "needs"
+       ],
+       "src": [
+        "assor"
+       ]
+      },
+      {
+       "id": "bh2",
+       "text": "Praising intelligence rather than effort made children avoid challenges.",
+       "tie": "How people present may reflect how they were praised.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "impressions",
+        "needs"
+       ],
+       "src": [
+        "dweck"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "Attachment shapes comfort with new people.",
+     "read": "A hypothesis to listen for: warmth with strangers varies.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "ba1",
+       "text": "Attachment is moderately stable but changeable.",
+       "tie": "Coolness may thaw with trust.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "impressions",
+        "rapport"
+       ],
+       "src": [
+        "fraley"
+       ]
+      },
+      {
+       "id": "ba2",
+       "text": "No study I found links attachment to first impressions reliably.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "impressions"
+       ],
+       "src": [
+        "fraley"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "Birth order doesn’t shape personality.",
+     "read": "A hypothesis to listen for: none.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bs1",
+       "text": "No meaningful birth-order effect on personality.",
+       "tie": "Ignore.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      },
+      {
+       "id": "bs2",
+       "text": "No research I found links siblings to presence.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "impressions"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Attractive children are treated better.",
+     "read": "A hypothesis to listen for: confidence may reflect how people were treated.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bc1",
+       "text": "Attractive children and adults are judged and treated more positively.",
+       "tie": "Confidence can come from privilege.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "impressions",
+        "appearance"
+       ],
+       "src": [
+        "langlois2000"
+       ]
+      },
+      {
+       "id": "bc2",
+       "text": "Shy toddlers often became less shy.",
+       "tie": "Early impressions of children change.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "impressions"
+       ],
+       "src": [
+        "kagan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "Adolescence brings social anxiety for some.",
+     "read": "A hypothesis to listen for: a nervous first impression may be long-standing.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bsc1",
+       "text": "Social anxiety usually begins in childhood or adolescence.",
+       "tie": "Nervousness isn’t disinterest.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "impressions",
+        "stress"
+       ],
+       "src": [
+        "stein"
+       ]
+      },
+      {
+       "id": "bsc2",
+       "text": "Self-esteem dips in adolescence and rises in adulthood.",
+       "tie": "Confidence develops.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "impressions",
+        "needs"
+       ],
+       "src": [
+        "orth"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Peer status shapes presence.",
+     "read": "A hypothesis to listen for: confidence may reflect past acceptance.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bp1",
+       "text": "Exclusion threatens belonging and self-esteem.",
+       "tie": "A guarded first impression may be protection.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "impressions",
+        "stress"
+       ],
+       "src": [
+        "ostracism"
+       ]
+      },
+      {
+       "id": "bp2",
+       "text": "Self-esteem tracks acceptance by others (sociometer).",
+       "tie": "Confidence reflects past acceptance.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "impressions",
+        "needs"
+       ],
+       "src": [
+        "sociometer"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Culture shapes confidence displays.",
+     "read": "A hypothesis to listen for: modesty may be culture.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bcu1",
+       "text": "Warmth and competence are universal dimensions, but stereotypes vary.",
+       "tie": "Check your cultural lens.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "impressions",
+        "background"
+       ],
+       "src": [
+        "cuddy2009"
+       ]
+      },
+      {
+       "id": "bcu2",
+       "text": "Cultures differ in independent vs interdependent selves.",
+       "tie": "Self-promotion is valued differently.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "impressions",
+        "background"
+       ],
+       "src": [
+        "markus"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "Era shapes norms, like phones.",
+     "read": "A hypothesis to listen for: phone use isn’t rudeness by default.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "be1",
+       "text": "A visible phone reduced closeness.",
+       "tie": "Put yours away for a better first impression.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "impressions",
+        "rapport"
+       ],
+       "src": [
+        "przy"
+       ]
+      },
+      {
+       "id": "be2",
+       "text": "Generational narcissism claims are disputed.",
+       "tie": "Don’t stereotype generations.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "impressions"
+       ],
+       "src": [
+        "trz"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Handle with care. Hard experiences shape first impressions.",
+     "read": "A hypothesis to listen for: very little.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bl1",
+       "text": "Rejection-sensitive people expect rejection.",
+       "tie": "Warmth helps.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "impressions",
+        "stress"
+       ],
+       "src": [
+        "downey"
+       ]
+      },
+      {
+       "id": "bl2",
+       "text": "Most people are resilient.",
+       "tie": "Don’t assume damage.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress"
+       ],
+       "src": [
+        "bonanno2004"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Work roles shape presence.",
+     "read": "A hypothesis to listen for: a polished first impression may be work training.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bw1",
+       "text": "Uniforms increased compliance in a street experiment.",
+       "tie": "Authority cues work, even when not earned.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "impressions",
+        "appearance",
+        "influence"
+       ],
+       "src": [
+        "bickman1974"
+       ]
+      },
+      {
+       "id": "bw2",
+       "text": "Emotional labour shapes work displays.",
+       "tie": "Work warmth may be the job.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "impressions",
+        "emotion"
+       ],
+       "src": [
+        "grandey"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "Age shapes impressions and stereotypes.",
+     "read": "A hypothesis to listen for: ageism biases reads.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bst1",
+       "text": "Ageism is widespread and has intergenerational roots.",
+       "tie": "Don’t underestimate older people.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "impressions",
+        "background"
+       ],
+       "src": [
+        "north2012"
+       ]
+      },
+      {
+       "id": "bst2",
+       "text": "Older adults often prioritise close relationships.",
+       "tie": "Less interest in small talk isn’t coldness.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "impressions"
+       ],
+       "src": [
+        "carstensen"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Status passes down generations.",
+     "read": "A hypothesis to listen for: hold lightly.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bi1",
+       "text": "Social class is reproduced in brief speech, and listeners pick it up.",
+       "tie": "Class cues are inherited.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "impressions",
+        "background",
+        "voice"
+       ],
+       "src": [
+        "kraus2019"
+       ]
+      },
+      {
+       "id": "bi2",
+       "text": "Class shows in everyday cues.",
+       "tie": "Don’t judge ability by class.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "impressions",
+        "background"
+       ],
+       "src": [
+        "kraus2017b"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "Warmth and competence can grow.",
+     "read": "A hypothesis to listen for: presence is learnable.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "br1",
+       "text": "Charisma can be trained.",
+       "tie": "Presence grows.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "impressions"
+       ],
+       "src": [
+        "antonakis2011"
+       ]
+      },
+      {
+       "id": "br2",
+       "text": "Resilience comes from ordinary resources.",
+       "tie": "Calm presence may reflect coping.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "impressions",
+        "stress"
+       ],
+       "src": [
+        "masten"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-profile",
+   "label": "Profile · six-minute read",
+   "what": "Hughes only, so a “See also” link next to the read steps.",
+   "mode": "link",
+   "go": {
+    "tab": "profile"
+   },
+   "anchor": "#tab-profile .howto"
+  },
+  {
+   "id": "x-watch",
+   "label": "Watch · Appearance & movement (First impressions)",
+   "what": "The existing First impressions cards, plus 1 new evidence card on the liking gap.",
+   "mode": "content",
+   "go": {
+    "tab": "watch",
+    "apt": "impressions"
+   }
+  },
+  {
+   "id": "x-fw",
+   "label": "Listening framework · Status",
+   "what": "The framework library has status cards. This opens it filtered to “status”.",
+   "mode": "content",
+   "go": {
+    "href": "framework.html?q=status#fwLibBar"
+   }
+  },
+  {
+   "id": "x-ask",
+   "label": "Ask · Blend",
+   "what": "Teachers only, so a “See also” link.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "blend"
+   },
+   "anchor": "#blendPane .lede"
+  },
+  {
+   "id": "x-people",
+   "label": "People categories",
+   "what": "Points tagged mainly First impressions, Appearance, Personality and Background.",
+   "mode": "content",
+   "go": {
+    "scroll": "rs-pc"
+   }
+  },
+  {
+   "id": "x-peopletab",
+   "label": "People · saved people",
+   "what": "A “See also” link: record first impressions, then update them.",
+   "mode": "link",
+   "go": {
+    "tab": "people"
+   },
+   "anchor": "#tab-people .caveat"
+  }
+ ],
+ "gaps": [
+  "Most first-impression studies use photos or short clips, not real meetings.",
+  "Family links are group averages."
+ ],
+ "sources": {
+  "bickman1974": {
+   "t": "Bickman 1974: The social power of a uniform (J Applied Social Psychology)",
+   "u": "https://doi.org/10.1111/j.1559-1816.1974.tb02807.x",
+   "kind": "study"
+  },
+  "human2013": {
+   "t": "Human et al. 2013: Accurate first impressions leave a lasting impression (SPPS)",
+   "u": "https://doi.org/10.1177/1948550612463735",
+   "kind": "study"
+  },
+  "asch1946": {
+   "t": "Asch 1946: Forming impressions of personality (J Abnormal and Social Psychology)",
+   "u": "https://doi.org/10.1037/h0055756",
+   "kind": "study"
+  },
+  "thorndike1920": {
+   "t": "Thorndike 1920: A constant error in psychological ratings, the halo effect (J Applied Psychology)",
+   "u": "https://doi.org/10.1037/h0071663",
+   "kind": "study"
+  },
+  "dweck": {
+   "t": "Mueller & Dweck 1998: Praise for intelligence can undermine children’s motivation and performance (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.75.1.33",
+   "kind": "study"
+  },
+  "trz": {
+   "t": "Trzesniewski, Donnellan & Robins 2008: Do today’s young people really think they are so extraordinary? (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2008.02065.x",
+   "kind": "study"
+  },
+  "anderson2009": {
+   "t": "Anderson & Kilduff 2009: Why do dominant personalities attain influence in face-to-face groups? (JPSP)",
+   "u": "https://doi.org/10.1037/a0014201",
+   "kind": "study"
+  },
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "vve-m-assume-a-story": {
+   "t": "Van Edwards: Assume they have a fascinating story (Ask, Blend)",
+   "u": "ask:vve-m-assume-a-story",
+   "kind": "teacher"
+  },
+  "carstensen": {
+   "t": "Charles & Carstensen 2010: Social and emotional aging (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.093008.100448",
+   "kind": "review"
+  },
+  "prestige": {
+   "t": "Cheng et al. 2013: Two ways to the top, dominance and prestige (JPSP)",
+   "u": "https://doi.org/10.1037/a0030398",
+   "kind": "study"
+  },
+  "todorov2005": {
+   "t": "Todorov et al. 2005: Inferences of competence from faces predict election outcomes (Science)",
+   "u": "https://doi.org/10.1126/science.1110589",
+   "kind": "study"
+  },
+  "vve-power-cues": {
+   "t": "Van Edwards: power cues (Ask, Blend)",
+   "u": "ask:vve-power-cues",
+   "kind": "teacher"
+  },
+  "willis2006": {
+   "t": "Willis & Todorov 2006: First impressions, making up your mind after a 100-ms exposure to a face (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2006.01750.x",
+   "kind": "study"
+  },
+  "all-warmth-first": {
+   "t": "Van Edwards: warmth first, then competence (Ask, Blend)",
+   "u": "ask:all-warmth-first",
+   "kind": "teacher"
+  },
+  "eagly1991": {
+   "t": "Eagly et al. 1991: What is beautiful is good, but…, a meta-analysis (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.110.1.109",
+   "kind": "review"
+  },
+  "ch-m-same-with-everyone": {
+   "t": "Hughes: Treat a CEO and a barista the same (Ask, Blend)",
+   "u": "ask:ch-m-same-with-everyone",
+   "kind": "teacher"
+  },
+  "back2010n": {
+   "t": "Back, Schmukle & Egloff 2010: Why are narcissists so charming at first sight? (JPSP)",
+   "u": "https://doi.org/10.1037/a0016338",
+   "kind": "study"
+  },
+  "przy": {
+   "t": "Przybylski & Weinstein 2013: Can you connect with me now? Mobile phones and face-to-face conversation quality",
+   "u": "https://doi.org/10.1177/0265407512453827",
+   "kind": "study"
+  },
+  "downey": {
+   "t": "Downey & Feldman 1996: Rejection sensitivity in close relationships (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.70.6.1327",
+   "kind": "study"
+  },
+  "grandey": {
+   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
+   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
+   "kind": "review"
+  },
+  "north2012": {
+   "t": "North & Fiske 2012: An inconvenienced youth? Ageism and its potential intergenerational roots (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/a0027843",
+   "kind": "review"
+  },
+  "vve-warmth-cues": {
+   "t": "Van Edwards: Warmth cues (Ask, Blend)",
+   "u": "ask:vve-warmth-cues",
+   "kind": "teacher"
+  },
+  "langlois2000": {
+   "t": "Langlois et al. 2000: Maxims or myths of beauty? A meta-analytic and theoretical review (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.126.3.390",
+   "kind": "review"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "sociometer": {
+   "t": "Leary & Baumeister 2000: The nature and function of self-esteem, sociometer theory",
+   "u": "https://doi.org/10.1016/S0065-2601(00)80003-9",
+   "kind": "review"
+  },
+  "vg-posture-doorway": {
+   "t": "Vinh Giang: Posture: the doorway reset (Ask, Blend)",
+   "u": "ask:vg-posture-doorway",
+   "kind": "teacher"
+  },
+  "vve-charisma": {
+   "t": "Van Edwards: charisma is warmth plus competence (Ask, Blend)",
+   "u": "ask:vve-charisma",
+   "kind": "teacher"
+  },
+  "vg-generosity-energy": {
+   "t": "Vinh Giang: Generosity of energy (Ask, Blend)",
+   "u": "ask:vg-generosity-energy",
+   "kind": "teacher"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "kraus": {
+   "t": "Kraus & Keltner 2009: Signs of socioeconomic status, a thin-slicing approach (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2008.02251.x",
+   "kind": "study"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "ch-composure": {
+   "t": "Hughes: Composure: avoid collapse and posturing (Ask, Blend)",
+   "u": "ask:ch-composure",
+   "kind": "teacher"
+  },
+  "fiske2002": {
+   "t": "Fiske et al. 2002: A model of (often mixed) stereotype content (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.82.6.878",
+   "kind": "study"
+  },
+  "fiske2007": {
+   "t": "Fiske, Cuddy & Glick 2007: Universal dimensions of social cognition, warmth and competence (Trends in Cognitive Sciences)",
+   "u": "https://doi.org/10.1016/j.tics.2006.11.005",
+   "kind": "review"
+  },
+  "kraus2019": {
+   "t": "Kraus et al. 2019: Evidence for the reproduction of social class in brief speech (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1900500116",
+   "kind": "study"
+  },
+  "assor": {
+   "t": "Assor, Roth & Deci 2004: The emotional costs of parents’ conditional regard (Journal of Personality)",
+   "u": "https://doi.org/10.1111/j.0022-3506.2004.00256.x",
+   "kind": "study"
+  },
+  "ambady": {
+   "t": "Ambady & Rosenthal 1992: Thin slices of expressive behaviour as predictors of outcomes (meta-analysis)",
+   "u": "https://doi.org/10.1037/0033-2909.111.2.256",
+   "kind": "review"
+  },
+  "kraus2017b": {
+   "t": "Kraus, Park & Tan 2017: Signs of social class, economic inequality in everyday life (Perspectives on Psychological Science)",
+   "u": "https://doi.org/10.1177/1745691616673192",
+   "kind": "review"
+  },
+  "cuddy2009": {
+   "t": "Cuddy et al. 2009: Stereotype content model across cultures (British J Social Psychology)",
+   "u": "https://doi.org/10.1348/014466608X314935",
+   "kind": "study"
+  },
+  "boothby2018": {
+   "t": "Boothby et al. 2018: The liking gap in conversations (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797618783714",
+   "kind": "study"
+  },
+  "klofstad2012": {
+   "t": "Klofstad, Anderson & Peters 2012: Sounds like a winner, voice pitch and perceived leadership (Proc Royal Society B)",
+   "u": "https://doi.org/10.1098/rspb.2012.0311",
+   "kind": "study"
+  },
+  "ostracism": {
+   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
+   "kind": "review"
+  },
+  "antonakis2011": {
+   "t": "Antonakis, Fenley & Liechti 2011: Can charisma be taught? (Academy of Management Learning & Education)",
+   "u": "https://doi.org/10.5465/amle.2010.0012",
+   "kind": "study"
+  },
+  "orth": {
+   "t": "Orth, Erol & Luciano 2018: Development of self-esteem from age 4 to 94 (meta-analysis)",
+   "u": "https://doi.org/10.1037/bul0000161",
+   "kind": "review"
+  },
+  "stein": {
+   "t": "Stein & Stein 2008: Social anxiety disorder (The Lancet)",
+   "u": "https://doi.org/10.1016/S0140-6736(08)60488-2",
+   "kind": "review"
+  },
+  "gunaydin2017": {
+   "t": "Gunaydin, Selcuk & Zayas 2017: Impressions based on a portrait predict impressions after a live meeting (SPPS)",
+   "u": "https://doi.org/10.1177/1948550616662123",
+   "kind": "study"
+  },
+  "todorov2015": {
+   "t": "Todorov et al. 2015: Social attributions from faces, determinants, consequences, accuracy (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev-psych-113011-143831",
+   "kind": "review"
+  },
+  "markus": {
+   "t": "Markus & Kitayama 1991: Culture and the self (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.98.2.224",
+   "kind": "review"
+  },
+  "kagan": {
+   "t": "Kagan, Reznick & Snidman 1988: Biological bases of childhood shyness (Science)",
+   "u": "https://doi.org/10.1126/science.3353713",
+   "kind": "study"
+  },
+  "ch-m-authority-not-rank": {
+   "t": "Hughes: Authority isn't rank (Ask, Blend)",
+   "u": "ask:ch-m-authority-not-rank",
+   "kind": "teacher"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  }
+ },
+ "order": 110
+}

@@ -377,8 +377,8 @@ function goCross(t,x){
   if(g.href){location.href=g.href;return}
   if(g.scroll){const el=document.getElementById(g.scroll);if(el){if(el.tagName==='DETAILS')el.open=true;flash(el)}return}
   if(g.ask){APP.show('ask');window.HUB&&HUB.askMode&&HUB.askMode(g.ask);setTimeout(()=>{const s=$(`.rtr-seealso [data-rs-go="${t.slug}"]`,$('#tab-ask'));s&&flash(s.parentNode)},200);return}
-  if(g.ap){APP.show('watch');const seg=$('#watchSeg [data-ap]');seg&&seg.click();
-    whenReady(()=>$('#apTopics button[data-ap-t="all"]'),()=>{const all=$('#apTopics button[data-ap-t="all"]');all&&all.click();const s=$('#apSearch');if(s){s.value=g.ap;s.dispatchEvent(new Event('input',{bubbles:true}))}
+  if(g.ap||g.apt){APP.show('watch');const seg=$('#watchSeg [data-ap]');seg&&seg.click();
+    whenReady(()=>$('#apTopics button[data-ap-t="all"]'),()=>{const tb=$(`#apTopics button[data-ap-t="${g.apt||'all'}"]`)||$('#apTopics button[data-ap-t="all"]');tb&&tb.click();const s=$('#apSearch');if(s){s.value=g.apt?'':g.ap;s.dispatchEvent(new Event('input',{bubbles:true}))}
       setTimeout(()=>{const l=$('#apList');l&&l.scrollIntoView({behavior:'smooth',block:'start'})},150)});return}
   if(g.tab){APP.show(g.tab);setTimeout(()=>{const s=$(`.rtr-seealso [data-rs-go="${t.slug}"]`,$('#tab-'+g.tab));if(s)flash(s.parentNode)},200)}
 }

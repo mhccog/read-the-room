@@ -1,0 +1,1022 @@
+{
+ "slug": "background-cues",
+ "short": "Age & origin",
+ "title": "Age, origin, class and background cues",
+ "group": "People",
+ "kicker": "Research",
+ "added": "2026-12-02",
+ "updated": "2026-12-02",
+ "asked": "Cyrus asked on 2 Dec 2026 (t59u) for deep research, including background, on everything already on Read the Room.",
+ "summary": "What a voice, face or manner can hint about someone’s age, where they’re from, their class, gender or job, and how often those guesses are biased. The short answer: people can estimate some things like age, sex and class from small cues above chance, but group averages never tell you about the individual, and these are the reads most likely to turn into stereotypes. Use them only to ask better questions.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "Five things to carry.",
+   "items": [
+    {
+     "id": "s1",
+     "text": "People estimate age from faces with a typical error of several years, and are worse for older faces and for some expressions.",
+     "tie": "Age guesses are rough. Don’t lean on them.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "background",
+      "face"
+     ],
+     "src": [
+      "voelkle2012"
+     ]
+    },
+    {
+     "id": "s2",
+     "text": "Listeners can estimate a speaker’s age, height and weight from voice alone above chance, but with large errors.",
+     "tie": "Voice gives rough clues, not facts.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "background",
+      "voice"
+     ],
+     "src": [
+      "krauss2002"
+     ]
+    },
+    {
+     "id": "s3",
+     "text": "Social class can be picked up from a few seconds of speech, and listeners used it in hiring decisions in one study.",
+     "tie": "Class cues are real and drive bias. Notice yours.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "background",
+      "voice",
+      "impressions"
+     ],
+     "src": [
+      "kraus2019"
+     ]
+    },
+    {
+     "id": "s4",
+     "text": "Some group stereotypes match averages, but applying them to individuals is often wrong.",
+     "tie": "Group averages never tell you about the person in front of you.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "background"
+     ],
+     "src": [
+      "jussim2015"
+     ]
+    },
+    {
+     "id": "s5",
+     "text": "Vinh Giang teaches FORD topics (family, occupation, recreation, dreams) to learn about someone’s background by asking.",
+     "tie": "Ask, don’t guess.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "background",
+      "rapport"
+     ],
+     "src": [
+      "vg-ford"
+     ],
+     "who": "Vinh Giang"
+    }
+   ]
+  },
+  {
+   "id": "cues",
+   "title": "What can be read",
+   "blurb": "What research says.",
+   "items": [
+    {
+     "id": "c1",
+     "text": "People can tell the sex of a walker from point-light movement alone.",
+     "tie": "Movement carries some background information.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "background",
+      "posture"
+     ],
+     "src": [
+      "kozlowski1977"
+     ]
+    },
+    {
+     "id": "c2",
+     "text": "Accents reliably signal region or first language.",
+     "tie": "An accent tells you where someone learned to speak, nothing more.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "background",
+      "voice"
+     ],
+     "src": [
+      "kinzler2007",
+      "fuertes2012"
+     ]
+    },
+    {
+     "id": "c3",
+     "text": "Class shows in brief behaviour like engagement and self-grooming in conversation.",
+     "tie": "Class shapes behaviour, not worth.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "background",
+      "body"
+     ],
+     "src": [
+      "kraus"
+     ]
+    },
+    {
+     "id": "c4",
+     "text": "Class shapes everyday experience, from clothes to speech to how people expect to be treated.",
+     "tie": "Background matters for understanding someone’s view.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "background"
+     ],
+     "src": [
+      "kraus2017b"
+     ]
+    },
+    {
+     "id": "c5",
+     "text": "Van Edwards notes we read our own group best.",
+     "tie": "Be humble reading other groups.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "background",
+      "emotion"
+     ],
+     "src": [
+      "vve-m-ingroup-reading"
+     ],
+     "who": "Vanessa Van Edwards"
+    }
+   ]
+  },
+  {
+   "id": "bias",
+   "title": "Biases to avoid",
+   "blurb": "This is where reads most often go wrong.",
+   "items": [
+    {
+     "id": "b1",
+     "text": "People are worse at recognising faces of other ethnic groups (the own-race bias).",
+     "tie": "Take extra care with faces from other groups.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "background",
+      "face"
+     ],
+     "src": [
+      "meissner2001"
+     ]
+    },
+    {
+     "id": "b2",
+     "text": "In simulations, people decided faster to shoot armed Black targets and made more errors with unarmed Black targets, a racial bias.",
+     "tie": "Bias affects split-second judgements. Slow down.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "background"
+     ],
+     "src": [
+      "correll2002"
+     ]
+    },
+    {
+     "id": "b3",
+     "text": "Ageism is widespread and often unchallenged.",
+     "tie": "Don’t assume ability from age.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "background"
+     ],
+     "src": [
+      "north2012"
+     ]
+    },
+    {
+     "id": "b4",
+     "text": "Accented speakers are rated lower in status.",
+     "tie": "Accent isn’t ability.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "background",
+      "voice"
+     ],
+     "src": [
+      "fuertes2012"
+     ]
+    },
+    {
+     "id": "b5",
+     "text": "Non-native statements are believed less.",
+     "tie": "Accent isn’t honesty.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "background",
+      "deception"
+     ],
+     "src": [
+      "levari2010"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "Responding kindly",
+   "blurb": "What to do.",
+   "items": [
+    {
+     "id": "k1",
+     "text": "Van Edwards teaches assuming everyone has a fascinating story.",
+     "tie": "Curiosity replaces guessing.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "background",
+      "rapport"
+     ],
+     "src": [
+      "vve-m-assume-a-story"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "k2",
+     "text": "Ask open questions about where people grew up rather than guessing from an accent or look.",
+     "tie": "Let them tell you.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "background",
+      "rapport"
+     ],
+     "src": [
+      "vg-ford"
+     ],
+     "who": "Vinh Giang"
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "What shapes someone’s background cues: genes, home language, class, culture, era and age. Hypotheses to listen for, never labels.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Some features are inherited.",
+     "read": "A hypothesis to listen for: looks tell you about genes, not character.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bf1",
+       "text": "All traits show some genetic influence.",
+       "tie": "Background features are partly inherited.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "plomin2016"
+       ]
+      },
+      {
+       "id": "bf2",
+       "text": "Voice pitch differences have biological roots.",
+       "tie": "Voice reflects body.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "voice"
+       ],
+       "src": [
+        "puts2006"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "Home language shapes accent and vocabulary.",
+     "read": "A hypothesis to listen for: speech reflects home, not intelligence.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bh1",
+       "text": "Vocabulary differences by class are evident at 18 months.",
+       "tie": "Speech reflects opportunity.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "fernald2013"
+       ]
+      },
+      {
+       "id": "bh2",
+       "text": "Newborns’ cries follow their parents’ language.",
+       "tie": "Accent starts before birth.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "voice"
+       ],
+       "src": [
+        "mampe2009"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "Attachment and background cues: little research.",
+     "read": "A hypothesis to listen for: none.",
+     "strength": "none",
+     "items": [
+      {
+       "id": "ba1",
+       "text": "Attachment is moderately stable but changeable.",
+       "tie": "No background link.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "fraley"
+       ]
+      },
+      {
+       "id": "ba2",
+       "text": "No study I found links attachment to background cues.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "fraley"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "Birth order doesn’t shape personality.",
+     "read": "A hypothesis to listen for: none.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bs1",
+       "text": "No meaningful birth-order effect.",
+       "tie": "Ignore.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      },
+      {
+       "id": "bs2",
+       "text": "No research I found links siblings to background cues.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Accent belonging forms early.",
+     "read": "A hypothesis to listen for: accent reflects childhood place.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bc1",
+       "text": "Infants prefer native-accented speakers.",
+       "tie": "Accent belonging is deep.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "voice"
+       ],
+       "src": [
+        "kinzler2007"
+       ]
+      },
+      {
+       "id": "bc2",
+       "text": "Speech sounds are learned in infancy.",
+       "tie": "Accent is early learning.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "voice"
+       ],
+       "src": [
+        "kuhl2004"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "Education shapes speech.",
+     "read": "A hypothesis to listen for: formal speech reflects schooling, not intelligence.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bsc1",
+       "text": "Class is reproduced in speech.",
+       "tie": "Speech reflects education and class.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "voice"
+       ],
+       "src": [
+        "kraus2019"
+       ]
+      },
+      {
+       "id": "bsc2",
+       "text": "No study I found isolates school effects on adult accent.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "kraus2019"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Peers shape accent and slang.",
+     "read": "A hypothesis to listen for: shared speech shows belonging.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bp1",
+       "text": "Language matching shows closeness.",
+       "tie": "Shared style is connection.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "ireland2011"
+       ]
+      },
+      {
+       "id": "bp2",
+       "text": "Exclusion threatens belonging.",
+       "tie": "Hiding an accent may be self-protection.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "stress"
+       ],
+       "src": [
+        "ostracism"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Culture shapes everything here.",
+     "read": "A hypothesis to listen for: always ask, never assume.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bcu1",
+       "text": "Cultures differ in self-views.",
+       "tie": "Background shapes values.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "markus"
+       ]
+      },
+      {
+       "id": "bcu2",
+       "text": "Warmth and competence stereotypes vary by culture.",
+       "tie": "Notice your stereotypes.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "impressions"
+       ],
+       "src": [
+        "cuddy2009"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "Era shapes language and values.",
+     "read": "A hypothesis to listen for: generational language isn’t character.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "be1",
+       "text": "Pronoun use in books shifted towards individualism.",
+       "tie": "Era shapes language.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "twenge2013"
+       ]
+      },
+      {
+       "id": "be2",
+       "text": "Ageism has intergenerational roots.",
+       "tie": "Generational tension is common.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "north2012"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Handle with care. Migration and hardship shape people.",
+     "read": "A hypothesis to listen for: very little.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bl1",
+       "text": "Most people are resilient after trauma.",
+       "tie": "Don’t assume damage.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "stress"
+       ],
+       "src": [
+        "bonanno2004"
+       ]
+      },
+      {
+       "id": "bl2",
+       "text": "Adverse childhood experiences are common.",
+       "tie": "Never read someone’s history.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "felitti"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Jobs leave marks.",
+     "read": "A hypothesis to listen for: job guesses from looks are weak.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bw1",
+       "text": "Uniforms signal roles.",
+       "tie": "Clothes can show a job.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "appearance"
+       ],
+       "src": [
+        "bickman1974"
+       ]
+      },
+      {
+       "id": "bw2",
+       "text": "Hughes teaches role application, people act their role.",
+       "tie": "Re-baseline off-duty.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "background",
+        "posture"
+       ],
+       "src": [
+        "ch-role"
+       ],
+       "who": "Chase Hughes"
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "Age shows in face and voice.",
+     "read": "A hypothesis to listen for: age guesses are rough.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bst1",
+       "text": "Age estimation from faces is less accurate for older faces.",
+       "tie": "Rough guesses only.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "face"
+       ],
+       "src": [
+        "voelkle2012"
+       ]
+      },
+      {
+       "id": "bst2",
+       "text": "Older adults recognise some emotions less accurately.",
+       "tie": "Be clear with older people.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "emotion"
+       ],
+       "src": [
+        "ruffman2008"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Class and language pass down.",
+     "read": "A hypothesis to listen for: background is heritage, not destiny.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bi1",
+       "text": "Class cues are reproduced across generations in speech.",
+       "tie": "Heritage shows.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "voice"
+       ],
+       "src": [
+        "kraus2019"
+       ]
+      },
+      {
+       "id": "bi2",
+       "text": "Home language shapes children’s vocabulary.",
+       "tie": "Language is inherited.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "hoff2003"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "Background isn’t destiny.",
+     "read": "A hypothesis to listen for: people often rise above circumstances.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "br1",
+       "text": "Resilience comes from ordinary resources.",
+       "tie": "Background doesn’t decide outcomes.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "masten"
+       ]
+      },
+      {
+       "id": "br2",
+       "text": "People can change traits with effort.",
+       "tie": "Growth is possible.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "personality"
+       ],
+       "src": [
+        "hudson2015"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-fw",
+   "label": "Listening framework · Region, gender, job and age",
+   "what": "The framework library has region, gender, job and age cards. This opens it filtered to “age”.",
+   "mode": "content",
+   "go": {
+    "href": "framework.html?q=age#fwLibBar"
+   }
+  },
+  {
+   "id": "x-watch",
+   "label": "Watch · Appearance & movement",
+   "what": "1 new evidence card on class cues in speech.",
+   "mode": "content",
+   "go": {
+    "tab": "watch",
+    "ap": "class"
+   }
+  },
+  {
+   "id": "x-ask",
+   "label": "Ask · Blend",
+   "what": "Teachers only, so a “See also” link.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "blend"
+   },
+   "anchor": "#blendPane .lede"
+  },
+  {
+   "id": "x-people",
+   "label": "People categories",
+   "what": "Points tagged mainly Age, origin & background, Voice and First impressions.",
+   "mode": "content",
+   "go": {
+    "scroll": "rs-pc"
+   }
+  },
+  {
+   "id": "x-peopletab",
+   "label": "People · saved people",
+   "what": "A “See also” link: ask about background rather than guessing.",
+   "mode": "link",
+   "go": {
+    "tab": "people"
+   },
+   "anchor": "#tab-people .caveat"
+  }
+ ],
+ "gaps": [
+  "Job-from-appearance guesses have almost no research support.",
+  "Accuracy research uses averages; individuals vary."
+ ],
+ "sources": {
+  "voelkle2012": {
+   "t": "Voelkle et al. 2012: Let me guess how old you are, age, gender and expression in age perception (Psychology and Aging)",
+   "u": "https://doi.org/10.1037/a0025065",
+   "kind": "study"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  },
+  "markus": {
+   "t": "Markus & Kitayama 1991: Culture and the self (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.98.2.224",
+   "kind": "review"
+  },
+  "krauss2002": {
+   "t": "Krauss, Freyberg & Morsella 2002: Inferring speakers’ physical attributes from their voices (JESP)",
+   "u": "https://doi.org/10.1016/S0022-1031(02)00510-3",
+   "kind": "study"
+  },
+  "levari2010": {
+   "t": "Lev-Ari & Keysar 2010: Why don’t we believe non-native speakers?",
+   "u": "https://doi.org/10.1016/j.jesp.2010.05.025",
+   "kind": "study"
+  },
+  "ostracism": {
+   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
+   "kind": "review"
+  },
+  "vve-m-assume-a-story": {
+   "t": "Van Edwards: Assume they have a fascinating story (Ask, Blend)",
+   "u": "ask:vve-m-assume-a-story",
+   "kind": "teacher"
+  },
+  "fuertes2012": {
+   "t": "Fuertes et al. 2012: A meta-analysis of the effects of speakers’ accents on interpersonal evaluations (European J Social Psychology)",
+   "u": "https://doi.org/10.1002/ejsp.862",
+   "kind": "review"
+  },
+  "kraus2017b": {
+   "t": "Kraus, Park & Tan 2017: Signs of social class, economic inequality in everyday life (Perspectives on Psychological Science)",
+   "u": "https://doi.org/10.1177/1745691616673192",
+   "kind": "review"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "hoff2003": {
+   "t": "Hoff 2003: How socioeconomic status affects early vocabulary development via maternal speech (Child Development)",
+   "u": "https://doi.org/10.1111/1467-8624.00612",
+   "kind": "study"
+  },
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "ch-role": {
+   "t": "Hughes: Role application (Ask, Blend)",
+   "u": "ask:ch-role",
+   "kind": "teacher"
+  },
+  "mampe2009": {
+   "t": "Mampe et al. 2009: Newborns’ cry melody is shaped by their native language (Current Biology)",
+   "u": "https://doi.org/10.1016/j.cub.2009.09.064",
+   "kind": "study"
+  },
+  "ruffman2008": {
+   "t": "Ruffman et al. 2008: A meta-analytic review of emotion recognition and ageing (Neuroscience & Biobehavioral Reviews)",
+   "u": "https://doi.org/10.1016/j.neubiorev.2008.01.001",
+   "kind": "review"
+  },
+  "twenge2013": {
+   "t": "Twenge, Campbell & Gentile 2013: Changes in pronoun use in American books 1960–2008 (JCCP)",
+   "u": "https://doi.org/10.1177/0022022112455100",
+   "kind": "study"
+  },
+  "kozlowski1977": {
+   "t": "Kozlowski & Cutting 1977: Recognising the sex of a walker from a point-light display (Perception & Psychophysics)",
+   "u": "https://doi.org/10.3758/BF03198740",
+   "kind": "study"
+  },
+  "plomin2016": {
+   "t": "Plomin et al. 2016: Top 10 replicated findings from behavioral genetics (Perspectives on Psychological Science)",
+   "u": "https://doi.org/10.1177/1745691615617439",
+   "kind": "review"
+  },
+  "cuddy2009": {
+   "t": "Cuddy et al. 2009: Stereotype content model across cultures (British J Social Psychology)",
+   "u": "https://doi.org/10.1348/014466608X314935",
+   "kind": "study"
+  },
+  "vg-ford": {
+   "t": "Vinh Giang: FORD topics (Ask, Blend)",
+   "u": "ask:vg-ford",
+   "kind": "teacher"
+  },
+  "kraus2019": {
+   "t": "Kraus et al. 2019: Evidence for the reproduction of social class in brief speech (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1900500116",
+   "kind": "study"
+  },
+  "ireland2011": {
+   "t": "Ireland et al. 2011: Language style matching predicts relationship initiation and stability (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797610392928",
+   "kind": "study"
+  },
+  "correll2002": {
+   "t": "Correll et al. 2002: The police officer’s dilemma, ethnicity and threat perception (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.83.6.1314",
+   "kind": "study"
+  },
+  "puts2006": {
+   "t": "Puts, Gaulin & Verdolini 2006: Dominance and the evolution of sexual dimorphism in human voice pitch (Evolution and Human Behavior)",
+   "u": "https://doi.org/10.1016/j.evolhumbehav.2005.11.003",
+   "kind": "study"
+  },
+  "bickman1974": {
+   "t": "Bickman 1974: The social power of a uniform (J Applied Social Psychology)",
+   "u": "https://doi.org/10.1111/j.1559-1816.1974.tb02807.x",
+   "kind": "study"
+  },
+  "fernald2013": {
+   "t": "Fernald, Marchman & Weisleder 2013: SES differences in language processing skill and vocabulary are evident at 18 months (Developmental Science)",
+   "u": "https://doi.org/10.1111/desc.12019",
+   "kind": "study"
+  },
+  "felitti": {
+   "t": "Felitti et al. 1998: Adverse childhood experiences and adult health, the ACE study",
+   "u": "https://doi.org/10.1016/S0749-3797(98)00017-8",
+   "kind": "study"
+  },
+  "kraus": {
+   "t": "Kraus & Keltner 2009: Signs of socioeconomic status, a thin-slicing approach (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2008.02251.x",
+   "kind": "study"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "kuhl2004": {
+   "t": "Kuhl 2004: Early language acquisition, cracking the speech code (Nature Reviews Neuroscience)",
+   "u": "https://doi.org/10.1038/nrn1533",
+   "kind": "review"
+  },
+  "jussim2015": {
+   "t": "Jussim, Crawford & Rubinstein 2015: Stereotype (in)accuracy in perceptions of groups and individuals (Current Directions)",
+   "u": "https://doi.org/10.1177/0963721415605257",
+   "kind": "review"
+  },
+  "meissner2001": {
+   "t": "Meissner & Brigham 2001: Thirty years of the own-race bias in memory for faces, a meta-analysis (Psychology, Public Policy, and Law)",
+   "u": "https://doi.org/10.1037/1076-8971.7.1.3",
+   "kind": "review"
+  },
+  "north2012": {
+   "t": "North & Fiske 2012: An inconvenienced youth? Ageism and its potential intergenerational roots (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/a0027843",
+   "kind": "review"
+  },
+  "vve-m-ingroup-reading": {
+   "t": "Van Edwards: You read your own group best (Ask, Blend)",
+   "u": "ask:vve-m-ingroup-reading",
+   "kind": "teacher"
+  },
+  "kinzler2007": {
+   "t": "Kinzler, Dupoux & Spelke 2007: The native language of social cognition (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.0705345104",
+   "kind": "study"
+  },
+  "hudson2015": {
+   "t": "Hudson & Fraley 2015: Volitional personality trait change (JPSP)",
+   "u": "https://doi.org/10.1037/pspp0000021",
+   "kind": "study"
+  }
+ },
+ "order": 130
+}

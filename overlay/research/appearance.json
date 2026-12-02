@@ -1,0 +1,1002 @@
+{
+ "slug": "appearance",
+ "short": "Appearance",
+ "title": "Appearance, clothes and grooming",
+ "group": "Appearance",
+ "kicker": "Research",
+ "added": "2026-12-02",
+ "updated": "2026-12-02",
+ "asked": "Cyrus asked on 2 Dec 2026 (t59u) for deep research, including background, on everything already on Read the Room.",
+ "summary": "What appearance can and can’t tell you, beyond the detailed clothes research already in Watch. The short answer: some visible traits like extraversion and self-presentation show in how people look, and clothes signal status and roles. But looks mainly trigger biases (beauty, height, weight, religion, class), and a change in grooming tells you more than the look itself. The detailed smell, colour, fit and wear research stays in Watch › Clothes research, linked here.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "Five things to carry.",
+   "items": [
+    {
+     "id": "s1",
+     "text": "From a full-length photo, strangers could judge some traits like extraversion and self-esteem above chance, best when people posed naturally.",
+     "tie": "Appearance holds some real clues about outgoing, visible traits.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "appearance",
+      "personality",
+      "impressions"
+     ],
+     "src": [
+      "naumann2009"
+     ]
+    },
+    {
+     "id": "s2",
+     "text": "Narcissism showed in appearance: more expensive, flashy clothes, more makeup and a neat, attractive look.",
+     "tie": "Some self-presentation shows. It’s still a hint, not a diagnosis.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "appearance",
+      "personality"
+     ],
+     "src": [
+      "vazire2008"
+     ]
+    },
+    {
+     "id": "s3",
+     "text": "How people choose to present themselves, for example on social media profiles, tends to reflect their actual personality more than an idealised one.",
+     "tie": "Chosen self-presentation is a real clue. The detailed clothes research lives in Watch › Clothes research.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "appearance",
+      "personality"
+     ],
+     "src": [
+      "back2010"
+     ]
+    },
+    {
+     "id": "s4",
+     "text": "Attractiveness creates a halo: attractive people are judged better across many traits.",
+     "tie": "Notice the halo, then set it aside.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "appearance",
+      "impressions"
+     ],
+     "src": [
+      "eagly1991",
+      "langlois2000"
+     ]
+    },
+    {
+     "id": "s5",
+     "text": "A change in grooming, such as someone usually neat becoming unkempt, may say more than the look itself.",
+     "tie": "Compare with their normal, and check in kindly.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "appearance",
+      "baseline",
+      "care"
+     ],
+     "src": [
+      "ch-baseline"
+     ],
+     "who": "Chase Hughes"
+    }
+   ]
+  },
+  {
+   "id": "signals",
+   "title": "What clothes and looks signal",
+   "blurb": "What research says.",
+   "items": [
+    {
+     "id": "a1",
+     "text": "Wearing luxury brands led people to be seen as higher status and made others more likely to agree to their requests in field experiments.",
+     "tie": "Brands influence how people are treated. They don’t reveal character.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "appearance",
+      "impressions"
+     ],
+     "src": [
+      "nelissen2011"
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "In some settings, breaking dress norms on purpose, like red trainers in a boardroom, signals high status and confidence.",
+     "tie": "Casual dress can be a status move, not carelessness.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "appearance",
+      "impressions"
+     ],
+     "src": [
+      "bellezza2014"
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "Uniforms increase compliance even when they don’t carry real authority.",
+     "tie": "Be aware of uniform authority, especially in scams.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "appearance",
+      "influence"
+     ],
+     "src": [
+      "bickman1974"
+     ]
+    },
+    {
+     "id": "a4",
+     "text": "Wearing a lab coat described as a doctor’s improved attention in one study (enclothed cognition).",
+     "tie": "One study: treat it as tentative.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "appearance"
+     ],
+     "src": [
+      "adam2012"
+     ]
+    },
+    {
+     "id": "a5",
+     "text": "Strangers judged some traits from rooms and offices.",
+     "tie": "Personal spaces and belongings hold clues.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "appearance",
+      "personality"
+     ],
+     "src": [
+      "gosling2002"
+     ]
+    },
+    {
+     "id": "a6",
+     "text": "Hughes teaches lifestyle traits as clues from appearance, to be held lightly.",
+     "tie": "Hunches only.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "appearance",
+      "personality"
+     ],
+     "src": [
+      "ch-lifestyle"
+     ],
+     "who": "Chase Hughes"
+    }
+   ]
+  },
+  {
+   "id": "bias",
+   "title": "Biases to avoid",
+   "blurb": "Where appearance reads go wrong.",
+   "items": [
+    {
+     "id": "b1",
+     "text": "Taller people earn more and are seen as better leaders, a height bias.",
+     "tie": "Height isn’t ability.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "appearance",
+      "impressions"
+     ],
+     "src": [
+      "judge2004"
+     ]
+    },
+    {
+     "id": "b2",
+     "text": "Weight stigma is widespread in work, health care and relationships.",
+     "tie": "Weight isn’t laziness or character.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "appearance",
+      "background"
+     ],
+     "src": [
+      "puhl2009"
+     ]
+    },
+    {
+     "id": "b3",
+     "text": "Women wearing a hijab faced more interpersonal discrimination in job applications.",
+     "tie": "Religious dress tells you about faith, not ability.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "appearance",
+      "background"
+     ],
+     "src": [
+      "ghumman2013"
+     ]
+    },
+    {
+     "id": "b4",
+     "text": "Class shows in dress and behaviour, and biases how people are treated.",
+     "tie": "Don’t judge ability by clothes.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "appearance",
+      "background"
+     ],
+     "src": [
+      "kraus2017b"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "Responding kindly",
+   "blurb": "What to do.",
+   "items": [
+    {
+     "id": "k1",
+     "text": "Van Edwards suggests telling someone kindly and privately about bad breath or body odour.",
+     "tie": "Honesty, privately and kindly.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "appearance",
+      "rapport"
+     ],
+     "src": [
+      "vve-m-awkward-truth"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "k2",
+     "text": "Unexplained weight loss is worth seeing a GP about.",
+     "tie": "Never diagnose; suggest kindly.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "appearance",
+      "care"
+     ],
+     "src": [
+      "nhs_weightloss"
+     ],
+     "care": "gp"
+    },
+    {
+     "id": "k3",
+     "text": "Self-neglect, such as a lasting drop in grooming, can be a sign of depression.",
+     "tie": "A kind check-in, and maybe suggesting a GP.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "appearance",
+      "care"
+     ],
+     "src": [
+      "nhs_dep"
+     ],
+     "care": "gp"
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "What shapes how someone looks: means, class, culture, faith, work, age and health. Hypotheses to listen for, never labels.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Looks are partly inherited, style partly learned.",
+     "read": "A hypothesis to listen for: style may echo family.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bf1",
+       "text": "Personality, which shapes style, is about 40% heritable.",
+       "tie": "Style can reflect temperament.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "appearance",
+        "personality"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      },
+      {
+       "id": "bf2",
+       "text": "No study I found links family to adult clothing style.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "appearance"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "Home shapes grooming habits and class cues.",
+     "read": "A hypothesis to listen for: dress reflects upbringing and means.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bh1",
+       "text": "Class shows in everyday cues, learned at home.",
+       "tie": "Dress reflects background.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "appearance",
+        "background"
+       ],
+       "src": [
+        "kraus2017b"
+       ]
+      },
+      {
+       "id": "bh2",
+       "text": "No study I found links parenting to adult grooming.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "appearance"
+       ],
+       "src": [
+        "kraus2017b"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "Attachment and appearance: little research.",
+     "read": "A hypothesis to listen for: none.",
+     "strength": "none",
+     "items": [
+      {
+       "id": "ba1",
+       "text": "Attachment is moderately stable but changeable.",
+       "tie": "No appearance link.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "appearance"
+       ],
+       "src": [
+        "fraley"
+       ]
+      },
+      {
+       "id": "ba2",
+       "text": "No study I found links attachment to appearance.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "appearance"
+       ],
+       "src": [
+        "fraley"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "Birth order doesn’t shape personality.",
+     "read": "A hypothesis to listen for: none.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bs1",
+       "text": "No meaningful birth-order effect.",
+       "tie": "Ignore.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      },
+      {
+       "id": "bs2",
+       "text": "No research I found links siblings to style.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "appearance"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Attractive children are treated better.",
+     "read": "A hypothesis to listen for: confidence in appearance may reflect childhood treatment.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bc1",
+       "text": "Attractive children are judged and treated more positively.",
+       "tie": "Appearance shapes experience from early on.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "appearance",
+        "impressions"
+       ],
+       "src": [
+        "langlois2000"
+       ]
+      },
+      {
+       "id": "bc2",
+       "text": "Weight stigma starts in childhood.",
+       "tie": "Body image may have early roots.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "appearance",
+        "background"
+       ],
+       "src": [
+        "puhl2009"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "School shapes appearance pressure.",
+     "read": "A hypothesis to listen for: style can be armour.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bsc1",
+       "text": "Self-esteem dips in adolescence.",
+       "tie": "Teen appearance worries are common.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "appearance",
+        "needs"
+       ],
+       "src": [
+        "orth"
+       ]
+      },
+      {
+       "id": "bsc2",
+       "text": "No study I found links school to adult style.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "appearance"
+       ],
+       "src": [
+        "orth"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Peers shape style.",
+     "read": "A hypothesis to listen for: style shows belonging.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bp1",
+       "text": "Exclusion threatens belonging.",
+       "tie": "Fitting in through dress is human.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "appearance",
+        "needs"
+       ],
+       "src": [
+        "ostracism"
+       ]
+      },
+      {
+       "id": "bp2",
+       "text": "Nonconformity can signal status in some groups.",
+       "tie": "Standing out can be deliberate.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "appearance",
+        "impressions"
+       ],
+       "src": [
+        "bellezza2014"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Culture and faith shape dress.",
+     "read": "A hypothesis to listen for: always check background.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bcu1",
+       "text": "Religious dress attracts bias.",
+       "tie": "Dress reflects faith and culture.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "appearance",
+        "background"
+       ],
+       "src": [
+        "ghumman2013"
+       ]
+      },
+      {
+       "id": "bcu2",
+       "text": "Class shapes dress.",
+       "tie": "Don’t judge ability by clothes.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "appearance",
+        "background"
+       ],
+       "src": [
+        "kraus2017b"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "Fashion changes by era.",
+     "read": "A hypothesis to listen for: style may be generational.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "be1",
+       "text": "Luxury branding signals status in the current era.",
+       "tie": "Status symbols change.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "appearance"
+       ],
+       "src": [
+        "nelissen2011"
+       ]
+      },
+      {
+       "id": "be2",
+       "text": "No research I found tracks generational style and personality.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "appearance"
+       ],
+       "src": [
+        "nelissen2011"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Handle with care. Life events change appearance.",
+     "read": "A hypothesis to listen for: a change in grooming is worth a kind check-in.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bl1",
+       "text": "Depression can bring self-neglect.",
+       "tie": "Suggest a GP kindly. Never diagnose.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "appearance",
+        "care"
+       ],
+       "src": [
+        "nhs_dep"
+       ],
+       "care": "gp"
+      },
+      {
+       "id": "bl2",
+       "text": "Most people are resilient.",
+       "tie": "Don’t assume.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress"
+       ],
+       "src": [
+        "bonanno2004"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Work shapes dress.",
+     "read": "A hypothesis to listen for: work clothes are role, not personality.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bw1",
+       "text": "Uniforms carry authority.",
+       "tie": "Work dress is role.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "appearance",
+        "influence"
+       ],
+       "src": [
+        "bickman1974"
+       ]
+      },
+      {
+       "id": "bw2",
+       "text": "Emotional labour includes appearance at work.",
+       "tie": "Work look may be required.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "appearance"
+       ],
+       "src": [
+        "grandey"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "Age and health change appearance.",
+     "read": "A hypothesis to listen for: changes may be health.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bst1",
+       "text": "Perceived age depends on face, gender and expression.",
+       "tie": "Age guesses are rough.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "appearance",
+        "background"
+       ],
+       "src": [
+        "voelkle2012"
+       ]
+      },
+      {
+       "id": "bst2",
+       "text": "Unexplained weight loss is worth a GP.",
+       "tie": "Suggest kindly.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "appearance",
+        "care"
+       ],
+       "src": [
+        "nhs_weightloss"
+       ],
+       "care": "gp"
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Dress traditions pass down.",
+     "read": "A hypothesis to listen for: hold lightly.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bi1",
+       "text": "Class cues pass down generations.",
+       "tie": "Dress reflects heritage.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "appearance",
+        "background"
+       ],
+       "src": [
+        "kraus2017b"
+       ]
+      },
+      {
+       "id": "bi2",
+       "text": "Religious dress is often family tradition.",
+       "tie": "Respect it.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "appearance",
+        "background"
+       ],
+       "src": [
+        "ghumman2013"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "Appearance can reflect self-care.",
+     "read": "A hypothesis to listen for: steady grooming may reflect coping.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "br1",
+       "text": "Resilience comes from ordinary resources.",
+       "tie": "Self-care shows coping.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "appearance",
+        "stress"
+       ],
+       "src": [
+        "masten"
+       ]
+      },
+      {
+       "id": "br2",
+       "text": "Grooming change is a baseline clue.",
+       "tie": "Compare with normal.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "appearance",
+        "baseline"
+       ],
+       "src": [
+        "ch-baseline"
+       ],
+       "who": "Chase Hughes"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-cr",
+   "label": "Watch · Clothes research",
+   "what": "The detailed clothes research (smell, colour, shape and fit, wear) already lives here. Not duplicated: this opens it.",
+   "mode": "content",
+   "go": {
+    "tab": "watch",
+    "apt": "cr"
+   }
+  },
+  {
+   "id": "x-watch",
+   "label": "Watch · Appearance & movement (Clothes)",
+   "what": "The existing clothes, accessories, hair, tattoos and shoes cards.",
+   "mode": "content",
+   "go": {
+    "tab": "watch",
+    "apt": "clothes"
+   }
+  },
+  {
+   "id": "x-ask",
+   "label": "Ask · Blend",
+   "what": "Teachers only, so a “See also” link.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "blend"
+   },
+   "anchor": "#blendPane .lede"
+  },
+  {
+   "id": "x-people",
+   "label": "People categories",
+   "what": "Points tagged mainly Appearance, First impressions, Background and Care.",
+   "mode": "content",
+   "go": {
+    "scroll": "rs-pc"
+   }
+  },
+  {
+   "id": "x-peopletab",
+   "label": "People · saved people",
+   "what": "A “See also” link: note appearance as baseline, and changes.",
+   "mode": "link",
+   "go": {
+    "tab": "people"
+   },
+   "anchor": "#tab-people .caveat"
+  }
+ ],
+ "gaps": [
+  "Few studies link specific clothing to personality reliably.",
+  "No research I found links family or attachment to adult style."
+ ],
+ "sources": {
+  "nelissen2011": {
+   "t": "Nelissen & Meijers 2011: Social benefits of luxury brands as costly signals of wealth and status (Evolution and Human Behavior)",
+   "u": "https://doi.org/10.1016/j.evolhumbehav.2010.12.002",
+   "kind": "study"
+  },
+  "grandey": {
+   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
+   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
+   "kind": "review"
+  },
+  "orth": {
+   "t": "Orth, Erol & Luciano 2018: Development of self-esteem from age 4 to 94 (meta-analysis)",
+   "u": "https://doi.org/10.1037/bul0000161",
+   "kind": "review"
+  },
+  "bickman1974": {
+   "t": "Bickman 1974: The social power of a uniform (J Applied Social Psychology)",
+   "u": "https://doi.org/10.1111/j.1559-1816.1974.tb02807.x",
+   "kind": "study"
+  },
+  "vazire2008": {
+   "t": "Vazire et al. 2008: Portrait of a narcissist, manifestations of narcissism in physical appearance (J Research in Personality)",
+   "u": "https://doi.org/10.1016/j.jrp.2008.06.007",
+   "kind": "study"
+  },
+  "kraus2017b": {
+   "t": "Kraus, Park & Tan 2017: Signs of social class, economic inequality in everyday life (Perspectives on Psychological Science)",
+   "u": "https://doi.org/10.1177/1745691616673192",
+   "kind": "review"
+  },
+  "ch-baseline": {
+   "t": "Hughes: baseline and change (Ask, Blend)",
+   "u": "ask:ch-baseline",
+   "kind": "teacher"
+  },
+  "back2010": {
+   "t": "Back et al. 2010: Facebook profiles reflect actual personality, not self-idealisation (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797609360756",
+   "kind": "study"
+  },
+  "ostracism": {
+   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
+   "kind": "review"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "vve-m-awkward-truth": {
+   "t": "Van Edwards: Telling someone about bad breath or body odour (Ask, Blend)",
+   "u": "ask:vve-m-awkward-truth",
+   "kind": "teacher"
+  },
+  "gosling2002": {
+   "t": "Gosling et al. 2002: A room with a cue, personality judgments based on offices and bedrooms (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.82.3.379",
+   "kind": "study"
+  },
+  "judge2004": {
+   "t": "Judge & Cable 2004: The effect of physical height on workplace success and income (J Applied Psychology)",
+   "u": "https://doi.org/10.1037/0021-9010.89.3.428",
+   "kind": "review"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "puhl2009": {
+   "t": "Puhl & Heuer 2009: The stigma of obesity, a review and update (Obesity)",
+   "u": "https://doi.org/10.1038/oby.2008.636",
+   "kind": "review"
+  },
+  "naumann2009": {
+   "t": "Naumann et al. 2009: Personality judgments based on physical appearance (PSPB)",
+   "u": "https://doi.org/10.1177/0146167209346309",
+   "kind": "study"
+  },
+  "eagly1991": {
+   "t": "Eagly et al. 1991: What is beautiful is good, but…, a meta-analysis (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.110.1.109",
+   "kind": "review"
+  },
+  "voelkle2012": {
+   "t": "Voelkle et al. 2012: Let me guess how old you are, age, gender and expression in age perception (Psychology and Aging)",
+   "u": "https://doi.org/10.1037/a0025065",
+   "kind": "study"
+  },
+  "ch-lifestyle": {
+   "t": "Hughes: Lifestyle traits (Ask, Blend)",
+   "u": "ask:ch-lifestyle",
+   "kind": "teacher"
+  },
+  "ghumman2013": {
+   "t": "Ghumman & Ryan 2013: Not welcome here, discrimination towards women who wear the Muslim headscarf (Human Relations)",
+   "u": "https://doi.org/10.1177/0018726712469540",
+   "kind": "study"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  },
+  "adam2012": {
+   "t": "Adam & Galinsky 2012: Enclothed cognition (JESP)",
+   "u": "https://doi.org/10.1016/j.jesp.2012.02.008",
+   "kind": "study"
+  },
+  "nhs_weightloss": {
+   "t": "NHS: Unintentional weight loss",
+   "u": "https://www.nhs.uk/conditions/unintentional-weight-loss/",
+   "kind": "clinical"
+  },
+  "nhs_dep": {
+   "t": "NHS: Symptoms of depression in adults",
+   "u": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/",
+   "kind": "clinical"
+  },
+  "langlois2000": {
+   "t": "Langlois et al. 2000: Maxims or myths of beauty? A meta-analytic and theoretical review (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.126.3.390",
+   "kind": "review"
+  },
+  "bellezza2014": {
+   "t": "Bellezza, Gino & Keinan 2014: The red sneakers effect, nonconformity as a status signal (J Consumer Research)",
+   "u": "https://doi.org/10.1086/674870",
+   "kind": "study"
+  }
+ },
+ "order": 120
+}

@@ -5464,6 +5464,66 @@
     "voice",
     "emotion"
    ]
+  },
+  {
+   "fmt": "point",
+   "kind": "point",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "stream": "main",
+   "rtr": "impressions",
+   "rtrLabel": "First impressions",
+   "id": "p-im-likinggap",
+   "title": "After a first chat, wondering if they liked you…",
+   "get": "They probably liked you more than you think. People consistently underestimate how much a new conversation partner liked them.",
+   "strength": "strong",
+   "topics": [
+    "impressions"
+   ],
+   "primary": "impressions",
+   "type": "research",
+   "sources": [
+    {
+     "t": "Boothby and colleagues 2018",
+     "u": "https://doi.org/10.1177/0956797618783714"
+    }
+   ],
+   "pcx": [
+    "impressions",
+    "rapport"
+   ]
+  },
+  {
+   "fmt": "point",
+   "kind": "point",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "stream": "main",
+   "rtr": "background-cues",
+   "rtrLabel": "Age & origin",
+   "id": "p-bg-class",
+   "title": "If you hear social class in someone’s voice…",
+   "get": "Listeners pick up class from a few seconds of speech and, in one study, judged higher-class speakers more hireable. That’s a bias to catch, not a read of ability.",
+   "strength": "moderate",
+   "topics": [
+    "talks",
+    "impressions"
+   ],
+   "primary": "talks",
+   "type": "research",
+   "sources": [
+    {
+     "t": "Kraus and colleagues 2019",
+     "u": "https://doi.org/10.1073/pnas.1900500116"
+    }
+   ],
+   "pcx": [
+    "background",
+    "voice",
+    "impressions"
+   ]
   }
  ]
 }
