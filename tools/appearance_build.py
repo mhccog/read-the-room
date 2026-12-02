@@ -23,6 +23,7 @@ rids = [p['id'] for sec in R['sections'] for p in sec['points']] + [p['id'] for 
 assert len(rids) == len(set(rids)), 'duplicate research ids'
 for x in d['items']:
     x['pc'] = tag_item(x, AP_TOPIC)
+    if x.get('pcx'): x['pc'] = [k for k in KEYS if k in x['pc'] or k in x['pcx']]   # forced extra categories (e.g. Research cross-links)
 for sec in R['sections'] + [R['extras']]:
     for p in sec['points']:
         p['pc'] = [k for k in KEYS if k == 'appearance' or k in tag_item(dict(p, title=p.get('text', ''), topics=[]), {}) or (k == 'care' and p.get('care'))]

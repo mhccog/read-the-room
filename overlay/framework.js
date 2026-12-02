@@ -76,7 +76,7 @@ function card(v){
     return `<article class="vcard ap-card ap-point${v.care?' is-care':''}" id="fw-${esc(v.id)}"><div class="vbody">
       <div class="vsrc">${v.care?'When to suggest a GP / be concerned':'If you hear…'}</div>
       <h3>${esc(v.title)}</h3><p class="vsum">${esc(v.get)}</p>${warn(v)}
-      ${badges(v)}<div class="ap-src">${src}</div></div></article>`;
+      ${badges(v)}<div class="ap-src">${src}</div>${v.rtr?`<a class="vext rs-back" href="index.html#r-${esc(v.rtr)}">Read more in Research · ${esc(v.rtrLabel||v.rtr)} →</a>`:''}</div></article>`;
   }
   const href=v.kind==='yt'?'https://www.youtube.com/watch?v='+encodeURIComponent(v.id):v.url;
   let media='';
@@ -208,6 +208,7 @@ function init(){
   sel('#fwFmt',v=>fmt=v);
   const search=$('#fwSearch');
   if(search)search.addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render()});
+  try{const q0=new URLSearchParams(location.search).get('q');if(q0&&search){search.value=q0;q=q0.trim().toLowerCase()}}catch(e){}   // ?q= deep link (Research “Where else this lives”)
   document.addEventListener('click',ev=>{
     const btn=ev.target.closest('.vplay');if(!btn)return;
     const frame=btn.closest('[data-yt]');if(!frame)return;

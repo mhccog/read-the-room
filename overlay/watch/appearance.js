@@ -62,7 +62,7 @@ function card(v){
     return `<article class="vcard ap-card ap-point${v.care?' is-care':''}" id="ap-${esc(v.id)}"><div class="vbody">
       <div class="vsrc">${v.care?'When to suggest a GP / be concerned':'If you see…'}</div>
       <h3>${esc(v.title)}</h3><p class="vsum">${esc(v.get)}</p>${warn(v)}
-      ${badges(v)}<div class="ap-src">${src}</div></div></article>`;
+      ${badges(v)}<div class="ap-src">${src}</div>${v.rtr?`<a class="vext rs-back" href="#r-${esc(v.rtr)}" data-goto="r-${esc(v.rtr)}">Read more in Research · ${esc(v.rtrLabel||v.rtr)} →</a>`:''}</div></article>`;
   }
   const href=v.kind==='yt'?'https://www.youtube.com/watch?v='+v.id:v.url;
   let media='';

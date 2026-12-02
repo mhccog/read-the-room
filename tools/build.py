@@ -207,6 +207,10 @@ import learn_build
 st = learn_build.build(BO, RA, OUT)
 print('learn cards', st['total'], st['by_teacher'], 'with versions', st['with_versions'])
 
+# ---------- 5d. Research sections (tools/research_build.py + overlay/research/*.json) ----------
+import research_build
+print('research', research_build.build(OVER, OUT))
+
 # ---------- 6. Service worker: precache everything ----------
 files = []
 for root, dirs, fs in os.walk(OUT):

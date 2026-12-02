@@ -5098,6 +5098,114 @@
    "who": "",
    "outlet": "Evidence note",
    "note": "A coaching view, not tested profiling."
+  },
+  {
+   "fmt": "point",
+   "kind": "point",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "stream": "main",
+   "rtr": "lisp",
+   "rtrLabel": "Lisps",
+   "id": "p-lisp-impressions",
+   "title": "If someone lisps…",
+   "get": "It tells you how they make one or two sounds, not how clever, confident or capable they are. Listeners still tend to rate speakers who lisp lower on first hearing. That bias is the listener’s to correct.",
+   "strength": "moderate",
+   "topics": [
+    "impressions",
+    "mind"
+   ],
+   "primary": "impressions",
+   "type": "research",
+   "sources": [
+    {
+     "t": "Mowrer, Wahl and Doolan 1978",
+     "u": "https://doi.org/10.1044/jshd.4302.140"
+    },
+    {
+     "t": "Crowe Hall 1991",
+     "u": "https://doi.org/10.1044/0161-1461.2201.334"
+    }
+   ],
+   "pcx": [
+    "voice",
+    "impressions",
+    "personality"
+   ]
+  },
+  {
+   "fmt": "point",
+   "kind": "point",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "stream": "main",
+   "rtr": "lisp",
+   "rtrLabel": "Lisps",
+   "id": "p-lisp-stereotype",
+   "title": "If you catch yourself guessing someone’s sexuality from a lisp…",
+   "get": "That’s a measured listener stereotype, not a cue. Listeners link a lisp with being gay, but their guesses were right only about 56% of the time, and many people who lisp are straight. Set it aside.",
+   "strength": "moderate",
+   "topics": [
+    "impressions"
+   ],
+   "primary": "impressions",
+   "type": "research",
+   "sources": [
+    {
+     "t": "Mack and Munson 2012",
+     "u": "https://doi.org/10.1016/j.wocn.2011.10.002"
+    },
+    {
+     "t": "Van Borsel and Van de Putte 2014",
+     "u": "https://doi.org/10.1007/s10508-014-0262-x"
+    },
+    {
+     "t": "Munson and colleagues 2010",
+     "u": "https://doi.org/10.1016/j.jcomdis.2009.07.002"
+    }
+   ],
+   "pcx": [
+    "voice",
+    "background",
+    "impressions"
+   ]
+  },
+  {
+   "fmt": "point",
+   "kind": "point",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "stream": "main",
+   "rtr": "lisp",
+   "rtrLabel": "Lisps",
+   "id": "p-lisp-sudden",
+   "title": "If someone’s speech suddenly slurs (not a lisp they’ve always had)…",
+   "get": "A long-standing lisp is baseline. Sudden slurred or garbled speech, especially with one side of the face drooping or one arm weak, means call 999, even if it passes. A gradual change in speech is worth gently suggesting a GP.",
+   "topics": [
+    "mind"
+   ],
+   "primary": "mind",
+   "type": "health",
+   "care": true,
+   "note": "A prompt to act kindly, never a diagnosis.",
+   "sources": [
+    {
+     "t": "NHS: Symptoms of a stroke",
+     "u": "https://www.nhs.uk/conditions/stroke/symptoms/"
+    },
+    {
+     "t": "NHS: Dysarthria",
+     "u": "https://www.nhs.uk/conditions/dysarthria/"
+    }
+   ],
+   "pcx": [
+    "voice",
+    "care",
+    "baseline"
+   ]
   }
  ]
 }

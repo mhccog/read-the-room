@@ -2454,6 +2454,112 @@
       "stream": "main",
       "host": "doi.org",
       "note": "The publisher page may ask you to sign in; the DOI is the stable record."
+    },
+    {
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "stream": "main",
+      "rtr": "lisp",
+      "rtrLabel": "Lisps",
+      "id": "p-lisp-baseline",
+      "title": "If they lisp: make it part of their baseline",
+      "get": "A lisp is a fixed part of how someone sounds, and common (about 1 in 4 young adults in one study). Their pauses before s-words, word swaps or a hand near the mouth can be how they’ve always managed it. Compare them only with their own normal.",
+      "strength": "moderate",
+      "heading": "communication",
+      "topics": [
+        "baseline"
+      ],
+      "primary": "baseline",
+      "type": "research",
+      "sources": [
+        {
+          "t": "Van Borsel and colleagues 2007",
+          "u": "https://doi.org/10.1016/j.jcomdis.2006.12.001"
+        },
+        {
+          "t": "Lockenvitz, Oxley and Tetnowski: stigma in adults who lisp",
+          "u": "https://doi.org/10.1558/jircd.21204"
+        }
+      ],
+      "pcx": [
+        "baseline",
+        "voice"
+      ]
+    },
+    {
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "stream": "main",
+      "rtr": "lisp",
+      "rtrLabel": "Lisps",
+      "id": "p-lisp-pauses",
+      "title": "If someone with a lisp pauses or swaps words…",
+      "get": "That’s sound-avoidance, not a deception cue. Across studies, speech errors, filled pauses and silent pauses showed essentially no link with lying. Read change from their normal, in clusters, and ask.",
+      "strength": "strong",
+      "heading": "communication",
+      "topics": [
+        "pace",
+        "baseline"
+      ],
+      "primary": "pace",
+      "type": "research",
+      "sources": [
+        {
+          "t": "DePaulo and colleagues 2003",
+          "u": "https://doi.org/10.1037/0033-2909.129.1.74"
+        },
+        {
+          "t": "Lockenvitz, Oxley and Tetnowski: stigma in adults who lisp",
+          "u": "https://doi.org/10.1558/jircd.21204"
+        }
+      ],
+      "pcx": [
+        "voice",
+        "deception",
+        "words",
+        "baseline"
+      ]
+    },
+    {
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "stream": "main",
+      "rtr": "lisp",
+      "rtrLabel": "Lisps",
+      "id": "p-lisp-gender",
+      "title": "If a lisp makes a man sound ‘gay’ or ‘young’ to you…",
+      "get": "That’s the listener stereotype research has measured. Non-standard s-sounds get rated as younger and gayer, but guesses were barely better than chance. Never use a lisp to guess sexuality or age.",
+      "strength": "moderate",
+      "heading": "communication",
+      "topics": [
+        "gender",
+        "age"
+      ],
+      "primary": "gender",
+      "type": "research",
+      "sources": [
+        {
+          "t": "Mack and Munson 2012",
+          "u": "https://doi.org/10.1016/j.wocn.2011.10.002"
+        },
+        {
+          "t": "Van Borsel and Van de Putte 2014",
+          "u": "https://doi.org/10.1007/s10508-014-0262-x"
+        }
+      ],
+      "pcx": [
+        "voice",
+        "background"
+      ]
     }
   ]
 }
