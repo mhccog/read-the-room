@@ -10708,5 +10708,50 @@
   "basis": "adapted",
   "delivery": "Light, curious tone.",
   "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p745",
+  "need": "acceptance",
+  "feeling": "at ease",
+  "situation": "disagree",
+  "sources": [
+   "VGYT-4xdp590PGKE@0:00:30"
+  ],
+  "text": "Oh, hey, I don't think you realised, but the line goes round the corner.",
+  "technique": "Charitable first guess",
+  "why": "Vinh: assume they didn't notice; it fixes the problem without a fight.",
+  "basis": "adapted",
+  "delivery": "Friendly, matter-of-fact.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p746",
+  "need": "acceptance",
+  "feeling": "understood",
+  "situation": "disagree",
+  "sources": [
+   "VVEYT-fCM4L2ll0YM@0:03:03"
+  ],
+  "text": "We both agree we need this. Let's just work out what makes sense.",
+  "technique": "Start with agreement",
+  "why": "Vanessa (via Gottman): opening on shared ground turns a fight into a discussion.",
+  "basis": "adapted",
+  "delivery": "Calm and warm.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p747",
+  "need": "approval",
+  "feeling": "appreciated",
+  "situation": "rapport",
+  "sources": [
+   "VVEYT-fCM4L2ll0YM@0:05:06"
+  ],
+  "text": "This isn't really about the sock. I'd love to feel appreciated for the laundry.",
+  "technique": "Name what is underneath",
+  "why": "Vanessa: talk about the real need, not the surface issue.",
+  "basis": "adapted",
+  "delivery": "Light, honest tone.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
  }
 ]
