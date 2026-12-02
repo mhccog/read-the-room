@@ -123,7 +123,7 @@ function renderCues(){
   const q=$('#cueSearch').value.toLowerCase().trim();
   const list=BO.cues.filter(c=>(region==='All'||c.r===region)&&(!q||(c.n+' '+c.m+' '+c.r).toLowerCase().includes(q)));
   $('#cueList').innerHTML=`<div class="legend">${lvl.map((l,i)=>`<span><i class="dot s${i}"></i>${l}${i?' stress':''}</span>`).join('')}</div>`+
-   (list.map(c=>`<div class="cue"><i class="dot s${c.s}"></i><div><b>${esc(c.n)}</b><div class="m">${esc(c.m)}</div><div class="ref">${esc(c.r)} · ${lvl[c.s]}${c.s?' stress':''}${c.drs?` · rated ${c.drs}/4 on the book's deception scale`:''} · p. ${esc(c.p)}</div>${cueActs(c)}</div></div>`).join('')||'<div class="empty">No cues match.</div>');
+   (list.map(c=>`<div class="cue"><i class="dot s${c.s}"></i><div><b>${esc(c.n)}</b><div class="m">${esc(c.m)}</div><div class="ref">${esc(c.r)} · ${lvl[c.s]}${c.s?' stress':''}${c.drs?` · rated ${c.drs}/4 on the book's deception scale`:''} · ${c.y?`<a href="https://www.youtube.com/watch?v=${esc(c.y)}&t=${c.yt||1}" target="_blank" rel="noopener">Hughes video</a>`:'p. '+esc(c.p)}</div>${cueActs(c)}</div></div>`).join('')||'<div class="empty">No cues match.</div>');
   figList=list.filter(c=>has3d(c)||hasPhoto(c)).map(c=>BO.cues.indexOf(c));
   $$('[data-fig]').forEach(b=>b.onclick=()=>openFig(+b.dataset.fig,'3d'));
   $$('[data-photo]').forEach(b=>b.onclick=()=>openFig(+b.dataset.photo,'photo'));
@@ -182,7 +182,7 @@ function openFig(i,mode){
   mode=mode||figMode;if(mode==='3d'&&!b3)mode='photo';if(mode==='photo'&&!ph.length)mode='3d';figMode=mode;
   const same=figIdx===i;figIdx=i;
   if(!el.classList.contains('open')){clearTimeout(figHide);el.classList.add('open');document.body.classList.add('fig-open');requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add('shown')));history.pushState({fig:1},'')}
-  $('#figName').textContent=c.n;$('#figMeta').textContent=`${c.r} · ${lvl[c.s]}${c.s?' stress':''} · p. ${c.p}`;
+  $('#figName').textContent=c.n;$('#figMeta').textContent=`${c.r} · ${lvl[c.s]}${c.s?' stress':''} · ${c.y?'Hughes video':'p. '+c.p}`;
   $('#figMeaning').innerHTML=`<b>What it can mean:</b> ${esc(c.m)}`;
   const pos=figList.indexOf(i);$('#figPrev').disabled=pos<=0;$('#figNext').disabled=pos<0||pos>=figList.length-1;
   const seg=$('#figSeg');seg.hidden=!(b3&&ph.length);seg.dataset.mode=mode;
@@ -228,7 +228,7 @@ function renderTalk(){
 
 /* ---------- about ---------- */
 $('#infoBtn').onclick=()=>dialog(`<h3 style="margin-top:0">About this guide</h3>
-<p>A pocket study aid built from <b>Chase Hughes, <i>The Behavior Ops Manual</i></b>. Everything here is summarised in my own words, with book page references (p.), so you can go back to the source. All credit for the frameworks goes to Hughes. Buy the book for the full depth.</p>
+<p>A pocket study aid built from <b>Chase Hughes, <i>The Behavior Ops Manual</i></b>. Everything here is summarised in my own words, with book page references (p.), so you can go back to the source. All credit for the frameworks goes to Hughes. Buy the book for the full depth. A few Body cues come from his own YouTube and Behavior Panel videos and link to them.</p>
 <p><b>Covered:</b> the Six-Minute X-Ray (Needs, Decision, Values maps, sensory words, pronouns), body-language cues and the Behavioral Table of Elements, elicitation, de-escalation, rapport and the 25-week drills.</p>
 <p><b>Ethics:</b> use this to understand people and connect better, not to manipulate them. Covert-coercion material from the book (interrogation, false-memory and "enhanced" tactics) is deliberately left out. No single cue proves a lie. Always baseline, look for clusters, and consider context.</p>
 <p class="caveat">Your saved people stay in this browser only. Nothing is sent anywhere.</p>`);

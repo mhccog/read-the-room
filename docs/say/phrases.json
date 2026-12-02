@@ -10123,5 +10123,50 @@
   "basis": "adapted",
   "delivery": "Warm, open posture, real smile if you feel it.",
   "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p706",
+  "need": "acceptance",
+  "feeling": "included",
+  "situation": "opener",
+  "sources": [
+   "VVEYT-Wnyb7AK9rOU@0:01:50"
+  ],
+  "text": "Hey, it's been forever. I was just thinking about you. What's new? Let's catch up soon.",
+  "technique": "Reconnect by text",
+  "why": "Vanessa: name the gap, show you thought of them, and suggest a catch-up.",
+  "basis": "adapted",
+  "delivery": "Warm and simple; follow up with a real time.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p707",
+  "need": "any",
+  "feeling": "curious",
+  "situation": "opener",
+  "sources": [
+   "VGYT-BddvcGLVnR8@0:01:31"
+  ],
+  "text": "What's something interesting that's happened to you in the last few weeks?",
+  "technique": "Back-pocket question",
+  "why": "Vinh: keep a few questions ready so you don't go blank with someone new.",
+  "basis": "adapted",
+  "delivery": "Relaxed and curious; give your own answer too.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p708",
+  "need": "acceptance",
+  "feeling": "understood",
+  "situation": "rapport",
+  "sources": [
+   "VVEYT-DSoLJvGmHfY@0:00:40"
+  ],
+  "text": "Growing up, how did your family show love?",
+  "technique": "Couple question",
+  "why": "Vanessa: break the logistics-only habit with a question you don't normally ask.",
+  "basis": "adapted",
+  "delivery": "Unhurried; listen without fixing.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
  }
 ]

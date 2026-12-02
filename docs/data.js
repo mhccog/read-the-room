@@ -1,5 +1,6 @@
 // All content summarised in our own words from Chase Hughes, "The Behavior Ops Manual" (2023).
 // Page refs (p.) are book page numbers. This is a study aid, not a reproduction of the book.
+// A few Body cues (marked y:) come from Hughes's own YouTube and Behavior Panel videos; they link to the video instead of a page.
 window.BO = {};
 
 BO.needs = {
@@ -158,6 +159,8 @@ BO.cues = [
  {r:"Eyes",n:"Looks to one side for good memories",m:"Gestural Hemispheric Tendency — note their 'positive side'.",s:0,p:"309"},
  {r:"Eyes",n:"Squint",m:"Stress, disagreement, disbelief or deep concentration.",s:1,p:"236"},
  {r:"Eyes",n:"Eyelid rub",m:"Wants to stop thinking about something.",s:2,p:"264",drs:"2.5"},
+ {r:"Eyes",n:"Eyes close while they talk",m:"With a neutral face: shutting out an uncomfortable topic. With lifted posture and raised brows: often a touch of false humility.",s:2,p:"",y:"R6i1-MPgxN4",yt:1},
+ {r:"Eyes",n:"Everyone glances at one person while laughing",m:"That's who the group looks to in that moment. A status hint, not a fixed rank.",s:0,p:"",y:"A-da1pIzpzE",yt:1},
  // Face
  {r:"Face",n:"Lip compression",m:"Holding back an opinion. The topic matters.",s:2,p:"315",drs:"2.0"},
  {r:"Face",n:"Lips pulled in / bitten",m:"Uncertainty, needs reassurance.",s:2,p:"230"},
@@ -173,6 +176,8 @@ BO.cues = [
  {r:"Face",n:"Flushing",m:"Embarrassment, guilt, fear or arousal.",s:1,p:"229"},
  {r:"Face",n:"Head tilt",m:"Open, curious, friendly.",s:0,p:"222"},
  {r:"Face",n:"Chin thrust",m:"Challenge or irritation (cultural meanings vary).",s:2,p:"223"},
+ {r:"Face",n:"Lines from years of one expression",m:"Crow's feet from real smiles, a crease between the brows from frequent anger. A hint about habitual mood, never a verdict.",s:0,p:"",y:"qELO9QHDvTQ",yt:1},
+ {r:"Face",n:"Flat reaction to your good news",m:"A friend who's glad for you shows real joy. A flat 'oh, cool' or a smirk is one clue about the friendship, never proof.",s:1,p:"",y:"AvpTLRNDEqU",yt:2011},
  // Neck/shoulders
  {r:"Neck & shoulders",n:"Throat touch",m:"Doubt, needs reassurance, fear.",s:2,p:"341"},
  {r:"Neck & shoulders",n:"Throat rises / hard swallow",m:"Stress as a question lands.",s:2,p:"340"},
@@ -182,6 +187,7 @@ BO.cues = [
  {r:"Neck & shoulders",n:"Shoulders drop",m:"Comfort — you've relaxed them.",s:0,p:"327"},
  {r:"Neck & shoulders",n:"Dominant shoulder pulls back",m:"Strong disagreement.",s:3,p:"325"},
  {r:"Neck & shoulders",n:"Turtling (shoulders up, head down)",m:"Fear.",s:2,p:"226"},
+ {r:"Neck & shoulders",n:"Neck and soft spots left open",m:"Comfort. Fear guards the neck and sides; ease leaves them open. Rule out cold and habit first.",s:0,p:"",y:"9YTM4S0DBSs",yt:1},
  // Arms & hands
  {r:"Arms & hands",n:"Arms crossed (relaxed fingers)",m:"Usually means nothing — often comfort. Don't over-read.",s:0,p:"320"},
  {r:"Arms & hands",n:"Self-hug (palms on body)",m:"Self-soothing, needs reassurance.",s:2,p:"320"},
@@ -201,6 +207,8 @@ BO.cues = [
  {r:"Arms & hands",n:"Grooming (hair, lint, straighten up)",m:"Interest, wants to look good — usually positive outside interrogation.",s:1,p:"329"},
  {r:"Arms & hands",n:"Back of neck rub",m:"Stress or deep thought.",s:2,p:"255"},
  {r:"Arms & hands",n:"Arm or object as a barrier",m:"Feels slightly threatened or wants distance.",s:2,p:"328",drs:"3.0"},
+ {r:"Arms & hands",n:"Gestures land on the key words",m:"Illustrators in step with their tone usually fit what they say. Off-beat ones are a reason to listen more closely, not a verdict.",s:0,p:"",y:"5xamOpiZMFg",yt:526},
+ {r:"Arms & hands",n:"Movements suddenly speed up",m:"Fear or adrenaline. Compare with their normal pace.",s:2,p:"",y:"VJXN4lceqvw",yt:1},
  // Torso
  {r:"Torso & breathing",n:"Leans toward you",m:"Interest.",s:0,p:"260"},
  {r:"Torso & breathing",n:"Leans away",m:"Less interest, comfort or trust — or higher status.",s:1,p:"260"},
@@ -209,6 +217,8 @@ BO.cues = [
  {r:"Torso & breathing",n:"Chest → belly breathing",m:"They relaxed — this topic matters to them.",s:0,p:"326"},
  {r:"Torso & breathing",n:"Freeze",m:"High mental load — managing a story or fear.",s:3,p:"249",drs:"3.5"},
  {r:"Torso & breathing",n:"Ventilating (collar pull, hair off neck)",m:"Heat from stress.",s:2,p:"232",drs:"3.0"},
+ {r:"Torso & breathing",n:"Body draws in, then opens out",m:"Arms, legs and shoulders pulling together: pulling in. Loosening and spreading: comfort returning. The change matters most.",s:1,p:"",y:"2Dp3Opon9g4",yt:301},
+ {r:"Torso & breathing",n:"Leans in towards the group",m:"Often needs something from the conversation. Leaning back can be comfort or higher status.",s:0,p:"",y:"A-da1pIzpzE",yt:1},
  // Legs & feet
  {r:"Legs & feet",n:"Feet point at you",m:"Engaged with you.",s:0,p:"324"},
  {r:"Legs & feet",n:"Feet turn to the exit",m:"Wants to leave.",s:2,p:"324"},
@@ -227,6 +237,8 @@ BO.cues = [
  {r:"Objects",n:"Tosses own things around",m:"Careless, aloof attitude.",s:1,p:"267"},
  {r:"Objects",n:"Moves furniture to suit them",m:"Comfortable taking charge of the space.",s:0,p:"266"},
  {r:"Objects",n:"Watch check",m:"Wants to leave / time pressure.",s:1,p:"267"},
+ {r:"Objects",n:"Barrier comes off (jacket undone, cup moved aside)",m:"A point of comfort: they're starting to open up. Several people doing it together says the room has relaxed.",s:0,p:"",y:"5xamOpiZMFg",yt:882},
+ {r:"Objects",n:"Straightens or moves things for no reason",m:"'Adapting': looking for a sense of control. Fidgeting burns off energy; adapting seeks control.",s:2,p:"",y:"e2K96QIMVwM",yt:1},
  // Voice & words
  {r:"Voice & words",n:"Unusual pause before answering",m:"Building the answer. Compare to their normal pauses.",s:3,p:"331",drs:"4.0"},
  {r:"Voice & words",n:"Repeats your whole question back",m:"Buying time (a partial repeat is just clarifying).",s:3,p:"331"},
@@ -244,7 +256,8 @@ BO.cues = [
  {r:"Voice & words",n:"Keeps apologising",m:"Over-apologising — something else is weighing on them.",s:2,p:"336"},
  {r:"Voice & words",n:"Confesses something small",m:"Mini-confession — park it, stay on the main topic.",s:2,p:"337"},
  {r:"Voice & words",n:"'As far as I know', 'basically'",m:"Exclusions — only meaningful if they should know.",s:3,p:"338",drs:"4.0"},
- {r:"Voice & words",n:"Perfect step-by-step timeline",m:"Rehearsed — real emotional stories start with the big moment. Ask for it in reverse.",s:3,p:"339",drs:"4.0"}
+ {r:"Voice & words",n:"Perfect step-by-step timeline",m:"Rehearsed — real emotional stories start with the big moment. Ask for it in reverse.",s:3,p:"339",drs:"4.0"},
+ {r:"Voice & words",n:"A big answer to a small question",m:"May be answering a worry nobody raised. Stay curious: nerves, culture and personality can do this too.",s:2,p:"",y:"CoCu_SH4z3Q",yt:1236}
 ];
 
 BO.goals = [
