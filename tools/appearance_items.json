@@ -5399,6 +5399,71 @@
     "posture",
     "impressions"
    ]
+  },
+  {
+   "fmt": "point",
+   "kind": "point",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "stream": "main",
+   "rtr": "voice",
+   "rtrLabel": "Voice",
+   "id": "p-vo-accent",
+   "title": "If someone has a strong or foreign accent…",
+   "get": "It tells you about where they grew up, not their ability or honesty. Listeners rate accented speakers lower and even find their statements less believable, partly because they’re harder to process. That bias is the listener’s.",
+   "strength": "strong",
+   "topics": [
+    "talks",
+    "impressions"
+   ],
+   "primary": "talks",
+   "type": "research",
+   "sources": [
+    {
+     "t": "Fuertes and colleagues 2012",
+     "u": "https://doi.org/10.1002/ejsp.862"
+    },
+    {
+     "t": "Lev-Ari and Keysar 2010",
+     "u": "https://doi.org/10.1016/j.jesp.2010.05.025"
+    }
+   ],
+   "pcx": [
+    "voice",
+    "background",
+    "deception"
+   ]
+  },
+  {
+   "fmt": "point",
+   "kind": "point",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "stream": "main",
+   "rtr": "voice",
+   "rtrLabel": "Voice",
+   "id": "p-vo-voiceonly",
+   "title": "Want to read how someone feels? Try listening without looking (accent and tone)",
+   "get": "People read others’ feelings more accurately from voice alone than from voice plus face in experiments.",
+   "strength": "moderate",
+   "topics": [
+    "talks",
+    "mind"
+   ],
+   "primary": "talks",
+   "type": "research",
+   "sources": [
+    {
+     "t": "Kraus 2017",
+     "u": "https://doi.org/10.1037/amp0000147"
+    }
+   ],
+   "pcx": [
+    "voice",
+    "emotion"
+   ]
   }
  ]
 }

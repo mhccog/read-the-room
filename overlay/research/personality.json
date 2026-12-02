@@ -1,0 +1,1154 @@
+{
+ "slug": "personality",
+ "short": "Personality",
+ "title": "Personality, values and decision style",
+ "group": "People",
+ "kicker": "Research",
+ "added": "2026-12-02",
+ "updated": "2026-12-02",
+ "asked": "Cyrus asked on 2 Dec 2026 (t59u) for deep research, including background, on everything already on Read the Room.",
+ "summary": "What research says about reading someone’s personality, values and decision style. The short answer: lasting traits are real, measurable (the Big Five) and partly inherited, and people can read some traits like extraversion surprisingly well from small glimpses. But traits shift with age, life and situation, types like Myers-Briggs are weak science, and reads should be listening prompts, not boxes.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "Five things to carry.",
+   "items": [
+    {
+     "id": "s1",
+     "text": "The Big Five traits (openness, conscientiousness, extraversion, agreeableness, neuroticism) show up across questionnaires and how others rate people.",
+     "tie": "A shared, tested vocabulary for personality.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "personality"
+     ],
+     "src": [
+      "mccrae1987"
+     ]
+    },
+    {
+     "id": "s2",
+     "text": "Traits predict important life outcomes such as health and work success about as well as background factors do.",
+     "tie": "Personality matters. But it’s a tendency, not destiny.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "personality"
+     ],
+     "src": [
+      "roberts2007"
+     ]
+    },
+    {
+     "id": "s3",
+     "text": "People act differently in different situations in stable “if-then” patterns, for example warm with friends, reserved with strangers.",
+     "tie": "Read the person in the situation, not as a fixed type.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "personality",
+      "baseline"
+     ],
+     "src": [
+      "mischel1995",
+      "fleeson"
+     ]
+    },
+    {
+     "id": "s4",
+     "text": "Others judge visible traits like extraversion well, even at first meeting, but internal ones like anxiety less well.",
+     "tie": "You can spot outgoing quickly. You can’t see worry as easily.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "personality",
+      "impressions"
+     ],
+     "src": [
+      "borkenau1992",
+      "vazire2010"
+     ]
+    },
+    {
+     "id": "s5",
+     "text": "Van Edwards teaches “speed-reading” the Big Five as hunches to adapt to, not labels.",
+     "tie": "Use it to meet people where they are.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "personality",
+      "rapport"
+     ],
+     "src": [
+      "vve-speed-read"
+     ],
+     "who": "Vanessa Van Edwards"
+    }
+   ]
+  },
+  {
+   "id": "accuracy",
+   "title": "How accurate are personality reads?",
+   "blurb": "What research says.",
+   "items": [
+    {
+     "id": "a1",
+     "text": "Accuracy depends on the judge, the trait, the information and the person judged, and improves with more and better information.",
+     "tie": "Get to know people in varied settings before deciding.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "personality",
+      "impressions"
+     ],
+     "src": [
+      "funder1995"
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "Friends and family can rate someone’s personality as well as or better than the person, especially for visible traits.",
+     "tie": "Others’ views add real information.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "personality"
+     ],
+     "src": [
+      "connelly2010",
+      "vazire2010"
+     ]
+    },
+    {
+     "id": "a3",
+     "text": "Social media profiles reflect actual personality fairly well, not just ideal selves.",
+     "tie": "Online presence gives some real clues.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality",
+      "impressions"
+     ],
+     "src": [
+      "back2010"
+     ]
+    },
+    {
+     "id": "a4",
+     "text": "Strangers judged some traits accurately from people’s bedrooms and offices.",
+     "tie": "Spaces hold clues, like tidiness and openness.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality",
+      "appearance"
+     ],
+     "src": [
+      "gosling2002"
+     ]
+    },
+    {
+     "id": "a5",
+     "text": "The Myers-Briggs Type Indicator has poor reliability and its types aren’t well supported.",
+     "tie": "Avoid typing people by four letters.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "personality"
+     ],
+     "src": [
+      "pittenger2005"
+     ]
+    },
+    {
+     "id": "a6",
+     "text": "Dark traits (narcissism, Machiavellianism, psychopathy) overlap but are distinct, measured in ordinary populations.",
+     "tie": "Everyone has some of each. Don’t label people from a few behaviours.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality",
+      "influence"
+     ],
+     "src": [
+      "paulhus2002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "decide",
+   "title": "Values and decision style",
+   "blurb": "Listening prompts.",
+   "items": [
+    {
+     "id": "d1",
+     "text": "Decision styles such as rational, intuitive, dependent, avoidant and spontaneous can be measured and are fairly distinct.",
+     "tie": "Listen for how someone decides, then give them what they need.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality"
+     ],
+     "src": [
+      "scott1995"
+     ]
+    },
+    {
+     "id": "d2",
+     "text": "Hughes teaches decision styles, spoken honestly, as a way to present information the way someone likes to decide.",
+     "tie": "Adapt to help, never to pressure.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "personality",
+      "influence"
+     ],
+     "src": [
+      "ch-decision-style",
+      "all-sincerity"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "d3",
+     "text": "Hughes teaches a values map, asking what someone wants “so I can finally…”.",
+     "tie": "Listen for what matters to them.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "personality",
+      "needs"
+     ],
+     "src": [
+      "ch-values-map"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "d4",
+     "text": "Van Edwards teaches finding someone’s primary value, such as love, status, money or information.",
+     "tie": "A prompt for better questions.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "personality",
+      "needs"
+     ],
+     "src": [
+      "vve-primary-value"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "d5",
+     "text": "Van Edwards suggests asking introverts about context and “interesting” rather than “fun”.",
+     "tie": "Tune questions to the person.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "personality",
+      "rapport"
+     ],
+     "src": [
+      "vve-r-introvert-questions"
+     ],
+     "who": "Vanessa Van Edwards"
+    }
+   ]
+  },
+  {
+   "id": "bias",
+   "title": "Biases to avoid",
+   "blurb": "Where personality reads go wrong.",
+   "items": [
+    {
+     "id": "b1",
+     "text": "People accept vague personality descriptions as accurate (the Barnum effect).",
+     "tie": "If a read fits everyone, it’s not a read.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "personality"
+     ],
+     "src": [
+      "forer"
+     ]
+    },
+    {
+     "id": "b2",
+     "text": "Blaming character over situation is the fundamental attribution error.",
+     "tie": "Check the situation first.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "personality"
+     ],
+     "src": [
+      "gilbert"
+     ]
+    },
+    {
+     "id": "b3",
+     "text": "National personality averages differ a little, but variation within countries is much bigger.",
+     "tie": "Don’t stereotype by nationality.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "personality",
+      "background"
+     ],
+     "src": [
+      "schmitt2007"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "Responding kindly",
+   "blurb": "What to do.",
+   "items": [
+    {
+     "id": "k1",
+     "text": "People can change traits when they want to and work at it.",
+     "tie": "Don’t fix people in a box. Encourage growth.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality"
+     ],
+     "src": [
+      "hudson2015"
+     ]
+    },
+    {
+     "id": "k2",
+     "text": "Van Edwards suggests talking about yourself through stories, not boasts.",
+     "tie": "Show traits, don’t claim them.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "personality",
+      "impressions"
+     ],
+     "src": [
+      "vve-m-trait-stories"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "k3",
+     "text": "Vinh Giang reminds that introvert or extrovert, the voice and skills can be learned.",
+     "tie": "Personality isn’t a ceiling.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "personality",
+      "voice"
+     ],
+     "src": [
+      "vg-m-instrument-not-type"
+     ],
+     "who": "Vinh Giang"
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "What shapes someone’s personality: genes, unique experiences, culture, life events, work and age. Hypotheses to listen for, never labels.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Personality is partly inherited.",
+     "read": "A hypothesis to listen for: some traits run in families.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bf1",
+       "text": "Personality traits are about 40% heritable.",
+       "tie": "Part is built in.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      },
+      {
+       "id": "bf2",
+       "text": "All psychological traits show some genetic influence, and no trait is 100% heritable.",
+       "tie": "Genes and life both matter.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "plomin2016"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "Shared home environment matters less than people think for adult personality.",
+     "read": "A hypothesis to listen for: siblings can be very different.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bh1",
+       "text": "Children in the same family are often very different, because experiences unique to each child matter more than shared home.",
+       "tie": "Don’t assume someone is like their family.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality",
+        "background"
+       ],
+       "src": [
+        "plomin1987"
+       ]
+      },
+      {
+       "id": "bh2",
+       "text": "Parents’ emotion coaching shapes children’s emotional skills.",
+       "tie": "Home shapes skills more than traits.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "personality",
+        "emotion"
+       ],
+       "src": [
+        "gottman1996"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "Attachment shapes relationship style.",
+     "read": "A hypothesis to listen for: closeness preferences vary.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "ba1",
+       "text": "Attachment security is moderately stable but changes.",
+       "tie": "Relationship style can change.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality",
+        "rapport"
+       ],
+       "src": [
+        "fraley"
+       ]
+      },
+      {
+       "id": "ba2",
+       "text": "Adult attachment styles shape love and closeness.",
+       "tie": "Different styles, not better or worse.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "hazan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "Birth order doesn’t shape personality.",
+     "read": "A hypothesis to listen for: none.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bs1",
+       "text": "A study of over 20,000 people found no meaningful birth-order effect on Big Five traits.",
+       "tie": "Ignore birth-order types.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      },
+      {
+       "id": "bs2",
+       "text": "Siblings differ largely due to unique experiences.",
+       "tie": "Each sibling is their own person.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "plomin1987"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Temperament shows early, personality develops.",
+     "read": "A hypothesis to listen for: early temperament can last, but often changes.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bc1",
+       "text": "Childhood temperament links to adult personality, but change is common.",
+       "tie": "Personality develops over life.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "caspi2005"
+       ]
+      },
+      {
+       "id": "bc2",
+       "text": "Inhibited toddlers were more likely to be shy at 7, but many changed.",
+       "tie": "Shy kids aren’t destined to be shy adults.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "kagan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "Adolescence brings personality shifts.",
+     "read": "A hypothesis to listen for: teens dip in some traits, then recover.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bsc1",
+       "text": "Some traits like conscientiousness dip in early adolescence and rise later.",
+       "tie": "Teen personality is in flux.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "soto2011"
+       ]
+      },
+      {
+       "id": "bsc2",
+       "text": "A 50-year study found personality both stable and changing from 16 to 66.",
+       "tie": "People mature.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "damian2019"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Peers shape behaviour more than traits.",
+     "read": "A hypothesis to listen for: people act differently with different groups.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bp1",
+       "text": "Behaviour varies with situations in stable patterns.",
+       "tie": "Read the group context.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "mischel1995"
+       ]
+      },
+      {
+       "id": "bp2",
+       "text": "Rejection-sensitive people react strongly to cues of rejection.",
+       "tie": "A trait shaped partly by experience.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "personality",
+        "stress"
+       ],
+       "src": [
+        "downey"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Culture shapes trait averages and self-views.",
+     "read": "A hypothesis to listen for: check background.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bcu1",
+       "text": "Big Five averages differ slightly across 56 nations.",
+       "tie": "Within-country variation is much bigger.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality",
+        "background"
+       ],
+       "src": [
+        "schmitt2007"
+       ]
+      },
+      {
+       "id": "bcu2",
+       "text": "Cultures differ in independent versus interdependent self-views.",
+       "tie": "Modesty may be culture, not low confidence.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality",
+        "background"
+       ],
+       "src": [
+        "markus"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "Generations differ a little.",
+     "read": "A hypothesis to listen for: generation stereotypes are mostly noise.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "be1",
+       "text": "Anxiety and neuroticism rose across US birth cohorts from the 1950s to 1990s.",
+       "tie": "Era shapes averages.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "personality",
+        "stress"
+       ],
+       "src": [
+        "twenge2000"
+       ]
+      },
+      {
+       "id": "be2",
+       "text": "Claims of rising narcissism are disputed.",
+       "tie": "Don’t stereotype generations.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "trz",
+        "twenge"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Life events can shift traits.",
+     "read": "A hypothesis to listen for: big life changes can change people.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bl1",
+       "text": "Life events like starting work or a relationship are linked with small trait changes.",
+       "tie": "People change through experience.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "bleidorn2018"
+       ]
+      },
+      {
+       "id": "bl2",
+       "text": "Most people show resilience after trauma.",
+       "tie": "Don’t assume damage.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress"
+       ],
+       "src": [
+        "bonanno2004"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Work and adult roles mature personality.",
+     "read": "A hypothesis to listen for: responsibility often brings maturity.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bw1",
+       "text": "Taking on adult roles like work links to rising conscientiousness and stability worldwide.",
+       "tie": "Roles shape people.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality",
+        "background"
+       ],
+       "src": [
+        "bleidorn2013"
+       ]
+      },
+      {
+       "id": "bw2",
+       "text": "Hughes teaches lifestyle traits as clues, held lightly.",
+       "tie": "Hunches, not facts.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "personality",
+        "appearance"
+       ],
+       "src": [
+        "ch-lifestyle"
+       ],
+       "who": "Chase Hughes"
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "Personality matures with age.",
+     "read": "A hypothesis to listen for: older people are often more agreeable and calm.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bst1",
+       "text": "On average, people become more conscientious, agreeable and emotionally stable with age.",
+       "tie": "Age brings maturity.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "roberts2006"
+       ]
+      },
+      {
+       "id": "bst2",
+       "text": "Health conditions like dementia can change personality.",
+       "tie": "Sudden personality change is worth suggesting a GP.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "personality",
+        "care"
+       ],
+       "src": [
+        "nhs_dementia"
+       ],
+       "care": "gp"
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Traits pass on partly through genes.",
+     "read": "A hypothesis to listen for: family resemblance is partial.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bi1",
+       "text": "Heritability is substantial but not total.",
+       "tie": "Family similarity is partial.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      },
+      {
+       "id": "bi2",
+       "text": "Non-shared environment explains why siblings differ.",
+       "tie": "Each person is unique.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "plomin1987"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "People can change traits.",
+     "read": "A hypothesis to listen for: growth is possible.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "br1",
+       "text": "People who want to change traits can, with effort.",
+       "tie": "Encourage growth.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "hudson2015"
+       ]
+      },
+      {
+       "id": "br2",
+       "text": "Resilience comes from ordinary resources.",
+       "tie": "Steadiness is often a strength.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality",
+        "stress"
+       ],
+       "src": [
+        "masten"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-talk",
+   "label": "Talk · decision styles and values",
+   "what": "Hughes only, so a “See also” link above the decision styles.",
+   "mode": "link",
+   "go": {
+    "tab": "talk"
+   },
+   "anchor": "#decList"
+  },
+  {
+   "id": "x-fw",
+   "label": "Listening framework · Personality",
+   "what": "The framework library has personality cards. This opens it filtered to “personality”.",
+   "mode": "content",
+   "go": {
+    "href": "framework.html?q=personality#fwLibBar"
+   }
+  },
+  {
+   "id": "x-ask",
+   "label": "Ask · Blend",
+   "what": "Teachers only, so a “See also” link.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "blend"
+   },
+   "anchor": "#blendPane .lede"
+  },
+  {
+   "id": "x-people",
+   "label": "People categories",
+   "what": "Points tagged mainly Personality, Needs, First impressions and Background.",
+   "mode": "content",
+   "go": {
+    "scroll": "rs-pc"
+   }
+  },
+  {
+   "id": "x-peopletab",
+   "label": "People · saved people",
+   "what": "A “See also” link: note traits as hunches, not boxes.",
+   "mode": "link",
+   "go": {
+    "tab": "people"
+   },
+   "anchor": "#tab-people .caveat"
+  }
+ ],
+ "gaps": [
+  "Decision-style research is less developed than Big Five research.",
+  "Practitioner speed-reading isn’t tested for accuracy."
+ ],
+ "sources": {
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "caspi2005": {
+   "t": "Caspi, Roberts & Shiner 2005: Personality development, stability and change (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.55.090902.141913",
+   "kind": "review"
+  },
+  "plomin1987": {
+   "t": "Plomin & Daniels 1987: Why are children in the same family so different from one another? (Behavioral and Brain Sciences)",
+   "u": "https://doi.org/10.1017/S0140525X00055941",
+   "kind": "review"
+  },
+  "connelly2010": {
+   "t": "Connelly & Ones 2010: Another perspective on personality, observers’ accuracy, a meta-analysis (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/a0021212",
+   "kind": "review"
+  },
+  "vve-r-introvert-questions": {
+   "t": "Van Edwards: Talking with an introvert? Start with context, swap 'fun' for 'interesting', and (Ask, Blend)",
+   "u": "ask:vve-r-introvert-questions",
+   "kind": "teacher"
+  },
+  "hudson2015": {
+   "t": "Hudson & Fraley 2015: Volitional personality trait change (JPSP)",
+   "u": "https://doi.org/10.1037/pspp0000021",
+   "kind": "study"
+  },
+  "twenge": {
+   "t": "Twenge et al. 2008: Egos inflating over time, narcissism in college students (Journal of Personality)",
+   "u": "https://doi.org/10.1111/j.1467-6494.2008.00507.x",
+   "kind": "study"
+  },
+  "plomin2016": {
+   "t": "Plomin et al. 2016: Top 10 replicated findings from behavioral genetics (Perspectives on Psychological Science)",
+   "u": "https://doi.org/10.1177/1745691615617439",
+   "kind": "review"
+  },
+  "ch-values-map": {
+   "t": "Hughes: Values Map: \"so I can finally…\" (Ask, Blend)",
+   "u": "ask:ch-values-map",
+   "kind": "teacher"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "trz": {
+   "t": "Trzesniewski, Donnellan & Robins 2008: Do today’s young people really think they are so extraordinary? (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2008.02065.x",
+   "kind": "study"
+  },
+  "vve-speed-read": {
+   "t": "Van Edwards: Speed-Reading personality (Big Five) (Ask, Blend)",
+   "u": "ask:vve-speed-read",
+   "kind": "teacher"
+  },
+  "bleidorn2018": {
+   "t": "Bleidorn, Hopwood & Lucas 2018: Life events and personality trait change (Journal of Personality)",
+   "u": "https://doi.org/10.1111/jopy.12286",
+   "kind": "review"
+  },
+  "nhs_dementia": {
+   "t": "NHS: Symptoms of dementia",
+   "u": "https://www.nhs.uk/conditions/dementia/symptoms-and-diagnosis/symptoms/",
+   "kind": "clinical"
+  },
+  "bleidorn2013": {
+   "t": "Bleidorn et al. 2013: Personality maturation around the world, social investment theory (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797613498396",
+   "kind": "study"
+  },
+  "fleeson": {
+   "t": "Fleeson 2001: Traits as density distributions of states (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.80.6.1011",
+   "kind": "study"
+  },
+  "mccrae1987": {
+   "t": "McCrae & Costa 1987: Validation of the five-factor model across instruments and observers (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.52.1.81",
+   "kind": "study"
+  },
+  "borkenau1992": {
+   "t": "Borkenau & Liebler 1992: Trait inferences, sources of validity at zero acquaintance (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.62.4.645",
+   "kind": "study"
+  },
+  "schmitt2007": {
+   "t": "Schmitt et al. 2007: The geographic distribution of Big Five personality traits across 56 nations (JCCP)",
+   "u": "https://doi.org/10.1177/0022022106297299",
+   "kind": "study"
+  },
+  "hazan": {
+   "t": "Hazan & Shaver 1987: Romantic love conceptualised as an attachment process (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.52.3.511",
+   "kind": "study"
+  },
+  "paulhus2002": {
+   "t": "Paulhus & Williams 2002: The Dark Triad of personality (J Research in Personality)",
+   "u": "https://doi.org/10.1016/S0092-6566(02)00505-6",
+   "kind": "study"
+  },
+  "damian2019": {
+   "t": "Damian et al. 2019: Sixteen going on sixty-six, a 50-year study of personality stability and change (JPSP)",
+   "u": "https://doi.org/10.1037/pspp0000210",
+   "kind": "study"
+  },
+  "ch-decision-style": {
+   "t": "Hughes: decision styles, spoken honestly (Ask, Blend)",
+   "u": "ask:ch-decision-style",
+   "kind": "teacher"
+  },
+  "gilbert": {
+   "t": "Gilbert & Malone 1995: The correspondence bias (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.117.1.21",
+   "kind": "review"
+  },
+  "vg-m-instrument-not-type": {
+   "t": "Vinh Giang: Introvert or extrovert, the instrument is the same (Ask, Blend)",
+   "u": "ask:vg-m-instrument-not-type",
+   "kind": "teacher"
+  },
+  "roberts2006": {
+   "t": "Roberts, Walton & Viechtbauer 2006: Patterns of mean-level change in personality traits across the life course (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.132.1.1",
+   "kind": "review"
+  },
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "pittenger2005": {
+   "t": "Pittenger 2005: Cautionary comments regarding the Myers-Briggs Type Indicator (Consulting Psychology Journal)",
+   "u": "https://doi.org/10.1037/1065-9293.57.3.210",
+   "kind": "review"
+  },
+  "forer": {
+   "t": "Forer 1949: The fallacy of personal validation (the Barnum effect)",
+   "u": "https://doi.org/10.1037/h0059240",
+   "kind": "study"
+  },
+  "all-sincerity": {
+   "t": "Read the Room: the sincerity test (Ask, Blend)",
+   "u": "ask:all-sincerity",
+   "kind": "teacher"
+  },
+  "vve-m-trait-stories": {
+   "t": "Van Edwards: Talk about yourself through stories, not boasts (Ask, Blend)",
+   "u": "ask:vve-m-trait-stories",
+   "kind": "teacher"
+  },
+  "twenge2000": {
+   "t": "Twenge 2000: The age of anxiety? Birth cohort change in anxiety and neuroticism (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.79.6.1007",
+   "kind": "review"
+  },
+  "roberts2007": {
+   "t": "Roberts et al. 2007: The power of personality (Perspectives on Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1745-6916.2007.00047.x",
+   "kind": "review"
+  },
+  "mischel1995": {
+   "t": "Mischel & Shoda 1995: A cognitive-affective system theory of personality (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.102.2.246",
+   "kind": "review"
+  },
+  "back2010": {
+   "t": "Back et al. 2010: Facebook profiles reflect actual personality, not self-idealisation (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797609360756",
+   "kind": "study"
+  },
+  "scott1995": {
+   "t": "Scott & Bruce 1995: Decision-making style, development and assessment of a new measure (Educational and Psychological Measurement)",
+   "u": "https://doi.org/10.1177/0013164495055005017",
+   "kind": "study"
+  },
+  "gottman1996": {
+   "t": "Gottman, Katz & Hooven 1996: Parental meta-emotion philosophy and children’s emotional life (J Family Psychology)",
+   "u": "https://doi.org/10.1037/0893-3200.10.3.243",
+   "kind": "study"
+  },
+  "markus": {
+   "t": "Markus & Kitayama 1991: Culture and the self (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.98.2.224",
+   "kind": "review"
+  },
+  "funder1995": {
+   "t": "Funder 1995: On the accuracy of personality judgment, a realistic approach (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.102.4.652",
+   "kind": "review"
+  },
+  "gosling2002": {
+   "t": "Gosling et al. 2002: A room with a cue, personality judgments based on offices and bedrooms (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.82.3.379",
+   "kind": "study"
+  },
+  "vazire2010": {
+   "t": "Vazire 2010: Who knows what about a person? The self–other knowledge asymmetry (JPSP)",
+   "u": "https://doi.org/10.1037/a0017908",
+   "kind": "study"
+  },
+  "vve-primary-value": {
+   "t": "Van Edwards: Primary Value (Ask, Blend)",
+   "u": "ask:vve-primary-value",
+   "kind": "teacher"
+  },
+  "ch-lifestyle": {
+   "t": "Hughes: Lifestyle traits (Ask, Blend)",
+   "u": "ask:ch-lifestyle",
+   "kind": "teacher"
+  },
+  "downey": {
+   "t": "Downey & Feldman 1996: Rejection sensitivity in close relationships (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.70.6.1327",
+   "kind": "study"
+  },
+  "kagan": {
+   "t": "Kagan, Reznick & Snidman 1988: Biological bases of childhood shyness (Science)",
+   "u": "https://doi.org/10.1126/science.3353713",
+   "kind": "study"
+  },
+  "soto2011": {
+   "t": "Soto et al. 2011: Age differences in personality traits from 10 to 65 (JPSP)",
+   "u": "https://doi.org/10.1037/a0021717",
+   "kind": "study"
+  }
+ },
+ "order": 100
+}

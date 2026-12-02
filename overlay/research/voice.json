@@ -1,0 +1,1175 @@
+{
+ "slug": "voice",
+ "short": "Voice",
+ "title": "Voice, tone and accent",
+ "group": "Voice & words",
+ "kicker": "Research",
+ "added": "2026-12-02",
+ "updated": "2026-12-02",
+ "asked": "Cyrus asked on 2 Dec 2026 (t59u) for deep research, including background, on everything already on Read the Room.",
+ "summary": "What a voice, its pitch, pace, pauses, laughter and accent, can and can’t tell you. The short answer: voices carry emotion well, sometimes better than faces, and people judge personality and status from a single “hello”. But those judgements are often biased, especially about accents. Listen for change from someone’s normal and for feeling, not for verdicts.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "Five things to carry.",
+   "items": [
+    {
+     "id": "s1",
+     "text": "Emotions are communicated through the voice about as accurately as through the face, through pitch, loudness, pace and voice quality.",
+     "tie": "Listen to how they say it, not just what they say.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "voice",
+      "emotion"
+     ],
+     "src": [
+      "juslin2003",
+      "scherer2003"
+     ]
+    },
+    {
+     "id": "s2",
+     "text": "People were more accurate at reading others’ feelings when they could only hear them than when they could see and hear them.",
+     "tie": "On a hard call, close your eyes and listen.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "kraus2017"
+     ]
+    },
+    {
+     "id": "s3",
+     "text": "Listeners form personality impressions, like trustworthiness and dominance, from a single word, and they agree with each other, but agreement isn’t accuracy.",
+     "tie": "Your voice read of a stranger is fast and often biased. Hold it loosely.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "impressions"
+     ],
+     "src": [
+      "mcaleer2014"
+     ]
+    },
+    {
+     "id": "s4",
+     "text": "Speakers with non-standard or foreign accents are rated lower on status and sometimes on credibility, a listener bias.",
+     "tie": "An accent tells you about someone’s background, not their ability or honesty.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "voice",
+      "background",
+      "deception"
+     ],
+     "src": [
+      "fuertes2012",
+      "levari2010"
+     ]
+    },
+    {
+     "id": "s5",
+     "text": "Vinh Giang teaches listening with “vocal radar”: tone, pace, volume, pauses and melody, and noticing change.",
+     "tie": "Notice when their voice shifts from its normal, then ask.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "voice",
+      "baseline"
+     ],
+     "src": [
+      "vg-vocal-radar",
+      "ch-baseline"
+     ],
+     "who": "Vinh Giang, Hughes"
+    }
+   ]
+  },
+  {
+   "id": "cues",
+   "title": "What the voice carries",
+   "blurb": "What research says.",
+   "items": [
+    {
+     "id": "v1",
+     "text": "Anger and joy tend to come with higher pitch, louder voice and faster speech, and sadness with lower, quieter, slower speech.",
+     "tie": "A broad guide. Always compare with their normal.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "voice",
+      "emotion",
+      "baseline"
+     ],
+     "src": [
+      "banse1996",
+      "juslin2003"
+     ]
+    },
+    {
+     "id": "v2",
+     "text": "People recognise vocal emotions across cultures above chance, but best within their own culture.",
+     "tie": "You hear your own group best.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "voice",
+      "background",
+      "emotion"
+     ],
+     "src": [
+      "laukka2021"
+     ]
+    },
+    {
+     "id": "v3",
+     "text": "Lower-pitched voices are heard as more dominant, and in experiments, as better leaders.",
+     "tie": "That’s listener bias. Pitch says nothing about real ability.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "impressions"
+     ],
+     "src": [
+      "puts2006",
+      "klofstad2012"
+     ]
+    },
+    {
+     "id": "v4",
+     "text": "“Uh” and “um” are used to signal a coming delay. They’re part of normal speech planning.",
+     "tie": "Fillers mean thinking, not lying.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "voice",
+      "words",
+      "deception"
+     ],
+     "src": [
+      "clark2002"
+     ]
+    },
+    {
+     "id": "v5",
+     "text": "Laughter mostly happens at the end of phrases in ordinary conversation, and is more about connection than jokes.",
+     "tie": "Shared laughter is a rapport signal.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "rapport"
+     ],
+     "src": [
+      "provine1993"
+     ]
+    },
+    {
+     "id": "v6",
+     "text": "Listeners in 24 societies could tell friends from strangers by how they laughed together.",
+     "tie": "Laughter carries closeness.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "rapport",
+      "background"
+     ],
+     "src": [
+      "bryant2016"
+     ]
+    },
+    {
+     "id": "v7",
+     "text": "Hughes teaches noticing tonality and pauses, especially when a voice goes up at the end of a statement.",
+     "tie": "A rising tone can mean uncertainty or seeking approval. Ask, don’t assume.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "voice",
+      "needs"
+     ],
+     "src": [
+      "ch-tonality"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "v8",
+     "text": "Vinh Giang teaches that your face drives your tone. Smiling changes how your voice sounds.",
+     "tie": "You can hear a smile, and so can they.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "voice",
+      "face"
+     ],
+     "src": [
+      "vg-tonality"
+     ],
+     "who": "Vinh Giang"
+    }
+   ]
+  },
+  {
+   "id": "bias",
+   "title": "Biases to avoid",
+   "blurb": "Where voice reads go wrong.",
+   "items": [
+    {
+     "id": "b1",
+     "text": "Statements in a foreign accent were rated less truthful, partly because they’re harder to process.",
+     "tie": "Don’t confuse effort to understand with doubt about honesty.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "deception",
+      "background"
+     ],
+     "src": [
+      "levari2010"
+     ]
+    },
+    {
+     "id": "b2",
+     "text": "Young women using vocal fry were rated less competent and hireable in one study.",
+     "tie": "Voice style biases are about listeners.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "impressions",
+      "background"
+     ],
+     "src": [
+      "anderson2014"
+     ]
+    },
+    {
+     "id": "b3",
+     "text": "Children prefer people who speak their own language and accent from infancy.",
+     "tie": "Accent bias starts early. Notice your own.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "voice",
+      "background"
+     ],
+     "src": [
+      "kinzler2007"
+     ]
+    },
+    {
+     "id": "b4",
+     "text": "Sleep loss can flatten intonation and make speech less fluent.",
+     "tie": "A flat voice may be tiredness.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "stress",
+      "baseline"
+     ],
+     "src": [
+      "harrison"
+     ]
+    },
+    {
+     "id": "b5",
+     "text": "Depression is linked with slower, flatter, quieter speech in research.",
+     "tie": "A lasting change in someone you know may be worth a kind check-in.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "care"
+     ],
+     "src": [
+      "cummins2015"
+     ],
+     "care": "gp"
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "Responding kindly",
+   "blurb": "What to do.",
+   "items": [
+    {
+     "id": "k1",
+     "text": "Vinh Giang teaches calming someone by matching their pace, then slowing.",
+     "tie": "Your voice can settle theirs.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "voice",
+      "stress"
+     ],
+     "src": [
+      "vg-calm-pace"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "k2",
+     "text": "Van Edwards teaches saying hello on the out-breath for a calmer, lower voice.",
+     "tie": "Helps you sound relaxed.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "voice",
+      "stress"
+     ],
+     "src": [
+      "vve-m-outbreath-hello"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "k3",
+     "text": "Van Edwards notes that a warm voice comes mostly from warm content.",
+     "tie": "Say kind things and your voice follows.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "voice",
+      "rapport"
+     ],
+     "src": [
+      "vve-m-warm-voice"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "k4",
+     "text": "Hoarseness lasting more than 3 weeks is worth seeing a GP about.",
+     "tie": "Never diagnose; suggest kindly.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "voice",
+      "care"
+     ],
+     "src": [
+      "nhs_hoarse"
+     ],
+     "care": "gp"
+    },
+    {
+     "id": "k5",
+     "text": "Sudden slurred speech may be a stroke. Call 999.",
+     "tie": "Act FAST.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "voice",
+      "care"
+     ],
+     "src": [
+      "nhs_stroke"
+     ],
+     "care": "urgent"
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "What shapes someone’s voice: body, home language, accent, culture, work and health. Hypotheses to listen for, never labels.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Voice is partly physical inheritance.",
+     "read": "A hypothesis to listen for: a deep or high voice may be built in, not attitude.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bf1",
+       "text": "Personality, including expressiveness, is about 40% heritable.",
+       "tie": "A lively voice may be temperament.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "personality"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      },
+      {
+       "id": "bf2",
+       "text": "Voice pitch differences between men and women are large and linked to biology.",
+       "tie": "Pitch is mostly body, not character.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "puts2006"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "Melody of speech is learned very early at home.",
+     "read": "A hypothesis to listen for: speech rhythm and accent reflect the home language.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bh1",
+       "text": "Newborns’ cries already follow the melody of their parents’ language.",
+       "tie": "Voice melody is learned before birth.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "mampe2009"
+       ]
+      },
+      {
+       "id": "bh2",
+       "text": "Infants tune into the sounds of the language around them in the first year.",
+       "tie": "Accent starts in infancy.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "kuhl2004"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "Attachment and voice: little research.",
+     "read": "A hypothesis to listen for: none.",
+     "strength": "none",
+     "items": [
+      {
+       "id": "ba1",
+       "text": "Attachment is moderately stable but changeable.",
+       "tie": "Comfort speaking up can grow with trust.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "rapport"
+       ],
+       "src": [
+        "fraley"
+       ]
+      },
+      {
+       "id": "ba2",
+       "text": "No study I found links attachment style to voice.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "voice"
+       ],
+       "src": [
+        "fraley"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "Birth order doesn’t shape personality.",
+     "read": "A hypothesis to listen for: none.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bs1",
+       "text": "No meaningful birth-order effect on personality.",
+       "tie": "Ignore.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      },
+      {
+       "id": "bs2",
+       "text": "No research I found links siblings to adult voice style.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "voice"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Accent and speech habits form in childhood.",
+     "read": "A hypothesis to listen for: accent reflects where they grew up, not class or ability.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bc1",
+       "text": "Children prefer native-accented speakers early.",
+       "tie": "Accent belonging is deep.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "kinzler2007"
+       ]
+      },
+      {
+       "id": "bc2",
+       "text": "Speech sound learning is shaped by early exposure.",
+       "tie": "Accent is learned early and hard to change.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "kuhl2004"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "School can bring accent pressure.",
+     "read": "A hypothesis to listen for: a changed or hidden accent may reflect pressure to fit in.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bsc1",
+       "text": "Accent bias affects how speakers are evaluated.",
+       "tie": "Some people adjust their accent to avoid bias.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "fuertes2012"
+       ]
+      },
+      {
+       "id": "bsc2",
+       "text": "Social anxiety often starts in adolescence and can quieten voices.",
+       "tie": "A quiet voice may be long-standing anxiety.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "stress"
+       ],
+       "src": [
+        "stein"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Peers shape speech style.",
+     "read": "A hypothesis to listen for: shared slang or accent shows belonging.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bp1",
+       "text": "People adjust their speech to match people they like.",
+       "tie": "Matching speech shows connection.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "voice",
+        "words",
+        "rapport"
+       ],
+       "src": [
+        "ireland2011"
+       ]
+      },
+      {
+       "id": "bp2",
+       "text": "Exclusion threatens belonging.",
+       "tie": "Some voices go quiet after rejection.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "stress"
+       ],
+       "src": [
+        "ostracism"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Culture shapes vocal expression and accent judgments.",
+     "read": "A hypothesis to listen for: loud or quiet may be cultural.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bcu1",
+       "text": "Vocal emotion recognition has an in-group advantage.",
+       "tie": "Be humble reading voices from other cultures.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "laukka2021"
+       ]
+      },
+      {
+       "id": "bcu2",
+       "text": "Accents are judged differently, often by status.",
+       "tie": "Accent judgments reflect listener bias.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "fuertes2012"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "Era shapes voice styles, like vocal fry and uptalk.",
+     "read": "A hypothesis to listen for: generational voice habits aren’t attitude.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "be1",
+       "text": "Vocal fry is judged negatively in hiring for young women.",
+       "tie": "Era trends invite bias.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "anderson2014"
+       ]
+      },
+      {
+       "id": "be2",
+       "text": "No research I found tracks generational voice changes reliably.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "voice"
+       ],
+       "src": [
+        "anderson2014"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Handle with care. Trauma can affect voice.",
+     "read": "A hypothesis to listen for: a flat voice may be numbness.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bl1",
+       "text": "PTSD can involve emotional numbing and being on edge.",
+       "tie": "If they struggle, it may be worth suggesting a GP.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "voice",
+        "care"
+       ],
+       "src": [
+        "nhs_ptsd"
+       ],
+       "care": "gp"
+      },
+      {
+       "id": "bl2",
+       "text": "Most people are resilient after trauma.",
+       "tie": "Don’t assume damage.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress"
+       ],
+       "src": [
+        "bonanno2004"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Jobs train voices.",
+     "read": "A hypothesis to listen for: a “phone voice” or presenter voice is work, not personality.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bw1",
+       "text": "Emotional labour includes managing voice at work.",
+       "tie": "Work voice is performance.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "emotion"
+       ],
+       "src": [
+        "grandey"
+       ]
+      },
+      {
+       "id": "bw2",
+       "text": "Vinh Giang teaches that your vocal image is earned through practice.",
+       "tie": "Trained voices are learned skills.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "voice",
+        "impressions"
+       ],
+       "src": [
+        "vg-m-vocal-image"
+       ],
+       "who": "Vinh Giang"
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "Age and health change voices.",
+     "read": "A hypothesis to listen for: voice changes may be health.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bst1",
+       "text": "Depression can slow and flatten speech.",
+       "tie": "Lasting change may be worth a GP suggestion.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "voice",
+        "care"
+       ],
+       "src": [
+        "cummins2015"
+       ],
+       "care": "gp"
+      },
+      {
+       "id": "bst2",
+       "text": "Parkinson’s can make the voice quieter and flatter.",
+       "tie": "Suggest a GP if new. Never diagnose.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "voice",
+        "care"
+       ],
+       "src": [
+        "nhs_parkinsons"
+       ],
+       "care": "gp"
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Accent and melody pass down generations.",
+     "read": "A hypothesis to listen for: accent is family heritage.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bi1",
+       "text": "Infants absorb the melody of their parents’ language.",
+       "tie": "Voice melody is inherited culturally.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "mampe2009"
+       ]
+      },
+      {
+       "id": "bi2",
+       "text": "Parents’ expressiveness shapes children’s.",
+       "tie": "Voice style may echo parents.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "eisenberg"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "Steady voices can reflect coping.",
+     "read": "A hypothesis to listen for: calm is often a strength.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "br1",
+       "text": "Resilience comes from ordinary resources.",
+       "tie": "A calm voice may be coping well.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "stress"
+       ],
+       "src": [
+        "masten"
+       ]
+      },
+      {
+       "id": "br2",
+       "text": "Vinh Giang teaches the voice as an instrument anyone can learn to play.",
+       "tie": "Voice skills grow.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "voice"
+       ],
+       "src": [
+        "vg-instrument"
+       ],
+       "who": "Vinh Giang"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-fw",
+   "label": "Listening framework · Pitch, pace, volume, melody",
+   "what": "The framework library is the voice and words library. This opens it filtered to “pitch”.",
+   "mode": "content",
+   "go": {
+    "href": "framework.html?q=pitch#fwLibBar"
+   }
+  },
+  {
+   "id": "x-watch",
+   "label": "Watch · Appearance & movement",
+   "what": "2 evidence cards: voice-only listening and accent bias.",
+   "mode": "content",
+   "go": {
+    "tab": "watch",
+    "ap": "accent"
+   }
+  },
+  {
+   "id": "x-body",
+   "label": "Body · cues (Voice & words region)",
+   "what": "Hughes only, so a “See also” link under the cue caveat.",
+   "mode": "link",
+   "go": {
+    "tab": "cues"
+   },
+   "anchor": "#tab-cues .caveat"
+  },
+  {
+   "id": "x-ask",
+   "label": "Ask · Blend",
+   "what": "Teachers only, so a “See also” link.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "blend"
+   },
+   "anchor": "#blendPane .lede"
+  },
+  {
+   "id": "x-people",
+   "label": "People categories",
+   "what": "Points tagged mainly Voice, Emotion, Background and First impressions.",
+   "mode": "content",
+   "go": {
+    "scroll": "rs-pc"
+   }
+  },
+  {
+   "id": "x-peopletab",
+   "label": "People · saved people",
+   "what": "A “See also” link: note voice as baseline.",
+   "mode": "link",
+   "go": {
+    "tab": "people"
+   },
+   "anchor": "#tab-people .caveat"
+  }
+ ],
+ "gaps": [
+  "Voice cues to emotion are averages. Individual voices vary a lot.",
+  "Little research on family or attachment and voice."
+ ],
+ "sources": {
+  "nhs_parkinsons": {
+   "t": "NHS: Parkinson’s disease symptoms",
+   "u": "https://www.nhs.uk/conditions/parkinsons-disease/symptoms/",
+   "kind": "clinical"
+  },
+  "ostracism": {
+   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
+   "kind": "review"
+  },
+  "ch-tonality": {
+   "t": "Hughes: Tonality and pauses (Hughes) (Ask, Blend)",
+   "u": "ask:ch-tonality",
+   "kind": "teacher"
+  },
+  "nhs_hoarse": {
+   "t": "NHS: Hoarse voice",
+   "u": "https://www.nhs.uk/conditions/hoarse-voice/",
+   "kind": "clinical"
+  },
+  "grandey": {
+   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
+   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
+   "kind": "review"
+  },
+  "vg-vocal-radar": {
+   "t": "Vinh Giang: Vocal radar: the five vocal signals (Ask, Blend)",
+   "u": "ask:vg-vocal-radar",
+   "kind": "teacher"
+  },
+  "ireland2011": {
+   "t": "Ireland et al. 2011: Language style matching predicts relationship initiation and stability (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797610392928",
+   "kind": "study"
+  },
+  "nhs_stroke": {
+   "t": "NHS: Stroke symptoms (act FAST)",
+   "u": "https://www.nhs.uk/conditions/stroke/symptoms/",
+   "kind": "clinical"
+  },
+  "vg-calm-pace": {
+   "t": "Vinh Giang: Calm someone by matching, then slowing (Ask, Blend)",
+   "u": "ask:vg-calm-pace",
+   "kind": "teacher"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "vve-m-outbreath-hello": {
+   "t": "Van Edwards: Say hello on the out-breath (Ask, Blend)",
+   "u": "ask:vve-m-outbreath-hello",
+   "kind": "teacher"
+  },
+  "cummins2015": {
+   "t": "Cummins et al. 2015: A review of depression and suicide risk assessment using speech analysis (Speech Communication)",
+   "u": "https://doi.org/10.1016/j.specom.2015.03.004",
+   "kind": "review"
+  },
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "puts2006": {
+   "t": "Puts, Gaulin & Verdolini 2006: Dominance and the evolution of sexual dimorphism in human voice pitch (Evolution and Human Behavior)",
+   "u": "https://doi.org/10.1016/j.evolhumbehav.2005.11.003",
+   "kind": "study"
+  },
+  "kraus2017": {
+   "t": "Kraus 2017: Voice-only communication enhances empathic accuracy (American Psychologist)",
+   "u": "https://doi.org/10.1037/amp0000147",
+   "kind": "study"
+  },
+  "provine1993": {
+   "t": "Provine 1993: Laughter punctuates speech (Ethology)",
+   "u": "https://doi.org/10.1111/j.1439-0310.1993.tb00478.x",
+   "kind": "study"
+  },
+  "vg-instrument": {
+   "t": "Vinh Giang: Your voice is an instrument (Ask, Blend)",
+   "u": "ask:vg-instrument",
+   "kind": "teacher"
+  },
+  "laukka2021": {
+   "t": "Laukka & Elfenbein 2021: Cross-cultural emotion recognition and in-group advantage in vocal expression, a meta-analysis (Emotion Review)",
+   "u": "https://doi.org/10.1177/1754073919897295",
+   "kind": "review"
+  },
+  "clark2002": {
+   "t": "Clark & Fox Tree 2002: Using uh and um in spontaneous speaking (Cognition)",
+   "u": "https://doi.org/10.1016/S0010-0277(02)00017-3",
+   "kind": "study"
+  },
+  "levari2010": {
+   "t": "Lev-Ari & Keysar 2010: Why don’t we believe non-native speakers?",
+   "u": "https://doi.org/10.1016/j.jesp.2010.05.025",
+   "kind": "study"
+  },
+  "anderson2014": {
+   "t": "Anderson, Klofstad, Mayew & Venkatachalam 2014: Vocal fry may undermine the success of young women in the labour market (PLoS ONE)",
+   "u": "https://doi.org/10.1371/journal.pone.0097506",
+   "kind": "study"
+  },
+  "banse1996": {
+   "t": "Banse & Scherer 1996: Acoustic profiles in vocal emotion expression (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.70.3.614",
+   "kind": "study"
+  },
+  "bryant2016": {
+   "t": "Bryant et al. 2016: Detecting affiliation in colaughter across 24 societies (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1524993113",
+   "kind": "study"
+  },
+  "mcaleer2014": {
+   "t": "McAleer, Todorov & Belin 2014: How do you say ‘hello’? Personality impressions from brief novel voices (PLoS ONE)",
+   "u": "https://doi.org/10.1371/journal.pone.0090779",
+   "kind": "study"
+  },
+  "vg-m-vocal-image": {
+   "t": "Vinh Giang: Your vocal image is earned (Ask, Blend)",
+   "u": "ask:vg-m-vocal-image",
+   "kind": "teacher"
+  },
+  "nhs_ptsd": {
+   "t": "NHS: Post-traumatic stress disorder (PTSD) symptoms",
+   "u": "https://www.nhs.uk/mental-health/conditions/post-traumatic-stress-disorder-ptsd/symptoms/",
+   "kind": "clinical"
+  },
+  "vve-m-warm-voice": {
+   "t": "Van Edwards: Warm voice comes from what you say (Ask, Blend)",
+   "u": "ask:vve-m-warm-voice",
+   "kind": "teacher"
+  },
+  "fuertes2012": {
+   "t": "Fuertes et al. 2012: A meta-analysis of the effects of speakers’ accents on interpersonal evaluations (European J Social Psychology)",
+   "u": "https://doi.org/10.1002/ejsp.862",
+   "kind": "review"
+  },
+  "kuhl2004": {
+   "t": "Kuhl 2004: Early language acquisition, cracking the speech code (Nature Reviews Neuroscience)",
+   "u": "https://doi.org/10.1038/nrn1533",
+   "kind": "review"
+  },
+  "ch-baseline": {
+   "t": "Hughes: baseline and change (Ask, Blend)",
+   "u": "ask:ch-baseline",
+   "kind": "teacher"
+  },
+  "stein": {
+   "t": "Stein & Stein 2008: Social anxiety disorder (The Lancet)",
+   "u": "https://doi.org/10.1016/S0140-6736(08)60488-2",
+   "kind": "review"
+  },
+  "scherer2003": {
+   "t": "Scherer 2003: Vocal communication of emotion, a review of research paradigms (Speech Communication)",
+   "u": "https://doi.org/10.1016/S0167-6393(02)00084-5",
+   "kind": "review"
+  },
+  "klofstad2012": {
+   "t": "Klofstad, Anderson & Peters 2012: Sounds like a winner, voice pitch and perceived leadership (Proc Royal Society B)",
+   "u": "https://doi.org/10.1098/rspb.2012.0311",
+   "kind": "study"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  },
+  "juslin2003": {
+   "t": "Juslin & Laukka 2003: Communication of emotions in vocal expression and music performance (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.129.5.770",
+   "kind": "review"
+  },
+  "vg-tonality": {
+   "t": "Vinh Giang: Tonality: your face drives your tone (Ask, Blend)",
+   "u": "ask:vg-tonality",
+   "kind": "teacher"
+  },
+  "kinzler2007": {
+   "t": "Kinzler, Dupoux & Spelke 2007: The native language of social cognition (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.0705345104",
+   "kind": "study"
+  },
+  "mampe2009": {
+   "t": "Mampe et al. 2009: Newborns’ cry melody is shaped by their native language (Current Biology)",
+   "u": "https://doi.org/10.1016/j.cub.2009.09.064",
+   "kind": "study"
+  },
+  "eisenberg": {
+   "t": "Eisenberg, Cumberland & Spinrad 1998: Parental socialization of emotion (Psychological Inquiry)",
+   "u": "https://doi.org/10.1207/s15327965pli0904_1",
+   "kind": "review"
+  },
+  "harrison": {
+   "t": "Harrison & Horne 1997: Sleep deprivation affects speech (Sleep)",
+   "u": "https://doi.org/10.1093/sleep/20.10.871",
+   "kind": "study"
+  }
+ },
+ "order": 70
+}

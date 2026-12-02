@@ -1,0 +1,1114 @@
+{
+ "slug": "words",
+ "short": "Words",
+ "title": "Pronouns, words and language style",
+ "group": "Voice & words",
+ "kicker": "Research",
+ "added": "2026-12-02",
+ "updated": "2026-12-02",
+ "asked": "Cyrus asked on 2 Dec 2026 (t59u) for deep research, including background, on everything already on Read the Room.",
+ "summary": "What the words people choose, such as pronouns, hedges, tense and style, can tell you. The short answer: small “function words” like I, we and the carry real signals about attention, status and mood across many people, but the effects are small, so in one conversation they’re prompts to listen, never proof. Language style also shifts with culture, gender, age and setting.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "Five things to carry.",
+   "items": [
+    {
+     "id": "s1",
+     "text": "How people talk, especially small words like pronouns and articles, reflects attention, mood and relationships, on average across many people.",
+     "tie": "Word choice is a clue to what someone is focused on.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words"
+     ],
+     "src": [
+      "pennebaker2003",
+      "tausczik2010"
+     ]
+    },
+    {
+     "id": "s2",
+     "text": "Effects are small. One person’s word use in one conversation can’t be read like a test.",
+     "tie": "Use word patterns as prompts to ask, not conclusions.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "tausczik2010",
+      "hauch2015"
+     ]
+    },
+    {
+     "id": "s3",
+     "text": "Linguistic cues to lying exist on average, but they’re weak and computers do only modestly better than chance.",
+     "tie": "Don’t judge honesty from word choice.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "deception"
+     ],
+     "src": [
+      "hauch2015",
+      "newman2003"
+     ]
+    },
+    {
+     "id": "s4",
+     "text": "Asking questions, especially follow-ups, makes people like you more.",
+     "tie": "Your best “word tool” is a curious follow-up.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "rapport"
+     ],
+     "src": [
+      "huang2017",
+      "all-follow-ups"
+     ],
+     "who": "Research, Read the Room"
+    },
+    {
+     "id": "s5",
+     "text": "Hughes teaches using descriptive, sensory language so people feel your words, not just hear them.",
+     "tie": "Speak in pictures.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "words",
+      "rapport"
+     ],
+     "src": [
+      "ch-mammal"
+     ],
+     "who": "Chase Hughes"
+    }
+   ]
+  },
+  {
+   "id": "signals",
+   "title": "What word patterns can suggest",
+   "blurb": "On average, across many people.",
+   "items": [
+    {
+     "id": "w1",
+     "text": "People lower in a hierarchy tend to use “I” more, and higher-status people more “we” and “you”.",
+     "tie": "Lots of “I” in a meeting may mean the person feels lower status there. Not a trait.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "impressions"
+     ],
+     "src": [
+      "kacewicz2014"
+     ]
+    },
+    {
+     "id": "w2",
+     "text": "Depression is linked with slightly more use of “I”, “me” and “my”.",
+     "tie": "A small effect. Never read mood from pronouns alone.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "care"
+     ],
+     "src": [
+      "edwards2017",
+      "rude2004"
+     ]
+    },
+    {
+     "id": "w3",
+     "text": "Narcissism was not linked with using more “I” in a large study.",
+     "tie": "Ignore the “self-centred people say I a lot” myth.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "personality"
+     ],
+     "src": [
+      "carey2015"
+     ]
+    },
+    {
+     "id": "w4",
+     "text": "Couples and pairs whose language styles match are more likely to start and stay in relationships.",
+     "tie": "Matching each other’s style is a sign of connection.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "rapport"
+     ],
+     "src": [
+      "ireland2011"
+     ]
+    },
+    {
+     "id": "w5",
+     "text": "Personality shows in word use across large samples, such as extraverts using more social words.",
+     "tie": "Small effects. Don’t type people by their words.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "personality"
+     ],
+     "src": [
+      "yarkoni2010"
+     ]
+    },
+    {
+     "id": "w6",
+     "text": "Hedges and hesitations like “sort of” and “I think” make speakers seem less powerful to listeners.",
+     "tie": "A hedging person may be polite or unsure. Don’t judge competence from it.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "impressions"
+     ],
+     "src": [
+      "hosman1989"
+     ]
+    },
+    {
+     "id": "w7",
+     "text": "Hughes teaches noticing when words, face and tone stop matching.",
+     "tie": "A mismatch is a reason to ask.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "words",
+      "clusters"
+     ],
+     "src": [
+      "ch-m-incoherence"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "w8",
+     "text": "Van Edwards teaches noticing “should” and asking where it came from.",
+     "tie": "Listen for pressure words.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "words",
+      "needs"
+     ],
+     "src": [
+      "vve-m-should-check"
+     ],
+     "who": "Vanessa Van Edwards"
+    }
+   ]
+  },
+  {
+   "id": "bias",
+   "title": "Biases to avoid",
+   "blurb": "Where word reads go wrong.",
+   "items": [
+    {
+     "id": "b1",
+     "text": "Women use slightly more tentative language than men on average, but the difference is small and depends on context.",
+     "tie": "Don’t read tentativeness as weakness, or as gender.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "background"
+     ],
+     "src": [
+      "leaper2011",
+      "newman2008"
+     ]
+    },
+    {
+     "id": "b2",
+     "text": "Word use changes with age, such as more positive and future words in older people.",
+     "tie": "Compare people with their own normal.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "background"
+     ],
+     "src": [
+      "pennebaker2003b"
+     ]
+    },
+    {
+     "id": "b3",
+     "text": "Languages that drop pronouns are more common in collectivist cultures.",
+     "tie": "Pronoun use is partly language and culture.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "background"
+     ],
+     "src": [
+      "kashima1998"
+     ]
+    },
+    {
+     "id": "b4",
+     "text": "The claim that 93% of communication is nonverbal is a myth from narrow experiments.",
+     "tie": "Words matter a lot.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "words"
+     ],
+     "src": [
+      "all-myth-93"
+     ],
+     "who": "Read the Room"
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "Responding kindly",
+   "blurb": "What to do.",
+   "items": [
+    {
+     "id": "k1",
+     "text": "Vinh Giang teaches reflecting back: notice, reflect, clarify.",
+     "tie": "“So what I’m hearing is…” helps people feel understood.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "words",
+      "rapport"
+     ],
+     "src": [
+      "vg-reflection"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "k2",
+     "text": "Van Edwards teaches “Tell me more” as a simple, warm follow-up.",
+     "tie": "Invite more, don’t interpret.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "words",
+      "rapport"
+     ],
+     "src": [
+      "vve-tell-me-more"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "k3",
+     "text": "Writing about feelings helps health and mood over time.",
+     "tie": "Encourage people to journal when struggling.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "emotion",
+      "care"
+     ],
+     "src": [
+      "pennebaker1997"
+     ]
+    },
+    {
+     "id": "k4",
+     "text": "Sudden trouble finding words or understanding may be a stroke, aphasia or dementia. Call 999 if sudden, or suggest a GP if gradual.",
+     "tie": "Never diagnose.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "words",
+      "care"
+     ],
+     "src": [
+      "nhs_stroke",
+      "nhs_aphasia",
+      "nhs_dementia"
+     ],
+     "care": "urgent"
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "What shapes someone’s words: home language, school, culture, era, work and health. Hypotheses to listen for, never labels.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Verbal style has a temperament part.",
+     "read": "A hypothesis to listen for: a talkative person may share that with family.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bf1",
+       "text": "Personality, including extraversion, is about 40% heritable.",
+       "tie": "Chattiness may be temperament.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "words",
+        "personality"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      },
+      {
+       "id": "bf2",
+       "text": "No study I found links family genes to word choice.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "words"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "Language at home shapes vocabulary early.",
+     "read": "A hypothesis to listen for: vocabulary reflects opportunity, not intelligence.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bh1",
+       "text": "Children from lower-income homes heard less varied speech and had smaller vocabularies at 18 months on average.",
+       "tie": "Vocabulary reflects early opportunity.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "words",
+        "background"
+       ],
+       "src": [
+        "fernald2013",
+        "hoff2003"
+       ]
+      },
+      {
+       "id": "bh2",
+       "text": "How much mothers spoke and the variety of their words explained much of that gap.",
+       "tie": "Words are learned at home.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "words",
+        "background"
+       ],
+       "src": [
+        "hoff2003"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "Attachment and language: little research.",
+     "read": "A hypothesis to listen for: none.",
+     "strength": "none",
+     "items": [
+      {
+       "id": "ba1",
+       "text": "Attachment is moderately stable but changeable.",
+       "tie": "Openness in talk can grow.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "words",
+        "rapport"
+       ],
+       "src": [
+        "fraley"
+       ]
+      },
+      {
+       "id": "ba2",
+       "text": "No study I found links attachment to everyday word choice reliably.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "words"
+       ],
+       "src": [
+        "fraley"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "Birth order doesn’t shape personality.",
+     "read": "A hypothesis to listen for: none.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bs1",
+       "text": "No meaningful birth-order effect on personality.",
+       "tie": "Ignore.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      },
+      {
+       "id": "bs2",
+       "text": "No research I found links siblings to adult word use.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "words"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Language skills build early.",
+     "read": "A hypothesis to listen for: vocabulary reflects childhood exposure.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bc1",
+       "text": "Language processing speed differs by 18 months depending on home environment.",
+       "tie": "Early gaps aren’t ability.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "words",
+        "background"
+       ],
+       "src": [
+        "fernald2013"
+       ]
+      },
+      {
+       "id": "bc2",
+       "text": "Bilingual experience shapes thinking and language use.",
+       "tie": "Mixing languages is a skill.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "words",
+        "background"
+       ],
+       "src": [
+        "bialystok2012"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "School shapes formal language.",
+     "read": "A hypothesis to listen for: formal or informal speech reflects education and setting, not intelligence.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bsc1",
+       "text": "Hedging affects how listeners rate power.",
+       "tie": "Some people learned to speak tentatively.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "words"
+       ],
+       "src": [
+        "hosman1989"
+       ]
+      },
+      {
+       "id": "bsc2",
+       "text": "No study I found tracks school effects on adult word style.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "words"
+       ],
+       "src": [
+        "hosman1989"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Peers shape language through matching.",
+     "read": "A hypothesis to listen for: shared slang shows belonging.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bp1",
+       "text": "Language style matching predicts closeness.",
+       "tie": "Matching shows connection.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "words",
+        "rapport"
+       ],
+       "src": [
+        "ireland2011"
+       ]
+      },
+      {
+       "id": "bp2",
+       "text": "Mimicry increases liking.",
+       "tie": "Shared phrases build rapport.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "words",
+        "rapport"
+       ],
+       "src": [
+        "lakin2003"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Culture shapes pronouns and directness.",
+     "read": "A hypothesis to listen for: check background first.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bcu1",
+       "text": "Pronoun dropping links to collectivist cultures.",
+       "tie": "Less “I” may be culture.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "words",
+        "background"
+       ],
+       "src": [
+        "kashima1998"
+       ]
+      },
+      {
+       "id": "bcu2",
+       "text": "Non-native speech is believed less, a listener bias.",
+       "tie": "Accent isn’t honesty.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "words",
+        "background",
+        "deception"
+       ],
+       "src": [
+        "levari2010"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "Era shapes words.",
+     "read": "A hypothesis to listen for: generational language isn’t character.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "be1",
+       "text": "Use of “I” and “you” in American books rose from 1960 to 2008, and “we” fell.",
+       "tie": "Language reflects era.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "words",
+        "background"
+       ],
+       "src": [
+        "twenge2013"
+       ]
+      },
+      {
+       "id": "be2",
+       "text": "Older people use more positive words on average.",
+       "tie": "Age shapes word use.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "words"
+       ],
+       "src": [
+        "pennebaker2003b"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Handle with care. Trauma affects how people talk about it.",
+     "read": "A hypothesis to listen for: very little.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bl1",
+       "text": "Writing about trauma can help health.",
+       "tie": "If they share, listen.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "words",
+        "care"
+       ],
+       "src": [
+        "pennebaker1997"
+       ]
+      },
+      {
+       "id": "bl2",
+       "text": "Most people show resilience.",
+       "tie": "Don’t assume damage.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress"
+       ],
+       "src": [
+        "bonanno2004"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Jobs shape language.",
+     "read": "A hypothesis to listen for: jargon is work identity.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bw1",
+       "text": "Pronoun use reflects hierarchy at work.",
+       "tie": "Status shapes words.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "words",
+        "impressions"
+       ],
+       "src": [
+        "kacewicz2014"
+       ]
+      },
+      {
+       "id": "bw2",
+       "text": "Hughes teaches decision styles shown in words, spoken honestly.",
+       "tie": "Listen for how they decide.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "words",
+        "personality"
+       ],
+       "src": [
+        "ch-decision-style"
+       ],
+       "who": "Chase Hughes"
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "Age and health change language.",
+     "read": "A hypothesis to listen for: word-finding trouble may be health.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bst1",
+       "text": "Dementia can bring word-finding problems.",
+       "tie": "Suggest a GP if gradual. Never diagnose.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "words",
+        "care"
+       ],
+       "src": [
+        "nhs_dementia"
+       ],
+       "care": "gp"
+      },
+      {
+       "id": "bst2",
+       "text": "Language shifts across the lifespan.",
+       "tie": "Compare with their normal.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "words"
+       ],
+       "src": [
+        "pennebaker2003b"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Language passes down generations.",
+     "read": "A hypothesis to listen for: hold lightly.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bi1",
+       "text": "Home language environment shapes vocabulary.",
+       "tie": "Family words pass on.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "words",
+        "background"
+       ],
+       "src": [
+        "hoff2003"
+       ]
+      },
+      {
+       "id": "bi2",
+       "text": "Bilingualism often reflects family migration.",
+       "tie": "Language mixing is heritage.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "words",
+        "background"
+       ],
+       "src": [
+        "bialystok2012"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "Words can help coping.",
+     "read": "A hypothesis to listen for: open talk is a strength.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "br1",
+       "text": "Putting feelings into words calms them.",
+       "tie": "Naming helps.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "words",
+        "emotion"
+       ],
+       "src": [
+        "lieberman2007"
+       ]
+      },
+      {
+       "id": "br2",
+       "text": "Resilience comes from ordinary resources.",
+       "tie": "Steady talk may be coping.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "words",
+        "stress"
+       ],
+       "src": [
+        "masten"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-fw",
+   "label": "Listening framework · Words",
+   "what": "The framework library already has word cards. This opens it filtered to “pronoun”.",
+   "mode": "content",
+   "go": {
+    "href": "framework.html?q=pronoun#fwLibBar"
+   }
+  },
+  {
+   "id": "x-body",
+   "label": "Body · cues (Voice & words region)",
+   "what": "Hughes only, so a “See also” link under the cue caveat.",
+   "mode": "link",
+   "go": {
+    "tab": "cues"
+   },
+   "anchor": "#tab-cues .caveat"
+  },
+  {
+   "id": "x-ask",
+   "label": "Ask · Blend",
+   "what": "Teachers only, so a “See also” link.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "blend"
+   },
+   "anchor": "#blendPane .lede"
+  },
+  {
+   "id": "x-people",
+   "label": "People categories",
+   "what": "Points tagged mainly Words, Rapport, Personality and Background.",
+   "mode": "content",
+   "go": {
+    "scroll": "rs-pc"
+   }
+  },
+  {
+   "id": "x-peopletab",
+   "label": "People · saved people",
+   "what": "A “See also” link: note word patterns as prompts.",
+   "mode": "link",
+   "go": {
+    "tab": "people"
+   },
+   "anchor": "#tab-people .caveat"
+  }
+ ],
+ "gaps": [
+  "Word-pattern research uses large text samples. Effects in one conversation are untested.",
+  "Little research on attachment or siblings and word use."
+ ],
+ "sources": {
+  "ireland2011": {
+   "t": "Ireland et al. 2011: Language style matching predicts relationship initiation and stability (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797610392928",
+   "kind": "study"
+  },
+  "kacewicz2014": {
+   "t": "Kacewicz et al. 2014: Pronoun use reflects standings in social hierarchies (J Language and Social Psychology)",
+   "u": "https://doi.org/10.1177/0261927X13502654",
+   "kind": "study"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "vg-reflection": {
+   "t": "Vinh Giang: Reflection: notice, reflect, clarify (Ask, Blend)",
+   "u": "ask:vg-reflection",
+   "kind": "teacher"
+  },
+  "newman2008": {
+   "t": "Newman et al. 2008: Gender differences in language use, 14,000 text samples (Discourse Processes)",
+   "u": "https://doi.org/10.1080/01638530802073712",
+   "kind": "study"
+  },
+  "ch-mammal": {
+   "t": "Hughes: Speak to the mammal: descriptive language (Ask, Blend)",
+   "u": "ask:ch-mammal",
+   "kind": "teacher"
+  },
+  "carey2015": {
+   "t": "Carey et al. 2015: Narcissism and the use of personal pronouns revisited (JPSP)",
+   "u": "https://doi.org/10.1037/pspp0000029",
+   "kind": "study"
+  },
+  "tausczik2010": {
+   "t": "Tausczik & Pennebaker 2010: The psychological meaning of words, LIWC (J Language and Social Psychology)",
+   "u": "https://doi.org/10.1177/0261927X09351676",
+   "kind": "review"
+  },
+  "all-follow-ups": {
+   "t": "Read the Room: Why follow-up questions work (Ask, Blend)",
+   "u": "ask:all-follow-ups",
+   "kind": "teacher"
+  },
+  "fernald2013": {
+   "t": "Fernald, Marchman & Weisleder 2013: SES differences in language processing skill and vocabulary are evident at 18 months (Developmental Science)",
+   "u": "https://doi.org/10.1111/desc.12019",
+   "kind": "study"
+  },
+  "ch-decision-style": {
+   "t": "Hughes: decision styles, spoken honestly (Ask, Blend)",
+   "u": "ask:ch-decision-style",
+   "kind": "teacher"
+  },
+  "leaper2011": {
+   "t": "Leaper & Robnett 2011: Women are more likely than men to use tentative language, aren’t they? A meta-analysis (Psychology of Women Quarterly)",
+   "u": "https://doi.org/10.1177/0361684310392728",
+   "kind": "review"
+  },
+  "pennebaker2003b": {
+   "t": "Pennebaker & Stone 2003: Words of wisdom, language use over the life span (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.85.2.291",
+   "kind": "study"
+  },
+  "pennebaker2003": {
+   "t": "Pennebaker, Mehl & Niederhoffer 2003: Psychological aspects of natural language use (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.54.101601.145041",
+   "kind": "review"
+  },
+  "vve-tell-me-more": {
+   "t": "Van Edwards: \"Tell me more?\" (Ask, Blend)",
+   "u": "ask:vve-tell-me-more",
+   "kind": "teacher"
+  },
+  "vve-m-should-check": {
+   "t": "Van Edwards: Catch the word 'should' and ask where it came from (Ask, Blend)",
+   "u": "ask:vve-m-should-check",
+   "kind": "teacher"
+  },
+  "edwards2017": {
+   "t": "Edwards & Holtzman 2017: A meta-analysis of correlations between depression and first person singular pronoun use (J Research in Personality)",
+   "u": "https://doi.org/10.1016/j.jrp.2017.02.005",
+   "kind": "review"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "rude2004": {
+   "t": "Rude, Gortner & Pennebaker 2004: Language use of depressed and depression-vulnerable college students (Cognition and Emotion)",
+   "u": "https://doi.org/10.1080/02699930441000030",
+   "kind": "study"
+  },
+  "kashima1998": {
+   "t": "Kashima & Kashima 1998: Culture and language, cultural dimensions and personal pronoun use (JCCP)",
+   "u": "https://doi.org/10.1177/0022022198293005",
+   "kind": "study"
+  },
+  "nhs_aphasia": {
+   "t": "NHS: Aphasia",
+   "u": "https://www.nhs.uk/conditions/aphasia/",
+   "kind": "clinical"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  },
+  "newman2003": {
+   "t": "Newman et al. 2003: Lying words, predicting deception from linguistic styles (PSPB)",
+   "u": "https://doi.org/10.1177/0146167203029005010",
+   "kind": "study"
+  },
+  "hauch2015": {
+   "t": "Hauch et al. 2015: Are computers effective lie detectors? A meta-analysis of linguistic cues to deception (PSPR)",
+   "u": "https://doi.org/10.1177/1088868314556539",
+   "kind": "review"
+  },
+  "pennebaker1997": {
+   "t": "Pennebaker 1997: Writing about emotional experiences as a therapeutic process (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.1997.tb00403.x",
+   "kind": "review"
+  },
+  "all-myth-93": {
+   "t": "Read the Room: Myth: 93% of communication is non-verbal (Ask, Blend)",
+   "u": "ask:all-myth-93",
+   "kind": "teacher"
+  },
+  "nhs_dementia": {
+   "t": "NHS: Symptoms of dementia",
+   "u": "https://www.nhs.uk/conditions/dementia/symptoms-and-diagnosis/symptoms/",
+   "kind": "clinical"
+  },
+  "nhs_stroke": {
+   "t": "NHS: Stroke symptoms (act FAST)",
+   "u": "https://www.nhs.uk/conditions/stroke/symptoms/",
+   "kind": "clinical"
+  },
+  "lieberman2007": {
+   "t": "Lieberman et al. 2007: Putting feelings into words, affect labelling (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2007.01916.x",
+   "kind": "study"
+  },
+  "ch-m-incoherence": {
+   "t": "Hughes: When the layers stop matching (Ask, Blend)",
+   "u": "ask:ch-m-incoherence",
+   "kind": "teacher"
+  },
+  "hosman1989": {
+   "t": "Hosman 1989: The evaluative consequences of hedges, hesitations and intensifiers (Human Communication Research)",
+   "u": "https://doi.org/10.1111/j.1468-2958.1989.tb00190.x",
+   "kind": "study"
+  },
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "yarkoni2010": {
+   "t": "Yarkoni 2010: Personality in 100,000 words (J Research in Personality)",
+   "u": "https://doi.org/10.1016/j.jrp.2010.04.001",
+   "kind": "study"
+  },
+  "levari2010": {
+   "t": "Lev-Ari & Keysar 2010: Why don’t we believe non-native speakers?",
+   "u": "https://doi.org/10.1016/j.jesp.2010.05.025",
+   "kind": "study"
+  },
+  "huang2017": {
+   "t": "Huang et al. 2017: It doesn’t hurt to ask, question-asking increases liking (JPSP)",
+   "u": "https://doi.org/10.1037/pspi0000097",
+   "kind": "study"
+  },
+  "lakin2003": {
+   "t": "Lakin & Chartrand 2003: Using nonconscious behavioural mimicry to create affiliation (Psychological Science)",
+   "u": "https://doi.org/10.1111/1467-9280.14481",
+   "kind": "study"
+  },
+  "twenge2013": {
+   "t": "Twenge, Campbell & Gentile 2013: Changes in pronoun use in American books 1960–2008 (JCCP)",
+   "u": "https://doi.org/10.1177/0022022112455100",
+   "kind": "study"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "bialystok2012": {
+   "t": "Bialystok, Craik & Luk 2012: Bilingualism, consequences for mind and brain (Trends in Cognitive Sciences)",
+   "u": "https://doi.org/10.1016/j.tics.2012.03.001",
+   "kind": "review"
+  },
+  "hoff2003": {
+   "t": "Hoff 2003: How socioeconomic status affects early vocabulary development via maternal speech (Child Development)",
+   "u": "https://doi.org/10.1111/1467-8624.00612",
+   "kind": "study"
+  }
+ },
+ "order": 80
+}
