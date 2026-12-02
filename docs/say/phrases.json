@@ -10543,5 +10543,65 @@
   "basis": "adapted",
   "delivery": "Say why they will get on.",
   "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p734",
+  "need": "pity",
+  "feeling": "supported",
+  "situation": "rapport",
+  "sources": [
+   "VGYT-Ci_nVZOIj_0@0:00:40"
+  ],
+  "text": "I know this is scary. You're not alone, and I'll be with you every step.",
+  "technique": "Promise of support",
+  "why": "Vinh: hard news lands better with a slow voice and a real offer of support.",
+  "basis": "adapted",
+  "delivery": "Slow, soft, at their eye level.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p735",
+  "need": "intelligence",
+  "feeling": "respected",
+  "situation": "disagree",
+  "sources": [
+   "VGYT-1mtniSaH2Ns@0:00:30"
+  ],
+  "text": "I want you to poke holes in this. What am I not seeing?",
+  "technique": "Ask for challenge",
+  "why": "Vinh: a trusted challenge network helps you see blind spots.",
+  "basis": "adapted",
+  "delivery": "Open and genuinely curious.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p736",
+  "need": "acceptance",
+  "feeling": "cared for",
+  "situation": "rapport",
+  "sources": [
+   "VVEYT-MBGzggJOs4k@0:00:30"
+  ],
+  "text": "You've suggested a few plans. Is everything OK?",
+  "technique": "Ask what is behind it",
+  "why": "Vanessa: a friend stretching out your time may be dreading being alone.",
+  "basis": "adapted",
+  "delivery": "Gentle, unhurried.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p737",
+  "need": "any",
+  "feeling": "welcomed",
+  "situation": "opener",
+  "sources": [
+   "VVEYT-e-upoHc2-HY@0:01:00"
+  ],
+  "text": "Coats in the bedroom, drinks this way. Come and meet Sam.",
+  "technique": "Easy first five minutes",
+  "why": "Vanessa: guests remember the first five minutes, so remove the small worries.",
+  "basis": "adapted",
+  "delivery": "Warm and clear.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
  }
 ]
