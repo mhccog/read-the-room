@@ -9988,5 +9988,140 @@
   "basis": "adapted",
   "delivery": "Warm, with eye contact.",
   "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p697",
+  "need": "acceptance",
+  "feeling": "heard",
+  "situation": "disagree",
+  "sources": [
+   "VGYT-zatYSmr_Z6U@0:00:20"
+  ],
+  "text": "I see where you're coming from. I'd like to share my view too.",
+  "technique": "Ask for space kindly",
+  "why": "Vinh: acknowledge first, then set a clear boundary so you get a turn.",
+  "basis": "adapted",
+  "delivery": "Calm, steady, warm.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p698",
+  "need": "approval",
+  "feeling": "appreciated",
+  "situation": "rapport",
+  "sources": [
+   "VGYT-zatYSmr_Z6U@0:01:20"
+  ],
+  "text": "Thanks for giving me space to say that. It means a lot.",
+  "technique": "Thank the good behaviour",
+  "why": "Vinh: when someone who usually talks over you makes room, notice it out loud.",
+  "basis": "adapted",
+  "delivery": "Sincere and brief.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p699",
+  "need": "any",
+  "feeling": "included",
+  "situation": "opener",
+  "sources": [
+   "VGYT-3mHEnidEC-c@0:02:02"
+  ],
+  "text": "How's everything been going with the thing you mentioned last week?",
+  "technique": "The follow-up opener",
+  "why": "Vinh: calling back to something they shared shows you listened, and it's the easiest way to start with someone you see every day.",
+  "basis": "adapted",
+  "delivery": "Light and genuinely curious; then listen.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p700",
+  "need": "any",
+  "feeling": "curious",
+  "situation": "opener",
+  "sources": [
+   "VGYT-3mHEnidEC-c@0:03:03"
+  ],
+  "text": "You know what happened the other day? … Has anything like that ever happened to you?",
+  "technique": "The story opener",
+  "why": "Vinh: share one small moment and how it felt, then hand the conversation over.",
+  "basis": "adapted",
+  "delivery": "Keep it short and relaxed; stop and let them in.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p701",
+  "need": "any",
+  "feeling": "heard",
+  "situation": "rapport",
+  "sources": [
+   "VGYT-3mHEnidEC-c@0:11:09"
+  ],
+  "text": "Yes, and when you said that, it made me think of something…",
+  "technique": "Keyword bridge",
+  "why": "Vinh: build on one word they used so a topic change feels like adding, not cutting them off. Ask a few questions about their topic first.",
+  "basis": "adapted",
+  "delivery": "Name their word out loud, warmly.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p702",
+  "need": "acceptance",
+  "feeling": "included",
+  "situation": "rapport",
+  "sources": [
+   "VGYT-3mHEnidEC-c@0:07:06"
+  ],
+  "text": "We haven't heard from you yet. What do you think?",
+  "technique": "Bring the quiet person in",
+  "why": "Vinh: an open question by name brings a quiet person into a group. Quiet people can do this for each other.",
+  "basis": "adapted",
+  "delivery": "Easy and friendly, not a spotlight.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p703",
+  "need": "significance",
+  "feeling": "important",
+  "situation": "rapport",
+  "sources": [
+   "VVEYT-VcHJgnkAwQo@0:00:00"
+  ],
+  "text": "What are you proudest of from the last few months?",
+  "technique": "Start a review with wins",
+  "why": "Vanessa: open a performance review on their win, then ask rather than guess.",
+  "basis": "adapted",
+  "delivery": "Warm, then really listen.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p704",
+  "need": "power",
+  "feeling": "respected",
+  "situation": "rapport",
+  "sources": [
+   "VVEYT-VcHJgnkAwQo@0:00:30"
+  ],
+  "text": "Where would you like more direction from me, and where would you like less?",
+  "technique": "Ask, don't guess",
+  "why": "Vanessa: lets a manager adjust support without micromanaging or drifting away.",
+  "basis": "adapted",
+  "delivery": "Open and calm; accept the answer.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p705",
+  "need": "any",
+  "feeling": "comfortable",
+  "situation": "opener",
+  "sources": [
+   "VVEYT-ggibBdWkGro@0:03:20"
+  ],
+  "text": "So good to meet you. What's been the highlight of your week so far?",
+  "technique": "Greet them like an old friend",
+  "why": "Vanessa: the warmth you'd give an old friend makes a new person easier to talk to than stock questions.",
+  "basis": "adapted",
+  "delivery": "Warm, open posture, real smile if you feel it.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
  }
 ]
