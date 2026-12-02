@@ -10408,5 +10408,80 @@
   "basis": "adapted",
   "delivery": "Light and curious.",
   "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p725",
+  "need": "approval",
+  "feeling": "appreciated",
+  "situation": "rapport",
+  "sources": [
+   "VGYT-iH0PKQW1Its@0:00:30"
+  ],
+  "text": "I saw people taking notes all through your talk. What part did you enjoy writing most?",
+  "technique": "Observation plus question",
+  "why": "Vinh: describe what you saw, then ask, so a deflector accepts the praise.",
+  "basis": "adapted",
+  "delivery": "Plain and warm; move straight to the question.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p726",
+  "need": "significance",
+  "feeling": "valued",
+  "situation": "opener",
+  "sources": [
+   "VVEYT-R6I0D1proHw@0:02:00"
+  ],
+  "text": "Meeting planners hire me to make them look like superstars.",
+  "technique": "Answer that invites how",
+  "why": "Vanessa: a clear answer with a hook invites 'How do you do that?'",
+  "basis": "adapted",
+  "delivery": "Say it plainly, then pause for their question.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p727",
+  "need": "acceptance",
+  "feeling": "closer",
+  "situation": "rapport",
+  "sources": [
+   "VVEYT-iH3jGNP7yH0@0:06:00"
+  ],
+  "text": "I'd really like us to be closer. Can I share something I've been thinking about?",
+  "technique": "Slow opening",
+  "why": "Vanessa: telling someone you want to be closer opens them up before you share.",
+  "basis": "adapted",
+  "delivery": "Quiet and one-on-one.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p728",
+  "need": "any",
+  "feeling": "welcomed",
+  "situation": "opener",
+  "sources": [
+   "VVEYT-x874qn33m-U@0:06:30"
+  ],
+  "text": "Hey, how are you? It's really nice to meet you.",
+  "technique": "Simple warm greeting",
+  "why": "Vanessa's blind-date coding: plain greetings went better than clever ones.",
+  "basis": "adapted",
+  "delivery": "Warm smile; lean in slightly as they answer.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p729",
+  "need": "intelligence",
+  "feeling": "engaged",
+  "situation": "rapport",
+  "sources": [
+   "VVEYT-xDWNTn-ttHM@0:08:00"
+  ],
+  "text": "Was that your first session today? What did you make of it?",
+  "technique": "Context opener",
+  "why": "Vanessa: open with the shared moment at an event; offer before you ask.",
+  "basis": "adapted",
+  "delivery": "Relaxed and curious.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
  }
 ]
