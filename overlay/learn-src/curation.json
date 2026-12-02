@@ -443,7 +443,18 @@
   "vve-r-vocal-fry": "voice",
   "vg-r-show-dont-lecture": "stories",
   "vve-r-intro-invites-how": "openers",
-  "vve-r-attachment-patterns": "deeper"
+  "vve-r-attachment-patterns": "deeper",
+  "vg-r-intense-talker": "tough",
+  "vg-r-accent-feedback": "practice",
+  "vve-r-interview-questions": "deeper",
+  "vve-r-friends-travelling": "groups",
+  "vve-r-bridge-circles": "groups",
+  "vve-r-open-office": "ideas",
+  "vve-r-start-stop-continue": "groups",
+  "vve-r-good-gossip": "ideas",
+  "vg-r-kind-guess": "openers",
+  "vve-r-resonance-point": "voice",
+  "vve-r-ask-for-advice": "tough"
  },
  "tech_map": {
   "'Are you lucky?'": "V53",
