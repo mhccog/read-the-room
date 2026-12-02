@@ -10753,5 +10753,65 @@
   "basis": "adapted",
   "delivery": "Light, honest tone.",
   "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p748",
+  "need": "intelligence",
+  "feeling": "trusted",
+  "situation": "opener",
+  "sources": [
+   "VVEYT-zUyx-f8SlB4@0:12:07"
+  ],
+  "text": "I'd love for today to be completely honest, good and bad. Does that sound okay?",
+  "technique": "Ask for honesty up front",
+  "why": "Vanessa (via Ariely): a reminder before the moment makes candour the shared norm.",
+  "basis": "adapted",
+  "delivery": "Warm and plain, then really welcome the answer.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p749",
+  "need": "significance",
+  "feeling": "interesting",
+  "situation": "opener",
+  "sources": [
+   "VGYT-bAq_yq0wkXM@0:00:30"
+  ],
+  "text": "What's your favourite way to spend a full day off?",
+  "technique": "Hunt for overlap",
+  "why": "Vinh: questions that invite a story make common ground easy to find.",
+  "basis": "adapted",
+  "delivery": "Curious; share yours too.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p750",
+  "need": "acceptance",
+  "feeling": "heard",
+  "situation": "rapport",
+  "sources": [
+   "VVEYT-oZIFv6nbPwI@0:01:02"
+  ],
+  "text": "I've been talking a lot. What's your take?",
+  "technique": "Re-engage",
+  "why": "Vanessa: when interest dips, hand them the floor.",
+  "basis": "adapted",
+  "delivery": "Light, genuine.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p751",
+  "need": "pity",
+  "feeling": "understood",
+  "situation": "disagree",
+  "sources": [
+   "VVEYT-huyLXBd7_JQ@0:03:07"
+  ],
+  "text": "When the house is messy at night, I feel overwhelmed. I need five minutes of help before bed.",
+  "technique": "When, feel, need",
+  "why": "Vanessa: a feeling and a need give them a why, not an accusation.",
+  "basis": "adapted",
+  "delivery": "Calm, no apology.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
  }
 ]
