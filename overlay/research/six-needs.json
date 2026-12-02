@@ -1,0 +1,1465 @@
+{
+ "slug": "six-needs",
+ "short": "Needs",
+ "title": "The six needs",
+ "group": "Needs",
+ "kicker": "Research",
+ "added": "2026-12-02",
+ "updated": "2026-12-02",
+ "asked": "Cyrus asked on 2 Dec 2026 (t59u) for deep research, including background, on everything already on Read the Room.",
+ "summary": "Hughes’s six social needs (Significance, Approval, Acceptance, Intelligence, Hardship or pity, Strength or power) set against the research on motives: belonging, status, approval, competence and control. The short answer: they work as listening prompts for the quiet question someone may be asking. They are not a personality test, everyone shows a mix, and they shift with the moment.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "Five things to carry. Each is expanded below.",
+   "items": [
+    {
+     "id": "s1",
+     "text": "The six needs come from Chase Hughes. They’re a practitioner model, not a research one, but each maps onto motives psychologists have studied: belonging, approval, status, competence, sympathy and control.",
+     "tie": "Use them as six quiet questions someone might be asking, not six types of people.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs"
+     ],
+     "src": [
+      "all-six-needs",
+      "belong",
+      "status"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "s2",
+     "text": "Research treats belonging as a basic human need. Being left out hurts, even by strangers in a lab game.",
+     "tie": "Assume everyone you talk to wants some acceptance. That’s the safest starting prompt.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "needs",
+      "rapport"
+     ],
+     "src": [
+      "belong",
+      "ostracism"
+     ]
+    },
+    {
+     "id": "s3",
+     "text": "Most people show a mix, and the mix changes with the setting. A need you notice at work may not be the one they bring home.",
+     "tie": "Hold any read for this conversation only. Re-listen next time.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "needs",
+      "baseline"
+     ],
+     "src": [
+      "crocker",
+      "sdt"
+     ]
+    },
+    {
+     "id": "s4",
+     "text": "Descriptions of needs feel accurate to almost anyone, which is the Barnum effect. That makes them easy to over-trust.",
+     "tie": "If a need “fits perfectly”, check whether it would fit anyone.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "needs",
+      "personality"
+     ],
+     "src": [
+      "forer"
+     ]
+    },
+    {
+     "id": "s5",
+     "text": "Read the Room never uses needs to steer people. They’re for meeting someone well, honestly, by the sincerity test.",
+     "tie": "Would they agree, knowing why you did it, that it was in their interest? If not, don’t.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "influence"
+     ],
+     "src": [
+      "all-sincerity",
+      "lo-needs-steering"
+     ],
+     "who": "Read the Room"
+    }
+   ]
+  },
+  {
+   "id": "map",
+   "title": "Each need, set against the research",
+   "blurb": "The nearest research idea for each of Hughes’s needs, and how strong that research is.",
+   "items": [
+    {
+     "id": "m1",
+     "text": "Significance: wanting to matter, be noticed and respected. Research shows the desire for status, meaning respect and admiration from others, is a basic and universal motive.",
+     "tie": "Listen for stories where they made a difference, or were overlooked. Notice them: credit, specifics, their name.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "needs",
+      "impressions"
+     ],
+     "src": [
+      "status",
+      "all-six-needs"
+     ]
+    },
+    {
+     "id": "m2",
+     "text": "Approval: wanting others to think well of them. The “need for approval” was measured from 1960 as people describing themselves in socially desirable ways. Self-esteem rises and falls with others’ acceptance (sociometer theory).",
+     "tie": "Frequent checking (“is that OK?”, “does that make sense?”) may be a prompt for approval. Give honest, specific feedback.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "needs",
+      "words"
+     ],
+     "src": [
+      "crowne",
+      "sociometer"
+     ]
+    },
+    {
+     "id": "m3",
+     "text": "Acceptance: wanting to belong to a group or a pair. Belonging is a core need. Ostracism lowers mood and sense of control quickly.",
+     "tie": "Talk of “we”, of fitting in or of feeling left out may be a prompt for acceptance. Include them and use their language.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "needs",
+      "rapport"
+     ],
+     "src": [
+      "belong",
+      "ostracism"
+     ]
+    },
+    {
+     "id": "m4",
+     "text": "Intelligence: wanting to be seen as smart or competent. Competence is one of three core needs in self-determination theory. It’s different from the “need for cognition”, which is enjoying hard thinking for its own sake.",
+     "tie": "Detail, corrections and caveats may signal they want their competence seen. Ask for their view and take it seriously.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "needs",
+      "personality"
+     ],
+     "src": [
+      "sdt",
+      "nfc",
+      "nfc96"
+     ]
+    },
+    {
+     "id": "m5",
+     "text": "Hardship (pity): wanting sympathy for what they’ve been through. Complaining serves real social purposes, such as venting, seeking support and explaining yourself. A strong, lasting “tendency for interpersonal victimhood” has been measured and linked with rumination and anxious attachment.",
+     "tie": "Hard stories usually ask to be heard. Acknowledge first. Don’t judge it as a strategy.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "needs",
+      "emotion"
+     ],
+     "src": [
+      "complain",
+      "tiv"
+     ]
+    },
+    {
+     "id": "m6",
+     "text": "Strength or power: wanting control or influence. Having power makes people more approach-oriented and less attentive to others. There are two research routes to status: dominance (through fear) and prestige (through skill and respect).",
+     "tie": "Short, decisive talk and taking the lead may be a power prompt. Offer real choices and let them decide where they can.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "needs",
+      "influence"
+     ],
+     "src": [
+      "power",
+      "prestige"
+     ]
+    },
+    {
+     "id": "m7",
+     "text": "Self-determination theory names autonomy, competence and relatedness as the needs whose satisfaction predicts well-being across cultures. It’s the best-evidenced framework near Hughes’s list.",
+     "tie": "Autonomy is missing from Hughes’s six. Giving people real choice meets a need almost everyone has.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "needs",
+      "rapport"
+     ],
+     "src": [
+      "sdt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "What listening for needs does and doesn’t tell you",
+   "blurb": "",
+   "items": [
+    {
+     "id": "r1",
+     "text": "What it can do: give you a respectful guess about what would make this conversation feel good to them.",
+     "tie": "Treat the guess as a hypothesis, then check by how they respond.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "rapport"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "r2",
+     "text": "What it can’t do: tell you someone’s personality, honesty or worth. No study validates the six needs as stable types.",
+     "tie": "Never say “she’s an approval person”. Say “today she seemed to want reassurance”.",
+     "stream": "main",
+     "strength": "none",
+     "pc": [
+      "needs",
+      "personality"
+     ],
+     "src": [
+      "forer",
+      "crocker"
+     ]
+    },
+    {
+     "id": "r3",
+     "text": "Self-worth is tied to different things for different people, such as approval, competence, appearance or virtue. When the thing they stake it on is threatened, they react more strongly.",
+     "tie": "A strong reaction to a small comment may mean you touched what they stake their worth on.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "needs",
+      "conflict"
+     ],
+     "src": [
+      "crocker"
+     ]
+    },
+    {
+     "id": "r4",
+     "text": "Situations pull needs out: a new group raises belonging, an exam raises competence, a crisis raises sympathy.",
+     "tie": "Ask what the setting is pulling from them before you decide it’s who they are.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "needs",
+      "baseline"
+     ],
+     "src": [
+      "belong",
+      "sdt"
+     ]
+    },
+    {
+     "id": "r5",
+     "text": "The same words can carry different needs. “I did it all myself” might be a request for significance, a call for sympathy, or simple fact.",
+     "tie": "Ask a gentle follow-up rather than deciding which.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "words"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Read the Room"
+    },
+    {
+     "id": "r6",
+     "text": "People who are high in status motivation don’t always show it. Some seek prestige quietly through skill.",
+     "tie": "Quiet doesn’t mean no need for significance.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "needs",
+      "impressions"
+     ],
+     "src": [
+      "prestige",
+      "status"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "baseline",
+   "title": "Baselining needs",
+   "blurb": "How to notice a need without guessing too early.",
+   "items": [
+    {
+     "id": "b1",
+     "text": "Start with their normal: how much they talk about themselves, how often they check in, how they take credit or praise.",
+     "tie": "Only a change from that normal, or a repeated pattern, is worth a prompt.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "baseline",
+      "needs"
+     ],
+     "src": [
+      "ch-baseline"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "b2",
+     "text": "Listen over several topics. A need that shows up in only one story is probably about that story.",
+     "tie": "Look for the thread, not the moment.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "baseline",
+      "clusters"
+     ],
+     "src": [
+      "ch-baseline"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "b3",
+     "text": "Culture shapes how needs are shown. In many East Asian samples, self-criticism and fitting in are valued over standing out, so “low significance” may be a cultural norm, not a personal trait.",
+     "tie": "Before reading a need, consider their background and setting.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "baseline",
+      "background"
+     ],
+     "src": [
+      "heine",
+      "markus"
+     ]
+    },
+    {
+     "id": "b4",
+     "text": "Stress raises some needs for a while: belonging after rejection, control after chaos.",
+     "tie": "Read a sudden need as a state. Ask how they’re doing.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "needs"
+     ],
+     "src": [
+      "ostracism",
+      "power"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bias",
+   "title": "Biases to avoid",
+   "blurb": "Ways a needs read can go wrong.",
+   "items": [
+    {
+     "id": "x1",
+     "text": "The Barnum effect: vague personality descriptions feel accurate to nearly everyone.",
+     "tie": "If your read would fit most people, it isn’t a read.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "needs",
+      "personality"
+     ],
+     "src": [
+      "forer"
+     ]
+    },
+    {
+     "id": "x2",
+     "text": "Projection and confirmation: once you’ve picked a need, you’ll notice what fits and miss what doesn’t.",
+     "tie": "Keep a second guess alive, and look for evidence against your first one.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "clusters"
+     ],
+     "src": [
+      "ch-baseline"
+     ],
+     "who": "Read the Room"
+    },
+    {
+     "id": "x3",
+     "text": "Moralising Hardship: calling someone a “victim type” ignores that complaining often does real work, such as getting support.",
+     "tie": "Hear the hardship before you judge the telling.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "needs",
+      "emotion"
+     ],
+     "src": [
+      "complain",
+      "tiv"
+     ]
+    },
+    {
+     "id": "x4",
+     "text": "Gender and power: in one classic study, women who promoted themselves were rated as more competent but less likeable than men doing the same. A “significance” or “power” read can carry that bias.",
+     "tie": "Check whether you’d read the same behaviour the same way in someone else.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "needs",
+      "impressions"
+     ],
+     "src": [
+      "rudman"
+     ]
+    },
+    {
+     "id": "x5",
+     "text": "Using needs to steer people is left out of Read the Room. Pressing on a need to get your way fails the sincerity test.",
+     "tie": "Meet the need, then let them decide freely.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "influence",
+      "needs"
+     ],
+     "src": [
+      "lo-needs-steering",
+      "all-sincerity"
+     ],
+     "who": "Read the Room"
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "Meeting needs kindly",
+   "blurb": "Honest ways to respond to each prompt.",
+   "items": [
+    {
+     "id": "k1",
+     "text": "Significance: notice something specific and true about what they did.",
+     "tie": "Be specific (“the way you handled that call”), not generic praise.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "rapport"
+     ],
+     "src": [
+      "all-six-needs",
+      "status"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "k2",
+     "text": "Approval and Acceptance: show you’re listening, use their name and include them. Van Edwards’s “I believe in you” is an example of honest encouragement.",
+     "tie": "Warmth that’s real is the whole technique.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "rapport"
+     ],
+     "src": [
+      "vve-believe",
+      "belong"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "k3",
+     "text": "Intelligence: ask for their view, give them the detail, and say when they’ve taught you something.",
+     "tie": "Praise effort and thinking, not “being clever”. The research on praise favours that for children, and it reads as more sincere.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "needs",
+      "rapport"
+     ],
+     "src": [
+      "dweck",
+      "sdt"
+     ]
+    },
+    {
+     "id": "k4",
+     "text": "Hardship: acknowledge before you advise. Vinh Giang says shared struggle builds trust.",
+     "tie": "“That sounds really hard” first. Solutions later, if asked.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "emotion"
+     ],
+     "src": [
+      "vg-vulnerability",
+      "complain"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "k5",
+     "text": "Strength: give real choices and respect their decisions. Autonomy support is linked with well-being in research.",
+     "tie": "Ask “how would you like to do this?” instead of telling them.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "needs",
+      "influence"
+     ],
+     "src": [
+      "sdt",
+      "power"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "What may shape the needs someone brings: family, home, attachment, school, peers, culture, era, life events, work, life stage, generations and resilience. Hypotheses to listen for, never labels.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Temperament and traits are partly inherited, so the strength of some needs may partly run in families.",
+     "read": "A hypothesis to listen for: “my mum’s the same, she needs everyone to like her”. It’s context, not destiny.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bf1",
+       "text": "Personality traits are about 40% heritable on average across twin and family studies. Traits linked with needs, such as extraversion and neuroticism, are included.",
+       "tie": "Some of how loudly a need shows may be temperament. Don’t treat it as a choice or a flaw.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality",
+        "background"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      },
+      {
+       "id": "bf2",
+       "text": "No study has measured the heritability of Hughes’s six needs. The nearest evidence is about traits and about status motivation in general.",
+       "tie": "A gap: don’t say needs are “genetic”.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "needs",
+        "background"
+       ],
+       "src": [
+        "vukasovic",
+        "status"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "Parents’ love that depends on performance or obedience (conditional regard) is linked with stronger approval-seeking and more fragile self-worth.",
+     "read": "A hypothesis to listen for: someone who seems to need approval may have learned that love had conditions. Only a possibility, and never yours to name.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bh1",
+       "text": "Students who felt their parents’ affection depended on meeting expectations reported more internal pressure, short-lived satisfaction after success, and shame after failure.",
+       "tie": "If praise seems to matter intensely to them, be steady and specific with it, and never withhold warmth as a lever.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "needs",
+        "background",
+        "emotion"
+       ],
+       "src": [
+        "assor"
+       ]
+      },
+      {
+       "id": "bh2",
+       "text": "Autonomy-supportive parenting, which offers choice, explains reasons and acknowledges feelings, is linked with better need satisfaction and well-being.",
+       "tie": "People raised that way may expect to be asked, not told. Asking costs you nothing.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "needs",
+        "background"
+       ],
+       "src": [
+        "sdt"
+       ]
+      },
+      {
+       "id": "bh3",
+       "text": "Self-worth tied to others’ approval is linked with more stress and volatile self-esteem.",
+       "tie": "Volatile reactions to feedback may be about where their worth is staked, not about you.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "needs",
+        "stress"
+       ],
+       "src": [
+        "crocker"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "Attachment research is the strongest link between early caregiving and later needs for acceptance and reassurance.",
+     "read": "A hypothesis to listen for: anxious reassurance-seeking or very self-reliant distance can reflect attachment history. Hold it lightly; attachment changes over life.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "ba1",
+       "text": "Adult romantic relationships show attachment styles similar to those of infants: secure, anxious and avoidant. Anxious styles involve more reassurance-seeking.",
+       "tie": "Frequent “are we OK?” may be a need for acceptance. Steady reassurance helps. Labelling it doesn’t.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "needs",
+        "rapport"
+       ],
+       "src": [
+        "hazan"
+       ]
+      },
+      {
+       "id": "ba2",
+       "text": "Attachment security is only moderately stable from infancy to adulthood. It changes with relationships and life events.",
+       "tie": "Don’t assume someone’s childhood fixed their needs.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "needs",
+        "background"
+       ],
+       "src": [
+        "fraley"
+       ]
+      },
+      {
+       "id": "ba3",
+       "text": "A tendency to feel like a victim in relationships has been linked with anxious attachment.",
+       "tie": "Hardship stories may come from fear of not being cared for. Warmth is the right answer, not suspicion.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "needs",
+        "emotion"
+       ],
+       "src": [
+        "tiv"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "Birth order is a popular explanation for needs, and a large study found it doesn’t predict personality.",
+     "read": "A hypothesis to listen for: almost none. “Middle-child” stories are fun, but don’t read needs from birth order.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bs1",
+       "text": "Across over 20,000 people in three national samples, birth order had no meaningful effect on extraversion, stability, agreeableness, conscientiousness or imagination. Only a tiny effect on self-reported intellect was found.",
+       "tie": "Ignore birth order as a predictor of significance or approval needs.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality",
+        "background"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      },
+      {
+       "id": "bs2",
+       "text": "Sibling rivalry and fairness at home are rich stories, but I found no study tying them to Hughes’s needs.",
+       "tie": "A gap. If they bring up a sibling, listen for what it meant to them.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "background",
+        "needs"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Self-esteem and needs develop through childhood, and how children are praised matters.",
+     "read": "A hypothesis to listen for: a strong need to look clever may be linked to being praised for being clever, not for effort. Only a possibility.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bc1",
+       "text": "Children praised for being clever, rather than for effort, chose easier tasks, enjoyed them less after failure and were more likely to misreport their scores.",
+       "tie": "With adults too, praise the process. It meets an intelligence need without feeding fear of looking stupid.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "needs",
+        "background"
+       ],
+       "src": [
+        "dweck"
+       ]
+      },
+      {
+       "id": "bc2",
+       "text": "Self-esteem rises from childhood through adulthood, peaks around 60 and declines in old age, on average.",
+       "tie": "Age changes what someone needs from you. Don’t freeze your read.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "needs",
+        "background"
+       ],
+       "src": [
+        "orth"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "School is where status, approval and belonging get tested in public.",
+     "read": "A hypothesis to listen for: stories of being picked last, top of the class or invisible may still shape what someone wants noticed.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bsc1",
+       "text": "Ostracism, even brief and by strangers, threatens belonging, self-esteem, control and meaningful existence. Schools are a main source of it for children.",
+       "tie": "Someone very attentive to being included may have known exclusion. Include them anyway, because it costs nothing.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "needs",
+        "background"
+       ],
+       "src": [
+        "ostracism"
+       ]
+      },
+      {
+       "id": "bsc2",
+       "text": "Performance-focused praise in school links with the same fragile pattern as at home.",
+       "tie": "People who need to be right may have been rewarded only for being right.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "needs",
+        "background"
+       ],
+       "src": [
+        "dweck",
+        "crocker"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Peer rejection and acceptance shape how strongly people seek belonging and approval later.",
+     "read": "A hypothesis to listen for: quick hurt at small slights may be rejection sensitivity. Respond with clarity and warmth.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bp1",
+       "text": "People high in rejection sensitivity anxiously expect, readily perceive and overreact to rejection. It’s linked to past rejection experiences.",
+       "tie": "An ambiguous message or a late reply may land as rejection. Be clear and warm.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "needs",
+        "conflict",
+        "emotion"
+       ],
+       "src": [
+        "downey"
+       ]
+      },
+      {
+       "id": "bp2",
+       "text": "Being excluded hurts even when the excluders are strangers or the game is meaningless.",
+       "tie": "Small inclusions matter more than they look.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "needs",
+        "rapport"
+       ],
+       "src": [
+        "ostracism"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Culture and class change which needs are shown openly and how.",
+     "read": "A hypothesis to listen for: modesty, deference or loud self-promotion can be cultural norms, not personal needs.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bcu1",
+       "text": "Cultures differ in emphasis on independent selves (standing out, uniqueness) versus interdependent selves (fitting in, harmony).",
+       "tie": "Someone who downplays themselves may be following a norm. Don’t read it as low significance or low confidence.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "needs",
+        "background"
+       ],
+       "src": [
+        "markus",
+        "heine"
+       ]
+      },
+      {
+       "id": "bcu2",
+       "text": "In thin slices of conversation, people from higher-income backgrounds showed more disengagement cues and people from lower-income backgrounds more engagement cues, such as nodding and laughing.",
+       "tie": "Attentiveness may reflect background, not a need for approval.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "rapport"
+       ],
+       "src": [
+        "kraus"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "Claims that whole generations became more self-focused are contested.",
+     "read": "A hypothesis to listen for: don’t read a significance need from someone’s age group.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "be1",
+       "text": "One analysis found narcissism scores in US students rose from the 1980s to 2006. Another, with larger samples, found little change. The question is still debated.",
+       "tie": "Avoid “millennials need attention” style reads. Look at the person.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "needs",
+        "background"
+       ],
+       "src": [
+        "twenge",
+        "trz"
+       ]
+      },
+      {
+       "id": "be2",
+       "text": "Self-esteem follows a typical life arc regardless of birth decade.",
+       "tie": "Age and life stage tell you more than the year someone was born.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "orth"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Handle with care. Adverse childhood experiences are common and linked to later health; they’re not visible in conversation.",
+     "read": "A hypothesis to listen for: very little. A strong need for safety or control might have many sources. Never probe for trauma.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bl1",
+       "text": "The ACE study found adverse childhood experiences were common and that more of them went with worse adult health in a dose-response pattern.",
+       "tie": "Group data. You can’t see someone’s ACEs in their needs, and you shouldn’t try.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "felitti"
+       ]
+      },
+      {
+       "id": "bl2",
+       "text": "A need for control often rises after chaos or loss, which is a normal response to uncertainty.",
+       "tie": "Offer predictability and choice. Don’t diagnose.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "needs",
+        "stress"
+       ],
+       "src": [
+        "power",
+        "sdt"
+       ]
+      },
+      {
+       "id": "bl3",
+       "text": "The sincerity test applies in full: never use someone’s history to press on a need.",
+       "tie": "If a need comes from pain, meeting it gently is the only honest move.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "needs",
+        "influence"
+       ],
+       "src": [
+        "all-sincerity"
+       ],
+       "who": "Read the Room"
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Work is where status and competence needs are most visible.",
+     "read": "A hypothesis to listen for: someone in a new role may show more significance or intelligence needs for a while; that’s the role, not their core.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bw1",
+       "text": "Desire for status shows up widely at work, and losing status harms well-being.",
+       "tie": "If someone has just lost a role or title, significance may be raw. Give credit where it’s due.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "needs",
+        "background"
+       ],
+       "src": [
+        "status"
+       ]
+      },
+      {
+       "id": "bw2",
+       "text": "Prestige-based status comes from skill and generosity. Dominance comes from fear. Both get people listened to.",
+       "tie": "Notice which route someone uses at work, without judging the person.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "needs",
+        "influence"
+       ],
+       "src": [
+        "prestige"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "Needs shift with age and life events.",
+     "read": "A hypothesis to listen for: life stage, such as a new parent, retirement or a break-up, may be pulling a need forward.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bst1",
+       "text": "Social connection strongly predicts survival. In a meta-analysis, stronger relationships went with about 50% better odds of survival over follow-up.",
+       "tie": "In older or isolated people, acceptance may be the biggest need, and a health issue too.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "needs",
+        "care"
+       ],
+       "src": [
+        "holt"
+       ]
+      },
+      {
+       "id": "bst2",
+       "text": "Self-esteem tends to fall in later old age.",
+       "tie": "Respect and significance may matter more as roles fall away.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "needs",
+        "background"
+       ],
+       "src": [
+        "orth"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Patterns of regard and attachment carry across generations, but only partly.",
+     "read": "A hypothesis to listen for: how someone talks about their parents’ approval may echo how they give it. Hold it lightly.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bi1",
+       "text": "Mothers who felt their own parents’ regard was conditional were more likely to use conditional regard with their children.",
+       "tie": "Patterns repeat, but not inevitably. Plenty of people break them.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "needs",
+        "background"
+       ],
+       "src": [
+        "assor"
+       ]
+      },
+      {
+       "id": "bi2",
+       "text": "Parents’ attachment representations predict their infants’ attachment, partly through how responsive they are, though much of the transmission is unexplained.",
+       "tie": "Families pass on more than genes and less than people assume.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "vanij"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "Most people meet adversity with ordinary resilience, from relationships, competence and hope.",
+     "read": "A hypothesis to listen for: a calm, generous person may have strong supports. Strengths are as worth noticing as needs.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "br1",
+       "text": "Resilience is common. It comes from “ordinary magic”: close relationships, problem-solving skills, self-regulation and hope.",
+       "tie": "Look for what someone is good at and who they lean on, not just what they lack.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "needs",
+        "background"
+       ],
+       "src": [
+        "masten"
+       ]
+      },
+      {
+       "id": "br2",
+       "text": "When autonomy, competence and relatedness are met, people tend to thrive, across cultures.",
+       "tie": "Meeting these three in a conversation is a small act of resilience-building.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "needs",
+        "rapport"
+       ],
+       "src": [
+        "sdt"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teachers",
+   "title": "What the three teachers add",
+   "blurb": "Their principles, applied here. No quotes.",
+   "items": [
+    {
+     "id": "t1",
+     "text": "Hughes: six needs as listening prompts, most people show a mix, and they’re never labels.",
+     "tie": "Your job is to notice, not to sort.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "t2",
+     "text": "Van Edwards: people judge warmth first, then competence. Charisma is both together.",
+     "tie": "Acceptance and approval are mostly warmth. Intelligence and strength are mostly competence. Meet both.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "impressions",
+      "needs"
+     ],
+     "src": [
+      "all-warmth-first",
+      "vve-charisma"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "t3",
+     "text": "Van Edwards: power cues such as open, settled posture and explanatory gestures signal competence.",
+     "tie": "Someone with a strength need may value those cues in you too.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "impressions",
+      "posture"
+     ],
+     "src": [
+      "vve-power-cues"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "t4",
+     "text": "Vinh Giang: over-apologising, shrinking and rushing lower how others see you.",
+     "tie": "These habits may also be signs of a need for approval in someone else. Respond with ease, not pressure.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "impressions",
+      "needs"
+     ],
+     "src": [
+      "vg-low-status"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "t5",
+     "text": "Hughes: honesty that costs someone something is the signal you can trust.",
+     "tie": "When someone admits a weakness, they may be testing for acceptance. Receive it well.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "deception"
+     ],
+     "src": [
+      "ch-m-costly-honesty"
+     ],
+     "who": "Chase Hughes"
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-profile",
+   "label": "Profile · The six needs guide",
+   "what": "Hughes only, so just a “See also” link under the six needs guide.",
+   "mode": "link",
+   "go": {
+    "tab": "profile"
+   },
+   "anchor": "#needsGuide"
+  },
+  {
+   "id": "x-talk",
+   "label": "Talk · needs playbooks",
+   "what": "Hughes only, so a “See also” link next to the playbooks by need.",
+   "mode": "link",
+   "go": {
+    "tab": "talk"
+   },
+   "anchor": "#needList"
+  },
+  {
+   "id": "x-ask",
+   "label": "Ask · Blend",
+   "what": "Teachers only, so a “See also” link. The teacher notes used here open from the source list.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "blend"
+   },
+   "anchor": "#blendPane .lede"
+  },
+  {
+   "id": "x-people",
+   "label": "People categories",
+   "what": "Every point is tagged, mainly with Needs & approval, Rapport, Personality and Background. Use the chips at the top.",
+   "mode": "content",
+   "go": {
+    "scroll": "rs-pc"
+   }
+  },
+  {
+   "id": "x-peopletab",
+   "label": "People · saved people",
+   "what": "A “See also” link: note needs as listening prompts for a person, never labels.",
+   "mode": "link",
+   "go": {
+    "tab": "people"
+   },
+   "anchor": "#tab-people .caveat"
+  },
+  {
+   "id": "x-learn",
+   "label": "Learn",
+   "what": "Teachers’ cards, so a “See also” link above the cards.",
+   "mode": "link",
+   "go": {
+    "tab": "learn"
+   },
+   "anchor": "#tab-learn",
+   "place": "prepend"
+  }
+ ],
+ "gaps": [
+  "The six needs are a practitioner model. No study has tested them as a set, so the mapping to research motives is my own.",
+  "No research found on birth order, siblings or heritability for these needs specifically.",
+  "Hardship (pity) maps loosely onto complaining and victimhood research, which is newer and smaller.",
+  "Much of the motive research is from Western university samples."
+ ],
+ "sources": {
+  "belong": {
+   "t": "Baumeister & Leary 1995: The need to belong (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.117.3.497",
+   "kind": "review"
+  },
+  "sdt": {
+   "t": "Ryan & Deci 2000: Self-determination theory and intrinsic motivation, social development and well-being (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.55.1.68",
+   "kind": "review"
+  },
+  "status": {
+   "t": "Anderson, Hildreth & Howland 2015: Is the desire for status a fundamental human motive? (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/a0038781",
+   "kind": "review"
+  },
+  "sociometer": {
+   "t": "Leary & Baumeister 2000: The nature and function of self-esteem, sociometer theory",
+   "u": "https://doi.org/10.1016/S0065-2601(00)80003-9",
+   "kind": "review"
+  },
+  "crowne": {
+   "t": "Crowne & Marlowe 1960: A new scale of social desirability (need for approval)",
+   "u": "https://doi.org/10.1037/h0047358",
+   "kind": "study"
+  },
+  "crocker": {
+   "t": "Crocker & Wolfe 2001: Contingencies of self-worth (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.108.3.593",
+   "kind": "review"
+  },
+  "nfc": {
+   "t": "Cacioppo & Petty 1982: The need for cognition",
+   "u": "https://doi.org/10.1037/0022-3514.42.1.116",
+   "kind": "study"
+  },
+  "nfc96": {
+   "t": "Cacioppo et al. 1996: Dispositional differences in cognitive motivation, the need for cognition (review)",
+   "u": "https://doi.org/10.1037/0033-2909.119.2.197",
+   "kind": "review"
+  },
+  "tiv": {
+   "t": "Gabay et al. 2020: The tendency for interpersonal victimhood (Personality and Individual Differences)",
+   "u": "https://doi.org/10.1016/j.paid.2020.110134",
+   "kind": "study"
+  },
+  "complain": {
+   "t": "Kowalski 1996: Complaints and complaining, functions and consequences (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.119.2.179",
+   "kind": "review"
+  },
+  "power": {
+   "t": "Keltner, Gruenfeld & Anderson 2003: Power, approach and inhibition (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.110.2.265",
+   "kind": "review"
+  },
+  "prestige": {
+   "t": "Cheng et al. 2013: Two ways to the top, dominance and prestige (JPSP)",
+   "u": "https://doi.org/10.1037/a0030398",
+   "kind": "study"
+  },
+  "ostracism": {
+   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
+   "kind": "review"
+  },
+  "heine": {
+   "t": "Heine et al. 1999: Is there a universal need for positive self-regard? (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.106.4.766",
+   "kind": "review"
+  },
+  "markus": {
+   "t": "Markus & Kitayama 1991: Culture and the self (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.98.2.224",
+   "kind": "review"
+  },
+  "assor": {
+   "t": "Assor, Roth & Deci 2004: The emotional costs of parents’ conditional regard (Journal of Personality)",
+   "u": "https://doi.org/10.1111/j.0022-3506.2004.00256.x",
+   "kind": "study"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "hazan": {
+   "t": "Hazan & Shaver 1987: Romantic love conceptualised as an attachment process (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.52.3.511",
+   "kind": "study"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "vanij": {
+   "t": "van IJzendoorn 1995: Adult attachment representations, parental responsiveness and infant attachment (meta-analysis)",
+   "u": "https://doi.org/10.1037/0033-2909.117.3.387",
+   "kind": "review"
+  },
+  "twenge": {
+   "t": "Twenge et al. 2008: Egos inflating over time, narcissism in college students (Journal of Personality)",
+   "u": "https://doi.org/10.1111/j.1467-6494.2008.00507.x",
+   "kind": "study"
+  },
+  "trz": {
+   "t": "Trzesniewski, Donnellan & Robins 2008: Do today’s young people really think they are so extraordinary? (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2008.02065.x",
+   "kind": "study"
+  },
+  "felitti": {
+   "t": "Felitti et al. 1998: Adverse childhood experiences and adult health, the ACE study",
+   "u": "https://doi.org/10.1016/S0749-3797(98)00017-8",
+   "kind": "study"
+  },
+  "downey": {
+   "t": "Downey & Feldman 1996: Rejection sensitivity in close relationships (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.70.6.1327",
+   "kind": "study"
+  },
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "orth": {
+   "t": "Orth, Erol & Luciano 2018: Development of self-esteem from age 4 to 94 (meta-analysis)",
+   "u": "https://doi.org/10.1037/bul0000161",
+   "kind": "review"
+  },
+  "holt": {
+   "t": "Holt-Lunstad, Smith & Layton 2010: Social relationships and mortality risk (meta-analysis)",
+   "u": "https://doi.org/10.1371/journal.pmed.1000316",
+   "kind": "review"
+  },
+  "dweck": {
+   "t": "Mueller & Dweck 1998: Praise for intelligence can undermine children’s motivation and performance (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.75.1.33",
+   "kind": "study"
+  },
+  "forer": {
+   "t": "Forer 1949: The fallacy of personal validation (the Barnum effect)",
+   "u": "https://doi.org/10.1037/h0059240",
+   "kind": "study"
+  },
+  "rudman": {
+   "t": "Rudman 1998: Self-promotion as a risk factor for women, the costs and benefits of counterstereotypical impression management (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.74.3.629",
+   "kind": "study"
+  },
+  "kraus": {
+   "t": "Kraus & Keltner 2009: Signs of socioeconomic status, a thin-slicing approach (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2008.02251.x",
+   "kind": "study"
+  },
+  "vve-charisma": {
+   "t": "Van Edwards: charisma is warmth plus competence (Ask, Blend)",
+   "u": "ask:vve-charisma",
+   "kind": "teacher"
+  },
+  "vg-low-status": {
+   "t": "Vinh Giang: low-status habits (Ask, Blend)",
+   "u": "ask:vg-low-status",
+   "kind": "teacher"
+  },
+  "all-sincerity": {
+   "t": "Read the Room: the sincerity test (Ask, Blend)",
+   "u": "ask:all-sincerity",
+   "kind": "teacher"
+  },
+  "vve-power-cues": {
+   "t": "Van Edwards: power cues (Ask, Blend)",
+   "u": "ask:vve-power-cues",
+   "kind": "teacher"
+  },
+  "ch-baseline": {
+   "t": "Hughes: baseline and change (Ask, Blend)",
+   "u": "ask:ch-baseline",
+   "kind": "teacher"
+  },
+  "vve-believe": {
+   "t": "Van Edwards: “I believe in you” (Ask, Blend)",
+   "u": "ask:vve-believe",
+   "kind": "teacher"
+  },
+  "all-warmth-first": {
+   "t": "Van Edwards: warmth first, then competence (Ask, Blend)",
+   "u": "ask:all-warmth-first",
+   "kind": "teacher"
+  },
+  "vg-vulnerability": {
+   "t": "Vinh Giang: vulnerability builds trust (Ask, Blend)",
+   "u": "ask:vg-vulnerability",
+   "kind": "teacher"
+  },
+  "ch-m-costly-honesty": {
+   "t": "Hughes: trust the honesty that costs them (Ask, Blend)",
+   "u": "ask:ch-m-costly-honesty",
+   "kind": "teacher"
+  },
+  "all-six-needs": {
+   "t": "Hughes: the six needs as listening prompts (Ask, Blend)",
+   "u": "ask:all-six-needs",
+   "kind": "teacher"
+  },
+  "lo-needs-steering": {
+   "t": "Read the Room: using needs to steer people (left out) (Ask, Blend)",
+   "u": "ask:lo-needs-steering",
+   "kind": "teacher"
+  }
+ },
+ "order": 10
+}

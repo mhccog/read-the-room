@@ -1,0 +1,1131 @@
+{
+ "slug": "deception",
+ "short": "Credibility",
+ "title": "Deception cues and credibility",
+ "group": "Reading basics",
+ "kicker": "Research",
+ "added": "2026-12-02",
+ "updated": "2026-12-02",
+ "asked": "Cyrus asked on 2 Dec 2026 (t59u) for deep research, including background, on everything already on Read the Room.",
+ "summary": "What decades of research say about spotting lies: people are barely better than chance, there’s no Pinocchio’s nose, and the biggest risk is wrongly suspecting an honest person. This page is defensive: how lying develops, why cues mislead, how to check credibility fairly and how to respond kindly. Read the Room leaves lie-spotting technique out.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "Five things to carry.",
+   "items": [
+    {
+     "id": "s1",
+     "text": "Across 206 studies, people judged lies and truths correctly about 54% of the time, barely above a coin toss.",
+     "tie": "Assume you can’t tell from behaviour. Neither can most experts.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "deception"
+     ],
+     "src": [
+      "bond2006"
+     ]
+    },
+    {
+     "id": "s2",
+     "text": "There’s no single sign of lying. Cues found in research are weak, and many popular ones, like gaze aversion, aren’t real.",
+     "tie": "Treat any “tell” as a myth until tested.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "deception",
+      "eyes"
+     ],
+     "src": [
+      "depaulo2003",
+      "gdrt"
+     ]
+    },
+    {
+     "id": "s3",
+     "text": "Most people lie rarely; a small number lie a lot. Most lies are small and social.",
+     "tie": "Default to trust. It’s right most of the time.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "deception",
+      "personality"
+     ],
+     "src": [
+      "serota",
+      "depaulo1996"
+     ]
+    },
+    {
+     "id": "s4",
+     "text": "The real danger is suspecting honest people. Nervous, different or accented speakers get misjudged.",
+     "tie": "Your first job is fairness.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "deception",
+      "impressions"
+     ],
+     "src": [
+      "kassin2005",
+      "levari2010",
+      "lim2022"
+     ]
+    },
+    {
+     "id": "s5",
+     "text": "Read the Room leaves lie-spotting out. A mismatch is a question to ask, never proof.",
+     "tie": "Check facts, not faces.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "deception",
+      "clusters"
+     ],
+     "src": [
+      "lo-lie-spotting",
+      "ch-baseline"
+     ],
+     "who": "Read the Room"
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "What the cue research shows",
+   "blurb": "",
+   "items": [
+    {
+     "id": "e1",
+     "text": "The meta-analysis of 158 cues found liars were slightly less forthcoming, less convincing and a bit more tense on average, but most cues had tiny or no effects.",
+     "tie": "Small group averages can’t be applied to one person.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "deception",
+      "clusters"
+     ],
+     "src": [
+      "depaulo2003"
+     ]
+    },
+    {
+     "id": "e2",
+     "text": "Lie-catchers fail mostly because the cues aren’t there to be read, not because people miss them.",
+     "tie": "Training your eye won’t fix an absent signal.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "deception"
+     ],
+     "src": [
+      "hartwig2011"
+     ]
+    },
+    {
+     "id": "e3",
+     "text": "Individual differences in lie detection are tiny. Most variation comes from senders: some people just look honest or dishonest regardless of truth.",
+     "tie": "If someone “seems shifty”, that’s their demeanour, not evidence.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "deception",
+      "impressions"
+     ],
+     "src": [
+      "bond2008"
+     ]
+    },
+    {
+     "id": "e4",
+     "text": "Professionals such as police weren’t much better than students in the meta-analysis.",
+     "tie": "Confidence isn’t accuracy.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "deception"
+     ],
+     "src": [
+      "bond2006"
+     ]
+    },
+    {
+     "id": "e5",
+     "text": "The US National Research Council found polygraph evidence weak and warned against using it for screening.",
+     "tie": "Even machines don’t solve this.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "deception",
+      "stress"
+     ],
+     "src": [
+      "nrc2003"
+     ]
+    },
+    {
+     "id": "e6",
+     "text": "More promising approaches focus on what people say: checkable details, consistency with evidence and how stories hold up, not nervousness.",
+     "tie": "Ask open questions and check the facts that can be checked.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "deception",
+      "words"
+     ],
+     "src": [
+      "vrij2019",
+      "hartwig2006"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "truth",
+   "title": "Truth-default and everyday lying",
+   "blurb": "",
+   "items": [
+    {
+     "id": "t1",
+     "text": "People believe others by default unless something triggers suspicion. This truth-default is usually right, because most communication is honest.",
+     "tie": "Trusting by default isn’t naive. It’s accurate most of the time.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "deception",
+      "rapport"
+     ],
+     "src": [
+      "levine2014"
+     ]
+    },
+    {
+     "id": "t2",
+     "text": "In diary studies, people told about one or two lies a day, mostly small, to spare feelings or smooth things over.",
+     "tie": "Polite fibs aren’t a sign of bad character.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "deception",
+      "rapport"
+     ],
+     "src": [
+      "depaulo1996"
+     ]
+    },
+    {
+     "id": "t3",
+     "text": "Lying is unevenly spread: in a US survey, most reported no lies in the past 24 hours, and a few prolific liars told nearly half of all lies.",
+     "tie": "Patterns over time, checked against facts, tell you more than any moment.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "deception",
+      "personality"
+     ],
+     "src": [
+      "serota"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bias",
+   "title": "Biases to avoid",
+   "blurb": "How credibility judgments go wrong.",
+   "items": [
+    {
+     "id": "x1",
+     "text": "Gaze aversion is the world’s most common lie stereotype, believed in 58 countries, but it isn’t a valid cue.",
+     "tie": "Don’t use eye contact as a credibility test.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "deception",
+      "eyes"
+     ],
+     "src": [
+      "gdrt"
+     ]
+    },
+    {
+     "id": "x2",
+     "text": "Non-native accents make statements seem less true, because they’re harder to process.",
+     "tie": "Separate how it sounds from what it says.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "deception",
+      "voice",
+      "background"
+     ],
+     "src": [
+      "levari2010"
+     ]
+    },
+    {
+     "id": "x3",
+     "text": "Autistic adults are more often wrongly judged as deceptive and less credible.",
+     "tie": "Different eye contact or expression isn’t dishonesty.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "deception",
+      "baseline"
+     ],
+     "src": [
+      "lim2022"
+     ]
+    },
+    {
+     "id": "x4",
+     "text": "Investigators who presume guilt can produce false confessions, interpret innocence as guilt and push harder.",
+     "tie": "Suspicion is a bias, not a skill.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "deception",
+      "conflict"
+     ],
+     "src": [
+      "kassin2005"
+     ]
+    },
+    {
+     "id": "x5",
+     "text": "Confirmation bias: once you suspect a lie, everything fits.",
+     "tie": "Ask what an honest person in their position would do. Often, the same.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "deception",
+      "clusters"
+     ],
+     "src": [
+      "nickerson"
+     ]
+    },
+    {
+     "id": "x6",
+     "text": "Nervousness comes from many things: being doubted, the stakes, shyness or past experience.",
+     "tie": "Nervous isn’t guilty.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "deception",
+      "stress"
+     ],
+     "src": [
+      "ch-baseline"
+     ],
+     "who": "Chase Hughes"
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "Checking credibility fairly and kindly",
+   "blurb": "",
+   "items": [
+    {
+     "id": "k1",
+     "text": "Ask open questions, let them tell it their way and listen to the content.",
+     "tie": "Good questions help honest people show it.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "deception",
+      "rapport"
+     ],
+     "src": [
+      "vrij2019"
+     ]
+    },
+    {
+     "id": "k2",
+     "text": "Check what can be checked, gently, without springing traps.",
+     "tie": "Fact-checking is fair. Gotchas fail the sincerity test.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "deception",
+      "influence"
+     ],
+     "src": [
+      "all-sincerity"
+     ],
+     "who": "Read the Room"
+    },
+    {
+     "id": "k3",
+     "text": "Hughes trusts honesty that costs someone something, like admitting a mistake.",
+     "tie": "Notice and appreciate costly honesty. It’s a stronger signal than any cue.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "deception",
+      "rapport"
+     ],
+     "src": [
+      "ch-m-costly-honesty"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "k4",
+     "text": "If you’re unsure, say what you need: “I want to be sure I understand. Can you walk me through it?”",
+     "tie": "Clear, calm and respectful.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "deception",
+      "conflict"
+     ],
+     "src": [
+      "ch-objections"
+     ],
+     "who": "Chase Hughes"
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "How lying develops and what shapes honesty: home, school, peers, culture, era and life stage. Hypotheses to listen for, never labels.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Family patterns of honesty matter more than genes, as far as we know.",
+     "read": "A hypothesis to listen for: how someone talks about honesty in their family may hint at their norms. Never at their truthfulness now.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bf1",
+       "text": "Adolescents who lied more to parents reported poorer family relationships and more adjustment problems.",
+       "tie": "Lying in families travels with how relationships feel. It’s context, not a trait to read.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "deception",
+        "background"
+       ],
+       "src": [
+        "engels2006"
+       ]
+      },
+      {
+       "id": "bf2",
+       "text": "I found no study on the heritability of lying.",
+       "tie": "A gap: don’t say honesty “runs in families”.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "deception",
+        "background"
+       ],
+       "src": [
+        "engels2006"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "Punishment and parents’ own lies shape children’s honesty.",
+     "read": "A hypothesis to listen for: fear of punishment may make someone over-explain or hide small mistakes. Safety helps honesty.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bh1",
+       "text": "Children from a punitive school lied more often and more skilfully than children from a non-punitive school.",
+       "tie": "Harsh reactions teach hiding. Make honesty safe in your conversations.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "deception",
+        "background",
+        "conflict"
+       ],
+       "src": [
+        "talwar2011"
+       ]
+      },
+      {
+       "id": "bh2",
+       "text": "Children whose parents lied to get them to behave (“parenting by lying”) reported more lying to parents and more adjustment problems as adults.",
+       "tie": "Patterns from home may echo, but never assume.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "deception",
+        "background"
+       ],
+       "src": [
+        "setoh2020",
+        "heyman2009"
+       ]
+      },
+      {
+       "id": "bh3",
+       "text": "Children lied more after an adult had lied to them.",
+       "tie": "Honesty is modelled. Model it.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "deception",
+        "rapport"
+       ],
+       "src": [
+        "hays2014"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "No direct evidence links attachment to lying, but fear and trust matter.",
+     "read": "A hypothesis to listen for: very little. Insecure people may hide things out of fear, not malice.",
+     "strength": "none",
+     "items": [
+      {
+       "id": "ba1",
+       "text": "I found no solid study linking attachment style to deception in adults.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "deception",
+        "background"
+       ],
+       "src": [
+        "engels2006"
+       ]
+      },
+      {
+       "id": "ba2",
+       "text": "Lying to parents went with weaker trust and closeness in adolescents.",
+       "tie": "Trust and honesty grow together.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "deception",
+        "rapport"
+       ],
+       "src": [
+        "engels2006"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "Birth order doesn’t predict personality, including honesty.",
+     "read": "A hypothesis to listen for: none from birth order.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bs1",
+       "text": "A large study found no meaningful birth-order effect on personality.",
+       "tie": "Ignore “the youngest gets away with lying” myths.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "deception",
+        "personality"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      },
+      {
+       "id": "bs2",
+       "text": "No research on sibling effects on adult honesty found.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "deception",
+        "background"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Lying is a normal milestone: it appears early and grows with thinking skills.",
+     "read": "A hypothesis to listen for: childhood lying says nothing about an adult.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bc1",
+       "text": "Many children start telling lies by age 2 to 3, and lying is linked with developing thinking skills such as self-control and working memory.",
+       "tie": "Early lying is development, not character.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "deception",
+        "background"
+       ],
+       "src": [
+        "evans2013"
+       ]
+      },
+      {
+       "id": "bc2",
+       "text": "Lying frequency rises in childhood, peaks in adolescence and declines in adulthood.",
+       "tie": "Age changes base rates. Context changes everything.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "deception",
+        "background"
+       ],
+       "src": [
+        "debey2015"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "School punishment styles affect honesty.",
+     "read": "A hypothesis to listen for: someone who expects blame may be defensive, not dishonest.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bsc1",
+       "text": "A punitive school environment fostered more and better lying in children.",
+       "tie": "Defensive explanations may be old habits from blame cultures.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "deception",
+        "conflict"
+       ],
+       "src": [
+        "talwar2011"
+       ]
+      },
+      {
+       "id": "bsc2",
+       "text": "No research links adult honesty to school experience directly.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "deception"
+       ],
+       "src": [
+        "talwar2011"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Adolescence is the peak age for lying.",
+     "read": "A hypothesis to listen for: teenagers lie more on average; that’s age, not a verdict on the teen in front of you.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bp1",
+       "text": "Lying peaks in adolescence across the lifespan.",
+       "tie": "Expect some evasion from teens, and keep the door open.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "deception",
+        "background"
+       ],
+       "src": [
+        "debey2015"
+       ]
+      },
+      {
+       "id": "bp2",
+       "text": "Lying to parents in adolescence goes with poorer family relationships.",
+       "tie": "Secrecy often protects belonging. Respond with warmth.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "deception",
+        "rapport"
+       ],
+       "src": [
+        "engels2006"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Lie stereotypes are near universal; real cues aren’t. Accents bias judgments.",
+     "read": "A hypothesis to listen for: check your own cultural expectations before reading credibility.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bcu1",
+       "text": "The gaze-aversion stereotype was found across 58 countries and dozens of languages.",
+       "tie": "Cultures differ in eye contact norms, but the stereotype is everywhere. Correct for it.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "deception",
+        "eyes",
+        "background"
+       ],
+       "src": [
+        "gdrt"
+       ]
+      },
+      {
+       "id": "bcu2",
+       "text": "Accented speakers are believed less.",
+       "tie": "Give accented speakers the same credit.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "deception",
+        "voice",
+        "background"
+       ],
+       "src": [
+        "levari2010"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "Popular lie-spotting from TV and media isn’t supported by research.",
+     "read": "A hypothesis to listen for: your own expectations may come from fiction, not evidence.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "be1",
+       "text": "Decades of research since the 1960s haven’t found reliable behavioural lie cues, despite popular claims.",
+       "tie": "Be sceptical of any course or show that promises lie detection.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "deception"
+       ],
+       "src": [
+        "vrij2019",
+        "bond2006"
+       ]
+      },
+      {
+       "id": "be2",
+       "text": "The polygraph has been used for a century but lacks strong scientific support.",
+       "tie": "Old methods aren’t proven methods.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "deception"
+       ],
+       "src": [
+        "nrc2003"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Handle with care. Adversity and fear can make honest people look guarded.",
+     "read": "A hypothesis to listen for: very little. Don’t read trauma or deceit from guardedness.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bl1",
+       "text": "Adverse childhood experiences are common and linked to later health, not to dishonesty.",
+       "tie": "Never assume a hard history means someone lies.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "felitti"
+       ]
+      },
+      {
+       "id": "bl2",
+       "text": "Innocent people under pressure can confess falsely, especially young or vulnerable people.",
+       "tie": "Pressure creates false signals. Be gentle.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "deception",
+        "care"
+       ],
+       "src": [
+        "kassin2005"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Work settings pull for impression management, not deceit.",
+     "read": "A hypothesis to listen for: polished answers at work may be professionalism, not hiding.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bw1",
+       "text": "Professionals such as police and judges were barely better than laypeople at lie detection.",
+       "tie": "Job title doesn’t equal lie-detection skill.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "deception"
+       ],
+       "src": [
+        "bond2006"
+       ]
+      },
+      {
+       "id": "bw2",
+       "text": "Evidence-based interviewing uses information, not intimidation.",
+       "tie": "At work, ask, check and document fairly.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "deception",
+        "conflict"
+       ],
+       "src": [
+        "hartwig2006"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "Lying declines with age and shifts with life pressures.",
+     "read": "A hypothesis to listen for: life stress may make someone cagey for reasons unrelated to you.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bst1",
+       "text": "Adults lie less than adolescents, and older adults report the least lying.",
+       "tie": "Age base rates differ, but the person matters more.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "deception",
+        "background"
+       ],
+       "src": [
+        "debey2015"
+       ]
+      },
+      {
+       "id": "bst2",
+       "text": "Stress makes honest people nervous too.",
+       "tie": "Read stress as stress.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "deception",
+        "stress"
+       ],
+       "src": [
+        "ch-baseline"
+       ],
+       "who": "Chase Hughes"
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Lying patterns can pass from parent to child.",
+     "read": "A hypothesis to listen for: how someone was lied to may affect how much they trust you.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bi1",
+       "text": "Adults who recalled more parenting by lying reported more lying to parents and more adjustment difficulties.",
+       "tie": "People lied to as children may need more proof of your honesty. Give it.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "deception",
+        "background",
+        "rapport"
+       ],
+       "src": [
+        "setoh2020"
+       ]
+      },
+      {
+       "id": "bi2",
+       "text": "Children copy adult honesty and dishonesty quickly.",
+       "tie": "Models matter at every age.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "deception",
+        "background"
+       ],
+       "src": [
+        "hays2014"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "Honest, safe relationships protect.",
+     "read": "A hypothesis to listen for: openness about mistakes is a strength. Reward it.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "br1",
+       "text": "Resilience grows from secure relationships and self-regulation.",
+       "tie": "Safe settings make honesty easier.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "rapport"
+       ],
+       "src": [
+        "masten"
+       ]
+      },
+      {
+       "id": "br2",
+       "text": "Hughes: honesty that costs is trustworthy.",
+       "tie": "Thank people for hard truths.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "deception",
+        "rapport"
+       ],
+       "src": [
+        "ch-m-costly-honesty"
+       ],
+       "who": "Chase Hughes"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-fw",
+   "label": "Listening framework",
+   "what": "The framework’s baseline and cluster cards carry the same rule: a mismatch is a question. Opens filtered to “baseline”.",
+   "mode": "content",
+   "go": {
+    "href": "framework.html?q=baseline#fwLibBar"
+   }
+  },
+  {
+   "id": "x-body",
+   "label": "Body · cues",
+   "what": "Hughes only, so a “See also” link under the cue caveat.",
+   "mode": "link",
+   "go": {
+    "tab": "cues"
+   },
+   "anchor": "#tab-cues .caveat"
+  },
+  {
+   "id": "x-profile",
+   "label": "Profile · six-minute read",
+   "what": "Hughes only, so a “See also” link.",
+   "mode": "link",
+   "go": {
+    "tab": "profile"
+   },
+   "anchor": "#tab-profile .howto"
+  },
+  {
+   "id": "x-ask",
+   "label": "Ask · Blend",
+   "what": "Teachers only. The Blend’s “lie-spotting (left out)” note opens from the source list.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "blend"
+   },
+   "anchor": "#blendPane .lede"
+  },
+  {
+   "id": "x-people",
+   "label": "People categories",
+   "what": "Points tagged mainly Deception cues, Baseline, Clusters and Stress.",
+   "mode": "content",
+   "go": {
+    "scroll": "rs-pc"
+   }
+  }
+ ],
+ "gaps": [
+  "No reliable behavioural lie cue exists in the research. This page deliberately gives no lie-spotting technique.",
+  "Few studies on how family, attachment or culture shape adult honesty. Most work is with children.",
+  "Lifespan data on lying are cross-sectional and self-reported."
+ ],
+ "sources": {
+  "bond2006": {
+   "t": "Bond & DePaulo 2006: Accuracy of deception judgments (meta-analysis)",
+   "u": "https://doi.org/10.1207/s15327957pspr1003_2",
+   "kind": "review"
+  },
+  "bond2008": {
+   "t": "Bond & DePaulo 2008: Individual differences in judging deception (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.134.4.477",
+   "kind": "review"
+  },
+  "depaulo2003": {
+   "t": "DePaulo et al. 2003: Cues to deception (meta-analysis)",
+   "u": "https://doi.org/10.1037/0033-2909.129.1.74",
+   "kind": "review"
+  },
+  "depaulo1996": {
+   "t": "DePaulo et al. 1996: Lying in everyday life (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.70.5.979",
+   "kind": "study"
+  },
+  "serota": {
+   "t": "Serota, Levine & Boster 2010: The prevalence of lying in America (Human Communication Research)",
+   "u": "https://doi.org/10.1111/j.1468-2958.2009.01366.x",
+   "kind": "study"
+  },
+  "gdrt": {
+   "t": "Global Deception Research Team 2006: A world of lies (JCCP)",
+   "u": "https://doi.org/10.1177/0022022105282295",
+   "kind": "study"
+  },
+  "vrij2019": {
+   "t": "Vrij, Hartwig & Granhag 2019: Reading lies (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev-psych-010418-103135",
+   "kind": "review"
+  },
+  "hartwig2011": {
+   "t": "Hartwig & Bond 2011: Why do lie-catchers fail? (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/a0023589",
+   "kind": "review"
+  },
+  "levine2014": {
+   "t": "Levine 2014: Truth-default theory (Journal of Language and Social Psychology)",
+   "u": "https://doi.org/10.1177/0261927X14535916",
+   "kind": "review"
+  },
+  "nrc2003": {
+   "t": "National Research Council 2003: The polygraph and lie detection",
+   "u": "https://doi.org/10.17226/10420",
+   "kind": "review"
+  },
+  "hartwig2006": {
+   "t": "Hartwig et al. 2006: Strategic use of evidence during police interviews (Law and Human Behavior)",
+   "u": "https://doi.org/10.1007/s10979-006-9053-9",
+   "kind": "study"
+  },
+  "kassin2005": {
+   "t": "Kassin 2005: Does innocence put innocents at risk? (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.60.3.215",
+   "kind": "review"
+  },
+  "talwar2011": {
+   "t": "Talwar & Lee 2011: A punitive environment fosters children’s dishonesty (Child Development)",
+   "u": "https://doi.org/10.1111/j.1467-8624.2011.01663.x",
+   "kind": "study"
+  },
+  "evans2013": {
+   "t": "Evans & Lee 2013: Emergence of lying in very young children (Developmental Psychology)",
+   "u": "https://doi.org/10.1037/a0031409",
+   "kind": "study"
+  },
+  "hays2014": {
+   "t": "Hays & Carver 2014: Follow the liar, adult lies and children’s honesty (Developmental Science)",
+   "u": "https://doi.org/10.1111/desc.12171",
+   "kind": "study"
+  },
+  "setoh2020": {
+   "t": "Setoh et al. 2020: Parenting by lying in childhood and adult outcomes (J Experimental Child Psychology)",
+   "u": "https://doi.org/10.1016/j.jecp.2019.104680",
+   "kind": "study"
+  },
+  "heyman2009": {
+   "t": "Heyman, Luu & Lee 2009: Parenting by lying (Journal of Moral Education)",
+   "u": "https://doi.org/10.1080/03057240903101630",
+   "kind": "study"
+  },
+  "engels2006": {
+   "t": "Engels, Finkenauer & van Kooten 2006: Lying behaviour, family functioning and adjustment in early adolescence",
+   "u": "https://doi.org/10.1007/s10964-006-9082-1",
+   "kind": "study"
+  },
+  "debey2015": {
+   "t": "Debey et al. 2015: From junior to senior Pinocchio, a lifespan study of deception (Acta Psychologica)",
+   "u": "https://doi.org/10.1016/j.actpsy.2015.06.007",
+   "kind": "study"
+  },
+  "levari2010": {
+   "t": "Lev-Ari & Keysar 2010: Why don’t we believe non-native speakers?",
+   "u": "https://doi.org/10.1016/j.jesp.2010.05.025",
+   "kind": "study"
+  },
+  "lim2022": {
+   "t": "Lim, Young & Brewer 2022: Autistic adults may be erroneously perceived as deceptive and lacking credibility",
+   "u": "https://doi.org/10.1007/s10803-021-04963-4",
+   "kind": "study"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Birth order and personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "felitti": {
+   "t": "Felitti et al. 1998: The ACE study",
+   "u": "https://doi.org/10.1016/S0749-3797(98)00017-8",
+   "kind": "study"
+  },
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "nickerson": {
+   "t": "Nickerson 1998: Confirmation bias",
+   "u": "https://doi.org/10.1037/1089-2680.2.2.175",
+   "kind": "review"
+  },
+  "ch-m-costly-honesty": {
+   "t": "Hughes: trust the honesty that costs them (Ask, Blend)",
+   "u": "ask:ch-m-costly-honesty",
+   "kind": "teacher"
+  },
+  "ch-baseline": {
+   "t": "Hughes: baseline and change (Ask, Blend)",
+   "u": "ask:ch-baseline",
+   "kind": "teacher"
+  },
+  "all-sincerity": {
+   "t": "Read the Room: the sincerity test (Ask, Blend)",
+   "u": "ask:all-sincerity",
+   "kind": "teacher"
+  },
+  "lo-lie-spotting": {
+   "t": "Read the Room: why lie-spotting is left out (Ask, Blend)",
+   "u": "ask:lo-lie-spotting",
+   "kind": "teacher"
+  },
+  "ch-objections": {
+   "t": "Hughes: honest objection handling (Ask, Blend)",
+   "u": "ask:ch-objections",
+   "kind": "teacher"
+  }
+ },
+ "order": 30
+}

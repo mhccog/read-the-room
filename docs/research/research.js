@@ -39,7 +39,16 @@ TOPICS.forEach(t=>{
   const s=document.createElement('section');s.id='tab-'+TID(t.slug);s.className='tab rs';s.dataset.slug=t.slug;
   s.setAttribute('aria-label','Research: '+t.title);main.appendChild(s);
 });
+/* Research hub: one tab that lists every topic, so 30+ topics never swamp the tab bar.
+   Topics live in the hub; each can also be pinned to the tab bar (Arrange switch or Pin button). */
 const CORE=$$('button[data-tab]',nav).filter(b=>!b.classList.contains('rs-navbtn')).map(b=>b.dataset.tab);
+if(TOPICS.length){
+  const hb=document.createElement('button');hb.dataset.tab='research';hb.className='rs-hubbtn';
+  hb.innerHTML=ICON_R+'Research';hb.title='Research: every topic';hb.onclick=()=>APP.show('research');
+  const first=$('.rs-navbtn',nav);nav.insertBefore(hb,first);
+  const hs=document.createElement('section');hs.id='tab-research';hs.className='tab rs-hub';hs.setAttribute('aria-label','Research topics');main.appendChild(hs);
+  CORE.push('research');
+}
 const LABEL=id=>{const b=$(`button[data-tab="${id}"]`,nav);return b?b.textContent.trim():id};
 const DEFAULT=CORE.concat(TOPICS.map(t=>TID(t.slug)));
 const isR=id=>id.startsWith('r-')&&BYSLUG[id.slice(2)];
@@ -49,10 +58,13 @@ function layout(){
   const L=get(LK,{});const order=(L.order||[]).filter(id=>DEFAULT.includes(id));
   DEFAULT.forEach((id,i)=>{if(order.includes(id))return;   // new sections land at their default spot
     const prev=DEFAULT.slice(0,i).reverse().find(x=>order.includes(x));order.splice(prev?order.indexOf(prev)+1:0,0,id)});
-  return {order,hidden:(L.hidden||[]).filter(id=>DEFAULT.includes(id)),deleted:(L.deleted||[]).filter(s=>BYSLUG[s])};
+  // research topics you haven't seen before start in the Research hub only (not pinned to the tab bar)
+  const known=new Set(L.known||L.order||[]);const hidden=(L.hidden||[]).filter(id=>DEFAULT.includes(id));
+  DEFAULT.forEach(id=>{if(isR(id)&&!known.has(id)&&!hidden.includes(id)&&!BYSLUG[id.slice(2)].pin)hidden.push(id)});
+  return {order,hidden,deleted:(L.deleted||[]).filter(s=>BYSLUG[s])};
 }
 let LAY=layout();
-function save(){put(LK,{v:1,order:LAY.order,hidden:LAY.hidden,deleted:LAY.deleted})}
+function save(){put(LK,{v:2,order:LAY.order,hidden:LAY.hidden,deleted:LAY.deleted,known:DEFAULT.slice()})}
 const deleted=s=>LAY.deleted.includes(s);
 const visibleIds=()=>LAY.order.filter(id=>!LAY.hidden.includes(id)&&!(isR(id)&&deleted(id.slice(2))));
 function apply(){
@@ -62,6 +74,8 @@ function apply(){
   nav.style.setProperty('--n',vis.length);nav.classList.toggle('many',vis.length>9);
   seeAlso();
   if(arrOpen())drawArrange();
+  const hs=$('#tab-research');if(hs&&hs.classList.contains('active'))renderHub();
+  markHub();
 }
 function snapshot(){return JSON.parse(JSON.stringify(LAY))}
 function restoreSnap(s){LAY=s;save();apply();}
@@ -81,7 +95,7 @@ function del(slug){
   if(active&&active.id==='tab-'+TID(slug))APP.show(visibleIds()[0]||'say');
   toast(`Deleted “${t.short}”.`,'Undo',()=>{restoreSnap(snap);toast(`“${t.short}” is back.`)});
 }
-function restore(slug){LAY.deleted=LAY.deleted.filter(s=>s!==slug);LAY.hidden=LAY.hidden.filter(x=>x!==TID(slug));save();apply();toast(`Restored “${BYSLUG[slug].short}”.`,'Open',()=>APP.show(TID(slug)))}
+function restore(slug){LAY.deleted=LAY.deleted.filter(s=>s!==slug);save();apply();toast(`Restored “${BYSLUG[slug].short}”.`,'Open',()=>APP.show(TID(slug)))}
 function reset(){if(!confirm('Reset the layout to the default order, show every section and restore deleted research?'))return;
   const snap=snapshot();LAY={order:DEFAULT.slice(),hidden:[],deleted:[]};save();apply();toast('Layout reset.','Undo',()=>restoreSnap(snap))}
 
@@ -117,7 +131,7 @@ function drawArrange(){
     <ul class="ar-list" id="arList">${ids.map((id,i)=>rowHTML(id,i,ids.length)).join('')}</ul>
     ${dels.length?`<div class="ar-dels"><h3>Deleted research <span class="count">${dels.length}</span></h3>${dels.map(t=>`<div class="ar-drow"><span><b>${esc(t.short)}</b> <small>${esc(t.title)}</small></span><button type="button" class="ghost" data-ar-restore="${esc(t.slug)}">Restore</button></div>`).join('')}</div>`:''}
     <div class="ar-foot"><button type="button" class="ghost" data-ar-showall>Show all</button><button type="button" class="ghost" data-ar-reset>Reset to default</button></div>
-    <p class="caveat ar-note">New research topics appear here automatically and start at the end of the tab bar.</p>
+    <p class="caveat ar-note">New research topics appear here automatically. They start in the Research tab only; switch one on to pin it to the tab bar.</p>
   </div>`;
 }
 function openArrange(){drawArrange();if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}
@@ -258,7 +272,7 @@ function render(t){
   const groups={};Object.entries(t.sources).forEach(([k,s])=>{(groups[s.kind]=groups[s.kind]||[]).push([k,s])});
   sec.innerHTML=`<div class="rs-wrap${v.arrange?' rs-arranging':''}">
   <header class="rs-head">
-    <div class="rs-kicker">${esc(t.kicker||'Research')}${t.added?' · added '+esc(day(t.added)):''}${t.updated&&t.updated!==t.added?' · updated '+esc(day(t.updated)):''}</div>
+    <button type="button" class="link rs-back-hub" data-rs-act="hub">‹ All research</button><div class="rs-kicker">${esc(t.group||t.kicker||'Research')}${t.added?' · added '+esc(day(t.added)):''}${t.updated&&t.updated!==t.added?' · updated '+esc(day(t.updated)):''}</div>
     <h2 class="rs-title">${esc(t.title)}</h2>
     <p class="rs-lede">${esc(t.summary)}</p>
     <p class="rs-meta">${all.length} points · ${Object.keys(t.sources).length} sources · ${nMain} Mainstream · ${all.length-nMain} Non-mainstream</p>
@@ -266,7 +280,7 @@ function render(t){
       <button type="button" class="ghost" data-rs-act="arrange-all">⇅ Arrange sections</button>
       <button type="button" class="ghost" data-rs-act="left" aria-label="Move this section earlier in the tab bar">← Earlier</button>
       <button type="button" class="ghost" data-rs-act="right" aria-label="Move this section later in the tab bar">Later →</button>
-      <button type="button" class="ghost" data-rs-act="hide">${LAY.hidden.includes(TID(t.slug))?'Show in tab bar':'Hide from tab bar'}</button>
+      <button type="button" class="ghost" data-rs-act="hide">${LAY.hidden.includes(TID(t.slug))?'Pin to tab bar':'Unpin from tab bar'}</button>
       <button type="button" class="ghost rs-danger" data-rs-act="delete">Delete section</button>
     </div>
   </header>
@@ -323,7 +337,7 @@ function rerender(t,keepFocus){
   if(pos!=null){const s=$('.rs-search',sec);s.focus();try{s.setSelectionRange(pos,pos)}catch(e){}}
 }
 function topicOf(el){const s=el.closest('section.rs');return s&&BYSLUG[s.dataset.slug]}
-main.addEventListener('input',e=>{const s=e.target.closest('.rs-search');if(!s)return;const t=topicOf(s);vs(t).q=s.value.trim().toLowerCase();rerender(t)});
+main.addEventListener('input',e=>{const s=e.target.closest('.rs-search');if(!s||s.classList.contains('rs-hubsearch'))return;const t=topicOf(s);vs(t).q=s.value.trim().toLowerCase();rerender(t)});
 main.addEventListener('toggle',e=>{const d=e.target;if(d.classList&&d.classList.contains('rs-sub')){const t=topicOf(d),v=vs(t);if(v.q)return;const id=d.dataset.sub;v.sopen=v.sopen.filter(x=>x!==id);if(d.open)v.sopen.push(id);saveVS(t);return}
   if(!d.classList||!d.classList.contains('rs-part'))return;const t=topicOf(d),v=vs(t);if(v.q)return;
   const id=d.dataset.part;v.closed=v.closed.filter(x=>x!==id);if(!d.open)v.closed.push(id);saveVS(t)},true);
@@ -351,8 +365,9 @@ main.addEventListener('click',e=>{
   if(act==='parts'){v.arrange=!v.arrange;rerender(t);if(v.arrange)toast('Use ↑ ↓ and Hide on each part. Tap “Arrange parts” again when done.');return}
   if(act==='clear'){v.q='';v.stream='both';v.person='all';saveVS(t);rerender(t);return}
   if(act==='arrange-all'){openArrange();return}
+  if(act==='hub'){APP.show('research');return}
   if(act==='left'||act==='right'){move(TID(t.slug),act==='left'?-1:1);const vis=visibleIds(),i=vis.indexOf(TID(t.slug));toast(i>=0?`Now tab ${i+1} of ${vis.length}.`:'Moved. It’s hidden from the tab bar, so open it from Arrange.');return}
-  if(act==='hide'){const h=!LAY.hidden.includes(TID(t.slug));if(setHidden(TID(t.slug),h)){rerender(t);toast(h?'Hidden from the tab bar. Open it any time from Arrange.':'Back in the tab bar.',h?'Undo':'',()=>{setHidden(TID(t.slug),false);rerender(t)})}return}
+  if(act==='hide'){const h=!LAY.hidden.includes(TID(t.slug));if(setHidden(TID(t.slug),h)){rerender(t);toast(h?'Unpinned from the tab bar. It stays in the Research tab.':'Pinned to the tab bar.',h?'Undo':'',()=>{setHidden(TID(t.slug),false);rerender(t)})}return}
   if(act==='delete'){del(t.slug);return}
 });
 function openAsk(id){APP.show('ask');if(window.HUB&&HUB.askMode)HUB.askMode('blend');setTimeout(()=>{window.ASK_UI_BLEND&&ASK_UI_BLEND.ask('',id)},60)}
@@ -369,10 +384,55 @@ function goCross(t,x){
 }
 document.addEventListener('tabshow',e=>{const id=e.detail||'';if(!id.startsWith('r-'))return;const t=BYSLUG[id.slice(2)];if(t&&!document.getElementById('tab-'+id).dataset.rendered)render(t)});
 
+
+/* ---------- Research hub page ---------- */
+const HV={q:'',g:'all'};
+function markHub(){const hb=$('.rs-hubbtn',nav);if(!hb)return;const a=$('.tab.active');const id=a?a.id.replace(/^tab-/,''):'';
+  const on=id==='research'||(isR(id)&&!visibleIds().includes(id));hb.classList.toggle('active',on)}
+function topicCount(t){return t.n||0}
+function renderHub(){
+  const sec=$('#tab-research');if(!sec)return;
+  const live=LAY.order.filter(id=>isR(id)&&!deleted(id.slice(2))).map(id=>BYSLUG[id.slice(2)]);
+  const groups=[...new Set(live.map(t=>t.group||'Topics'))];
+  const q=HV.q.toLowerCase();
+  const show=live.filter(t=>(HV.g==='all'||(t.group||'Topics')===HV.g)&&(!q||(t.title+' '+t.short+' '+t.summary+' '+(t.group||'')).toLowerCase().includes(q)));
+  const dels=LAY.deleted.map(s=>BYSLUG[s]).filter(Boolean);
+  const vis=visibleIds();
+  sec.innerHTML=`<div class="rs-wrap">
+  <header class="rs-head"><div class="rs-kicker">Research</div><h2 class="rs-title">All research topics</h2>
+    <p class="rs-lede">Deep, sourced research for reading people, one topic per page. Every page has the same tools, a Background &amp; development part and a “Where else this lives” panel.</p>
+    <p class="rs-meta">${live.length} topics · ${live.reduce((a,t)=>a+topicCount(t),0)} points · ${live.reduce((a,t)=>a+Object.keys(t.sources).length,0)} sources</p>
+    <div class="rs-sectools"><button type="button" class="ghost" data-hub-act="arrange">⇅ Arrange sections</button></div></header>
+  <div class="rs-bar"><input type="search" class="rs-search rs-hubsearch" placeholder="Search topics… e.g. needs, voice, lying" aria-label="Search research topics" value="${esc(HV.q)}" autocomplete="off"></div>
+  ${groups.length>1?`<div class="regions rs-hubgroups" role="group" aria-label="Topic groups">${['all'].concat(groups).map(g=>`<button type="button" class="${HV.g===g?'on':''}" data-hub-g="${esc(g)}" aria-pressed="${HV.g===g}">${g==='all'?'All':esc(g)}</button>`).join('')}</div>`:''}
+  <div class="rs-hublist">${show.map(t=>{const id=TID(t.slug),pinned=vis.includes(id),i=live.indexOf(t);return `<article class="vcard rs-hubcard" data-slug="${esc(t.slug)}"><div class="vbody">
+    <button type="button" class="rs-hubopen" data-hub-open="${esc(t.slug)}"><span class="rs-kicker">${esc(t.group||'Topics')}</span><b>${esc(t.title)}</b><small>${esc(t.summary)}</small><span class="rs-hubn">${topicCount(t)} points · ${Object.keys(t.sources).length} sources${pinned?' · in tab bar':''}</span></button>
+    <div class="rs-hubctl"><button type="button" class="rs-tg${pinned?' on':''}" data-hub-pin="${esc(t.slug)}" aria-pressed="${pinned}">${pinned?'Pinned to tab bar':'Pin to tab bar'}</button>
+      <button type="button" class="rs-pm" data-hub-mv="-1" data-slug="${esc(t.slug)}" aria-label="Move ${esc(t.short)} earlier" ${i===0?'disabled':''}>↑</button><button type="button" class="rs-pm" data-hub-mv="1" data-slug="${esc(t.slug)}" aria-label="Move ${esc(t.short)} later" ${i===live.length-1?'disabled':''}>↓</button>
+      <button type="button" class="rs-pm rs-ph-hide" data-hub-del="${esc(t.slug)}" aria-label="Delete ${esc(t.short)}">Delete</button></div>
+  </div></article>`}).join('')||'<p class="caveat">No topic matches.</p>'}</div>
+  ${dels.length?`<h3 class="ap-h">Deleted research <span class="count">${dels.length}</span></h3>${dels.map(t=>`<div class="ar-drow"><span><b>${esc(t.short)}</b> <small>${esc(t.title)}</small></span><button type="button" class="ghost" data-hub-restore="${esc(t.slug)}">Restore</button></div>`).join('')}`:''}
+  <p class="caveat">Pinned topics also get their own tab. Order, pins and deletions are saved on this device only.</p>
+  </div>`;
+}
+main.addEventListener('input',e=>{const s=e.target.closest('.rs-hubsearch');if(!s)return;HV.q=s.value.trim();const pos=s.selectionStart;renderHub();const n=$('.rs-hubsearch');n.focus();try{n.setSelectionRange(pos,pos)}catch(x){}});
+main.addEventListener('click',e=>{
+  const sec=e.target.closest('#tab-research');if(!sec)return;const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.hubG){HV.g=b.dataset.hubG;renderHub();return}
+  if(b.dataset.hubOpen){APP.show(TID(b.dataset.hubOpen));return}
+  if(b.dataset.hubPin){const id=TID(b.dataset.hubPin),pin=LAY.hidden.includes(id);if(setHidden(id,!pin))toast(pin?'Pinned to the tab bar.':'Unpinned. It stays here in Research.');return}
+  if(b.dataset.hubMv){const id=TID(b.dataset.slug),d=+b.dataset.hubMv;const live=LAY.order.filter(x=>isR(x)&&!deleted(x.slice(2)));const j=live.indexOf(id)+d;if(j<0||j>=live.length)return;
+    const o=LAY.order,a=o.indexOf(id),c=o.indexOf(live[j]);o.splice(a,1);o.splice(c,0,id);save();apply();const nb=$(`[data-hub-mv="${d}"][data-slug="${b.dataset.slug}"]`,sec);nb&&!nb.disabled&&nb.focus();return}
+  if(b.dataset.hubDel){del(b.dataset.hubDel);renderHub();return}
+  if(b.dataset.hubRestore){restore(b.dataset.hubRestore);renderHub();return}
+  if(b.dataset.hubAct==='arrange'){openArrange();return}
+});
+document.addEventListener('tabshow',e=>{const id=e.detail||'';if(id==='research')renderHub();setTimeout(markHub,0)});
+
 /* ---------- 6. Boot: apply layout, honour #r-<slug> links ---------- */
 apply();
 const h0=(window.RTR_HASH0||'').slice(1);
-if(h0.startsWith('r-')&&BYSLUG[h0.slice(2)]){
+if(h0==='research'&&TOPICS.length){APP.show('research')}else if(h0.startsWith('r-')&&BYSLUG[h0.slice(2)]){
   if(deleted(h0.slice(2)))offerRestore(h0.slice(2));else APP.show(h0);
 }else{
   const cur=($('.tab.active')||{}).id||'';const id=cur.replace(/^tab-/,'');

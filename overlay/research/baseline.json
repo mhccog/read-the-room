@@ -1,0 +1,1142 @@
+{
+ "slug": "baseline",
+ "short": "Baselines",
+ "title": "Baselines and clusters",
+ "group": "Reading basics",
+ "kicker": "Research",
+ "added": "2026-12-02",
+ "updated": "2026-12-02",
+ "asked": "Cyrus asked on 2 Dec 2026 (t59u) for deep research, including background, on everything already on Read the Room.",
+ "summary": "How to learn someone’s normal before reading anything into a change, and why only several changes together, in context, are worth a question. The short answer: behaviour varies a lot within each person, single cues mean little, and our own biases do most of the damage. Baseline, cluster, context, then ask.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "Five things to carry.",
+   "items": [
+    {
+     "id": "s1",
+     "text": "A baseline is how someone looks and sounds when relaxed and talking about something easy. Change is only meaningful against it.",
+     "tie": "Spend the first minutes learning their normal before you read anything.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "baseline"
+     ],
+     "src": [
+      "ch-baseline"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "s2",
+     "text": "Behaviour varies a lot within each person. Research on daily life shows people move across most of the range of a trait in a single week.",
+     "tie": "One quiet moment from a talkative person is normal variation, not a signal.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "baseline",
+      "personality"
+     ],
+     "src": [
+      "fleeson"
+     ]
+    },
+    {
+     "id": "s3",
+     "text": "Single cues mean little. Faces alone often don’t show what someone feels, and context changes what an expression means.",
+     "tie": "Wait for several changes together, in context, before you form even a question.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "clusters",
+      "face"
+     ],
+     "src": [
+      "barrett",
+      "aviezer"
+     ]
+    },
+    {
+     "id": "s4",
+     "text": "Short glimpses of behaviour can predict some things above chance, such as teacher ratings, but not reliably enough for verdicts.",
+     "tie": "First impressions are a start, not a conclusion.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "impressions",
+      "baseline"
+     ],
+     "src": [
+      "ambady"
+     ]
+    },
+    {
+     "id": "s5",
+     "text": "A shift usually means stress or discomfort, not a lie. Then you ask, you don’t conclude.",
+     "tie": "Your next move after spotting change is a kind question.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "baseline",
+      "stress"
+     ],
+     "src": [
+      "ch-baseline",
+      "vrij2019"
+     ],
+     "who": "Chase Hughes"
+    }
+   ]
+  },
+  {
+   "id": "how",
+   "title": "How to baseline someone",
+   "blurb": "Practical steps.",
+   "items": [
+    {
+     "id": "h1",
+     "text": "Start with easy, neutral topics, such as the journey, the weekend or what they had for breakfast. Notice posture, hands, voice, pace, eye contact and how they use words.",
+     "tie": "This is your reference. Note a few things, not everything.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "baseline",
+      "voice",
+      "posture"
+     ],
+     "src": [
+      "ch-baseline",
+      "vve-m-own-baseline"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "h2",
+     "text": "Van Edwards suggests filming yourself twice, once calm and once retelling an embarrassing moment, to learn your own normal and stressed selves.",
+     "tie": "Knowing your own baseline makes you better at noticing others’.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "baseline",
+      "stress"
+     ],
+     "src": [
+      "vve-m-own-baseline"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "h3",
+     "text": "Researchers use “comparable truth” baselines: comparing behaviour on a topic you know is true with a similar topic you’re unsure about. Small talk isn’t comparable to a high-stakes topic.",
+     "tie": "Compare like with like. A nervous topic should be compared with another nervous topic.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "baseline",
+      "deception"
+     ],
+     "src": [
+      "vrij2019"
+     ]
+    },
+    {
+     "id": "h4",
+     "text": "Re-baseline when the setting changes: a new room, new people, a phone call or alcohol.",
+     "tie": "Last week’s baseline may not apply today.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "baseline",
+      "clusters"
+     ],
+     "src": [
+      "ch-baseline"
+     ],
+     "who": "Read the Room"
+    },
+    {
+     "id": "h5",
+     "text": "Tiredness changes speech and expression. Sleep loss reduces how lively and expressive speech is.",
+     "tie": "If someone seems flat, consider sleep before anything else.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "baseline",
+      "voice",
+      "stress"
+     ],
+     "src": [
+      "harrison"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clusters",
+   "title": "Clusters and context",
+   "blurb": "Why several changes together matter more than one.",
+   "items": [
+    {
+     "id": "c1",
+     "text": "A cluster means several changes at once, across channels, such as voice, hands and words shifting together, close in time to a topic.",
+     "tie": "Look for timing: did the changes start when the topic did?",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "clusters",
+      "baseline"
+     ],
+     "src": [
+      "ch-baseline"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "c2",
+     "text": "The same face can be read as anger or triumph depending on the body and setting. Body and context carry much of the meaning.",
+     "tie": "Never read a face without the rest of the person and the room.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "clusters",
+      "face",
+      "posture"
+     ],
+     "src": [
+      "aviezer",
+      "barrett"
+     ]
+    },
+    {
+     "id": "c3",
+     "text": "In deception research, cues are weak and inconsistent, even in combination. Clusters help you ask better questions, not detect lies.",
+     "tie": "A cluster earns a question, never an accusation.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "clusters",
+      "deception"
+     ],
+     "src": [
+      "vrij2019"
+     ]
+    },
+    {
+     "id": "c4",
+     "text": "Context includes culture: display rules about how much emotion to show differ across countries.",
+     "tie": "Low expressiveness may be a norm, not concealment.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "clusters",
+      "background",
+      "emotion"
+     ],
+     "src": [
+      "matsumoto"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bias",
+   "title": "Biases to avoid",
+   "blurb": "How baselining goes wrong.",
+   "items": [
+    {
+     "id": "x1",
+     "text": "Correspondence bias: we explain behaviour by personality and underweight the situation.",
+     "tie": "Ask “what about the situation could cause this?” before “what kind of person is this?”.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "baseline",
+      "personality"
+     ],
+     "src": [
+      "gilbert"
+     ]
+    },
+    {
+     "id": "x2",
+     "text": "Confirmation bias: once you suspect something, you notice what fits.",
+     "tie": "Write down what would change your mind, and look for it.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "baseline",
+      "clusters"
+     ],
+     "src": [
+      "nickerson"
+     ]
+    },
+    {
+     "id": "x3",
+     "text": "Expectations change the other person too. In a mock-interrogation study, interviewers who expected guilt asked more guilt-presuming questions, pressed harder and made suspects look more defensive.",
+     "tie": "Suspicion can create the “cues” you’re looking for.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "baseline",
+      "conflict",
+      "deception"
+     ],
+     "src": [
+      "kassin2003"
+     ]
+    },
+    {
+     "id": "x4",
+     "text": "Neurodivergent people may have different baselines, such as less eye contact or different facial expression, that aren’t signs of anything hidden.",
+     "tie": "Treat different as normal for them.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "baseline",
+      "eyes"
+     ],
+     "src": [
+      "nhs_autism"
+     ]
+    },
+    {
+     "id": "x5",
+     "text": "Gender and culture shift averages, such as women smiling more on average in many settings.",
+     "tie": "Averages describe groups, never the person in front of you.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "baseline",
+      "background",
+      "face"
+     ],
+     "src": [
+      "lafrance",
+      "matsumoto"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "Responding kindly to change",
+   "blurb": "",
+   "items": [
+    {
+     "id": "k1",
+     "text": "When you notice a shift, check in gently: “You went quiet there. Everything OK?”",
+     "tie": "A soft question gives them room. An accusation closes it.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "baseline",
+      "rapport"
+     ],
+     "src": [
+      "ch-baseline"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "k2",
+     "text": "Vinh Giang reminds that staying calm isn’t always what the other person needs. Sometimes matching their energy shows you’re with them.",
+     "tie": "Respond to the person, not just the cue.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "emotion"
+     ],
+     "src": [
+      "vg-m-calm-isnt-universal"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "k3",
+     "text": "Show you’re listening with an encouraging face, which Van Edwards calls the ‘up face’.",
+     "tie": "It lowers stress, which makes their baseline easier to read.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "face"
+     ],
+     "src": [
+      "vve-r-encouraging-listener"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "k4",
+     "text": "Never use a noticed change as leverage, a gotcha or a reason to press.",
+     "tie": "The sincerity test: would they agree it was in their interest?",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "baseline",
+      "influence"
+     ],
+     "src": [
+      "all-sincerity"
+     ],
+     "who": "Read the Room"
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "What shapes someone’s normal: temperament, family, culture, work, health and life stage. Hypotheses to listen for, never labels.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Temperament, the raw material of a baseline, is partly inherited.",
+     "read": "A hypothesis to listen for: a reserved or animated normal may be temperament shared with family. It’s their baseline, not a message.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bf1",
+       "text": "Personality traits are about 40% heritable on average.",
+       "tie": "Part of someone’s normal is built in. Read change from it, not the trait itself.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "baseline",
+        "personality"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      },
+      {
+       "id": "bf2",
+       "text": "Shy, inhibited temperament shows up early in some children and has a biological basis.",
+       "tie": "A quiet, watchful adult may have been that way since infancy. It isn’t evasiveness.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "baseline",
+        "personality"
+       ],
+       "src": [
+        "kagan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "How emotion was handled at home shapes how much people show.",
+     "read": "A hypothesis to listen for: very contained expression may reflect a family where feelings weren’t shown. Don’t treat it as hiding.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bh1",
+       "text": "Parents’ reactions to children’s emotions, their own expressiveness and how they talk about feelings shape children’s emotional expression and regulation.",
+       "tie": "Expressiveness is learned at home. A flat baseline isn’t a cold person.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "baseline",
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "eisenberg"
+       ]
+      },
+      {
+       "id": "bh2",
+       "text": "No study I found links specific parenting to adult nonverbal baselines in conversation.",
+       "tie": "A gap: don’t over-read.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "baseline",
+        "background"
+       ],
+       "src": [
+        "eisenberg"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "Attachment style shapes comfort with closeness, which shows in a baseline.",
+     "read": "A hypothesis to listen for: someone who keeps distance may be avoidant in style, or simply private. Respect it.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "ba1",
+       "text": "Attachment security is moderately stable from infancy to adulthood but can change.",
+       "tie": "A guarded baseline can soften as trust grows. Re-baseline over time.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "baseline",
+        "rapport"
+       ],
+       "src": [
+        "fraley"
+       ]
+      },
+      {
+       "id": "ba2",
+       "text": "No study links attachment style to specific nonverbal cues reliably enough to read it.",
+       "tie": "A gap. Don’t guess attachment from posture.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "baseline",
+        "personality"
+       ],
+       "src": [
+        "fraley"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "Birth order doesn’t predict personality.",
+     "read": "A hypothesis to listen for: none from birth order.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bs1",
+       "text": "A study of over 20,000 people found no meaningful effect of birth order on major personality traits.",
+       "tie": "Ignore “typical middle child” reads.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "baseline",
+        "personality"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      },
+      {
+       "id": "bs2",
+       "text": "No research ties siblings to nonverbal baselines.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "baseline",
+        "background"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Temperament shows early and expression develops through childhood.",
+     "read": "A hypothesis to listen for: a lifelong reserved style is a baseline, not a reaction to you.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bc1",
+       "text": "Children identified as very inhibited at 2 were more likely to remain shy and cautious at 7, though many changed.",
+       "tie": "Some quiet adults have always been quiet. Some changed. Both are baselines.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "baseline",
+        "personality"
+       ],
+       "src": [
+        "kagan"
+       ]
+      },
+      {
+       "id": "bc2",
+       "text": "Display rules, when and how to show feelings, are learned in childhood and vary by culture.",
+       "tie": "What someone shows was partly taught.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "baseline",
+        "emotion"
+       ],
+       "src": [
+        "matsumoto",
+        "eisenberg"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "Social anxiety often starts in adolescence, around school years.",
+     "read": "A hypothesis to listen for: nervousness in groups may be long-standing anxiety, not a reaction to the topic.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bsc1",
+       "text": "Social anxiety disorder is common, usually begins in childhood or adolescence and is often long-lasting without treatment.",
+       "tie": "Someone anxious in meetings may be anxious in all meetings. That’s their baseline. Kindness helps.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "baseline",
+        "stress",
+        "care"
+       ],
+       "src": [
+        "stein"
+       ]
+      },
+      {
+       "id": "bsc2",
+       "text": "No study links school experiences directly to adult nonverbal baselines.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "baseline"
+       ],
+       "src": [
+        "stein"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Peer settings teach which behaviours are safe to show.",
+     "read": "A hypothesis to listen for: a polished, careful normal may be a learned social strategy. It doesn’t mean anything is hidden.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bp1",
+       "text": "Social anxiety involves fear of scrutiny by others and can come from negative social experiences, among other causes.",
+       "tie": "Wariness may come from how others treated them.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "baseline",
+        "stress"
+       ],
+       "src": [
+        "stein"
+       ]
+      },
+      {
+       "id": "bp2",
+       "text": "Read the Room inference: friends often share expressive styles. No study I found tests this for baselines.",
+       "tie": "A gap. Don’t assume.",
+       "stream": "non",
+       "strength": "none",
+       "pc": [
+        "baseline",
+        "rapport"
+       ],
+       "src": [
+        "ch-baseline"
+       ],
+       "who": "Read the Room inference"
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Culture and class shape expressive norms.",
+     "read": "A hypothesis to listen for: check background before reading a low- or high-expressive normal.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bcu1",
+       "text": "Countries differ in display rules, with some valuing more open expression and others more restraint.",
+       "tie": "Calibrate to their culture, not yours.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "baseline",
+        "background",
+        "emotion"
+       ],
+       "src": [
+        "matsumoto"
+       ]
+      },
+      {
+       "id": "bcu2",
+       "text": "In short clips, lower-income participants showed more engagement cues and higher-income participants more disengagement cues, such as doodling and self-grooming.",
+       "tie": "Class shows in attentiveness. It’s background, not interest or disinterest in you.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "baseline",
+        "background"
+       ],
+       "src": [
+        "kraus"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "The era shapes norms, such as phones on the table.",
+     "read": "A hypothesis to listen for: phone-checking may be a habit of the times, not boredom with you.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "be1",
+       "text": "Just having a phone visible during a conversation reduced ratings of closeness and conversation quality in experiments.",
+       "tie": "Put your own phone away. It improves your read and theirs.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "baseline",
+        "rapport"
+       ],
+       "src": [
+        "przy"
+       ]
+      },
+      {
+       "id": "be2",
+       "text": "Age differences in emotional life reflect life stage more than era.",
+       "tie": "Don’t read generation from someone’s baseline.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "baseline",
+        "background"
+       ],
+       "src": [
+        "carstensen"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Handle with care. Trauma can change baselines, for example hypervigilance, and it isn’t yours to guess.",
+     "read": "A hypothesis to listen for: very little. If someone startles easily or scans the room, be gentle; don’t interpret.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bl1",
+       "text": "PTSD symptoms can include being easily startled, irritable, on edge and finding it hard to concentrate.",
+       "tie": "A jumpy or watchful baseline may be about safety. If someone is struggling, it may be worth suggesting a GP. Never diagnose.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "baseline",
+        "stress",
+        "care"
+       ],
+       "src": [
+        "nhs_ptsd"
+       ],
+       "care": "gp"
+      },
+      {
+       "id": "bl2",
+       "text": "Adverse childhood experiences are common and linked with later health.",
+       "tie": "Group data. Never read someone’s history from their behaviour.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "felitti"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Many jobs require displaying set emotions, which is emotional labour.",
+     "read": "A hypothesis to listen for: a constant smile at work may be the job. Their real baseline may show elsewhere.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bw1",
+       "text": "Emotional labour means managing your feelings and expressions as part of a job, by surface acting or deeper changes. It’s linked with strain.",
+       "tie": "Professional cheerfulness isn’t a baseline you can read change from.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "baseline",
+        "emotion",
+        "stress"
+       ],
+       "src": [
+        "grandey"
+       ]
+      },
+      {
+       "id": "bw2",
+       "text": "Hughes’s rule applies at work too: baseline in context, then read change.",
+       "tie": "Re-baseline when they move from work mode to off-duty.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "baseline"
+       ],
+       "src": [
+        "ch-baseline"
+       ],
+       "who": "Chase Hughes"
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "Health, age and medication move baselines.",
+     "read": "A hypothesis to listen for: a new flatness, tremor or slowness may be health-related. Consider a GP, gently; never diagnose.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bst1",
+       "text": "Older adults often report more emotional balance and focus on close relationships.",
+       "tie": "A calmer baseline in older people is normal ageing, not detachment.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "baseline",
+        "emotion"
+       ],
+       "src": [
+        "carstensen"
+       ]
+      },
+      {
+       "id": "bst2",
+       "text": "Depression can bring low mood, slowed speech and movement, and loss of interest. Parkinson’s can reduce facial expression and cause tremor.",
+       "tie": "A lasting change in someone you know is worth a kind check-in and maybe suggesting a GP. It’s not a sign of lying or coldness.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "baseline",
+        "care",
+        "face"
+       ],
+       "src": [
+        "nhs_dep",
+        "nhs_parkinsons"
+       ],
+       "care": "gp"
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Emotional expressiveness is passed on partly through family socialisation.",
+     "read": "A hypothesis to listen for: a family style of expression can explain someone’s normal. Hold it lightly.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bi1",
+       "text": "Parents’ own expressiveness and responses to children’s feelings predict children’s expression and regulation.",
+       "tie": "Someone’s normal may echo their parents’. It’s still theirs.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "baseline",
+        "background",
+        "emotion"
+       ],
+       "src": [
+        "eisenberg"
+       ]
+      },
+      {
+       "id": "bi2",
+       "text": "Heritability and home both contribute, and family studies can’t fully separate them.",
+       "tie": "No need to decide which.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "baseline",
+        "background"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "Calm, steady baselines can reflect strong supports and coping.",
+     "read": "A hypothesis to listen for: steadiness is often a strength, not a mask.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "br1",
+       "text": "Resilience usually comes from ordinary resources: relationships, self-regulation and problem-solving.",
+       "tie": "A composed person may simply cope well.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "baseline",
+        "emotion"
+       ],
+       "src": [
+        "masten"
+       ]
+      },
+      {
+       "id": "br2",
+       "text": "Kindness lowers stress, which makes people more themselves.",
+       "tie": "The best baseline comes from a safe conversation.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "baseline",
+        "rapport"
+       ],
+       "src": [
+        "vve-r-encouraging-listener"
+       ],
+       "who": "Vanessa Van Edwards"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-profile",
+   "label": "Profile · six-minute read",
+   "what": "Hughes only, so a “See also” link next to the baseline steps.",
+   "mode": "link",
+   "go": {
+    "tab": "profile"
+   },
+   "anchor": "#tab-profile .howto"
+  },
+  {
+   "id": "x-body",
+   "label": "Body · cues",
+   "what": "Hughes only, so a “See also” link under the cue caveat.",
+   "mode": "link",
+   "go": {
+    "tab": "cues"
+   },
+   "anchor": "#tab-cues .caveat"
+  },
+  {
+   "id": "x-fw",
+   "label": "Listening framework · Baseline and Clusters",
+   "what": "The framework library already has baseline and cluster cards. This opens it filtered to “baseline”.",
+   "mode": "content",
+   "go": {
+    "href": "framework.html?q=baseline#fwLibBar"
+   }
+  },
+  {
+   "id": "x-ask",
+   "label": "Ask · Blend",
+   "what": "Teachers only, so a “See also” link.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "blend"
+   },
+   "anchor": "#blendPane .lede"
+  },
+  {
+   "id": "x-people",
+   "label": "People categories",
+   "what": "Points tagged mainly Baseline, Clusters, Stress, Emotion and Background.",
+   "mode": "content",
+   "go": {
+    "scroll": "rs-pc"
+   }
+  },
+  {
+   "id": "x-peopletab",
+   "label": "People · saved people",
+   "what": "A “See also” link: save someone’s baseline notes, not traits.",
+   "mode": "link",
+   "go": {
+    "tab": "people"
+   },
+   "anchor": "#tab-people .caveat"
+  }
+ ],
+ "gaps": [
+  "Baselining is mostly practitioner advice. Research supports the logic (within-person variation, context, comparable truths) but hasn’t tested “baseline then read change” as a general skill.",
+  "No study I found links family, school or peers directly to adult nonverbal baselines.",
+  "Cluster rules (how many cues, how close in time) aren’t evidence-based thresholds."
+ ],
+ "sources": {
+  "fleeson": {
+   "t": "Fleeson 2001: Traits as density distributions of states (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.80.6.1011",
+   "kind": "study"
+  },
+  "ambady": {
+   "t": "Ambady & Rosenthal 1992: Thin slices of expressive behaviour as predictors of outcomes (meta-analysis)",
+   "u": "https://doi.org/10.1037/0033-2909.111.2.256",
+   "kind": "review"
+  },
+  "vrij2019": {
+   "t": "Vrij, Hartwig & Granhag 2019: Reading lies, nonverbal communication and deception (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev-psych-010418-103135",
+   "kind": "review"
+  },
+  "barrett": {
+   "t": "Barrett et al. 2019: Emotional expressions reconsidered (Psychological Science in the Public Interest)",
+   "u": "https://doi.org/10.1177/1529100619832930",
+   "kind": "review"
+  },
+  "aviezer": {
+   "t": "Aviezer, Trope & Todorov 2012: Body cues, not facial expressions, discriminate intense positive and negative emotions (Science)",
+   "u": "https://doi.org/10.1126/science.1224313",
+   "kind": "study"
+  },
+  "gilbert": {
+   "t": "Gilbert & Malone 1995: The correspondence bias (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.117.1.21",
+   "kind": "review"
+  },
+  "nickerson": {
+   "t": "Nickerson 1998: Confirmation bias, a ubiquitous phenomenon (Review of General Psychology)",
+   "u": "https://doi.org/10.1037/1089-2680.2.2.175",
+   "kind": "review"
+  },
+  "kassin2003": {
+   "t": "Kassin, Goldstein & Savitsky 2003: Behavioural confirmation in the interrogation room (Law and Human Behavior)",
+   "u": "https://doi.org/10.1023/A:1022599230598",
+   "kind": "study"
+  },
+  "matsumoto": {
+   "t": "Matsumoto et al. 2008: Mapping expressive differences around the world, display rules (JCCP)",
+   "u": "https://doi.org/10.1177/0022022107311854",
+   "kind": "study"
+  },
+  "lafrance": {
+   "t": "LaFrance, Hecht & Paluck 2003: The contingent smile, a meta-analysis of sex differences in smiling",
+   "u": "https://doi.org/10.1037/0033-2909.129.2.305",
+   "kind": "review"
+  },
+  "kagan": {
+   "t": "Kagan, Reznick & Snidman 1988: Biological bases of childhood shyness (Science)",
+   "u": "https://doi.org/10.1126/science.3353713",
+   "kind": "study"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "eisenberg": {
+   "t": "Eisenberg, Cumberland & Spinrad 1998: Parental socialization of emotion (Psychological Inquiry)",
+   "u": "https://doi.org/10.1207/s15327965pli0904_1",
+   "kind": "review"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Birth order and personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "stein": {
+   "t": "Stein & Stein 2008: Social anxiety disorder (The Lancet)",
+   "u": "https://doi.org/10.1016/S0140-6736(08)60488-2",
+   "kind": "review"
+  },
+  "kraus": {
+   "t": "Kraus & Keltner 2009: Signs of socioeconomic status, a thin-slicing approach",
+   "u": "https://doi.org/10.1111/j.1467-9280.2008.02251.x",
+   "kind": "study"
+  },
+  "przy": {
+   "t": "Przybylski & Weinstein 2013: Can you connect with me now? Mobile phones and face-to-face conversation quality",
+   "u": "https://doi.org/10.1177/0265407512453827",
+   "kind": "study"
+  },
+  "grandey": {
+   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
+   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
+   "kind": "review"
+  },
+  "nhs_autism": {
+   "t": "NHS: Signs of autism in adults",
+   "u": "https://www.nhs.uk/conditions/autism/signs/adults/",
+   "kind": "clinical"
+  },
+  "nhs_ptsd": {
+   "t": "NHS: Post-traumatic stress disorder (PTSD) symptoms",
+   "u": "https://www.nhs.uk/mental-health/conditions/post-traumatic-stress-disorder-ptsd/symptoms/",
+   "kind": "clinical"
+  },
+  "nhs_dep": {
+   "t": "NHS: Symptoms of depression in adults",
+   "u": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/",
+   "kind": "clinical"
+  },
+  "nhs_parkinsons": {
+   "t": "NHS: Parkinson’s disease symptoms",
+   "u": "https://www.nhs.uk/conditions/parkinsons-disease/symptoms/",
+   "kind": "clinical"
+  },
+  "harrison": {
+   "t": "Harrison & Horne 1997: Sleep deprivation affects speech (Sleep)",
+   "u": "https://doi.org/10.1093/sleep/20.10.871",
+   "kind": "study"
+  },
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "felitti": {
+   "t": "Felitti et al. 1998: Adverse childhood experiences and adult health, the ACE study",
+   "u": "https://doi.org/10.1016/S0749-3797(98)00017-8",
+   "kind": "study"
+  },
+  "carstensen": {
+   "t": "Charles & Carstensen 2010: Social and emotional aging (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.093008.100448",
+   "kind": "review"
+  },
+  "ch-baseline": {
+   "t": "Hughes: baseline and change (Ask, Blend)",
+   "u": "ask:ch-baseline",
+   "kind": "teacher"
+  },
+  "vg-m-calm-isnt-universal": {
+   "t": "Vinh Giang: staying calm isn’t always what they need (Ask, Blend)",
+   "u": "ask:vg-m-calm-isnt-universal",
+   "kind": "teacher"
+  },
+  "all-sincerity": {
+   "t": "Read the Room: the sincerity test (Ask, Blend)",
+   "u": "ask:all-sincerity",
+   "kind": "teacher"
+  },
+  "vve-m-own-baseline": {
+   "t": "Van Edwards: film your own baseline (Ask, Blend)",
+   "u": "ask:vve-m-own-baseline",
+   "kind": "teacher"
+  },
+  "vve-r-encouraging-listener": {
+   "t": "Van Edwards: show you’re listening with an ‘up face’ (Ask, Blend)",
+   "u": "ask:vve-r-encouraging-listener",
+   "kind": "teacher"
+  }
+ },
+ "order": 20
+}
