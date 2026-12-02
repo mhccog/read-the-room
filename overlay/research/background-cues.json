@@ -656,8 +656,8 @@
       },
       {
        "id": "bw2",
-       "text": "Hughes teaches role application, people act their role.",
-       "tie": "Re-baseline off-duty.",
+       "text": "Hughes suggests giving yourself a role before walking in, which changes how you carry yourself.",
+       "tie": "Behaviour shifts with role. Re-baseline people off-duty.",
        "stream": "non",
        "strength": "practice",
        "pc": [
@@ -837,9 +837,19 @@
   "Accuracy research uses averages; individuals vary."
  ],
  "sources": {
-  "voelkle2012": {
-   "t": "Voelkle et al. 2012: Let me guess how old you are, age, gender and expression in age perception (Psychology and Aging)",
-   "u": "https://doi.org/10.1037/a0025065",
+  "plomin2016": {
+   "t": "Plomin et al. 2016: Top 10 replicated findings from behavioral genetics (Perspectives on Psychological Science)",
+   "u": "https://doi.org/10.1177/1745691615617439",
+   "kind": "review"
+  },
+  "twenge2013": {
+   "t": "Twenge, Campbell & Gentile 2013: Changes in pronoun use in American books 1960–2008 (JCCP)",
+   "u": "https://doi.org/10.1177/0022022112455100",
+   "kind": "study"
+  },
+  "krauss2002": {
+   "t": "Krauss, Freyberg & Morsella 2002: Inferring speakers’ physical attributes from their voices (JESP)",
+   "u": "https://doi.org/10.1016/S0022-1031(02)00510-3",
    "kind": "study"
   },
   "bonanno2004": {
@@ -847,39 +857,134 @@
    "u": "https://doi.org/10.1037/0003-066X.59.1.20",
    "kind": "review"
   },
-  "markus": {
-   "t": "Markus & Kitayama 1991: Culture and the self (Psychological Review)",
-   "u": "https://doi.org/10.1037/0033-295X.98.2.224",
+  "meissner2001": {
+   "t": "Meissner & Brigham 2001: Thirty years of the own-race bias in memory for faces, a meta-analysis (Psychology, Public Policy, and Law)",
+   "u": "https://doi.org/10.1037/1076-8971.7.1.3",
    "kind": "review"
   },
-  "krauss2002": {
-   "t": "Krauss, Freyberg & Morsella 2002: Inferring speakers’ physical attributes from their voices (JESP)",
-   "u": "https://doi.org/10.1016/S0022-1031(02)00510-3",
-   "kind": "study"
-  },
-  "levari2010": {
-   "t": "Lev-Ari & Keysar 2010: Why don’t we believe non-native speakers?",
-   "u": "https://doi.org/10.1016/j.jesp.2010.05.025",
-   "kind": "study"
-  },
-  "ostracism": {
-   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
-   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
+  "kuhl2004": {
+   "t": "Kuhl 2004: Early language acquisition, cracking the speech code (Nature Reviews Neuroscience)",
+   "u": "https://doi.org/10.1038/nrn1533",
    "kind": "review"
+  },
+  "bickman1974": {
+   "t": "Bickman 1974: The social power of a uniform (J Applied Social Psychology)",
+   "u": "https://doi.org/10.1111/j.1559-1816.1974.tb02807.x",
+   "kind": "study"
+  },
+  "hudson2015": {
+   "t": "Hudson & Fraley 2015: Volitional personality trait change (JPSP)",
+   "u": "https://doi.org/10.1037/pspp0000021",
+   "kind": "study"
+  },
+  "ireland2011": {
+   "t": "Ireland et al. 2011: Language style matching predicts relationship initiation and stability (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797610392928",
+   "kind": "study"
+  },
+  "fernald2013": {
+   "t": "Fernald, Marchman & Weisleder 2013: SES differences in language processing skill and vocabulary are evident at 18 months (Developmental Science)",
+   "u": "https://doi.org/10.1111/desc.12019",
+   "kind": "study"
+  },
+  "kinzler2007": {
+   "t": "Kinzler, Dupoux & Spelke 2007: The native language of social cognition (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.0705345104",
+   "kind": "study"
+  },
+  "ruffman2008": {
+   "t": "Ruffman et al. 2008: A meta-analytic review of emotion recognition and ageing (Neuroscience & Biobehavioral Reviews)",
+   "u": "https://doi.org/10.1016/j.neubiorev.2008.01.001",
+   "kind": "review"
+  },
+  "north2012": {
+   "t": "North & Fiske 2012: An inconvenienced youth? Ageism and its potential intergenerational roots (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/a0027843",
+   "kind": "review"
+  },
+  "kraus": {
+   "t": "Kraus & Keltner 2009: Signs of socioeconomic status, a thin-slicing approach (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2008.02251.x",
+   "kind": "study"
   },
   "vve-m-assume-a-story": {
    "t": "Van Edwards: Assume they have a fascinating story (Ask, Blend)",
    "u": "ask:vve-m-assume-a-story",
    "kind": "teacher"
   },
-  "fuertes2012": {
-   "t": "Fuertes et al. 2012: A meta-analysis of the effects of speakers’ accents on interpersonal evaluations (European J Social Psychology)",
-   "u": "https://doi.org/10.1002/ejsp.862",
+  "mampe2009": {
+   "t": "Mampe et al. 2009: Newborns’ cry melody is shaped by their native language (Current Biology)",
+   "u": "https://doi.org/10.1016/j.cub.2009.09.064",
+   "kind": "study"
+  },
+  "jussim2015": {
+   "t": "Jussim, Crawford & Rubinstein 2015: Stereotype (in)accuracy in perceptions of groups and individuals (Current Directions)",
+   "u": "https://doi.org/10.1177/0963721415605257",
    "kind": "review"
+  },
+  "cuddy2009": {
+   "t": "Cuddy et al. 2009: Stereotype content model across cultures (British J Social Psychology)",
+   "u": "https://doi.org/10.1348/014466608X314935",
+   "kind": "study"
   },
   "kraus2017b": {
    "t": "Kraus, Park & Tan 2017: Signs of social class, economic inequality in everyday life (Perspectives on Psychological Science)",
    "u": "https://doi.org/10.1177/1745691616673192",
+   "kind": "review"
+  },
+  "levari2010": {
+   "t": "Lev-Ari & Keysar 2010: Why don’t we believe non-native speakers?",
+   "u": "https://doi.org/10.1016/j.jesp.2010.05.025",
+   "kind": "study"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "voelkle2012": {
+   "t": "Voelkle et al. 2012: Let me guess how old you are, age, gender and expression in age perception (Psychology and Aging)",
+   "u": "https://doi.org/10.1037/a0025065",
+   "kind": "study"
+  },
+  "felitti": {
+   "t": "Felitti et al. 1998: Adverse childhood experiences and adult health, the ACE study",
+   "u": "https://doi.org/10.1016/S0749-3797(98)00017-8",
+   "kind": "study"
+  },
+  "markus": {
+   "t": "Markus & Kitayama 1991: Culture and the self (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.98.2.224",
+   "kind": "review"
+  },
+  "kraus2019": {
+   "t": "Kraus et al. 2019: Evidence for the reproduction of social class in brief speech (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1900500116",
+   "kind": "study"
+  },
+  "vve-m-ingroup-reading": {
+   "t": "Van Edwards: You read your own group best (Ask, Blend)",
+   "u": "ask:vve-m-ingroup-reading",
+   "kind": "teacher"
+  },
+  "ostracism": {
+   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
+   "kind": "review"
+  },
+  "correll2002": {
+   "t": "Correll et al. 2002: The police officer’s dilemma, ethnicity and threat perception (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.83.6.1314",
+   "kind": "study"
+  },
+  "puts2006": {
+   "t": "Puts, Gaulin & Verdolini 2006: Dominance and the evolution of sexual dimorphism in human voice pitch (Evolution and Human Behavior)",
+   "u": "https://doi.org/10.1016/j.evolhumbehav.2005.11.003",
+   "kind": "study"
+  },
+  "fuertes2012": {
+   "t": "Fuertes et al. 2012: A meta-analysis of the effects of speakers’ accents on interpersonal evaluations (European J Social Psychology)",
+   "u": "https://doi.org/10.1002/ejsp.862",
    "kind": "review"
   },
   "rohrer": {
@@ -892,130 +997,25 @@
    "u": "https://doi.org/10.1111/1467-8624.00612",
    "kind": "study"
   },
-  "masten": {
-   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
-   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
-   "kind": "review"
-  },
   "ch-role": {
    "t": "Hughes: Role application (Ask, Blend)",
    "u": "ask:ch-role",
    "kind": "teacher"
-  },
-  "mampe2009": {
-   "t": "Mampe et al. 2009: Newborns’ cry melody is shaped by their native language (Current Biology)",
-   "u": "https://doi.org/10.1016/j.cub.2009.09.064",
-   "kind": "study"
-  },
-  "ruffman2008": {
-   "t": "Ruffman et al. 2008: A meta-analytic review of emotion recognition and ageing (Neuroscience & Biobehavioral Reviews)",
-   "u": "https://doi.org/10.1016/j.neubiorev.2008.01.001",
-   "kind": "review"
-  },
-  "twenge2013": {
-   "t": "Twenge, Campbell & Gentile 2013: Changes in pronoun use in American books 1960–2008 (JCCP)",
-   "u": "https://doi.org/10.1177/0022022112455100",
-   "kind": "study"
   },
   "kozlowski1977": {
    "t": "Kozlowski & Cutting 1977: Recognising the sex of a walker from a point-light display (Perception & Psychophysics)",
    "u": "https://doi.org/10.3758/BF03198740",
    "kind": "study"
   },
-  "plomin2016": {
-   "t": "Plomin et al. 2016: Top 10 replicated findings from behavioral genetics (Perspectives on Psychological Science)",
-   "u": "https://doi.org/10.1177/1745691615617439",
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
    "kind": "review"
-  },
-  "cuddy2009": {
-   "t": "Cuddy et al. 2009: Stereotype content model across cultures (British J Social Psychology)",
-   "u": "https://doi.org/10.1348/014466608X314935",
-   "kind": "study"
   },
   "vg-ford": {
    "t": "Vinh Giang: FORD topics (Ask, Blend)",
    "u": "ask:vg-ford",
    "kind": "teacher"
-  },
-  "kraus2019": {
-   "t": "Kraus et al. 2019: Evidence for the reproduction of social class in brief speech (PNAS)",
-   "u": "https://doi.org/10.1073/pnas.1900500116",
-   "kind": "study"
-  },
-  "ireland2011": {
-   "t": "Ireland et al. 2011: Language style matching predicts relationship initiation and stability (Psychological Science)",
-   "u": "https://doi.org/10.1177/0956797610392928",
-   "kind": "study"
-  },
-  "correll2002": {
-   "t": "Correll et al. 2002: The police officer’s dilemma, ethnicity and threat perception (JPSP)",
-   "u": "https://doi.org/10.1037/0022-3514.83.6.1314",
-   "kind": "study"
-  },
-  "puts2006": {
-   "t": "Puts, Gaulin & Verdolini 2006: Dominance and the evolution of sexual dimorphism in human voice pitch (Evolution and Human Behavior)",
-   "u": "https://doi.org/10.1016/j.evolhumbehav.2005.11.003",
-   "kind": "study"
-  },
-  "bickman1974": {
-   "t": "Bickman 1974: The social power of a uniform (J Applied Social Psychology)",
-   "u": "https://doi.org/10.1111/j.1559-1816.1974.tb02807.x",
-   "kind": "study"
-  },
-  "fernald2013": {
-   "t": "Fernald, Marchman & Weisleder 2013: SES differences in language processing skill and vocabulary are evident at 18 months (Developmental Science)",
-   "u": "https://doi.org/10.1111/desc.12019",
-   "kind": "study"
-  },
-  "felitti": {
-   "t": "Felitti et al. 1998: Adverse childhood experiences and adult health, the ACE study",
-   "u": "https://doi.org/10.1016/S0749-3797(98)00017-8",
-   "kind": "study"
-  },
-  "kraus": {
-   "t": "Kraus & Keltner 2009: Signs of socioeconomic status, a thin-slicing approach (Psychological Science)",
-   "u": "https://doi.org/10.1111/j.1467-9280.2008.02251.x",
-   "kind": "study"
-  },
-  "fraley": {
-   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
-   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
-   "kind": "review"
-  },
-  "kuhl2004": {
-   "t": "Kuhl 2004: Early language acquisition, cracking the speech code (Nature Reviews Neuroscience)",
-   "u": "https://doi.org/10.1038/nrn1533",
-   "kind": "review"
-  },
-  "jussim2015": {
-   "t": "Jussim, Crawford & Rubinstein 2015: Stereotype (in)accuracy in perceptions of groups and individuals (Current Directions)",
-   "u": "https://doi.org/10.1177/0963721415605257",
-   "kind": "review"
-  },
-  "meissner2001": {
-   "t": "Meissner & Brigham 2001: Thirty years of the own-race bias in memory for faces, a meta-analysis (Psychology, Public Policy, and Law)",
-   "u": "https://doi.org/10.1037/1076-8971.7.1.3",
-   "kind": "review"
-  },
-  "north2012": {
-   "t": "North & Fiske 2012: An inconvenienced youth? Ageism and its potential intergenerational roots (Psychological Bulletin)",
-   "u": "https://doi.org/10.1037/a0027843",
-   "kind": "review"
-  },
-  "vve-m-ingroup-reading": {
-   "t": "Van Edwards: You read your own group best (Ask, Blend)",
-   "u": "ask:vve-m-ingroup-reading",
-   "kind": "teacher"
-  },
-  "kinzler2007": {
-   "t": "Kinzler, Dupoux & Spelke 2007: The native language of social cognition (PNAS)",
-   "u": "https://doi.org/10.1073/pnas.0705345104",
-   "kind": "study"
-  },
-  "hudson2015": {
-   "t": "Hudson & Fraley 2015: Volitional personality trait change (JPSP)",
-   "u": "https://doi.org/10.1037/pspp0000021",
-   "kind": "study"
   }
  },
  "order": 130

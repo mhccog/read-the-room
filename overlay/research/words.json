@@ -909,159 +909,14 @@
   "Little research on attachment or siblings and word use."
  ],
  "sources": {
-  "ireland2011": {
-   "t": "Ireland et al. 2011: Language style matching predicts relationship initiation and stability (Psychological Science)",
-   "u": "https://doi.org/10.1177/0956797610392928",
-   "kind": "study"
-  },
-  "kacewicz2014": {
-   "t": "Kacewicz et al. 2014: Pronoun use reflects standings in social hierarchies (J Language and Social Psychology)",
-   "u": "https://doi.org/10.1177/0261927X13502654",
-   "kind": "study"
-  },
-  "fraley": {
-   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
-   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
-   "kind": "review"
-  },
-  "vg-reflection": {
-   "t": "Vinh Giang: Reflection: notice, reflect, clarify (Ask, Blend)",
-   "u": "ask:vg-reflection",
-   "kind": "teacher"
-  },
-  "newman2008": {
-   "t": "Newman et al. 2008: Gender differences in language use, 14,000 text samples (Discourse Processes)",
-   "u": "https://doi.org/10.1080/01638530802073712",
-   "kind": "study"
-  },
-  "ch-mammal": {
-   "t": "Hughes: Speak to the mammal: descriptive language (Ask, Blend)",
-   "u": "ask:ch-mammal",
-   "kind": "teacher"
-  },
-  "carey2015": {
-   "t": "Carey et al. 2015: Narcissism and the use of personal pronouns revisited (JPSP)",
-   "u": "https://doi.org/10.1037/pspp0000029",
-   "kind": "study"
-  },
-  "tausczik2010": {
-   "t": "Tausczik & Pennebaker 2010: The psychological meaning of words, LIWC (J Language and Social Psychology)",
-   "u": "https://doi.org/10.1177/0261927X09351676",
-   "kind": "review"
-  },
-  "all-follow-ups": {
-   "t": "Read the Room: Why follow-up questions work (Ask, Blend)",
-   "u": "ask:all-follow-ups",
-   "kind": "teacher"
-  },
-  "fernald2013": {
-   "t": "Fernald, Marchman & Weisleder 2013: SES differences in language processing skill and vocabulary are evident at 18 months (Developmental Science)",
-   "u": "https://doi.org/10.1111/desc.12019",
-   "kind": "study"
-  },
-  "ch-decision-style": {
-   "t": "Hughes: decision styles, spoken honestly (Ask, Blend)",
-   "u": "ask:ch-decision-style",
-   "kind": "teacher"
-  },
-  "leaper2011": {
-   "t": "Leaper & Robnett 2011: Women are more likely than men to use tentative language, aren’t they? A meta-analysis (Psychology of Women Quarterly)",
-   "u": "https://doi.org/10.1177/0361684310392728",
-   "kind": "review"
-  },
-  "pennebaker2003b": {
-   "t": "Pennebaker & Stone 2003: Words of wisdom, language use over the life span (JPSP)",
-   "u": "https://doi.org/10.1037/0022-3514.85.2.291",
-   "kind": "study"
-  },
-  "pennebaker2003": {
-   "t": "Pennebaker, Mehl & Niederhoffer 2003: Psychological aspects of natural language use (Annual Review of Psychology)",
-   "u": "https://doi.org/10.1146/annurev.psych.54.101601.145041",
-   "kind": "review"
-  },
-  "vve-tell-me-more": {
-   "t": "Van Edwards: \"Tell me more?\" (Ask, Blend)",
-   "u": "ask:vve-tell-me-more",
-   "kind": "teacher"
-  },
-  "vve-m-should-check": {
-   "t": "Van Edwards: Catch the word 'should' and ask where it came from (Ask, Blend)",
-   "u": "ask:vve-m-should-check",
-   "kind": "teacher"
-  },
-  "edwards2017": {
-   "t": "Edwards & Holtzman 2017: A meta-analysis of correlations between depression and first person singular pronoun use (J Research in Personality)",
-   "u": "https://doi.org/10.1016/j.jrp.2017.02.005",
-   "kind": "review"
-  },
-  "vukasovic": {
-   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
-   "u": "https://doi.org/10.1037/bul0000017",
-   "kind": "review"
-  },
-  "rude2004": {
-   "t": "Rude, Gortner & Pennebaker 2004: Language use of depressed and depression-vulnerable college students (Cognition and Emotion)",
-   "u": "https://doi.org/10.1080/02699930441000030",
-   "kind": "study"
-  },
-  "kashima1998": {
-   "t": "Kashima & Kashima 1998: Culture and language, cultural dimensions and personal pronoun use (JCCP)",
-   "u": "https://doi.org/10.1177/0022022198293005",
-   "kind": "study"
-  },
-  "nhs_aphasia": {
-   "t": "NHS: Aphasia",
-   "u": "https://www.nhs.uk/conditions/aphasia/",
-   "kind": "clinical"
-  },
-  "bonanno2004": {
-   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
-   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
-   "kind": "review"
-  },
   "newman2003": {
    "t": "Newman et al. 2003: Lying words, predicting deception from linguistic styles (PSPB)",
    "u": "https://doi.org/10.1177/0146167203029005010",
    "kind": "study"
   },
-  "hauch2015": {
-   "t": "Hauch et al. 2015: Are computers effective lie detectors? A meta-analysis of linguistic cues to deception (PSPR)",
-   "u": "https://doi.org/10.1177/1088868314556539",
-   "kind": "review"
-  },
-  "pennebaker1997": {
-   "t": "Pennebaker 1997: Writing about emotional experiences as a therapeutic process (Psychological Science)",
-   "u": "https://doi.org/10.1111/j.1467-9280.1997.tb00403.x",
-   "kind": "review"
-  },
-  "all-myth-93": {
-   "t": "Read the Room: Myth: 93% of communication is non-verbal (Ask, Blend)",
-   "u": "ask:all-myth-93",
-   "kind": "teacher"
-  },
-  "nhs_dementia": {
-   "t": "NHS: Symptoms of dementia",
-   "u": "https://www.nhs.uk/conditions/dementia/symptoms-and-diagnosis/symptoms/",
-   "kind": "clinical"
-  },
-  "nhs_stroke": {
-   "t": "NHS: Stroke symptoms (act FAST)",
-   "u": "https://www.nhs.uk/conditions/stroke/symptoms/",
-   "kind": "clinical"
-  },
   "lieberman2007": {
    "t": "Lieberman et al. 2007: Putting feelings into words, affect labelling (Psychological Science)",
    "u": "https://doi.org/10.1111/j.1467-9280.2007.01916.x",
-   "kind": "study"
-  },
-  "ch-m-incoherence": {
-   "t": "Hughes: When the layers stop matching (Ask, Blend)",
-   "u": "ask:ch-m-incoherence",
-   "kind": "teacher"
-  },
-  "hosman1989": {
-   "t": "Hosman 1989: The evaluative consequences of hedges, hesitations and intensifiers (Human Communication Research)",
-   "u": "https://doi.org/10.1111/j.1468-2958.1989.tb00190.x",
    "kind": "study"
   },
   "masten": {
@@ -1069,29 +924,39 @@
    "u": "https://doi.org/10.1037/0003-066X.56.3.227",
    "kind": "review"
   },
-  "yarkoni2010": {
-   "t": "Yarkoni 2010: Personality in 100,000 words (J Research in Personality)",
-   "u": "https://doi.org/10.1016/j.jrp.2010.04.001",
-   "kind": "study"
-  },
-  "levari2010": {
-   "t": "Lev-Ari & Keysar 2010: Why don’t we believe non-native speakers?",
-   "u": "https://doi.org/10.1016/j.jesp.2010.05.025",
-   "kind": "study"
-  },
-  "huang2017": {
-   "t": "Huang et al. 2017: It doesn’t hurt to ask, question-asking increases liking (JPSP)",
-   "u": "https://doi.org/10.1037/pspi0000097",
-   "kind": "study"
+  "all-myth-93": {
+   "t": "Read the Room: Myth: 93% of communication is non-verbal (Ask, Blend)",
+   "u": "ask:all-myth-93",
+   "kind": "teacher"
   },
   "lakin2003": {
    "t": "Lakin & Chartrand 2003: Using nonconscious behavioural mimicry to create affiliation (Psychological Science)",
    "u": "https://doi.org/10.1111/1467-9280.14481",
    "kind": "study"
   },
-  "twenge2013": {
-   "t": "Twenge, Campbell & Gentile 2013: Changes in pronoun use in American books 1960–2008 (JCCP)",
-   "u": "https://doi.org/10.1177/0022022112455100",
+  "carey2015": {
+   "t": "Carey et al. 2015: Narcissism and the use of personal pronouns revisited (JPSP)",
+   "u": "https://doi.org/10.1037/pspp0000029",
+   "kind": "study"
+  },
+  "vg-reflection": {
+   "t": "Vinh Giang: Reflection: notice, reflect, clarify (Ask, Blend)",
+   "u": "ask:vg-reflection",
+   "kind": "teacher"
+  },
+  "kashima1998": {
+   "t": "Kashima & Kashima 1998: Culture and language, cultural dimensions and personal pronoun use (JCCP)",
+   "u": "https://doi.org/10.1177/0022022198293005",
+   "kind": "study"
+  },
+  "hauch2015": {
+   "t": "Hauch et al. 2015: Are computers effective lie detectors? A meta-analysis of linguistic cues to deception (PSPR)",
+   "u": "https://doi.org/10.1177/1088868314556539",
+   "kind": "review"
+  },
+  "newman2008": {
+   "t": "Newman et al. 2008: Gender differences in language use, 14,000 text samples (Discourse Processes)",
+   "u": "https://doi.org/10.1080/01638530802073712",
    "kind": "study"
   },
   "rohrer": {
@@ -1099,15 +964,150 @@
    "u": "https://doi.org/10.1073/pnas.1506451112",
    "kind": "study"
   },
-  "bialystok2012": {
-   "t": "Bialystok, Craik & Luk 2012: Bilingualism, consequences for mind and brain (Trends in Cognitive Sciences)",
-   "u": "https://doi.org/10.1016/j.tics.2012.03.001",
+  "leaper2011": {
+   "t": "Leaper & Robnett 2011: Women are more likely than men to use tentative language, aren’t they? A meta-analysis (Psychology of Women Quarterly)",
+   "u": "https://doi.org/10.1177/0361684310392728",
    "kind": "review"
+  },
+  "nhs_stroke": {
+   "t": "NHS: Stroke symptoms (act FAST)",
+   "u": "https://www.nhs.uk/conditions/stroke/symptoms/",
+   "kind": "clinical"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "tausczik2010": {
+   "t": "Tausczik & Pennebaker 2010: The psychological meaning of words, LIWC (J Language and Social Psychology)",
+   "u": "https://doi.org/10.1177/0261927X09351676",
+   "kind": "review"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  },
+  "edwards2017": {
+   "t": "Edwards & Holtzman 2017: A meta-analysis of correlations between depression and first person singular pronoun use (J Research in Personality)",
+   "u": "https://doi.org/10.1016/j.jrp.2017.02.005",
+   "kind": "review"
+  },
+  "nhs_dementia": {
+   "t": "NHS: Symptoms of dementia",
+   "u": "https://www.nhs.uk/conditions/dementia/symptoms-and-diagnosis/symptoms/",
+   "kind": "clinical"
+  },
+  "vve-tell-me-more": {
+   "t": "Van Edwards: \"Tell me more?\" (Ask, Blend)",
+   "u": "ask:vve-tell-me-more",
+   "kind": "teacher"
+  },
+  "ch-decision-style": {
+   "t": "Hughes: decision styles, spoken honestly (Ask, Blend)",
+   "u": "ask:ch-decision-style",
+   "kind": "teacher"
   },
   "hoff2003": {
    "t": "Hoff 2003: How socioeconomic status affects early vocabulary development via maternal speech (Child Development)",
    "u": "https://doi.org/10.1111/1467-8624.00612",
    "kind": "study"
+  },
+  "rude2004": {
+   "t": "Rude, Gortner & Pennebaker 2004: Language use of depressed and depression-vulnerable college students (Cognition and Emotion)",
+   "u": "https://doi.org/10.1080/02699930441000030",
+   "kind": "study"
+  },
+  "pennebaker2003b": {
+   "t": "Pennebaker & Stone 2003: Words of wisdom, language use over the life span (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.85.2.291",
+   "kind": "study"
+  },
+  "levari2010": {
+   "t": "Lev-Ari & Keysar 2010: Why don’t we believe non-native speakers?",
+   "u": "https://doi.org/10.1016/j.jesp.2010.05.025",
+   "kind": "study"
+  },
+  "fernald2013": {
+   "t": "Fernald, Marchman & Weisleder 2013: SES differences in language processing skill and vocabulary are evident at 18 months (Developmental Science)",
+   "u": "https://doi.org/10.1111/desc.12019",
+   "kind": "study"
+  },
+  "bialystok2012": {
+   "t": "Bialystok, Craik & Luk 2012: Bilingualism, consequences for mind and brain (Trends in Cognitive Sciences)",
+   "u": "https://doi.org/10.1016/j.tics.2012.03.001",
+   "kind": "review"
+  },
+  "huang2017": {
+   "t": "Huang et al. 2017: It doesn’t hurt to ask, question-asking increases liking (JPSP)",
+   "u": "https://doi.org/10.1037/pspi0000097",
+   "kind": "study"
+  },
+  "nhs_aphasia": {
+   "t": "NHS: Aphasia",
+   "u": "https://www.nhs.uk/conditions/aphasia/",
+   "kind": "clinical"
+  },
+  "hosman1989": {
+   "t": "Hosman 1989: The evaluative consequences of hedges, hesitations and intensifiers (Human Communication Research)",
+   "u": "https://doi.org/10.1111/j.1468-2958.1989.tb00190.x",
+   "kind": "study"
+  },
+  "pennebaker1997": {
+   "t": "Pennebaker 1997: Writing about emotional experiences as a therapeutic process (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.1997.tb00403.x",
+   "kind": "review"
+  },
+  "twenge2013": {
+   "t": "Twenge, Campbell & Gentile 2013: Changes in pronoun use in American books 1960–2008 (JCCP)",
+   "u": "https://doi.org/10.1177/0022022112455100",
+   "kind": "study"
+  },
+  "vve-m-should-check": {
+   "t": "Van Edwards: Catch the word 'should' and ask where it came from (Ask, Blend)",
+   "u": "ask:vve-m-should-check",
+   "kind": "teacher"
+  },
+  "ch-m-incoherence": {
+   "t": "Hughes: When the layers stop matching (Ask, Blend)",
+   "u": "ask:ch-m-incoherence",
+   "kind": "teacher"
+  },
+  "ireland2011": {
+   "t": "Ireland et al. 2011: Language style matching predicts relationship initiation and stability (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797610392928",
+   "kind": "study"
+  },
+  "all-follow-ups": {
+   "t": "Read the Room: Why follow-up questions work (Ask, Blend)",
+   "u": "ask:all-follow-ups",
+   "kind": "teacher"
+  },
+  "yarkoni2010": {
+   "t": "Yarkoni 2010: Personality in 100,000 words (J Research in Personality)",
+   "u": "https://doi.org/10.1016/j.jrp.2010.04.001",
+   "kind": "study"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "pennebaker2003": {
+   "t": "Pennebaker, Mehl & Niederhoffer 2003: Psychological aspects of natural language use (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.54.101601.145041",
+   "kind": "review"
+  },
+  "kacewicz2014": {
+   "t": "Kacewicz et al. 2014: Pronoun use reflects standings in social hierarchies (J Language and Social Psychology)",
+   "u": "https://doi.org/10.1177/0261927X13502654",
+   "kind": "study"
+  },
+  "ch-mammal": {
+   "t": "Hughes: Speak to the mammal: descriptive language (Ask, Blend)",
+   "u": "ask:ch-mammal",
+   "kind": "teacher"
   }
  },
  "order": 80

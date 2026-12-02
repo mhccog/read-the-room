@@ -1,0 +1,1077 @@
+{
+ "slug": "conflict",
+ "short": "Conflict",
+ "title": "Conflict, defensiveness and calming things down",
+ "group": "Conversation",
+ "kicker": "Research",
+ "added": "2026-12-02",
+ "updated": "2026-12-02",
+ "asked": "Cyrus asked on 2 Dec 2026 (t59u) for deep research, including background, on everything already on Read the Room.",
+ "summary": "Why people get defensive, how conflicts escalate, and what calms them. The short answer: defensiveness usually protects self-worth, people see their own view as objective and the other side as biased, and venting makes anger worse. Affirming the person, stepping back to see the bigger picture and talking about the situation rather than the person all help.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "Five things to carry.",
+   "items": [
+    {
+     "id": "s1",
+     "text": "People get defensive when their self-worth feels threatened. Affirming their values first makes them more open to hard information.",
+     "tie": "Lower the threat before you raise the issue.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "conflict",
+      "needs"
+     ],
+     "src": [
+      "cohen2014"
+     ]
+    },
+    {
+     "id": "s2",
+     "text": "People see bias in others more than in themselves, and seeing the other side as biased makes conflict escalate.",
+     "tie": "Assume you have blind spots too.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "conflict"
+     ],
+     "src": [
+      "pronin2002",
+      "kennedy2008"
+     ]
+    },
+    {
+     "id": "s3",
+     "text": "Venting anger, such as hitting a punchbag while thinking about the person, increased anger and aggression.",
+     "tie": "Don’t encourage venting. Help them calm down or distract.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "conflict",
+      "emotion"
+     ],
+     "src": [
+      "bushman2002"
+     ]
+    },
+    {
+     "id": "s4",
+     "text": "Stepping back and seeing a conflict as an outsider would leads to wiser, calmer reasoning.",
+     "tie": "Ask: “What would you tell a friend in this situation?”",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "conflict",
+      "emotion"
+     ],
+     "src": [
+      "grossmann2014",
+      "kross2011"
+     ]
+    },
+    {
+     "id": "s5",
+     "text": "Vinh Giang teaches arguing at the situation, not the person.",
+     "tie": "Keep it about the problem.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "conflict"
+     ],
+     "src": [
+      "vg-situation-not-person"
+     ],
+     "who": "Vinh Giang"
+    }
+   ]
+  },
+  {
+   "id": "patterns",
+   "title": "How conflict escalates",
+   "blurb": "What research says.",
+   "items": [
+    {
+     "id": "c1",
+     "text": "How negative the first three minutes of a newlywed couple’s conflict discussion were predicted later divorce.",
+     "tie": "Notice contempt (eye-rolling, mockery) in yourself first. It’s corrosive.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "conflict",
+      "face"
+     ],
+     "src": [
+      "carrere1999"
+     ]
+    },
+    {
+     "id": "c2",
+     "text": "Direct, even negative, communication can help when a problem needs fixing; indirect hostility rarely helps.",
+     "tie": "Clear and kind beats passive-aggressive.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "conflict",
+      "words"
+     ],
+     "src": [
+      "overall2017"
+     ]
+    },
+    {
+     "id": "c3",
+     "text": "Believing groups can change made people more open to compromise in a real conflict.",
+     "tie": "People can change. Say so.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "conflict"
+     ],
+     "src": [
+      "halperin2011"
+     ]
+    },
+    {
+     "id": "c4",
+     "text": "In teams, conflict about relationships hurts performance and satisfaction; task conflict is less harmful.",
+     "tie": "Disagree about ideas, not people.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "conflict"
+     ],
+     "src": [
+      "dedreu2003"
+     ]
+    },
+    {
+     "id": "c5",
+     "text": "Hughes teaches “do right instead of being right”.",
+     "tie": "Winning the argument can lose the relationship.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "conflict"
+     ],
+     "src": [
+      "ch-m-do-right"
+     ],
+     "who": "Chase Hughes"
+    }
+   ]
+  },
+  {
+   "id": "signs",
+   "title": "Signs of defensiveness",
+   "blurb": "Practitioner prompts, held lightly.",
+   "items": [
+    {
+     "id": "g1",
+     "text": "Van Edwards lists cues that lower trust, such as distancing, blocking, self-comforting, lip purses and a cold resting face, and says to notice them in yourself first.",
+     "tie": "Several together suggest discomfort. Ease off and ask.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "conflict",
+      "body",
+      "face"
+     ],
+     "src": [
+      "vve-danger-cues"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "g2",
+     "text": "Hughes teaches noticing when someone collapses or postures under pressure.",
+     "tie": "Both mean the person feels threatened.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "conflict",
+      "posture"
+     ],
+     "src": [
+      "ch-composure"
+     ],
+     "who": "Chase Hughes"
+    }
+   ]
+  },
+  {
+   "id": "bias",
+   "title": "Biases to avoid",
+   "blurb": "Where conflict reads go wrong.",
+   "items": [
+    {
+     "id": "b1",
+     "text": "Naive realism: we think we see things as they are, so anyone who disagrees must be uninformed or biased.",
+     "tie": "They probably think the same about you.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "conflict"
+     ],
+     "src": [
+      "pronin2002"
+     ]
+    },
+    {
+     "id": "b2",
+     "text": "Political polarisation has grown, with people disliking the other side more.",
+     "tie": "Disagreement isn’t bad character.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "conflict",
+      "background"
+     ],
+     "src": [
+      "iyengar2019"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "Calming things down",
+   "blurb": "What to do.",
+   "items": [
+    {
+     "id": "k1",
+     "text": "Van Edwards teaches calming someone by naming the emotion, not suppressing it.",
+     "tie": "“You sound really frustrated.”",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "conflict",
+      "emotion"
+     ],
+     "src": [
+      "vve-calm"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "k2",
+     "text": "Van Edwards’ moves for a charged talk: pause if either of you is in fight-or-flight, go back to what you agree on, then agree next steps. In high-stakes talks she adds appreciating the person and naming the mission you share.",
+     "tie": "Shared goals lower the heat.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "conflict",
+      "emotion"
+     ],
+     "src": [
+      "vve-m-charged-talks",
+      "vve-high-stakes"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "k3",
+     "text": "Vinh Giang teaches noticing the “second arrow”: the painful meaning we add after something happens. Relinking means finding a kinder, truer meaning.",
+     "tie": "Useful for you after a row, and kind to offer someone stuck on one.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "conflict"
+     ],
+     "src": [
+      "vg-relinking"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "k4",
+     "text": "Van Edwards teaches being curious before critical.",
+     "tie": "Ask before you judge.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "conflict",
+      "rapport"
+     ],
+     "src": [
+      "vve-curious-critical"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "k5",
+     "text": "If conflict involves fear, control or threats, that is abuse, not a disagreement. Help is available.",
+     "tie": "Signpost NHS domestic abuse support. In danger, call 999.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "conflict",
+      "care",
+      "influence"
+     ],
+     "src": [
+      "nhs_dv"
+     ],
+     "care": "urgent"
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "What shapes how someone handles conflict: temperament, home, attachment, culture, era, work and health. Hypotheses to listen for, never labels.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Temper is partly temperament.",
+     "read": "A hypothesis to listen for: quick temper may run in families.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bf1",
+       "text": "Traits like agreeableness and neuroticism are about 40% heritable.",
+       "tie": "Some people are quicker to anger.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "conflict",
+        "personality"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      },
+      {
+       "id": "bf2",
+       "text": "All traits have some genetic influence.",
+       "tie": "Genes and life both matter.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "conflict",
+        "personality"
+       ],
+       "src": [
+        "plomin2016"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "Parents’ conflict shapes children.",
+     "read": "A hypothesis to listen for: fear of conflict may come from a tense home.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bh1",
+       "text": "Children exposed to frequent, intense, unresolved parental conflict are more affected than by conflict that’s resolved.",
+       "tie": "How someone handles conflict may echo home.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "conflict",
+        "background"
+       ],
+       "src": [
+        "grych1990"
+       ]
+      },
+      {
+       "id": "bh2",
+       "text": "Emotion coaching helps children regulate feelings.",
+       "tie": "Conflict skills are learned.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "conflict",
+        "emotion"
+       ],
+       "src": [
+        "gottman1996"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "Attachment shapes conflict style.",
+     "read": "A hypothesis to listen for: some pursue, some withdraw.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "ba1",
+       "text": "Adult attachment styles shape how people experience love and closeness.",
+       "tie": "Withdrawal may be protection.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "conflict"
+       ],
+       "src": [
+        "hazan"
+       ]
+      },
+      {
+       "id": "ba2",
+       "text": "Attachment can change.",
+       "tie": "Conflict styles can soften.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "conflict"
+       ],
+       "src": [
+        "fraley"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "Birth order doesn’t shape personality.",
+     "read": "A hypothesis to listen for: none.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bs1",
+       "text": "No meaningful birth-order effect.",
+       "tie": "Ignore.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      },
+      {
+       "id": "bs2",
+       "text": "No research I found links siblings to adult conflict style.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "conflict"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Punitive homes shape honesty and defensiveness.",
+     "read": "A hypothesis to listen for: defensiveness may be learned self-protection.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bc1",
+       "text": "Children in punitive environments lied more to avoid punishment.",
+       "tie": "Defensiveness can be learned.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "conflict",
+        "deception"
+       ],
+       "src": [
+        "talwar2011"
+       ]
+      },
+      {
+       "id": "bc2",
+       "text": "Early stress shapes stress systems.",
+       "tie": "Quick reactions may have roots.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "conflict",
+        "stress"
+       ],
+       "src": [
+        "lupien2009"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "Exclusion and rejection shape reactions.",
+     "read": "A hypothesis to listen for: sensitivity may be long-standing.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bsc1",
+       "text": "Rejection-sensitive people react strongly to perceived slights.",
+       "tie": "Big reactions may be fear of rejection.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "conflict",
+        "stress"
+       ],
+       "src": [
+        "downey"
+       ]
+      },
+      {
+       "id": "bsc2",
+       "text": "Ostracism causes distress and can provoke aggression.",
+       "tie": "Exclusion fuels conflict.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "conflict"
+       ],
+       "src": [
+        "ostracism"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Peer conflict shapes style.",
+     "read": "A hypothesis to listen for: very little.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bp1",
+       "text": "Exclusion threatens needs.",
+       "tie": "Conflict can be about belonging.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "conflict",
+        "needs"
+       ],
+       "src": [
+        "ostracism"
+       ]
+      },
+      {
+       "id": "bp2",
+       "text": "No study I found links peer conflict to adult style directly.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "conflict"
+       ],
+       "src": [
+        "ostracism"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Culture shapes directness.",
+     "read": "A hypothesis to listen for: directness varies.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bcu1",
+       "text": "Cultures differ in independent vs interdependent selves.",
+       "tie": "Indirectness may be harmony.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "conflict",
+        "background"
+       ],
+       "src": [
+        "markus"
+       ]
+      },
+      {
+       "id": "bcu2",
+       "text": "Display rules shape anger expression.",
+       "tie": "Calm may be cultural.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "conflict",
+        "background"
+       ],
+       "src": [
+        "matsumoto"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "Polarisation has grown.",
+     "read": "A hypothesis to listen for: political anger is common now.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "be1",
+       "text": "Affective polarisation has risen.",
+       "tie": "Disagreement feels personal now.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "conflict",
+        "background"
+       ],
+       "src": [
+        "iyengar2019"
+       ]
+      },
+      {
+       "id": "be2",
+       "text": "Distress has risen among young people.",
+       "tie": "Stress fuels conflict.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "conflict",
+        "stress"
+       ],
+       "src": [
+        "twenge2019"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Handle with care. Trauma affects anger.",
+     "read": "A hypothesis to listen for: irritability may be stress.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bl1",
+       "text": "PTSD can bring irritability and anger.",
+       "tie": "If they struggle, it may be worth suggesting a GP.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "conflict",
+        "care"
+       ],
+       "src": [
+        "nhs_ptsd"
+       ],
+       "care": "gp"
+      },
+      {
+       "id": "bl2",
+       "text": "Most people are resilient.",
+       "tie": "Don’t assume.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "conflict"
+       ],
+       "src": [
+        "bonanno2004"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Work conflict.",
+     "read": "A hypothesis to listen for: work conflict is often about tasks.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bw1",
+       "text": "Relationship conflict hurts teams more than task conflict.",
+       "tie": "Keep it about the work.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "conflict"
+       ],
+       "src": [
+        "dedreu2003"
+       ]
+      },
+      {
+       "id": "bw2",
+       "text": "Burnout brings cynicism.",
+       "tie": "Snappiness may be burnout.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "conflict",
+        "care"
+       ],
+       "src": [
+        "maslach2016"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "Age and health affect conflict.",
+     "read": "A hypothesis to listen for: older people often avoid conflict.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bst1",
+       "text": "Older adults often prioritise emotional balance.",
+       "tie": "Conflict avoidance may be wisdom.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "conflict"
+       ],
+       "src": [
+        "carstensen"
+       ]
+      },
+      {
+       "id": "bst2",
+       "text": "Dementia can bring personality change and irritability.",
+       "tie": "Suggest a GP if new. Never diagnose.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "conflict",
+        "care"
+       ],
+       "src": [
+        "nhs_dementia"
+       ],
+       "care": "gp"
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Conflict patterns pass on.",
+     "read": "A hypothesis to listen for: hold lightly.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bi1",
+       "text": "Parental conflict affects children.",
+       "tie": "Patterns pass on.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "conflict",
+        "background"
+       ],
+       "src": [
+        "grych1990"
+       ]
+      },
+      {
+       "id": "bi2",
+       "text": "Emotion styles pass on.",
+       "tie": "Temper may echo parents.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "conflict",
+        "background"
+       ],
+       "src": [
+        "eisenberg"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "People can calm conflict.",
+     "read": "A hypothesis to listen for: calm is a strength.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "br1",
+       "text": "Self-distancing calms reasoning.",
+       "tie": "Stepping back is a skill.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "conflict"
+       ],
+       "src": [
+        "kross2011"
+       ]
+      },
+      {
+       "id": "br2",
+       "text": "Self-affirmation reduces defensiveness.",
+       "tie": "Affirm the person.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "conflict"
+       ],
+       "src": [
+        "cohen2014"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-talk",
+   "label": "Talk · goals",
+   "what": "Hughes only, so a “See also” link above the goal playbooks.",
+   "mode": "link",
+   "go": {
+    "tab": "talk"
+   },
+   "anchor": "#goalList"
+  },
+  {
+   "id": "x-ask",
+   "label": "Ask · Blend",
+   "what": "Teachers only, so a “See also” link.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "blend"
+   },
+   "anchor": "#blendPane .lede"
+  },
+  {
+   "id": "x-people",
+   "label": "People categories",
+   "what": "Points tagged mainly Conflict, Emotion, Stress and Needs.",
+   "mode": "content",
+   "go": {
+    "scroll": "rs-pc"
+   }
+  },
+  {
+   "id": "x-peopletab",
+   "label": "People · saved people",
+   "what": "A “See also” link: note what calms someone.",
+   "mode": "link",
+   "go": {
+    "tab": "people"
+   },
+   "anchor": "#tab-people .caveat"
+  }
+ ],
+ "gaps": [
+  "Defensiveness cues are practitioner lists, not tested sets.",
+  "Family links are group averages."
+ ],
+ "sources": {
+  "grych1990": {
+   "t": "Grych & Fincham 1990: Marital conflict and children’s adjustment, a cognitive-contextual framework (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.108.2.267",
+   "kind": "review"
+  },
+  "downey": {
+   "t": "Downey & Feldman 1996: Rejection sensitivity in close relationships (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.70.6.1327",
+   "kind": "study"
+  },
+  "ostracism": {
+   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
+   "kind": "review"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "cohen2014": {
+   "t": "Cohen & Sherman 2014: The psychology of change, self-affirmation and social psychological intervention (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev-psych-010213-115137",
+   "kind": "review"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "vve-m-charged-talks": {
+   "t": "Van Edwards: Three moves for an emotionally charged talk (Ask, Blend)",
+   "u": "ask:vve-m-charged-talks",
+   "kind": "teacher"
+  },
+  "iyengar2019": {
+   "t": "Iyengar et al. 2019: The origins and consequences of affective polarisation in the United States (Annual Review of Political Science)",
+   "u": "https://doi.org/10.1146/annurev-polisci-051117-073034",
+   "kind": "review"
+  },
+  "bushman2002": {
+   "t": "Bushman 2002: Does venting anger feed or extinguish the flame? (PSPB)",
+   "u": "https://doi.org/10.1177/0146167202289002",
+   "kind": "study"
+  },
+  "vg-relinking": {
+   "t": "Vinh Giang: Relinking and the second arrow (Ask, Blend)",
+   "u": "ask:vg-relinking",
+   "kind": "teacher"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "overall2017": {
+   "t": "Overall & McNulty 2017: What type of communication during conflict is beneficial for intimate relationships? (Current Opinion in Psychology)",
+   "u": "https://doi.org/10.1016/j.copsyc.2016.03.002",
+   "kind": "review"
+  },
+  "carstensen": {
+   "t": "Charles & Carstensen 2010: Social and emotional aging (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.093008.100448",
+   "kind": "review"
+  },
+  "dedreu2003": {
+   "t": "De Dreu & Weingart 2003: Task versus relationship conflict, team performance and satisfaction, a meta-analysis (J Applied Psychology)",
+   "u": "https://doi.org/10.1037/0021-9010.88.4.741",
+   "kind": "review"
+  },
+  "ch-m-do-right": {
+   "t": "Hughes: Do right instead of being right (Ask, Blend)",
+   "u": "ask:ch-m-do-right",
+   "kind": "teacher"
+  },
+  "lupien2009": {
+   "t": "Lupien et al. 2009: Effects of stress throughout the lifespan on the brain, behaviour and cognition (Nature Reviews Neuroscience)",
+   "u": "https://doi.org/10.1038/nrn2639",
+   "kind": "review"
+  },
+  "hazan": {
+   "t": "Hazan & Shaver 1987: Romantic love conceptualised as an attachment process (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.52.3.511",
+   "kind": "study"
+  },
+  "vve-calm": {
+   "t": "Van Edwards: Calm someone down by naming, not suppressing (Ask, Blend)",
+   "u": "ask:vve-calm",
+   "kind": "teacher"
+  },
+  "nhs_dementia": {
+   "t": "NHS: Symptoms of dementia",
+   "u": "https://www.nhs.uk/conditions/dementia/symptoms-and-diagnosis/symptoms/",
+   "kind": "clinical"
+  },
+  "nhs_ptsd": {
+   "t": "NHS: Post-traumatic stress disorder (PTSD) symptoms",
+   "u": "https://www.nhs.uk/mental-health/conditions/post-traumatic-stress-disorder-ptsd/symptoms/",
+   "kind": "clinical"
+  },
+  "twenge2019": {
+   "t": "Twenge et al. 2019: Age, period and cohort trends in mood disorder indicators (J Abnormal Psychology)",
+   "u": "https://doi.org/10.1037/abn0000410",
+   "kind": "study"
+  },
+  "eisenberg": {
+   "t": "Eisenberg, Cumberland & Spinrad 1998: Parental socialization of emotion (Psychological Inquiry)",
+   "u": "https://doi.org/10.1207/s15327965pli0904_1",
+   "kind": "review"
+  },
+  "pronin2002": {
+   "t": "Pronin, Lin & Ross 2002: The bias blind spot (PSPB)",
+   "u": "https://doi.org/10.1177/0146167202286008",
+   "kind": "study"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  },
+  "vve-curious-critical": {
+   "t": "Van Edwards: Curious before critical (Ask, Blend)",
+   "u": "ask:vve-curious-critical",
+   "kind": "teacher"
+  },
+  "matsumoto": {
+   "t": "Matsumoto et al. 2008: Mapping expressive differences around the world, display rules (JCCP)",
+   "u": "https://doi.org/10.1177/0022022107311854",
+   "kind": "study"
+  },
+  "halperin2011": {
+   "t": "Halperin et al. 2011: Promoting the Middle East peace process by changing beliefs about group malleability (Science)",
+   "u": "https://doi.org/10.1126/science.1202925",
+   "kind": "study"
+  },
+  "vg-situation-not-person": {
+   "t": "Vinh Giang: Argue at the situation, not the person (Ask, Blend)",
+   "u": "ask:vg-situation-not-person",
+   "kind": "teacher"
+  },
+  "ch-composure": {
+   "t": "Hughes: Composure: avoid collapse and posturing (Ask, Blend)",
+   "u": "ask:ch-composure",
+   "kind": "teacher"
+  },
+  "talwar2011": {
+   "t": "Talwar & Lee 2011: A punitive environment fosters children’s dishonesty (Child Development)",
+   "u": "https://doi.org/10.1111/j.1467-8624.2011.01663.x",
+   "kind": "study"
+  },
+  "nhs_dv": {
+   "t": "NHS: Getting help for domestic violence and abuse",
+   "u": "https://www.nhs.uk/live-well/getting-help-for-domestic-violence/",
+   "kind": "clinical"
+  },
+  "vve-high-stakes": {
+   "t": "Van Edwards: High-stakes conversations: affirm, safety, shared mission (Ask, Blend)",
+   "u": "ask:vve-high-stakes",
+   "kind": "teacher"
+  },
+  "maslach2016": {
+   "t": "Maslach & Leiter 2016: Understanding the burnout experience (World Psychiatry)",
+   "u": "https://doi.org/10.1002/wps.20311",
+   "kind": "review"
+  },
+  "kennedy2008": {
+   "t": "Kennedy & Pronin 2008: When disagreement gets ugly, perceptions of bias and the escalation of conflict (PSPB)",
+   "u": "https://doi.org/10.1177/0146167208315158",
+   "kind": "study"
+  },
+  "gottman1996": {
+   "t": "Gottman, Katz & Hooven 1996: Parental meta-emotion philosophy and children’s emotional life (J Family Psychology)",
+   "u": "https://doi.org/10.1037/0893-3200.10.3.243",
+   "kind": "study"
+  },
+  "markus": {
+   "t": "Markus & Kitayama 1991: Culture and the self (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.98.2.224",
+   "kind": "review"
+  },
+  "kross2011": {
+   "t": "Kross & Ayduk 2011: Making meaning out of negative experiences by self-distancing (Current Directions)",
+   "u": "https://doi.org/10.1177/0963721411408883",
+   "kind": "review"
+  },
+  "plomin2016": {
+   "t": "Plomin et al. 2016: Top 10 replicated findings from behavioral genetics (Perspectives on Psychological Science)",
+   "u": "https://doi.org/10.1177/1745691615617439",
+   "kind": "review"
+  },
+  "carrere1999": {
+   "t": "Carrère & Gottman 1999: Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion (Family Process)",
+   "u": "https://doi.org/10.1111/j.1545-5300.1999.00293.x",
+   "kind": "study"
+  },
+  "vve-danger-cues": {
+   "t": "Van Edwards: Danger-zone cues (Ask, Blend)",
+   "u": "ask:vve-danger-cues",
+   "kind": "teacher"
+  },
+  "grossmann2014": {
+   "t": "Grossmann & Kross 2014: Exploring Solomon’s paradox, self-distancing and wiser reasoning (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797614535400",
+   "kind": "study"
+  }
+ },
+ "order": 150
+}

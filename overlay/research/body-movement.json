@@ -139,7 +139,7 @@
     },
     {
      "id": "g4",
-     "text": "Vinh Giang teaches keeping gestures in the “power sphere”, between waist and shoulders, when you speak.",
+     "text": "Vinh Giang teaches keeping gestures in the “power sphere”, roughly between navel and eyes, when you speak.",
      "tie": "For your own speaking. Don’t judge others by it.",
      "stream": "non",
      "strength": "practice",
@@ -154,7 +154,7 @@
     },
     {
      "id": "g5",
-     "text": "Van Edwards teaches visible hands as a trust cue, and points out that people read hidden hands as less open.",
+     "text": "Van Edwards’ three first-impression cues are visible hands, an open “launch stance” and good eye contact.",
      "tie": "Show yours. Don’t over-read others’.",
      "stream": "non",
      "strength": "practice",
@@ -268,7 +268,7 @@
     },
     {
      "id": "p7",
-     "text": "Van Edwards finds space, eye contact and touch are among people’s top pet peeves in conversation.",
+     "text": "In a poll of Van Edwards’ followers, standing too close was the top nonverbal pet peeve.",
      "tie": "Respecting space is a quick win.",
      "stream": "non",
      "strength": "practice",
@@ -787,8 +787,8 @@
      "items": [
       {
        "id": "bw1",
-       "text": "Hughes teaches “role application”: people move differently in their work role.",
-       "tie": "Re-baseline off-duty.",
+       "text": "Hughes suggests giving yourself a role before walking in, such as making others feel interesting, which changes how you carry yourself.",
+       "tie": "Behaviour shifts with role. Re-baseline people across settings.",
        "stream": "non",
        "strength": "practice",
        "pc": [
@@ -986,29 +986,74 @@
   "Family links are group averages."
  ],
  "sources": {
-  "cuddy2018": {
-   "t": "Cuddy, Schultz & Fosse 2018: P-curving a more comprehensive body of research on postural feedback (Psychological Science)",
-   "u": "https://doi.org/10.1177/0956797617746749",
+  "nhs_ptsd": {
+   "t": "NHS: Post-traumatic stress disorder (PTSD) symptoms",
+   "u": "https://www.nhs.uk/mental-health/conditions/post-traumatic-stress-disorder-ptsd/symptoms/",
+   "kind": "clinical"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
    "kind": "review"
   },
-  "johansson1973": {
-   "t": "Johansson 1973: Visual perception of biological motion (Perception & Psychophysics)",
-   "u": "https://doi.org/10.3758/BF03212378",
+  "kita2009": {
+   "t": "Kita 2009: Cross-cultural variation of speech-accompanying gesture, a review (Language and Cognitive Processes)",
+   "u": "https://doi.org/10.1080/01690960802586188",
+   "kind": "review"
+  },
+  "vg-power-sphere": {
+   "t": "Vinh Giang: Gestures: the Power Sphere and five gestures (Ask, Blend)",
+   "u": "ask:vg-power-sphere",
+   "kind": "teacher"
+  },
+  "vve-warmth-cues": {
+   "t": "Van Edwards: Warmth cues (Ask, Blend)",
+   "u": "ask:vve-warmth-cues",
+   "kind": "teacher"
+  },
+  "matsumoto2013": {
+   "t": "Matsumoto & Hwang 2013: Cultural similarities and differences in emblematic gestures (J Nonverbal Behavior)",
+   "u": "https://doi.org/10.1007/s10919-012-0143-8",
    "kind": "study"
   },
-  "aviezer": {
-   "t": "Aviezer, Trope & Todorov 2012: Body cues, not facial expressions, discriminate intense positive and negative emotions (Science)",
-   "u": "https://doi.org/10.1126/science.1224313",
+  "rowe2009": {
+   "t": "Rowe & Goldin-Meadow 2009: Differences in early gesture explain SES disparities in child vocabulary (Science)",
+   "u": "https://doi.org/10.1126/science.1167025",
    "kind": "study"
   },
-  "nhs_dcd": {
-   "t": "NHS: Dyspraxia (developmental co-ordination disorder) in adults",
-   "u": "https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia-in-adults/",
-   "kind": "clinical"
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "hall2005": {
+   "t": "Hall, Coats & LeBeau 2005: Nonverbal behaviour and the vertical dimension of social relations, a meta-analysis (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.131.6.898",
+   "kind": "review"
+  },
+  "vve-charisma-cues": {
+   "t": "Van Edwards: Charisma cues: lean, no blocks, face them (Ask, Blend)",
+   "u": "ask:vve-charisma-cues",
+   "kind": "teacher"
+  },
+  "depaulo2003": {
+   "t": "DePaulo et al. 2003: Cues to deception (meta-analysis)",
+   "u": "https://doi.org/10.1037/0033-2909.129.1.74",
+   "kind": "review"
   },
   "ekman1969": {
    "t": "Ekman & Friesen 1969: The repertoire of nonverbal behaviour, categories, origins, usage and coding (Semiotica)",
    "u": "https://doi.org/10.1515/semi.1969.1.1.49",
+   "kind": "review"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
    "kind": "review"
   },
   "przy": {
@@ -1016,40 +1061,65 @@
    "u": "https://doi.org/10.1177/0265407512453827",
    "kind": "study"
   },
-  "bonanno2004": {
-   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
-   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
-   "kind": "review"
-  },
-  "nhs_adhd": {
-   "t": "NHS: ADHD in adults, symptoms",
-   "u": "https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/symptoms/",
+  "nhs_parkinsons": {
+   "t": "NHS: Parkinson’s disease symptoms",
+   "u": "https://www.nhs.uk/conditions/parkinsons-disease/symptoms/",
    "kind": "clinical"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
   },
   "iverson1998": {
    "t": "Iverson & Goldin-Meadow 1998: Why people gesture when they speak (Nature)",
    "u": "https://doi.org/10.1038/24300",
    "kind": "study"
   },
-  "studenski2011": {
-   "t": "Studenski et al. 2011: Gait speed and survival in older adults (JAMA)",
-   "u": "https://doi.org/10.1001/jama.2010.1923",
+  "grandey": {
+   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
+   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
+   "kind": "review"
+  },
+  "michalak2009": {
+   "t": "Michalak et al. 2009: Embodiment of sadness and depression, gait patterns (Psychosomatic Medicine)",
+   "u": "https://doi.org/10.1097/PSY.0b013e3181a2515c",
    "kind": "study"
   },
-  "vve-charisma-cues": {
-   "t": "Van Edwards: Charisma cues: lean, no blocks, face them (Ask, Blend)",
-   "u": "ask:vve-charisma-cues",
+  "vg-presence": {
+   "t": "Vinh Giang: Presence: stillness (Ask, Blend)",
+   "u": "ask:vg-presence",
    "kind": "teacher"
   },
-  "vg-match-mirror-lead": {
-   "t": "Vinh Giang: Match, Mirror and Lead (Ask, Blend)",
-   "u": "ask:vg-match-mirror-lead",
-   "kind": "teacher"
+  "degelder2006": {
+   "t": "de Gelder 2006: Towards the neurobiology of emotional body language (Nature Reviews Neuroscience)",
+   "u": "https://doi.org/10.1038/nrn1872",
+   "kind": "review"
+  },
+  "ranehill2015": {
+   "t": "Ranehill et al. 2015: Assessing the robustness of power posing (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797614553946",
+   "kind": "study"
   },
   "eisenberg": {
    "t": "Eisenberg, Cumberland & Spinrad 1998: Parental socialization of emotion (Psychological Inquiry)",
    "u": "https://doi.org/10.1207/s15327965pli0904_1",
    "kind": "review"
+  },
+  "ch-baseline": {
+   "t": "Hughes: baseline and change (Ask, Blend)",
+   "u": "ask:ch-baseline",
+   "kind": "teacher"
+  },
+  "adolph2017": {
+   "t": "Adolph & Franchak 2017: The development of motor behaviour (WIREs Cognitive Science)",
+   "u": "https://doi.org/10.1002/wcs.1430",
+   "kind": "review"
+  },
+  "johansson1973": {
+   "t": "Johansson 1973: Visual perception of biological motion (Perception & Psychophysics)",
+   "u": "https://doi.org/10.3758/BF03212378",
+   "kind": "study"
   },
   "kraus": {
    "t": "Kraus & Keltner 2009: Signs of socioeconomic status, a thin-slicing approach (Psychological Science)",
@@ -1061,29 +1131,9 @@
    "u": "https://doi.org/10.1111/j.1467-9280.2006.01832.x",
    "kind": "study"
   },
-  "michalak2009": {
-   "t": "Michalak et al. 2009: Embodiment of sadness and depression, gait patterns (Psychosomatic Medicine)",
-   "u": "https://doi.org/10.1097/PSY.0b013e3181a2515c",
-   "kind": "study"
-  },
-  "vukasovic": {
-   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
-   "u": "https://doi.org/10.1037/bul0000017",
-   "kind": "review"
-  },
-  "masten": {
-   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
-   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
-   "kind": "review"
-  },
-  "degelder2006": {
-   "t": "de Gelder 2006: Towards the neurobiology of emotional body language (Nature Reviews Neuroscience)",
-   "u": "https://doi.org/10.1038/nrn1872",
-   "kind": "review"
-  },
-  "vve-warmth-cues": {
-   "t": "Van Edwards: Warmth cues (Ask, Blend)",
-   "u": "ask:vve-warmth-cues",
+  "vve-mirror": {
+   "t": "Van Edwards: Be a mirror (mirroring) (Ask, Blend)",
+   "u": "ask:vve-mirror",
    "kind": "teacher"
   },
   "ch-role": {
@@ -1091,64 +1141,14 @@
    "u": "ask:ch-role",
    "kind": "teacher"
   },
-  "vg-power-sphere": {
-   "t": "Vinh Giang: Gestures: the Power Sphere and five gestures (Ask, Blend)",
-   "u": "ask:vg-power-sphere",
-   "kind": "teacher"
-  },
-  "vve-mirror": {
-   "t": "Van Edwards: Be a mirror (mirroring) (Ask, Blend)",
-   "u": "ask:vve-mirror",
-   "kind": "teacher"
-  },
-  "nhs_tourette": {
-   "t": "NHS: Tourette’s syndrome",
-   "u": "https://www.nhs.uk/conditions/tourettes-syndrome/",
-   "kind": "clinical"
-  },
-  "sorokowska2017": {
-   "t": "Sorokowska et al. 2017: Preferred interpersonal distances, a global comparison (JCCP)",
-   "u": "https://doi.org/10.1177/0022022117698039",
+  "chartrand1999": {
+   "t": "Chartrand & Bargh 1999: The chameleon effect (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.76.6.893",
    "kind": "study"
-  },
-  "grandey": {
-   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
-   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
-   "kind": "review"
-  },
-  "fraley": {
-   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
-   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
-   "kind": "review"
-  },
-  "adolph2017": {
-   "t": "Adolph & Franchak 2017: The development of motor behaviour (WIREs Cognitive Science)",
-   "u": "https://doi.org/10.1002/wcs.1430",
-   "kind": "review"
-  },
-  "vve-triple-threat": {
-   "t": "Van Edwards: The Triple Threat (Ask, Blend)",
-   "u": "ask:vve-triple-threat",
-   "kind": "teacher"
-  },
-  "all-sincerity": {
-   "t": "Read the Room: the sincerity test (Ask, Blend)",
-   "u": "ask:all-sincerity",
-   "kind": "teacher"
-  },
-  "stein": {
-   "t": "Stein & Stein 2008: Social anxiety disorder (The Lancet)",
-   "u": "https://doi.org/10.1016/S0140-6736(08)60488-2",
-   "kind": "review"
   },
   "dael2012": {
    "t": "Dael, Mortillaro & Scherer 2012: Emotion expression in body action and posture (Emotion)",
    "u": "https://doi.org/10.1037/a0025737",
-   "kind": "study"
-  },
-  "nair2015": {
-   "t": "Nair et al. 2015: Do slumped and upright postures affect stress responses? (Health Psychology)",
-   "u": "https://doi.org/10.1037/hea0000146",
    "kind": "study"
   },
   "hall2019": {
@@ -1156,79 +1156,69 @@
    "u": "https://doi.org/10.1146/annurev-psych-010418-103145",
    "kind": "review"
   },
-  "nhs_parkinsons": {
-   "t": "NHS: Parkinson’s disease symptoms",
-   "u": "https://www.nhs.uk/conditions/parkinsons-disease/symptoms/",
+  "nhs_tourette": {
+   "t": "NHS: Tourette’s syndrome",
+   "u": "https://www.nhs.uk/conditions/tourettes-syndrome/",
    "kind": "clinical"
   },
-  "matsumoto2013": {
-   "t": "Matsumoto & Hwang 2013: Cultural similarities and differences in emblematic gestures (J Nonverbal Behavior)",
-   "u": "https://doi.org/10.1007/s10919-012-0143-8",
-   "kind": "study"
-  },
-  "ch-baseline": {
-   "t": "Hughes: baseline and change (Ask, Blend)",
-   "u": "ask:ch-baseline",
+  "all-sincerity": {
+   "t": "Read the Room: the sincerity test (Ask, Blend)",
+   "u": "ask:all-sincerity",
    "kind": "teacher"
-  },
-  "chartrand1999": {
-   "t": "Chartrand & Bargh 1999: The chameleon effect (JPSP)",
-   "u": "https://doi.org/10.1037/0022-3514.76.6.893",
-   "kind": "study"
-  },
-  "kita2009": {
-   "t": "Kita 2009: Cross-cultural variation of speech-accompanying gesture, a review (Language and Cognitive Processes)",
-   "u": "https://doi.org/10.1080/01690960802586188",
-   "kind": "review"
-  },
-  "depaulo2003": {
-   "t": "DePaulo et al. 2003: Cues to deception (meta-analysis)",
-   "u": "https://doi.org/10.1037/0033-2909.129.1.74",
-   "kind": "review"
-  },
-  "hall2005": {
-   "t": "Hall, Coats & LeBeau 2005: Nonverbal behaviour and the vertical dimension of social relations, a meta-analysis (Psychological Bulletin)",
-   "u": "https://doi.org/10.1037/0033-2909.131.6.898",
-   "kind": "review"
-  },
-  "ranehill2015": {
-   "t": "Ranehill et al. 2015: Assessing the robustness of power posing (Psychological Science)",
-   "u": "https://doi.org/10.1177/0956797614553946",
-   "kind": "study"
-  },
-  "rohrer": {
-   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
-   "u": "https://doi.org/10.1073/pnas.1506451112",
-   "kind": "study"
-  },
-  "lakin2003": {
-   "t": "Lakin & Chartrand 2003: Using nonconscious behavioural mimicry to create affiliation (Psychological Science)",
-   "u": "https://doi.org/10.1111/1467-9280.14481",
-   "kind": "study"
-  },
-  "rowe2009": {
-   "t": "Rowe & Goldin-Meadow 2009: Differences in early gesture explain SES disparities in child vocabulary (Science)",
-   "u": "https://doi.org/10.1126/science.1167025",
-   "kind": "study"
-  },
-  "nhs_ptsd": {
-   "t": "NHS: Post-traumatic stress disorder (PTSD) symptoms",
-   "u": "https://www.nhs.uk/mental-health/conditions/post-traumatic-stress-disorder-ptsd/symptoms/",
-   "kind": "clinical"
   },
   "vve-m-space-touch": {
    "t": "Van Edwards: Space, eye contact and touch: the top pet peeves (Ask, Blend)",
    "u": "ask:vve-m-space-touch",
    "kind": "teacher"
   },
+  "nhs_dcd": {
+   "t": "NHS: Dyspraxia (developmental co-ordination disorder) in adults",
+   "u": "https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia-in-adults/",
+   "kind": "clinical"
+  },
+  "lakin2003": {
+   "t": "Lakin & Chartrand 2003: Using nonconscious behavioural mimicry to create affiliation (Psychological Science)",
+   "u": "https://doi.org/10.1111/1467-9280.14481",
+   "kind": "study"
+  },
+  "vg-match-mirror-lead": {
+   "t": "Vinh Giang: Match, Mirror and Lead (Ask, Blend)",
+   "u": "ask:vg-match-mirror-lead",
+   "kind": "teacher"
+  },
+  "nhs_adhd": {
+   "t": "NHS: ADHD in adults, symptoms",
+   "u": "https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/symptoms/",
+   "kind": "clinical"
+  },
+  "aviezer": {
+   "t": "Aviezer, Trope & Todorov 2012: Body cues, not facial expressions, discriminate intense positive and negative emotions (Science)",
+   "u": "https://doi.org/10.1126/science.1224313",
+   "kind": "study"
+  },
+  "nair2015": {
+   "t": "Nair et al. 2015: Do slumped and upright postures affect stress responses? (Health Psychology)",
+   "u": "https://doi.org/10.1037/hea0000146",
+   "kind": "study"
+  },
+  "stein": {
+   "t": "Stein & Stein 2008: Social anxiety disorder (The Lancet)",
+   "u": "https://doi.org/10.1016/S0140-6736(08)60488-2",
+   "kind": "review"
+  },
+  "studenski2011": {
+   "t": "Studenski et al. 2011: Gait speed and survival in older adults (JAMA)",
+   "u": "https://doi.org/10.1001/jama.2010.1923",
+   "kind": "study"
+  },
   "suvilehto2015": {
    "t": "Suvilehto et al. 2015: Topography of social touching depends on emotional bonds (PNAS)",
    "u": "https://doi.org/10.1073/pnas.1519231112",
    "kind": "study"
   },
-  "kozlowski1977": {
-   "t": "Kozlowski & Cutting 1977: Recognising the sex of a walker from a point-light display (Perception & Psychophysics)",
-   "u": "https://doi.org/10.3758/BF03198740",
+  "sorokowska2017": {
+   "t": "Sorokowska et al. 2017: Preferred interpersonal distances, a global comparison (JCCP)",
+   "u": "https://doi.org/10.1177/0022022117698039",
    "kind": "study"
   },
   "goldin2013": {
@@ -1236,10 +1226,20 @@
    "u": "https://doi.org/10.1146/annurev-psych-113011-143802",
    "kind": "review"
   },
-  "vg-presence": {
-   "t": "Vinh Giang: Presence: stillness (Ask, Blend)",
-   "u": "ask:vg-presence",
+  "kozlowski1977": {
+   "t": "Kozlowski & Cutting 1977: Recognising the sex of a walker from a point-light display (Perception & Psychophysics)",
+   "u": "https://doi.org/10.3758/BF03198740",
+   "kind": "study"
+  },
+  "vve-triple-threat": {
+   "t": "Van Edwards: The Triple Threat (Ask, Blend)",
+   "u": "ask:vve-triple-threat",
    "kind": "teacher"
+  },
+  "cuddy2018": {
+   "t": "Cuddy, Schultz & Fosse 2018: P-curving a more comprehensive body of research on postural feedback (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797617746749",
+   "kind": "review"
   }
  },
  "order": 60

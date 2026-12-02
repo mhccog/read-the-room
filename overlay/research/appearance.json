@@ -166,7 +166,7 @@
     },
     {
      "id": "a6",
-     "text": "Hughes teaches lifestyle traits as clues from appearance, to be held lightly.",
+     "text": "Hughes believes order in five areas of life, including appearance, shows in how people carry themselves.",
      "tie": "Hunches only.",
      "stream": "non",
      "strength": "practice",
@@ -857,20 +857,45 @@
   "No research I found links family or attachment to adult style."
  ],
  "sources": {
-  "nelissen2011": {
-   "t": "Nelissen & Meijers 2011: Social benefits of luxury brands as costly signals of wealth and status (Evolution and Human Behavior)",
-   "u": "https://doi.org/10.1016/j.evolhumbehav.2010.12.002",
+  "ghumman2013": {
+   "t": "Ghumman & Ryan 2013: Not welcome here, discrimination towards women who wear the Muslim headscarf (Human Relations)",
+   "u": "https://doi.org/10.1177/0018726712469540",
    "kind": "study"
   },
-  "grandey": {
-   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
-   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
    "kind": "review"
   },
-  "orth": {
-   "t": "Orth, Erol & Luciano 2018: Development of self-esteem from age 4 to 94 (meta-analysis)",
-   "u": "https://doi.org/10.1037/bul0000161",
+  "ostracism": {
+   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
    "kind": "review"
+  },
+  "kraus2017b": {
+   "t": "Kraus, Park & Tan 2017: Signs of social class, economic inequality in everyday life (Perspectives on Psychological Science)",
+   "u": "https://doi.org/10.1177/1745691616673192",
+   "kind": "review"
+  },
+  "bellezza2014": {
+   "t": "Bellezza, Gino & Keinan 2014: The red sneakers effect, nonconformity as a status signal (J Consumer Research)",
+   "u": "https://doi.org/10.1086/674870",
+   "kind": "study"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "langlois2000": {
+   "t": "Langlois et al. 2000: Maxims or myths of beauty? A meta-analytic and theoretical review (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.126.3.390",
+   "kind": "review"
+  },
+  "nhs_weightloss": {
+   "t": "NHS: Unintentional weight loss",
+   "u": "https://www.nhs.uk/conditions/unintentional-weight-loss/",
+   "kind": "clinical"
   },
   "bickman1974": {
    "t": "Bickman 1974: The social power of a uniform (J Applied Social Psychology)",
@@ -882,79 +907,19 @@
    "u": "https://doi.org/10.1016/j.jrp.2008.06.007",
    "kind": "study"
   },
-  "kraus2017b": {
-   "t": "Kraus, Park & Tan 2017: Signs of social class, economic inequality in everyday life (Perspectives on Psychological Science)",
-   "u": "https://doi.org/10.1177/1745691616673192",
-   "kind": "review"
-  },
-  "ch-baseline": {
-   "t": "Hughes: baseline and change (Ask, Blend)",
-   "u": "ask:ch-baseline",
-   "kind": "teacher"
-  },
-  "back2010": {
-   "t": "Back et al. 2010: Facebook profiles reflect actual personality, not self-idealisation (Psychological Science)",
-   "u": "https://doi.org/10.1177/0956797609360756",
-   "kind": "study"
-  },
-  "ostracism": {
-   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
-   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
-   "kind": "review"
-  },
-  "rohrer": {
-   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
-   "u": "https://doi.org/10.1073/pnas.1506451112",
-   "kind": "study"
-  },
-  "fraley": {
-   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
-   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
-   "kind": "review"
-  },
-  "vve-m-awkward-truth": {
-   "t": "Van Edwards: Telling someone about bad breath or body odour (Ask, Blend)",
-   "u": "ask:vve-m-awkward-truth",
-   "kind": "teacher"
-  },
-  "gosling2002": {
-   "t": "Gosling et al. 2002: A room with a cue, personality judgments based on offices and bedrooms (JPSP)",
-   "u": "https://doi.org/10.1037/0022-3514.82.3.379",
-   "kind": "study"
-  },
-  "judge2004": {
-   "t": "Judge & Cable 2004: The effect of physical height on workplace success and income (J Applied Psychology)",
-   "u": "https://doi.org/10.1037/0021-9010.89.3.428",
-   "kind": "review"
-  },
-  "vukasovic": {
-   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
-   "u": "https://doi.org/10.1037/bul0000017",
-   "kind": "review"
-  },
-  "masten": {
-   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
-   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
-   "kind": "review"
-  },
-  "puhl2009": {
-   "t": "Puhl & Heuer 2009: The stigma of obesity, a review and update (Obesity)",
-   "u": "https://doi.org/10.1038/oby.2008.636",
-   "kind": "review"
-  },
   "naumann2009": {
    "t": "Naumann et al. 2009: Personality judgments based on physical appearance (PSPB)",
    "u": "https://doi.org/10.1177/0146167209346309",
    "kind": "study"
   },
-  "eagly1991": {
-   "t": "Eagly et al. 1991: What is beautiful is good, but…, a meta-analysis (Psychological Bulletin)",
-   "u": "https://doi.org/10.1037/0033-2909.110.1.109",
+  "orth": {
+   "t": "Orth, Erol & Luciano 2018: Development of self-esteem from age 4 to 94 (meta-analysis)",
+   "u": "https://doi.org/10.1037/bul0000161",
    "kind": "review"
   },
-  "voelkle2012": {
-   "t": "Voelkle et al. 2012: Let me guess how old you are, age, gender and expression in age perception (Psychology and Aging)",
-   "u": "https://doi.org/10.1037/a0025065",
+  "back2010": {
+   "t": "Back et al. 2010: Facebook profiles reflect actual personality, not self-idealisation (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797609360756",
    "kind": "study"
   },
   "ch-lifestyle": {
@@ -962,40 +927,75 @@
    "u": "ask:ch-lifestyle",
    "kind": "teacher"
   },
-  "ghumman2013": {
-   "t": "Ghumman & Ryan 2013: Not welcome here, discrimination towards women who wear the Muslim headscarf (Human Relations)",
-   "u": "https://doi.org/10.1177/0018726712469540",
-   "kind": "study"
-  },
-  "bonanno2004": {
-   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
-   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+  "puhl2009": {
+   "t": "Puhl & Heuer 2009: The stigma of obesity, a review and update (Obesity)",
+   "u": "https://doi.org/10.1038/oby.2008.636",
    "kind": "review"
   },
-  "adam2012": {
-   "t": "Adam & Galinsky 2012: Enclothed cognition (JESP)",
-   "u": "https://doi.org/10.1016/j.jesp.2012.02.008",
+  "nelissen2011": {
+   "t": "Nelissen & Meijers 2011: Social benefits of luxury brands as costly signals of wealth and status (Evolution and Human Behavior)",
+   "u": "https://doi.org/10.1016/j.evolhumbehav.2010.12.002",
    "kind": "study"
   },
-  "nhs_weightloss": {
-   "t": "NHS: Unintentional weight loss",
-   "u": "https://www.nhs.uk/conditions/unintentional-weight-loss/",
-   "kind": "clinical"
+  "judge2004": {
+   "t": "Judge & Cable 2004: The effect of physical height on workplace success and income (J Applied Psychology)",
+   "u": "https://doi.org/10.1037/0021-9010.89.3.428",
+   "kind": "review"
+  },
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "vve-m-awkward-truth": {
+   "t": "Van Edwards: Telling someone about bad breath or body odour (Ask, Blend)",
+   "u": "ask:vve-m-awkward-truth",
+   "kind": "teacher"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "gosling2002": {
+   "t": "Gosling et al. 2002: A room with a cue, personality judgments based on offices and bedrooms (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.82.3.379",
+   "kind": "study"
   },
   "nhs_dep": {
    "t": "NHS: Symptoms of depression in adults",
    "u": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/",
    "kind": "clinical"
   },
-  "langlois2000": {
-   "t": "Langlois et al. 2000: Maxims or myths of beauty? A meta-analytic and theoretical review (Psychological Bulletin)",
-   "u": "https://doi.org/10.1037/0033-2909.126.3.390",
+  "eagly1991": {
+   "t": "Eagly et al. 1991: What is beautiful is good, but…, a meta-analysis (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.110.1.109",
    "kind": "review"
   },
-  "bellezza2014": {
-   "t": "Bellezza, Gino & Keinan 2014: The red sneakers effect, nonconformity as a status signal (J Consumer Research)",
-   "u": "https://doi.org/10.1086/674870",
+  "ch-baseline": {
+   "t": "Hughes: baseline and change (Ask, Blend)",
+   "u": "ask:ch-baseline",
+   "kind": "teacher"
+  },
+  "voelkle2012": {
+   "t": "Voelkle et al. 2012: Let me guess how old you are, age, gender and expression in age perception (Psychology and Aging)",
+   "u": "https://doi.org/10.1037/a0025065",
    "kind": "study"
+  },
+  "adam2012": {
+   "t": "Adam & Galinsky 2012: Enclothed cognition (JESP)",
+   "u": "https://doi.org/10.1016/j.jesp.2012.02.008",
+   "kind": "study"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "grandey": {
+   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
+   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
+   "kind": "review"
   }
  },
  "order": 120

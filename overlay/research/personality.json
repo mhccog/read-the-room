@@ -228,7 +228,7 @@
     },
     {
      "id": "d4",
-     "text": "Van Edwards teaches finding someone’s primary value, such as love, status, money or information.",
+     "text": "Van Edwards uses resource theory: people value love, service, status, money, goods and information differently.",
      "tie": "A prompt for better questions.",
      "stream": "non",
      "strength": "practice",
@@ -730,7 +730,7 @@
       },
       {
        "id": "bw2",
-       "text": "Hughes teaches lifestyle traits as clues, held lightly.",
+       "text": "Hughes believes order in five areas of life (environment, time, appearance, social life and finances) shows in how people carry themselves.",
        "tie": "Hunches, not facts.",
        "stream": "non",
        "strength": "practice",
@@ -909,174 +909,24 @@
   "Practitioner speed-reading isn’t tested for accuracy."
  ],
  "sources": {
-  "vukasovic": {
-   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
-   "u": "https://doi.org/10.1037/bul0000017",
-   "kind": "review"
-  },
-  "caspi2005": {
-   "t": "Caspi, Roberts & Shiner 2005: Personality development, stability and change (Annual Review of Psychology)",
-   "u": "https://doi.org/10.1146/annurev.psych.55.090902.141913",
-   "kind": "review"
-  },
-  "plomin1987": {
-   "t": "Plomin & Daniels 1987: Why are children in the same family so different from one another? (Behavioral and Brain Sciences)",
-   "u": "https://doi.org/10.1017/S0140525X00055941",
-   "kind": "review"
-  },
-  "connelly2010": {
-   "t": "Connelly & Ones 2010: Another perspective on personality, observers’ accuracy, a meta-analysis (Psychological Bulletin)",
-   "u": "https://doi.org/10.1037/a0021212",
-   "kind": "review"
-  },
-  "vve-r-introvert-questions": {
-   "t": "Van Edwards: Talking with an introvert? Start with context, swap 'fun' for 'interesting', and (Ask, Blend)",
-   "u": "ask:vve-r-introvert-questions",
-   "kind": "teacher"
-  },
-  "hudson2015": {
-   "t": "Hudson & Fraley 2015: Volitional personality trait change (JPSP)",
-   "u": "https://doi.org/10.1037/pspp0000021",
+  "back2010": {
+   "t": "Back et al. 2010: Facebook profiles reflect actual personality, not self-idealisation (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797609360756",
    "kind": "study"
   },
-  "twenge": {
-   "t": "Twenge et al. 2008: Egos inflating over time, narcissism in college students (Journal of Personality)",
-   "u": "https://doi.org/10.1111/j.1467-6494.2008.00507.x",
-   "kind": "study"
-  },
-  "plomin2016": {
-   "t": "Plomin et al. 2016: Top 10 replicated findings from behavioral genetics (Perspectives on Psychological Science)",
-   "u": "https://doi.org/10.1177/1745691615617439",
+  "funder1995": {
+   "t": "Funder 1995: On the accuracy of personality judgment, a realistic approach (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.102.4.652",
    "kind": "review"
   },
-  "ch-values-map": {
-   "t": "Hughes: Values Map: \"so I can finally…\" (Ask, Blend)",
-   "u": "ask:ch-values-map",
-   "kind": "teacher"
-  },
-  "rohrer": {
-   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
-   "u": "https://doi.org/10.1073/pnas.1506451112",
+  "gottman1996": {
+   "t": "Gottman, Katz & Hooven 1996: Parental meta-emotion philosophy and children’s emotional life (J Family Psychology)",
+   "u": "https://doi.org/10.1037/0893-3200.10.3.243",
    "kind": "study"
-  },
-  "trz": {
-   "t": "Trzesniewski, Donnellan & Robins 2008: Do today’s young people really think they are so extraordinary? (Psychological Science)",
-   "u": "https://doi.org/10.1111/j.1467-9280.2008.02065.x",
-   "kind": "study"
-  },
-  "vve-speed-read": {
-   "t": "Van Edwards: Speed-Reading personality (Big Five) (Ask, Blend)",
-   "u": "ask:vve-speed-read",
-   "kind": "teacher"
   },
   "bleidorn2018": {
    "t": "Bleidorn, Hopwood & Lucas 2018: Life events and personality trait change (Journal of Personality)",
    "u": "https://doi.org/10.1111/jopy.12286",
-   "kind": "review"
-  },
-  "nhs_dementia": {
-   "t": "NHS: Symptoms of dementia",
-   "u": "https://www.nhs.uk/conditions/dementia/symptoms-and-diagnosis/symptoms/",
-   "kind": "clinical"
-  },
-  "bleidorn2013": {
-   "t": "Bleidorn et al. 2013: Personality maturation around the world, social investment theory (Psychological Science)",
-   "u": "https://doi.org/10.1177/0956797613498396",
-   "kind": "study"
-  },
-  "fleeson": {
-   "t": "Fleeson 2001: Traits as density distributions of states (JPSP)",
-   "u": "https://doi.org/10.1037/0022-3514.80.6.1011",
-   "kind": "study"
-  },
-  "mccrae1987": {
-   "t": "McCrae & Costa 1987: Validation of the five-factor model across instruments and observers (JPSP)",
-   "u": "https://doi.org/10.1037/0022-3514.52.1.81",
-   "kind": "study"
-  },
-  "borkenau1992": {
-   "t": "Borkenau & Liebler 1992: Trait inferences, sources of validity at zero acquaintance (JPSP)",
-   "u": "https://doi.org/10.1037/0022-3514.62.4.645",
-   "kind": "study"
-  },
-  "schmitt2007": {
-   "t": "Schmitt et al. 2007: The geographic distribution of Big Five personality traits across 56 nations (JCCP)",
-   "u": "https://doi.org/10.1177/0022022106297299",
-   "kind": "study"
-  },
-  "hazan": {
-   "t": "Hazan & Shaver 1987: Romantic love conceptualised as an attachment process (JPSP)",
-   "u": "https://doi.org/10.1037/0022-3514.52.3.511",
-   "kind": "study"
-  },
-  "paulhus2002": {
-   "t": "Paulhus & Williams 2002: The Dark Triad of personality (J Research in Personality)",
-   "u": "https://doi.org/10.1016/S0092-6566(02)00505-6",
-   "kind": "study"
-  },
-  "damian2019": {
-   "t": "Damian et al. 2019: Sixteen going on sixty-six, a 50-year study of personality stability and change (JPSP)",
-   "u": "https://doi.org/10.1037/pspp0000210",
-   "kind": "study"
-  },
-  "ch-decision-style": {
-   "t": "Hughes: decision styles, spoken honestly (Ask, Blend)",
-   "u": "ask:ch-decision-style",
-   "kind": "teacher"
-  },
-  "gilbert": {
-   "t": "Gilbert & Malone 1995: The correspondence bias (Psychological Bulletin)",
-   "u": "https://doi.org/10.1037/0033-2909.117.1.21",
-   "kind": "review"
-  },
-  "vg-m-instrument-not-type": {
-   "t": "Vinh Giang: Introvert or extrovert, the instrument is the same (Ask, Blend)",
-   "u": "ask:vg-m-instrument-not-type",
-   "kind": "teacher"
-  },
-  "roberts2006": {
-   "t": "Roberts, Walton & Viechtbauer 2006: Patterns of mean-level change in personality traits across the life course (Psychological Bulletin)",
-   "u": "https://doi.org/10.1037/0033-2909.132.1.1",
-   "kind": "review"
-  },
-  "masten": {
-   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
-   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
-   "kind": "review"
-  },
-  "bonanno2004": {
-   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
-   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
-   "kind": "review"
-  },
-  "fraley": {
-   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
-   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
-   "kind": "review"
-  },
-  "pittenger2005": {
-   "t": "Pittenger 2005: Cautionary comments regarding the Myers-Briggs Type Indicator (Consulting Psychology Journal)",
-   "u": "https://doi.org/10.1037/1065-9293.57.3.210",
-   "kind": "review"
-  },
-  "forer": {
-   "t": "Forer 1949: The fallacy of personal validation (the Barnum effect)",
-   "u": "https://doi.org/10.1037/h0059240",
-   "kind": "study"
-  },
-  "all-sincerity": {
-   "t": "Read the Room: the sincerity test (Ask, Blend)",
-   "u": "ask:all-sincerity",
-   "kind": "teacher"
-  },
-  "vve-m-trait-stories": {
-   "t": "Van Edwards: Talk about yourself through stories, not boasts (Ask, Blend)",
-   "u": "ask:vve-m-trait-stories",
-   "kind": "teacher"
-  },
-  "twenge2000": {
-   "t": "Twenge 2000: The age of anxiety? Birth cohort change in anxiety and neuroticism (JPSP)",
-   "u": "https://doi.org/10.1037/0022-3514.79.6.1007",
    "kind": "review"
   },
   "roberts2007": {
@@ -1084,50 +934,30 @@
    "u": "https://doi.org/10.1111/j.1745-6916.2007.00047.x",
    "kind": "review"
   },
-  "mischel1995": {
-   "t": "Mischel & Shoda 1995: A cognitive-affective system theory of personality (Psychological Review)",
-   "u": "https://doi.org/10.1037/0033-295X.102.2.246",
-   "kind": "review"
-  },
-  "back2010": {
-   "t": "Back et al. 2010: Facebook profiles reflect actual personality, not self-idealisation (Psychological Science)",
-   "u": "https://doi.org/10.1177/0956797609360756",
+  "borkenau1992": {
+   "t": "Borkenau & Liebler 1992: Trait inferences, sources of validity at zero acquaintance (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.62.4.645",
    "kind": "study"
   },
-  "scott1995": {
-   "t": "Scott & Bruce 1995: Decision-making style, development and assessment of a new measure (Educational and Psychological Measurement)",
-   "u": "https://doi.org/10.1177/0013164495055005017",
+  "kagan": {
+   "t": "Kagan, Reznick & Snidman 1988: Biological bases of childhood shyness (Science)",
+   "u": "https://doi.org/10.1126/science.3353713",
    "kind": "study"
   },
-  "gottman1996": {
-   "t": "Gottman, Katz & Hooven 1996: Parental meta-emotion philosophy and children’s emotional life (J Family Psychology)",
-   "u": "https://doi.org/10.1037/0893-3200.10.3.243",
-   "kind": "study"
+  "nhs_dementia": {
+   "t": "NHS: Symptoms of dementia",
+   "u": "https://www.nhs.uk/conditions/dementia/symptoms-and-diagnosis/symptoms/",
+   "kind": "clinical"
   },
-  "markus": {
-   "t": "Markus & Kitayama 1991: Culture and the self (Psychological Review)",
-   "u": "https://doi.org/10.1037/0033-295X.98.2.224",
-   "kind": "review"
-  },
-  "funder1995": {
-   "t": "Funder 1995: On the accuracy of personality judgment, a realistic approach (Psychological Review)",
-   "u": "https://doi.org/10.1037/0033-295X.102.4.652",
-   "kind": "review"
-  },
-  "gosling2002": {
-   "t": "Gosling et al. 2002: A room with a cue, personality judgments based on offices and bedrooms (JPSP)",
-   "u": "https://doi.org/10.1037/0022-3514.82.3.379",
-   "kind": "study"
-  },
-  "vazire2010": {
-   "t": "Vazire 2010: Who knows what about a person? The self–other knowledge asymmetry (JPSP)",
-   "u": "https://doi.org/10.1037/a0017908",
-   "kind": "study"
-  },
-  "vve-primary-value": {
-   "t": "Van Edwards: Primary Value (Ask, Blend)",
-   "u": "ask:vve-primary-value",
+  "vg-m-instrument-not-type": {
+   "t": "Vinh Giang: Introvert or extrovert, the instrument is the same (Ask, Blend)",
+   "u": "ask:vg-m-instrument-not-type",
    "kind": "teacher"
+  },
+  "schmitt2007": {
+   "t": "Schmitt et al. 2007: The geographic distribution of Big Five personality traits across 56 nations (JCCP)",
+   "u": "https://doi.org/10.1177/0022022106297299",
+   "kind": "study"
   },
   "ch-lifestyle": {
    "t": "Hughes: Lifestyle traits (Ask, Blend)",
@@ -1139,14 +969,184 @@
    "u": "https://doi.org/10.1037/0022-3514.70.6.1327",
    "kind": "study"
   },
-  "kagan": {
-   "t": "Kagan, Reznick & Snidman 1988: Biological bases of childhood shyness (Science)",
-   "u": "https://doi.org/10.1126/science.3353713",
-   "kind": "study"
-  },
   "soto2011": {
    "t": "Soto et al. 2011: Age differences in personality traits from 10 to 65 (JPSP)",
    "u": "https://doi.org/10.1037/a0021717",
+   "kind": "study"
+  },
+  "all-sincerity": {
+   "t": "Read the Room: the sincerity test (Ask, Blend)",
+   "u": "ask:all-sincerity",
+   "kind": "teacher"
+  },
+  "markus": {
+   "t": "Markus & Kitayama 1991: Culture and the self (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.98.2.224",
+   "kind": "review"
+  },
+  "roberts2006": {
+   "t": "Roberts, Walton & Viechtbauer 2006: Patterns of mean-level change in personality traits across the life course (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.132.1.1",
+   "kind": "review"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "plomin2016": {
+   "t": "Plomin et al. 2016: Top 10 replicated findings from behavioral genetics (Perspectives on Psychological Science)",
+   "u": "https://doi.org/10.1177/1745691615617439",
+   "kind": "review"
+  },
+  "scott1995": {
+   "t": "Scott & Bruce 1995: Decision-making style, development and assessment of a new measure (Educational and Psychological Measurement)",
+   "u": "https://doi.org/10.1177/0013164495055005017",
+   "kind": "study"
+  },
+  "ch-decision-style": {
+   "t": "Hughes: decision styles, spoken honestly (Ask, Blend)",
+   "u": "ask:ch-decision-style",
+   "kind": "teacher"
+  },
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "fleeson": {
+   "t": "Fleeson 2001: Traits as density distributions of states (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.80.6.1011",
+   "kind": "study"
+  },
+  "caspi2005": {
+   "t": "Caspi, Roberts & Shiner 2005: Personality development, stability and change (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.55.090902.141913",
+   "kind": "review"
+  },
+  "ch-values-map": {
+   "t": "Hughes: Values Map: \"so I can finally…\" (Ask, Blend)",
+   "u": "ask:ch-values-map",
+   "kind": "teacher"
+  },
+  "mccrae1987": {
+   "t": "McCrae & Costa 1987: Validation of the five-factor model across instruments and observers (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.52.1.81",
+   "kind": "study"
+  },
+  "paulhus2002": {
+   "t": "Paulhus & Williams 2002: The Dark Triad of personality (J Research in Personality)",
+   "u": "https://doi.org/10.1016/S0092-6566(02)00505-6",
+   "kind": "study"
+  },
+  "gosling2002": {
+   "t": "Gosling et al. 2002: A room with a cue, personality judgments based on offices and bedrooms (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.82.3.379",
+   "kind": "study"
+  },
+  "hazan": {
+   "t": "Hazan & Shaver 1987: Romantic love conceptualised as an attachment process (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.52.3.511",
+   "kind": "study"
+  },
+  "trz": {
+   "t": "Trzesniewski, Donnellan & Robins 2008: Do today’s young people really think they are so extraordinary? (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2008.02065.x",
+   "kind": "study"
+  },
+  "plomin1987": {
+   "t": "Plomin & Daniels 1987: Why are children in the same family so different from one another? (Behavioral and Brain Sciences)",
+   "u": "https://doi.org/10.1017/S0140525X00055941",
+   "kind": "review"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  },
+  "vve-speed-read": {
+   "t": "Van Edwards: Speed-Reading personality (Big Five) (Ask, Blend)",
+   "u": "ask:vve-speed-read",
+   "kind": "teacher"
+  },
+  "damian2019": {
+   "t": "Damian et al. 2019: Sixteen going on sixty-six, a 50-year study of personality stability and change (JPSP)",
+   "u": "https://doi.org/10.1037/pspp0000210",
+   "kind": "study"
+  },
+  "bleidorn2013": {
+   "t": "Bleidorn et al. 2013: Personality maturation around the world, social investment theory (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797613498396",
+   "kind": "study"
+  },
+  "vve-m-trait-stories": {
+   "t": "Van Edwards: Talk about yourself through stories, not boasts (Ask, Blend)",
+   "u": "ask:vve-m-trait-stories",
+   "kind": "teacher"
+  },
+  "hudson2015": {
+   "t": "Hudson & Fraley 2015: Volitional personality trait change (JPSP)",
+   "u": "https://doi.org/10.1037/pspp0000021",
+   "kind": "study"
+  },
+  "mischel1995": {
+   "t": "Mischel & Shoda 1995: A cognitive-affective system theory of personality (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.102.2.246",
+   "kind": "review"
+  },
+  "vazire2010": {
+   "t": "Vazire 2010: Who knows what about a person? The self–other knowledge asymmetry (JPSP)",
+   "u": "https://doi.org/10.1037/a0017908",
+   "kind": "study"
+  },
+  "gilbert": {
+   "t": "Gilbert & Malone 1995: The correspondence bias (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.117.1.21",
+   "kind": "review"
+  },
+  "vve-primary-value": {
+   "t": "Van Edwards: Primary Value (Ask, Blend)",
+   "u": "ask:vve-primary-value",
+   "kind": "teacher"
+  },
+  "pittenger2005": {
+   "t": "Pittenger 2005: Cautionary comments regarding the Myers-Briggs Type Indicator (Consulting Psychology Journal)",
+   "u": "https://doi.org/10.1037/1065-9293.57.3.210",
+   "kind": "review"
+  },
+  "vve-r-introvert-questions": {
+   "t": "Van Edwards: Talking with an introvert? Start with context, swap 'fun' for 'interesting', and (Ask, Blend)",
+   "u": "ask:vve-r-introvert-questions",
+   "kind": "teacher"
+  },
+  "connelly2010": {
+   "t": "Connelly & Ones 2010: Another perspective on personality, observers’ accuracy, a meta-analysis (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/a0021212",
+   "kind": "review"
+  },
+  "twenge2000": {
+   "t": "Twenge 2000: The age of anxiety? Birth cohort change in anxiety and neuroticism (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.79.6.1007",
+   "kind": "review"
+  },
+  "forer": {
+   "t": "Forer 1949: The fallacy of personal validation (the Barnum effect)",
+   "u": "https://doi.org/10.1037/h0059240",
+   "kind": "study"
+  },
+  "twenge": {
+   "t": "Twenge et al. 2008: Egos inflating over time, narcissism in college students (Journal of Personality)",
+   "u": "https://doi.org/10.1111/j.1467-6494.2008.00507.x",
    "kind": "study"
   }
  },

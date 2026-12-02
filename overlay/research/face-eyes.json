@@ -1011,89 +1011,49 @@
   "Family and childhood links are group averages."
  ],
  "sources": {
-  "porter2008": {
-   "t": "Porter & ten Brinke 2008: Reading between the lies, emotional expressions in real and faked emotion (Psychological Science)",
-   "u": "https://doi.org/10.1111/j.1467-9280.2008.02116.x",
+  "yuki2007": {
+   "t": "Yuki, Maddux & Masuda 2007: Are the windows to the soul the same in East and West? (JESP)",
+   "u": "https://doi.org/10.1016/j.jesp.2006.02.004",
    "kind": "study"
   },
-  "krys2016": {
-   "t": "Krys et al. 2016: Be careful where you smile, culture shapes judgments of smiling individuals (J Nonverbal Behavior)",
-   "u": "https://doi.org/10.1007/s10919-015-0226-4",
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
    "kind": "study"
   },
-  "lim2022": {
-   "t": "Lim, Young & Brewer 2022: Autistic adults may be erroneously perceived as deceptive and lacking credibility",
-   "u": "https://doi.org/10.1007/s10803-021-04963-4",
+  "jack2012": {
+   "t": "Jack et al. 2012: Facial expressions of emotion are not culturally universal (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1200155109",
    "kind": "study"
   },
-  "vg-eye-contact": {
-   "t": "Vinh Giang: Eye contact: triangle and one thought, one person (Ask, Blend)",
-   "u": "ask:vg-eye-contact",
-   "kind": "teacher"
-  },
-  "stein": {
-   "t": "Stein & Stein 2008: Social anxiety disorder (The Lancet)",
-   "u": "https://doi.org/10.1016/S0140-6736(08)60488-2",
-   "kind": "review"
-  },
-  "masten": {
-   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
-   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
-   "kind": "review"
-  },
-  "gottman1996": {
-   "t": "Gottman, Katz & Hooven 1996: Parental meta-emotion philosophy and children’s emotional life (J Family Psychology)",
-   "u": "https://doi.org/10.1037/0893-3200.10.3.243",
-   "kind": "study"
-  },
-  "senju2009": {
-   "t": "Senju & Johnson 2009: The eye contact effect (Trends in Cognitive Sciences)",
-   "u": "https://doi.org/10.1016/j.tics.2008.11.009",
-   "kind": "review"
-  },
-  "krumhuber2009": {
-   "t": "Krumhuber & Manstead 2009: Can Duchenne smiles be feigned? (Emotion)",
-   "u": "https://doi.org/10.1037/a0017844",
-   "kind": "study"
-  },
-  "nhs_parkinsons": {
-   "t": "NHS: Parkinson’s disease symptoms",
-   "u": "https://www.nhs.uk/conditions/parkinsons-disease/symptoms/",
+  "nhs_bells": {
+   "t": "NHS: Bell’s palsy",
+   "u": "https://www.nhs.uk/conditions/bells-palsy/",
    "kind": "clinical"
   },
-  "gunnery2013": {
-   "t": "Gunnery, Hall & Ruben 2013: The deliberate Duchenne smile (J Nonverbal Behavior)",
-   "u": "https://doi.org/10.1007/s10919-012-0139-4",
+  "masuda2008": {
+   "t": "Masuda et al. 2008: Placing the face in context, cultural differences in perceiving facial emotion (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.94.3.365",
    "kind": "study"
   },
-  "vve-r-encouraging-listener": {
-   "t": "Van Edwards: show you’re listening with an ‘up face’ (Ask, Blend)",
-   "u": "ask:vve-r-encouraging-listener",
-   "kind": "teacher"
+  "tronick1978": {
+   "t": "Tronick et al. 1978: The infant’s response to entrapment between contradictory messages, the still-face (J American Academy of Child Psychiatry)",
+   "u": "https://doi.org/10.1016/S0002-7138(09)62273-1",
+   "kind": "study"
   },
   "akechi2013": {
    "t": "Akechi et al. 2013: Attention to eye contact in the West and East (PLoS ONE)",
    "u": "https://doi.org/10.1371/journal.pone.0059312",
    "kind": "study"
   },
-  "nhs_ptsd": {
-   "t": "NHS: Post-traumatic stress disorder (PTSD) symptoms",
-   "u": "https://www.nhs.uk/mental-health/conditions/post-traumatic-stress-disorder-ptsd/symptoms/",
-   "kind": "clinical"
-  },
-  "rychlowska2015": {
-   "t": "Rychlowska et al. 2015: Heterogeneity of long-history migration explains cultural differences in smiles (PNAS)",
-   "u": "https://doi.org/10.1073/pnas.1413661112",
+  "gottman1996": {
+   "t": "Gottman, Katz & Hooven 1996: Parental meta-emotion philosophy and children’s emotional life (J Family Psychology)",
+   "u": "https://doi.org/10.1037/0893-3200.10.3.243",
    "kind": "study"
   },
-  "przy": {
-   "t": "Przybylski & Weinstein 2013: Can you connect with me now? Mobile phones and face-to-face conversation quality",
-   "u": "https://doi.org/10.1177/0265407512453827",
-   "kind": "study"
-  },
-  "jack2012": {
-   "t": "Jack et al. 2012: Facial expressions of emotion are not culturally universal (PNAS)",
-   "u": "https://doi.org/10.1073/pnas.1200155109",
+  "gunnery2013": {
+   "t": "Gunnery, Hall & Ruben 2013: The deliberate Duchenne smile (J Nonverbal Behavior)",
+   "u": "https://doi.org/10.1007/s10919-012-0139-4",
    "kind": "study"
   },
   "barrett": {
@@ -1106,79 +1066,69 @@
    "u": "https://doi.org/10.5334/joc.18",
    "kind": "review"
   },
-  "vve-m-face-at-rest": {
-   "t": "Van Edwards: Check what your face does at rest (Ask, Blend)",
-   "u": "ask:vve-m-face-at-rest",
-   "kind": "teacher"
-  },
-  "hess2013": {
-   "t": "Hess & Fischer 2013: Emotional mimicry as social regulation (PSPR)",
-   "u": "https://doi.org/10.1177/1088868312472607",
-   "kind": "review"
-  },
-  "neal2011": {
-   "t": "Neal & Chartrand 2011: Embodied emotion perception, amplifying and dampening facial feedback (Social Psychological and Personality Science)",
-   "u": "https://doi.org/10.1177/1948550611406138",
+  "rychlowska2015": {
+   "t": "Rychlowska et al. 2015: Heterogeneity of long-history migration explains cultural differences in smiles (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1413661112",
    "kind": "study"
   },
-  "ostracism": {
-   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
-   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
-   "kind": "review"
-  },
-  "ch-display": {
-   "t": "Hughes: Display: let your face show their story (Ask, Blend)",
-   "u": "ask:ch-display",
+  "vve-decoder": {
+   "t": "Van Edwards: The Decoder: seven microexpressions (Ask, Blend)",
+   "u": "ask:vve-decoder",
    "kind": "teacher"
   },
-  "elfenbein2002": {
-   "t": "Elfenbein & Ambady 2002: Universality and cultural specificity of emotion recognition, a meta-analysis (Psychological Bulletin)",
-   "u": "https://doi.org/10.1037/0033-2909.128.2.203",
+  "eisenberg": {
+   "t": "Eisenberg, Cumberland & Spinrad 1998: Parental socialization of emotion (Psychological Inquiry)",
+   "u": "https://doi.org/10.1207/s15327965pli0904_1",
    "kind": "review"
   },
-  "nhs_autism": {
-   "t": "NHS: Signs of autism in adults",
-   "u": "https://www.nhs.uk/conditions/autism/signs/adults/",
-   "kind": "clinical"
-  },
-  "farroni2002": {
-   "t": "Farroni et al. 2002: Eye contact detection in humans from birth (PNAS)",
-   "u": "https://doi.org/10.1073/pnas.152159999",
+  "wiseman2012": {
+   "t": "Wiseman et al. 2012: The eyes don’t have it, lie detection and NLP (PLoS ONE)",
+   "u": "https://doi.org/10.1371/journal.pone.0040259",
    "kind": "study"
-  },
-  "grandey": {
-   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
-   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
-   "kind": "review"
-  },
-  "vukasovic": {
-   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
-   "u": "https://doi.org/10.1037/bul0000017",
-   "kind": "review"
-  },
-  "ruffman2008": {
-   "t": "Ruffman et al. 2008: A meta-analytic review of emotion recognition and ageing (Neuroscience & Biobehavioral Reviews)",
-   "u": "https://doi.org/10.1016/j.neubiorev.2008.01.001",
-   "kind": "review"
   },
   "doherty2005": {
    "t": "Doherty-Sneddon & Phelps 2005: Gaze aversion, a response to cognitive or social difficulty? (Memory & Cognition)",
    "u": "https://doi.org/10.3758/BF03195338",
    "kind": "study"
   },
-  "nhs_bells": {
-   "t": "NHS: Bell’s palsy",
-   "u": "https://www.nhs.uk/conditions/bells-palsy/",
+  "nhs_ptsd": {
+   "t": "NHS: Post-traumatic stress disorder (PTSD) symptoms",
+   "u": "https://www.nhs.uk/mental-health/conditions/post-traumatic-stress-disorder-ptsd/symptoms/",
    "kind": "clinical"
   },
-  "willis2006": {
-   "t": "Willis & Todorov 2006: First impressions, making up your mind after a 100-ms exposure to a face (Psychological Science)",
-   "u": "https://doi.org/10.1111/j.1467-9280.2006.01750.x",
+  "todorov2005": {
+   "t": "Todorov et al. 2005: Inferences of competence from faces predict election outcomes (Science)",
+   "u": "https://doi.org/10.1126/science.1110589",
    "kind": "study"
   },
-  "nhs_stroke": {
-   "t": "NHS: Stroke symptoms (act FAST)",
-   "u": "https://www.nhs.uk/conditions/stroke/symptoms/",
+  "stein": {
+   "t": "Stein & Stein 2008: Social anxiety disorder (The Lancet)",
+   "u": "https://doi.org/10.1016/S0140-6736(08)60488-2",
+   "kind": "review"
+  },
+  "vve-m-face-at-rest": {
+   "t": "Van Edwards: Check what your face does at rest (Ask, Blend)",
+   "u": "ask:vve-m-face-at-rest",
+   "kind": "teacher"
+  },
+  "grandey": {
+   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
+   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
+   "kind": "review"
+  },
+  "gendron2014": {
+   "t": "Gendron et al. 2014: Perceptions of emotion from facial expressions are not culturally universal, evidence from a remote culture (Emotion)",
+   "u": "https://doi.org/10.1037/a0036052",
+   "kind": "study"
+  },
+  "elfenbein2002": {
+   "t": "Elfenbein & Ambady 2002: Universality and cultural specificity of emotion recognition, a meta-analysis (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.128.2.203",
+   "kind": "review"
+  },
+  "nhs_parkinsons": {
+   "t": "NHS: Parkinson’s disease symptoms",
+   "u": "https://www.nhs.uk/conditions/parkinsons-disease/symptoms/",
    "kind": "clinical"
   },
   "vve-m-mute-listening": {
@@ -1186,14 +1136,84 @@
    "u": "ask:vve-m-mute-listening",
    "kind": "teacher"
   },
-  "bentivoglio1997": {
-   "t": "Bentivoglio et al. 1997: Analysis of blink rate patterns in normal subjects (Movement Disorders)",
-   "u": "https://doi.org/10.1002/mds.870120629",
+  "nhs_autism": {
+   "t": "NHS: Signs of autism in adults",
+   "u": "https://www.nhs.uk/conditions/autism/signs/adults/",
+   "kind": "clinical"
+  },
+  "neal2011": {
+   "t": "Neal & Chartrand 2011: Embodied emotion perception, amplifying and dampening facial feedback (Social Psychological and Personality Science)",
+   "u": "https://doi.org/10.1177/1948550611406138",
+   "kind": "study"
+  },
+  "todorov2015": {
+   "t": "Todorov et al. 2015: Social attributions from faces, determinants, consequences, accuracy (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev-psych-113011-143831",
+   "kind": "review"
+  },
+  "willis2006": {
+   "t": "Willis & Todorov 2006: First impressions, making up your mind after a 100-ms exposure to a face (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2006.01750.x",
+   "kind": "study"
+  },
+  "porter2008": {
+   "t": "Porter & ten Brinke 2008: Reading between the lies, emotional expressions in real and faked emotion (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2008.02116.x",
+   "kind": "study"
+  },
+  "vve-r-encouraging-listener": {
+   "t": "Van Edwards: show you’re listening with an ‘up face’ (Ask, Blend)",
+   "u": "ask:vve-r-encouraging-listener",
+   "kind": "teacher"
+  },
+  "przy": {
+   "t": "Przybylski & Weinstein 2013: Can you connect with me now? Mobile phones and face-to-face conversation quality",
+   "u": "https://doi.org/10.1177/0265407512453827",
+   "kind": "study"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  },
+  "senju2009": {
+   "t": "Senju & Johnson 2009: The eye contact effect (Trends in Cognitive Sciences)",
+   "u": "https://doi.org/10.1016/j.tics.2008.11.009",
+   "kind": "review"
+  },
+  "hess2013": {
+   "t": "Hess & Fischer 2013: Emotional mimicry as social regulation (PSPR)",
+   "u": "https://doi.org/10.1177/1088868312472607",
+   "kind": "review"
+  },
+  "nhs_stroke": {
+   "t": "NHS: Stroke symptoms (act FAST)",
+   "u": "https://www.nhs.uk/conditions/stroke/symptoms/",
+   "kind": "clinical"
+  },
+  "krys2016": {
+   "t": "Krys et al. 2016: Be careful where you smile, culture shapes judgments of smiling individuals (J Nonverbal Behavior)",
+   "u": "https://doi.org/10.1007/s10919-015-0226-4",
    "kind": "study"
   },
   "binetti2016": {
    "t": "Binetti et al. 2016: Pupil dilation as an index of preferred mutual gaze duration (Royal Society Open Science)",
    "u": "https://doi.org/10.1098/rsos.160086",
+   "kind": "study"
+  },
+  "lim2022": {
+   "t": "Lim, Young & Brewer 2022: Autistic adults may be erroneously perceived as deceptive and lacking credibility",
+   "u": "https://doi.org/10.1007/s10803-021-04963-4",
+   "kind": "study"
+  },
+  "ch-display": {
+   "t": "Hughes: Display: let your face show their story (Ask, Blend)",
+   "u": "ask:ch-display",
+   "kind": "teacher"
+  },
+  "krumhuber2009": {
+   "t": "Krumhuber & Manstead 2009: Can Duchenne smiles be feigned? (Emotion)",
+   "u": "https://doi.org/10.1037/a0017844",
    "kind": "study"
   },
   "ekman1971": {
@@ -1206,54 +1226,44 @@
    "u": "https://doi.org/10.1037/0012-1649.38.5.784",
    "kind": "study"
   },
-  "todorov2005": {
-   "t": "Todorov et al. 2005: Inferences of competence from faces predict election outcomes (Science)",
-   "u": "https://doi.org/10.1126/science.1110589",
+  "farroni2002": {
+   "t": "Farroni et al. 2002: Eye contact detection in humans from birth (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.152159999",
    "kind": "study"
-  },
-  "masuda2008": {
-   "t": "Masuda et al. 2008: Placing the face in context, cultural differences in perceiving facial emotion (JPSP)",
-   "u": "https://doi.org/10.1037/0022-3514.94.3.365",
-   "kind": "study"
-  },
-  "tronick1978": {
-   "t": "Tronick et al. 1978: The infant’s response to entrapment between contradictory messages, the still-face (J American Academy of Child Psychiatry)",
-   "u": "https://doi.org/10.1016/S0002-7138(09)62273-1",
-   "kind": "study"
-  },
-  "wiseman2012": {
-   "t": "Wiseman et al. 2012: The eyes don’t have it, lie detection and NLP (PLoS ONE)",
-   "u": "https://doi.org/10.1371/journal.pone.0040259",
-   "kind": "study"
-  },
-  "todorov2015": {
-   "t": "Todorov et al. 2015: Social attributions from faces, determinants, consequences, accuracy (Annual Review of Psychology)",
-   "u": "https://doi.org/10.1146/annurev-psych-113011-143831",
-   "kind": "review"
-  },
-  "rohrer": {
-   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
-   "u": "https://doi.org/10.1073/pnas.1506451112",
-   "kind": "study"
-  },
-  "gendron2014": {
-   "t": "Gendron et al. 2014: Perceptions of emotion from facial expressions are not culturally universal, evidence from a remote culture (Emotion)",
-   "u": "https://doi.org/10.1037/a0036052",
-   "kind": "study"
-  },
-  "eisenberg": {
-   "t": "Eisenberg, Cumberland & Spinrad 1998: Parental socialization of emotion (Psychological Inquiry)",
-   "u": "https://doi.org/10.1207/s15327965pli0904_1",
-   "kind": "review"
   },
   "kleinke1986": {
    "t": "Kleinke 1986: Gaze and eye contact, a research review (Psychological Bulletin)",
    "u": "https://doi.org/10.1037/0033-2909.100.1.78",
    "kind": "review"
   },
-  "yuki2007": {
-   "t": "Yuki, Maddux & Masuda 2007: Are the windows to the soul the same in East and West? (JESP)",
-   "u": "https://doi.org/10.1016/j.jesp.2006.02.004",
+  "vg-eye-contact": {
+   "t": "Vinh Giang: Eye contact: triangle and one thought, one person (Ask, Blend)",
+   "u": "ask:vg-eye-contact",
+   "kind": "teacher"
+  },
+  "ostracism": {
+   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
+   "kind": "review"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "ruffman2008": {
+   "t": "Ruffman et al. 2008: A meta-analytic review of emotion recognition and ageing (Neuroscience & Biobehavioral Reviews)",
+   "u": "https://doi.org/10.1016/j.neubiorev.2008.01.001",
+   "kind": "review"
+  },
+  "bentivoglio1997": {
+   "t": "Bentivoglio et al. 1997: Analysis of blink rate patterns in normal subjects (Movement Disorders)",
+   "u": "https://doi.org/10.1002/mds.870120629",
    "kind": "study"
   },
   "glenberg1998": {
@@ -1261,20 +1271,10 @@
    "u": "https://doi.org/10.3758/BF03211385",
    "kind": "study"
   },
-  "bonanno2004": {
-   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
-   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
-   "kind": "review"
-  },
   "fraley": {
    "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
    "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
    "kind": "review"
-  },
-  "vve-decoder": {
-   "t": "Van Edwards: The Decoder: seven microexpressions (Ask, Blend)",
-   "u": "ask:vve-decoder",
-   "kind": "teacher"
   }
  },
  "order": 50

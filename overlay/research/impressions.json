@@ -375,8 +375,8 @@
     },
     {
      "id": "k3",
-     "text": "Vinh Giang teaches generosity of energy, giving people your full attention.",
-     "tie": "People remember how you made them feel.",
+     "text": "Vinh Giang teaches “generosity of energy”: give a bit more life to your hello than feels necessary.",
+     "tie": "It lifts the other person and the room.",
      "stream": "non",
      "strength": "practice",
      "pc": [
@@ -962,69 +962,9 @@
   "Family links are group averages."
  ],
  "sources": {
-  "bickman1974": {
-   "t": "Bickman 1974: The social power of a uniform (J Applied Social Psychology)",
-   "u": "https://doi.org/10.1111/j.1559-1816.1974.tb02807.x",
-   "kind": "study"
-  },
-  "human2013": {
-   "t": "Human et al. 2013: Accurate first impressions leave a lasting impression (SPPS)",
-   "u": "https://doi.org/10.1177/1948550612463735",
-   "kind": "study"
-  },
-  "asch1946": {
-   "t": "Asch 1946: Forming impressions of personality (J Abnormal and Social Psychology)",
-   "u": "https://doi.org/10.1037/h0055756",
-   "kind": "study"
-  },
-  "thorndike1920": {
-   "t": "Thorndike 1920: A constant error in psychological ratings, the halo effect (J Applied Psychology)",
-   "u": "https://doi.org/10.1037/h0071663",
-   "kind": "study"
-  },
-  "dweck": {
-   "t": "Mueller & Dweck 1998: Praise for intelligence can undermine children’s motivation and performance (JPSP)",
-   "u": "https://doi.org/10.1037/0022-3514.75.1.33",
-   "kind": "study"
-  },
-  "trz": {
-   "t": "Trzesniewski, Donnellan & Robins 2008: Do today’s young people really think they are so extraordinary? (Psychological Science)",
-   "u": "https://doi.org/10.1111/j.1467-9280.2008.02065.x",
-   "kind": "study"
-  },
-  "anderson2009": {
-   "t": "Anderson & Kilduff 2009: Why do dominant personalities attain influence in face-to-face groups? (JPSP)",
-   "u": "https://doi.org/10.1037/a0014201",
-   "kind": "study"
-  },
-  "masten": {
-   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
-   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
-   "kind": "review"
-  },
   "vve-m-assume-a-story": {
    "t": "Van Edwards: Assume they have a fascinating story (Ask, Blend)",
    "u": "ask:vve-m-assume-a-story",
-   "kind": "teacher"
-  },
-  "carstensen": {
-   "t": "Charles & Carstensen 2010: Social and emotional aging (Annual Review of Psychology)",
-   "u": "https://doi.org/10.1146/annurev.psych.093008.100448",
-   "kind": "review"
-  },
-  "prestige": {
-   "t": "Cheng et al. 2013: Two ways to the top, dominance and prestige (JPSP)",
-   "u": "https://doi.org/10.1037/a0030398",
-   "kind": "study"
-  },
-  "todorov2005": {
-   "t": "Todorov et al. 2005: Inferences of competence from faces predict election outcomes (Science)",
-   "u": "https://doi.org/10.1126/science.1110589",
-   "kind": "study"
-  },
-  "vve-power-cues": {
-   "t": "Van Edwards: power cues (Ask, Blend)",
-   "u": "ask:vve-power-cues",
    "kind": "teacher"
   },
   "willis2006": {
@@ -1032,24 +972,19 @@
    "u": "https://doi.org/10.1111/j.1467-9280.2006.01750.x",
    "kind": "study"
   },
-  "all-warmth-first": {
-   "t": "Van Edwards: warmth first, then competence (Ask, Blend)",
-   "u": "ask:all-warmth-first",
+  "vg-posture-doorway": {
+   "t": "Vinh Giang: Posture: the doorway reset (Ask, Blend)",
+   "u": "ask:vg-posture-doorway",
    "kind": "teacher"
   },
-  "eagly1991": {
-   "t": "Eagly et al. 1991: What is beautiful is good, but…, a meta-analysis (Psychological Bulletin)",
-   "u": "https://doi.org/10.1037/0033-2909.110.1.109",
-   "kind": "review"
+  "klofstad2012": {
+   "t": "Klofstad, Anderson & Peters 2012: Sounds like a winner, voice pitch and perceived leadership (Proc Royal Society B)",
+   "u": "https://doi.org/10.1098/rspb.2012.0311",
+   "kind": "study"
   },
-  "ch-m-same-with-everyone": {
-   "t": "Hughes: Treat a CEO and a barista the same (Ask, Blend)",
-   "u": "ask:ch-m-same-with-everyone",
-   "kind": "teacher"
-  },
-  "back2010n": {
-   "t": "Back, Schmukle & Egloff 2010: Why are narcissists so charming at first sight? (JPSP)",
-   "u": "https://doi.org/10.1037/a0016338",
+  "kagan": {
+   "t": "Kagan, Reznick & Snidman 1988: Biological bases of childhood shyness (Science)",
+   "u": "https://doi.org/10.1126/science.3353713",
    "kind": "study"
   },
   "przy": {
@@ -1057,89 +992,44 @@
    "u": "https://doi.org/10.1177/0265407512453827",
    "kind": "study"
   },
-  "downey": {
-   "t": "Downey & Feldman 1996: Rejection sensitivity in close relationships (JPSP)",
-   "u": "https://doi.org/10.1037/0022-3514.70.6.1327",
-   "kind": "study"
-  },
-  "grandey": {
-   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
-   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
-   "kind": "review"
-  },
-  "north2012": {
-   "t": "North & Fiske 2012: An inconvenienced youth? Ageism and its potential intergenerational roots (Psychological Bulletin)",
-   "u": "https://doi.org/10.1037/a0027843",
-   "kind": "review"
-  },
-  "vve-warmth-cues": {
-   "t": "Van Edwards: Warmth cues (Ask, Blend)",
-   "u": "ask:vve-warmth-cues",
+  "ch-m-authority-not-rank": {
+   "t": "Hughes: Authority isn't rank (Ask, Blend)",
+   "u": "ask:ch-m-authority-not-rank",
    "kind": "teacher"
-  },
-  "langlois2000": {
-   "t": "Langlois et al. 2000: Maxims or myths of beauty? A meta-analytic and theoretical review (Psychological Bulletin)",
-   "u": "https://doi.org/10.1037/0033-2909.126.3.390",
-   "kind": "review"
   },
   "rohrer": {
    "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
    "u": "https://doi.org/10.1073/pnas.1506451112",
    "kind": "study"
   },
-  "sociometer": {
-   "t": "Leary & Baumeister 2000: The nature and function of self-esteem, sociometer theory",
-   "u": "https://doi.org/10.1016/S0065-2601(00)80003-9",
-   "kind": "review"
-  },
-  "vg-posture-doorway": {
-   "t": "Vinh Giang: Posture: the doorway reset (Ask, Blend)",
-   "u": "ask:vg-posture-doorway",
-   "kind": "teacher"
-  },
-  "vve-charisma": {
-   "t": "Van Edwards: charisma is warmth plus competence (Ask, Blend)",
-   "u": "ask:vve-charisma",
-   "kind": "teacher"
-  },
-  "vg-generosity-energy": {
-   "t": "Vinh Giang: Generosity of energy (Ask, Blend)",
-   "u": "ask:vg-generosity-energy",
-   "kind": "teacher"
-  },
   "fraley": {
    "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
    "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
    "kind": "review"
   },
-  "kraus": {
-   "t": "Kraus & Keltner 2009: Signs of socioeconomic status, a thin-slicing approach (Psychological Science)",
-   "u": "https://doi.org/10.1111/j.1467-9280.2008.02251.x",
-   "kind": "study"
-  },
-  "vukasovic": {
-   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
-   "u": "https://doi.org/10.1037/bul0000017",
+  "eagly1991": {
+   "t": "Eagly et al. 1991: What is beautiful is good, but…, a meta-analysis (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.110.1.109",
    "kind": "review"
   },
-  "ch-composure": {
-   "t": "Hughes: Composure: avoid collapse and posturing (Ask, Blend)",
-   "u": "ask:ch-composure",
-   "kind": "teacher"
-  },
-  "fiske2002": {
-   "t": "Fiske et al. 2002: A model of (often mixed) stereotype content (JPSP)",
-   "u": "https://doi.org/10.1037/0022-3514.82.6.878",
-   "kind": "study"
-  },
-  "fiske2007": {
-   "t": "Fiske, Cuddy & Glick 2007: Universal dimensions of social cognition, warmth and competence (Trends in Cognitive Sciences)",
-   "u": "https://doi.org/10.1016/j.tics.2006.11.005",
+  "todorov2015": {
+   "t": "Todorov et al. 2015: Social attributions from faces, determinants, consequences, accuracy (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev-psych-113011-143831",
    "kind": "review"
   },
-  "kraus2019": {
-   "t": "Kraus et al. 2019: Evidence for the reproduction of social class in brief speech (PNAS)",
-   "u": "https://doi.org/10.1073/pnas.1900500116",
+  "grandey": {
+   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
+   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
+   "kind": "review"
+  },
+  "anderson2009": {
+   "t": "Anderson & Kilduff 2009: Why do dominant personalities attain influence in face-to-face groups? (JPSP)",
+   "u": "https://doi.org/10.1037/a0014201",
+   "kind": "study"
+  },
+  "antonakis2011": {
+   "t": "Antonakis, Fenley & Liechti 2011: Can charisma be taught? (Academy of Management Learning & Education)",
+   "u": "https://doi.org/10.5465/amle.2010.0012",
    "kind": "study"
   },
   "assor": {
@@ -1147,15 +1037,45 @@
    "u": "https://doi.org/10.1111/j.0022-3506.2004.00256.x",
    "kind": "study"
   },
-  "ambady": {
-   "t": "Ambady & Rosenthal 1992: Thin slices of expressive behaviour as predictors of outcomes (meta-analysis)",
-   "u": "https://doi.org/10.1037/0033-2909.111.2.256",
+  "vve-warmth-cues": {
+   "t": "Van Edwards: Warmth cues (Ask, Blend)",
+   "u": "ask:vve-warmth-cues",
+   "kind": "teacher"
+  },
+  "stein": {
+   "t": "Stein & Stein 2008: Social anxiety disorder (The Lancet)",
+   "u": "https://doi.org/10.1016/S0140-6736(08)60488-2",
    "kind": "review"
   },
-  "kraus2017b": {
-   "t": "Kraus, Park & Tan 2017: Signs of social class, economic inequality in everyday life (Perspectives on Psychological Science)",
-   "u": "https://doi.org/10.1177/1745691616673192",
+  "kraus2019": {
+   "t": "Kraus et al. 2019: Evidence for the reproduction of social class in brief speech (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1900500116",
+   "kind": "study"
+  },
+  "kraus": {
+   "t": "Kraus & Keltner 2009: Signs of socioeconomic status, a thin-slicing approach (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2008.02251.x",
+   "kind": "study"
+  },
+  "asch1946": {
+   "t": "Asch 1946: Forming impressions of personality (J Abnormal and Social Psychology)",
+   "u": "https://doi.org/10.1037/h0055756",
+   "kind": "study"
+  },
+  "fiske2007": {
+   "t": "Fiske, Cuddy & Glick 2007: Universal dimensions of social cognition, warmth and competence (Trends in Cognitive Sciences)",
+   "u": "https://doi.org/10.1016/j.tics.2006.11.005",
    "kind": "review"
+  },
+  "human2013": {
+   "t": "Human et al. 2013: Accurate first impressions leave a lasting impression (SPPS)",
+   "u": "https://doi.org/10.1177/1948550612463735",
+   "kind": "study"
+  },
+  "trz": {
+   "t": "Trzesniewski, Donnellan & Robins 2008: Do today’s young people really think they are so extraordinary? (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2008.02065.x",
+   "kind": "study"
   },
   "cuddy2009": {
    "t": "Cuddy et al. 2009: Stereotype content model across cultures (British J Social Psychology)",
@@ -1167,39 +1087,49 @@
    "u": "https://doi.org/10.1177/0956797618783714",
    "kind": "study"
   },
-  "klofstad2012": {
-   "t": "Klofstad, Anderson & Peters 2012: Sounds like a winner, voice pitch and perceived leadership (Proc Royal Society B)",
-   "u": "https://doi.org/10.1098/rspb.2012.0311",
+  "bickman1974": {
+   "t": "Bickman 1974: The social power of a uniform (J Applied Social Psychology)",
+   "u": "https://doi.org/10.1111/j.1559-1816.1974.tb02807.x",
    "kind": "study"
   },
-  "ostracism": {
-   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
-   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
-   "kind": "review"
-  },
-  "antonakis2011": {
-   "t": "Antonakis, Fenley & Liechti 2011: Can charisma be taught? (Academy of Management Learning & Education)",
-   "u": "https://doi.org/10.5465/amle.2010.0012",
+  "fiske2002": {
+   "t": "Fiske et al. 2002: A model of (often mixed) stereotype content (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.82.6.878",
    "kind": "study"
   },
-  "orth": {
-   "t": "Orth, Erol & Luciano 2018: Development of self-esteem from age 4 to 94 (meta-analysis)",
-   "u": "https://doi.org/10.1037/bul0000161",
-   "kind": "review"
+  "ch-m-same-with-everyone": {
+   "t": "Hughes: Treat a CEO and a barista the same (Ask, Blend)",
+   "u": "ask:ch-m-same-with-everyone",
+   "kind": "teacher"
   },
-  "stein": {
-   "t": "Stein & Stein 2008: Social anxiety disorder (The Lancet)",
-   "u": "https://doi.org/10.1016/S0140-6736(08)60488-2",
-   "kind": "review"
+  "ch-composure": {
+   "t": "Hughes: Composure: avoid collapse and posturing (Ask, Blend)",
+   "u": "ask:ch-composure",
+   "kind": "teacher"
   },
-  "gunaydin2017": {
-   "t": "Gunaydin, Selcuk & Zayas 2017: Impressions based on a portrait predict impressions after a live meeting (SPPS)",
-   "u": "https://doi.org/10.1177/1948550616662123",
+  "dweck": {
+   "t": "Mueller & Dweck 1998: Praise for intelligence can undermine children’s motivation and performance (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.75.1.33",
    "kind": "study"
   },
-  "todorov2015": {
-   "t": "Todorov et al. 2015: Social attributions from faces, determinants, consequences, accuracy (Annual Review of Psychology)",
-   "u": "https://doi.org/10.1146/annurev-psych-113011-143831",
+  "vve-power-cues": {
+   "t": "Van Edwards: power cues (Ask, Blend)",
+   "u": "ask:vve-power-cues",
+   "kind": "teacher"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  },
+  "vg-generosity-energy": {
+   "t": "Vinh Giang: Generosity of energy (Ask, Blend)",
+   "u": "ask:vg-generosity-energy",
+   "kind": "teacher"
+  },
+  "langlois2000": {
+   "t": "Langlois et al. 2000: Maxims or myths of beauty? A meta-analytic and theoretical review (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.126.3.390",
    "kind": "review"
   },
   "markus": {
@@ -1207,19 +1137,89 @@
    "u": "https://doi.org/10.1037/0033-295X.98.2.224",
    "kind": "review"
   },
-  "kagan": {
-   "t": "Kagan, Reznick & Snidman 1988: Biological bases of childhood shyness (Science)",
-   "u": "https://doi.org/10.1126/science.3353713",
+  "prestige": {
+   "t": "Cheng et al. 2013: Two ways to the top, dominance and prestige (JPSP)",
+   "u": "https://doi.org/10.1037/a0030398",
    "kind": "study"
   },
-  "ch-m-authority-not-rank": {
-   "t": "Hughes: Authority isn't rank (Ask, Blend)",
-   "u": "ask:ch-m-authority-not-rank",
+  "downey": {
+   "t": "Downey & Feldman 1996: Rejection sensitivity in close relationships (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.70.6.1327",
+   "kind": "study"
+  },
+  "kraus2017b": {
+   "t": "Kraus, Park & Tan 2017: Signs of social class, economic inequality in everyday life (Perspectives on Psychological Science)",
+   "u": "https://doi.org/10.1177/1745691616673192",
+   "kind": "review"
+  },
+  "ambady": {
+   "t": "Ambady & Rosenthal 1992: Thin slices of expressive behaviour as predictors of outcomes (meta-analysis)",
+   "u": "https://doi.org/10.1037/0033-2909.111.2.256",
+   "kind": "review"
+  },
+  "ostracism": {
+   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
+   "kind": "review"
+  },
+  "back2010n": {
+   "t": "Back, Schmukle & Egloff 2010: Why are narcissists so charming at first sight? (JPSP)",
+   "u": "https://doi.org/10.1037/a0016338",
+   "kind": "study"
+  },
+  "north2012": {
+   "t": "North & Fiske 2012: An inconvenienced youth? Ageism and its potential intergenerational roots (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/a0027843",
+   "kind": "review"
+  },
+  "thorndike1920": {
+   "t": "Thorndike 1920: A constant error in psychological ratings, the halo effect (J Applied Psychology)",
+   "u": "https://doi.org/10.1037/h0071663",
+   "kind": "study"
+  },
+  "carstensen": {
+   "t": "Charles & Carstensen 2010: Social and emotional aging (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.093008.100448",
+   "kind": "review"
+  },
+  "todorov2005": {
+   "t": "Todorov et al. 2005: Inferences of competence from faces predict election outcomes (Science)",
+   "u": "https://doi.org/10.1126/science.1110589",
+   "kind": "study"
+  },
+  "sociometer": {
+   "t": "Leary & Baumeister 2000: The nature and function of self-esteem, sociometer theory",
+   "u": "https://doi.org/10.1016/S0065-2601(00)80003-9",
+   "kind": "review"
+  },
+  "all-warmth-first": {
+   "t": "Van Edwards: warmth first, then competence (Ask, Blend)",
+   "u": "ask:all-warmth-first",
    "kind": "teacher"
   },
-  "bonanno2004": {
-   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
-   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "gunaydin2017": {
+   "t": "Gunaydin, Selcuk & Zayas 2017: Impressions based on a portrait predict impressions after a live meeting (SPPS)",
+   "u": "https://doi.org/10.1177/1948550616662123",
+   "kind": "study"
+  },
+  "vve-charisma": {
+   "t": "Van Edwards: charisma is warmth plus competence (Ask, Blend)",
+   "u": "ask:vve-charisma",
+   "kind": "teacher"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "orth": {
+   "t": "Orth, Erol & Luciano 2018: Development of self-esteem from age 4 to 94 (meta-analysis)",
+   "u": "https://doi.org/10.1037/bul0000161",
    "kind": "review"
   }
  },

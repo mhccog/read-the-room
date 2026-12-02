@@ -189,13 +189,13 @@
     },
     {
      "id": "v7",
-     "text": "Hughes teaches noticing tonality and pauses, especially when a voice goes up at the end of a statement.",
-     "tie": "A rising tone can mean uncertainty or seeking approval. Ask, don’t assume.",
+     "text": "Hughes teaches that where the emphasis falls changes what a sentence means, and that pauses frame key words.",
+     "tie": "Listen for the stressed word. It often shows what matters to them.",
      "stream": "non",
      "strength": "practice",
      "pc": [
       "voice",
-      "needs"
+      "words"
      ],
      "src": [
       "ch-tonality"
@@ -352,7 +352,7 @@
     },
     {
      "id": "k4",
-     "text": "Hoarseness lasting more than 3 weeks is worth seeing a GP about.",
+     "text": "A hoarse voice that hasn’t improved after 2 weeks, or keeps coming back, is worth seeing a GP about.",
      "tie": "Never diagnose; suggest kindly.",
      "stream": "main",
      "strength": "clinical",
@@ -960,10 +960,155 @@
   "Little research on family or attachment and voice."
  ],
  "sources": {
+  "klofstad2012": {
+   "t": "Klofstad, Anderson & Peters 2012: Sounds like a winner, voice pitch and perceived leadership (Proc Royal Society B)",
+   "u": "https://doi.org/10.1098/rspb.2012.0311",
+   "kind": "study"
+  },
+  "fuertes2012": {
+   "t": "Fuertes et al. 2012: A meta-analysis of the effects of speakers’ accents on interpersonal evaluations (European J Social Psychology)",
+   "u": "https://doi.org/10.1002/ejsp.862",
+   "kind": "review"
+  },
+  "scherer2003": {
+   "t": "Scherer 2003: Vocal communication of emotion, a review of research paradigms (Speech Communication)",
+   "u": "https://doi.org/10.1016/S0167-6393(02)00084-5",
+   "kind": "review"
+  },
+  "vg-vocal-radar": {
+   "t": "Vinh Giang: Vocal radar: the five vocal signals (Ask, Blend)",
+   "u": "ask:vg-vocal-radar",
+   "kind": "teacher"
+  },
+  "anderson2014": {
+   "t": "Anderson, Klofstad, Mayew & Venkatachalam 2014: Vocal fry may undermine the success of young women in the labour market (PLoS ONE)",
+   "u": "https://doi.org/10.1371/journal.pone.0097506",
+   "kind": "study"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "grandey": {
+   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
+   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
+   "kind": "review"
+  },
+  "banse1996": {
+   "t": "Banse & Scherer 1996: Acoustic profiles in vocal emotion expression (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.70.3.614",
+   "kind": "study"
+  },
+  "harrison": {
+   "t": "Harrison & Horne 1997: Sleep deprivation affects speech (Sleep)",
+   "u": "https://doi.org/10.1093/sleep/20.10.871",
+   "kind": "study"
+  },
   "nhs_parkinsons": {
    "t": "NHS: Parkinson’s disease symptoms",
    "u": "https://www.nhs.uk/conditions/parkinsons-disease/symptoms/",
    "kind": "clinical"
+  },
+  "bryant2016": {
+   "t": "Bryant et al. 2016: Detecting affiliation in colaughter across 24 societies (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1524993113",
+   "kind": "study"
+  },
+  "clark2002": {
+   "t": "Clark & Fox Tree 2002: Using uh and um in spontaneous speaking (Cognition)",
+   "u": "https://doi.org/10.1016/S0010-0277(02)00017-3",
+   "kind": "study"
+  },
+  "puts2006": {
+   "t": "Puts, Gaulin & Verdolini 2006: Dominance and the evolution of sexual dimorphism in human voice pitch (Evolution and Human Behavior)",
+   "u": "https://doi.org/10.1016/j.evolhumbehav.2005.11.003",
+   "kind": "study"
+  },
+  "nhs_hoarse": {
+   "t": "NHS: Laryngitis (hoarse voice)",
+   "u": "https://www.nhs.uk/conditions/laryngitis/",
+   "kind": "clinical"
+  },
+  "vve-m-outbreath-hello": {
+   "t": "Van Edwards: Say hello on the out-breath (Ask, Blend)",
+   "u": "ask:vve-m-outbreath-hello",
+   "kind": "teacher"
+  },
+  "vg-calm-pace": {
+   "t": "Vinh Giang: Calm someone by matching, then slowing (Ask, Blend)",
+   "u": "ask:vg-calm-pace",
+   "kind": "teacher"
+  },
+  "vg-m-vocal-image": {
+   "t": "Vinh Giang: Your vocal image is earned (Ask, Blend)",
+   "u": "ask:vg-m-vocal-image",
+   "kind": "teacher"
+  },
+  "vve-m-warm-voice": {
+   "t": "Van Edwards: Warm voice comes from what you say (Ask, Blend)",
+   "u": "ask:vve-m-warm-voice",
+   "kind": "teacher"
+  },
+  "mampe2009": {
+   "t": "Mampe et al. 2009: Newborns’ cry melody is shaped by their native language (Current Biology)",
+   "u": "https://doi.org/10.1016/j.cub.2009.09.064",
+   "kind": "study"
+  },
+  "nhs_ptsd": {
+   "t": "NHS: Post-traumatic stress disorder (PTSD) symptoms",
+   "u": "https://www.nhs.uk/mental-health/conditions/post-traumatic-stress-disorder-ptsd/symptoms/",
+   "kind": "clinical"
+  },
+  "mcaleer2014": {
+   "t": "McAleer, Todorov & Belin 2014: How do you say ‘hello’? Personality impressions from brief novel voices (PLoS ONE)",
+   "u": "https://doi.org/10.1371/journal.pone.0090779",
+   "kind": "study"
+  },
+  "nhs_stroke": {
+   "t": "NHS: Stroke symptoms (act FAST)",
+   "u": "https://www.nhs.uk/conditions/stroke/symptoms/",
+   "kind": "clinical"
+  },
+  "vg-tonality": {
+   "t": "Vinh Giang: Tonality: your face drives your tone (Ask, Blend)",
+   "u": "ask:vg-tonality",
+   "kind": "teacher"
+  },
+  "laukka2021": {
+   "t": "Laukka & Elfenbein 2021: Cross-cultural emotion recognition and in-group advantage in vocal expression, a meta-analysis (Emotion Review)",
+   "u": "https://doi.org/10.1177/1754073919897295",
+   "kind": "review"
+  },
+  "kraus2017": {
+   "t": "Kraus 2017: Voice-only communication enhances empathic accuracy (American Psychologist)",
+   "u": "https://doi.org/10.1037/amp0000147",
+   "kind": "study"
+  },
+  "kuhl2004": {
+   "t": "Kuhl 2004: Early language acquisition, cracking the speech code (Nature Reviews Neuroscience)",
+   "u": "https://doi.org/10.1038/nrn1533",
+   "kind": "review"
+  },
+  "stein": {
+   "t": "Stein & Stein 2008: Social anxiety disorder (The Lancet)",
+   "u": "https://doi.org/10.1016/S0140-6736(08)60488-2",
+   "kind": "review"
+  },
+  "cummins2015": {
+   "t": "Cummins et al. 2015: A review of depression and suicide risk assessment using speech analysis (Speech Communication)",
+   "u": "https://doi.org/10.1016/j.specom.2015.03.004",
+   "kind": "review"
+  },
+  "levari2010": {
+   "t": "Lev-Ari & Keysar 2010: Why don’t we believe non-native speakers?",
+   "u": "https://doi.org/10.1016/j.jesp.2010.05.025",
+   "kind": "study"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
   },
   "ostracism": {
    "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
@@ -975,169 +1120,9 @@
    "u": "ask:ch-tonality",
    "kind": "teacher"
   },
-  "nhs_hoarse": {
-   "t": "NHS: Hoarse voice",
-   "u": "https://www.nhs.uk/conditions/hoarse-voice/",
-   "kind": "clinical"
-  },
-  "grandey": {
-   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
-   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
-   "kind": "review"
-  },
-  "vg-vocal-radar": {
-   "t": "Vinh Giang: Vocal radar: the five vocal signals (Ask, Blend)",
-   "u": "ask:vg-vocal-radar",
-   "kind": "teacher"
-  },
-  "ireland2011": {
-   "t": "Ireland et al. 2011: Language style matching predicts relationship initiation and stability (Psychological Science)",
-   "u": "https://doi.org/10.1177/0956797610392928",
-   "kind": "study"
-  },
-  "nhs_stroke": {
-   "t": "NHS: Stroke symptoms (act FAST)",
-   "u": "https://www.nhs.uk/conditions/stroke/symptoms/",
-   "kind": "clinical"
-  },
-  "vg-calm-pace": {
-   "t": "Vinh Giang: Calm someone by matching, then slowing (Ask, Blend)",
-   "u": "ask:vg-calm-pace",
-   "kind": "teacher"
-  },
-  "fraley": {
-   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
-   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
-   "kind": "review"
-  },
-  "vve-m-outbreath-hello": {
-   "t": "Van Edwards: Say hello on the out-breath (Ask, Blend)",
-   "u": "ask:vve-m-outbreath-hello",
-   "kind": "teacher"
-  },
-  "cummins2015": {
-   "t": "Cummins et al. 2015: A review of depression and suicide risk assessment using speech analysis (Speech Communication)",
-   "u": "https://doi.org/10.1016/j.specom.2015.03.004",
-   "kind": "review"
-  },
   "masten": {
    "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
    "u": "https://doi.org/10.1037/0003-066X.56.3.227",
-   "kind": "review"
-  },
-  "rohrer": {
-   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
-   "u": "https://doi.org/10.1073/pnas.1506451112",
-   "kind": "study"
-  },
-  "puts2006": {
-   "t": "Puts, Gaulin & Verdolini 2006: Dominance and the evolution of sexual dimorphism in human voice pitch (Evolution and Human Behavior)",
-   "u": "https://doi.org/10.1016/j.evolhumbehav.2005.11.003",
-   "kind": "study"
-  },
-  "kraus2017": {
-   "t": "Kraus 2017: Voice-only communication enhances empathic accuracy (American Psychologist)",
-   "u": "https://doi.org/10.1037/amp0000147",
-   "kind": "study"
-  },
-  "provine1993": {
-   "t": "Provine 1993: Laughter punctuates speech (Ethology)",
-   "u": "https://doi.org/10.1111/j.1439-0310.1993.tb00478.x",
-   "kind": "study"
-  },
-  "vg-instrument": {
-   "t": "Vinh Giang: Your voice is an instrument (Ask, Blend)",
-   "u": "ask:vg-instrument",
-   "kind": "teacher"
-  },
-  "laukka2021": {
-   "t": "Laukka & Elfenbein 2021: Cross-cultural emotion recognition and in-group advantage in vocal expression, a meta-analysis (Emotion Review)",
-   "u": "https://doi.org/10.1177/1754073919897295",
-   "kind": "review"
-  },
-  "clark2002": {
-   "t": "Clark & Fox Tree 2002: Using uh and um in spontaneous speaking (Cognition)",
-   "u": "https://doi.org/10.1016/S0010-0277(02)00017-3",
-   "kind": "study"
-  },
-  "levari2010": {
-   "t": "Lev-Ari & Keysar 2010: Why don’t we believe non-native speakers?",
-   "u": "https://doi.org/10.1016/j.jesp.2010.05.025",
-   "kind": "study"
-  },
-  "anderson2014": {
-   "t": "Anderson, Klofstad, Mayew & Venkatachalam 2014: Vocal fry may undermine the success of young women in the labour market (PLoS ONE)",
-   "u": "https://doi.org/10.1371/journal.pone.0097506",
-   "kind": "study"
-  },
-  "banse1996": {
-   "t": "Banse & Scherer 1996: Acoustic profiles in vocal emotion expression (JPSP)",
-   "u": "https://doi.org/10.1037/0022-3514.70.3.614",
-   "kind": "study"
-  },
-  "bryant2016": {
-   "t": "Bryant et al. 2016: Detecting affiliation in colaughter across 24 societies (PNAS)",
-   "u": "https://doi.org/10.1073/pnas.1524993113",
-   "kind": "study"
-  },
-  "mcaleer2014": {
-   "t": "McAleer, Todorov & Belin 2014: How do you say ‘hello’? Personality impressions from brief novel voices (PLoS ONE)",
-   "u": "https://doi.org/10.1371/journal.pone.0090779",
-   "kind": "study"
-  },
-  "vg-m-vocal-image": {
-   "t": "Vinh Giang: Your vocal image is earned (Ask, Blend)",
-   "u": "ask:vg-m-vocal-image",
-   "kind": "teacher"
-  },
-  "nhs_ptsd": {
-   "t": "NHS: Post-traumatic stress disorder (PTSD) symptoms",
-   "u": "https://www.nhs.uk/mental-health/conditions/post-traumatic-stress-disorder-ptsd/symptoms/",
-   "kind": "clinical"
-  },
-  "vve-m-warm-voice": {
-   "t": "Van Edwards: Warm voice comes from what you say (Ask, Blend)",
-   "u": "ask:vve-m-warm-voice",
-   "kind": "teacher"
-  },
-  "fuertes2012": {
-   "t": "Fuertes et al. 2012: A meta-analysis of the effects of speakers’ accents on interpersonal evaluations (European J Social Psychology)",
-   "u": "https://doi.org/10.1002/ejsp.862",
-   "kind": "review"
-  },
-  "kuhl2004": {
-   "t": "Kuhl 2004: Early language acquisition, cracking the speech code (Nature Reviews Neuroscience)",
-   "u": "https://doi.org/10.1038/nrn1533",
-   "kind": "review"
-  },
-  "ch-baseline": {
-   "t": "Hughes: baseline and change (Ask, Blend)",
-   "u": "ask:ch-baseline",
-   "kind": "teacher"
-  },
-  "stein": {
-   "t": "Stein & Stein 2008: Social anxiety disorder (The Lancet)",
-   "u": "https://doi.org/10.1016/S0140-6736(08)60488-2",
-   "kind": "review"
-  },
-  "scherer2003": {
-   "t": "Scherer 2003: Vocal communication of emotion, a review of research paradigms (Speech Communication)",
-   "u": "https://doi.org/10.1016/S0167-6393(02)00084-5",
-   "kind": "review"
-  },
-  "klofstad2012": {
-   "t": "Klofstad, Anderson & Peters 2012: Sounds like a winner, voice pitch and perceived leadership (Proc Royal Society B)",
-   "u": "https://doi.org/10.1098/rspb.2012.0311",
-   "kind": "study"
-  },
-  "vukasovic": {
-   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
-   "u": "https://doi.org/10.1037/bul0000017",
-   "kind": "review"
-  },
-  "bonanno2004": {
-   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
-   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
    "kind": "review"
   },
   "juslin2003": {
@@ -1145,30 +1130,45 @@
    "u": "https://doi.org/10.1037/0033-2909.129.5.770",
    "kind": "review"
   },
-  "vg-tonality": {
-   "t": "Vinh Giang: Tonality: your face drives your tone (Ask, Blend)",
-   "u": "ask:vg-tonality",
+  "eisenberg": {
+   "t": "Eisenberg, Cumberland & Spinrad 1998: Parental socialization of emotion (Psychological Inquiry)",
+   "u": "https://doi.org/10.1207/s15327965pli0904_1",
+   "kind": "review"
+  },
+  "vg-instrument": {
+   "t": "Vinh Giang: Your voice is an instrument (Ask, Blend)",
+   "u": "ask:vg-instrument",
    "kind": "teacher"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
   },
   "kinzler2007": {
    "t": "Kinzler, Dupoux & Spelke 2007: The native language of social cognition (PNAS)",
    "u": "https://doi.org/10.1073/pnas.0705345104",
    "kind": "study"
   },
-  "mampe2009": {
-   "t": "Mampe et al. 2009: Newborns’ cry melody is shaped by their native language (Current Biology)",
-   "u": "https://doi.org/10.1016/j.cub.2009.09.064",
-   "kind": "study"
-  },
-  "eisenberg": {
-   "t": "Eisenberg, Cumberland & Spinrad 1998: Parental socialization of emotion (Psychological Inquiry)",
-   "u": "https://doi.org/10.1207/s15327965pli0904_1",
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
    "kind": "review"
   },
-  "harrison": {
-   "t": "Harrison & Horne 1997: Sleep deprivation affects speech (Sleep)",
-   "u": "https://doi.org/10.1093/sleep/20.10.871",
+  "ireland2011": {
+   "t": "Ireland et al. 2011: Language style matching predicts relationship initiation and stability (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797610392928",
    "kind": "study"
+  },
+  "provine1993": {
+   "t": "Provine 1993: Laughter punctuates speech (Ethology)",
+   "u": "https://doi.org/10.1111/j.1439-0310.1993.tb00478.x",
+   "kind": "study"
+  },
+  "ch-baseline": {
+   "t": "Hughes: baseline and change (Ask, Blend)",
+   "u": "ask:ch-baseline",
+   "kind": "teacher"
   }
  },
  "order": 70

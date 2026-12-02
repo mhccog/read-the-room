@@ -1,0 +1,1204 @@
+{
+ "slug": "rapport",
+ "short": "Rapport",
+ "title": "Rapport, listening and conversation",
+ "group": "Conversation",
+ "kicker": "Research",
+ "added": "2026-12-02",
+ "updated": "2026-12-02",
+ "asked": "Cyrus asked on 2 Dec 2026 (t59u) for deep research, including background, on everything already on Read the Room.",
+ "summary": "What builds rapport, and how to tell when a conversation is going well. The short answer: rapport is mutual attention, positivity and coordination. Questions, especially follow-ups, real listening and gradual, matched self-disclosure build closeness, and people underestimate how much others enjoy deeper talk. Read rapport from the flow between you, not from single cues.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "Five things to carry.",
+   "items": [
+    {
+     "id": "s1",
+     "text": "Rapport has three parts: mutual attention, positive feeling and coordination (being in sync).",
+     "tie": "Notice the flow between you: are you both engaged, warm and in rhythm?",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "rapport"
+     ],
+     "src": [
+      "tickle1990"
+     ]
+    },
+    {
+     "id": "s2",
+     "text": "Asking questions, especially follow-ups, makes people like you more.",
+     "tie": "Follow-up questions are the simplest rapport tool.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "rapport",
+      "words"
+     ],
+     "src": [
+      "huang2017",
+      "all-follow-ups"
+     ],
+     "who": "Research, Read the Room"
+    },
+    {
+     "id": "s3",
+     "text": "Pairs who took turns asking increasingly personal questions felt much closer after 45 minutes.",
+     "tie": "Gradual, mutual openness builds closeness.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "rapport"
+     ],
+     "src": [
+      "aron1997"
+     ]
+    },
+    {
+     "id": "s4",
+     "text": "People expect deep conversations with strangers to be more awkward and less enjoyable than they really are.",
+     "tie": "Go one level deeper. They’ll probably like it.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "rapport"
+     ],
+     "src": [
+      "kardas2022",
+      "vve-go-deeper"
+     ],
+     "who": "Research, Van Edwards"
+    },
+    {
+     "id": "s5",
+     "text": "Vinh Giang teaches that listening is the bigger half of conversation.",
+     "tie": "Listen to understand, not to reply.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport"
+     ],
+     "src": [
+      "vg-listening"
+     ],
+     "who": "Vinh Giang"
+    }
+   ]
+  },
+  {
+   "id": "build",
+   "title": "What builds rapport",
+   "blurb": "What research says.",
+   "items": [
+    {
+     "id": "r1",
+     "text": "People who share personal information are liked more, and people like those they’ve opened up to.",
+     "tie": "Self-disclosure works both ways. Match theirs.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "rapport"
+     ],
+     "src": [
+      "collins1994"
+     ]
+    },
+    {
+     "id": "r2",
+     "text": "Intimacy grows when disclosure is met with responsiveness: the listener shows understanding, validation and care.",
+     "tie": "How you respond matters more than what you say.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "rapport",
+      "emotion"
+     ],
+     "src": [
+      "laurenceau1998"
+     ]
+    },
+    {
+     "id": "r3",
+     "text": "Responding enthusiastically to someone’s good news strengthens relationships.",
+     "tie": "Celebrate their wins actively.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "rapport",
+      "emotion"
+     ],
+     "src": [
+      "gable2004"
+     ]
+    },
+    {
+     "id": "r4",
+     "text": "Good listening at work improves trust, wellbeing and performance.",
+     "tie": "Listening is a real skill with real payoffs.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "rapport"
+     ],
+     "src": [
+      "kluger2022"
+     ]
+    },
+    {
+     "id": "r5",
+     "text": "Perceived similarity predicts attraction more than actual similarity.",
+     "tie": "Finding common ground helps, even small things.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "rapport"
+     ],
+     "src": [
+      "montoya2008",
+      "vve-same-here"
+     ],
+     "who": "Research, Van Edwards"
+    },
+    {
+     "id": "r6",
+     "text": "People mimic each other more when rapport is good, and being mimicked increases liking.",
+     "tie": "Natural mirroring is a sign of rapport. Don’t force it.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "rapport",
+      "body"
+     ],
+     "src": [
+      "chartrand1999",
+      "lakin2003"
+     ]
+    },
+    {
+     "id": "r7",
+     "text": "Talking with strangers on a train made people happier than sitting alone, though they expected the opposite.",
+     "tie": "Small talk with strangers is worth it.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "rapport",
+      "emotion"
+     ],
+     "src": [
+      "epley2014"
+     ]
+    },
+    {
+     "id": "r8",
+     "text": "More daily interactions with weak ties, like a barista, went with better mood.",
+     "tie": "Small connections count.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "rapport",
+      "emotion"
+     ],
+     "src": [
+      "sandstrom2014"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "signs",
+   "title": "Signs it’s going well",
+   "blurb": "Practitioner prompts, held lightly.",
+   "items": [
+    {
+     "id": "g1",
+     "text": "Van Edwards teaches watching for engagement: leaning in, open posture, nodding, and asking you questions back.",
+     "tie": "Several together suggest they’re enjoying it.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "posture"
+     ],
+     "src": [
+      "vve-charisma-cues",
+      "vve-verbal-catch"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "g2",
+     "text": "Vinh Giang teaches noticing the conversational threads people offer, the details they add.",
+     "tie": "Pick up their threads.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "words"
+     ],
+     "src": [
+      "vg-threads"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "g3",
+     "text": "Vinh Giang teaches naming your passive listening traps.",
+     "tie": "Notice when you’re planning your reply instead of listening.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport"
+     ],
+     "src": [
+      "vg-traps"
+     ],
+     "who": "Vinh Giang"
+    }
+   ]
+  },
+  {
+   "id": "bias",
+   "title": "Biases to avoid",
+   "blurb": "Where rapport reads go wrong.",
+   "items": [
+    {
+     "id": "b1",
+     "text": "After conversations, people think they were liked less than they were.",
+     "tie": "You’re probably doing better than you think.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "rapport",
+      "impressions"
+     ],
+     "src": [
+      "boothby2018"
+     ]
+    },
+    {
+     "id": "b2",
+     "text": "Mirroring someone to steer them without their knowledge fails the sincerity test.",
+     "tie": "Use rapport to connect, never to manipulate.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "influence"
+     ],
+     "src": [
+      "all-sincerity"
+     ],
+     "who": "Read the Room"
+    },
+    {
+     "id": "b3",
+     "text": "A quiet person may simply be introverted or thinking, not disengaged.",
+     "tie": "Different people show engagement differently.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "personality"
+     ],
+     "src": [
+      "vve-r-introvert-questions"
+     ],
+     "who": "Vanessa Van Edwards"
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "Responding kindly",
+   "blurb": "What to do.",
+   "items": [
+    {
+     "id": "k1",
+     "text": "Van Edwards teaches listening as if they’ll be in your next book.",
+     "tie": "Curiosity is magnetic.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport"
+     ],
+     "src": [
+      "vve-m-feature-story"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "k2",
+     "text": "Vinh Giang teaches reflecting: notice, reflect, clarify.",
+     "tie": "Show you heard.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "words"
+     ],
+     "src": [
+      "vg-reflection"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "k3",
+     "text": "Van Edwards suggests asking “What do you love to talk about?” and building your own signature question that people enjoy answering.",
+     "tie": "Ask about what lights them up.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "emotion"
+     ],
+     "src": [
+      "vve-signature"
+     ],
+     "who": "Vanessa Van Edwards"
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "What shapes how someone connects: temperament, home, attachment, culture, work and life stage. Hypotheses to listen for, never labels.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Sociability is partly temperament.",
+     "read": "A hypothesis to listen for: chatty or reserved may run in families.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bf1",
+       "text": "Personality, including extraversion, is about 40% heritable.",
+       "tie": "Some people find rapport easier.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport",
+        "personality"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      },
+      {
+       "id": "bf2",
+       "text": "Shy temperament shows early.",
+       "tie": "Quiet people may warm up slowly.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "rapport",
+        "personality"
+       ],
+       "src": [
+        "kagan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "Home shapes emotional responsiveness.",
+     "read": "A hypothesis to listen for: comfort with openness may reflect home.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bh1",
+       "text": "Parents who coach emotions raise children with better emotional skills.",
+       "tie": "Listening skills are learned at home.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "rapport",
+        "emotion"
+       ],
+       "src": [
+        "gottman1996"
+       ]
+      },
+      {
+       "id": "bh2",
+       "text": "Family emotional climate shapes children’s regulation.",
+       "tie": "Openness may echo home.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport",
+        "background"
+       ],
+       "src": [
+        "morris2007"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "Attachment shapes closeness.",
+     "read": "A hypothesis to listen for: some people open up slowly.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "ba1",
+       "text": "Adult attachment styles shape intimacy and closeness.",
+       "tie": "Respect different paces of openness.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "rapport"
+       ],
+       "src": [
+        "hazan"
+       ]
+      },
+      {
+       "id": "ba2",
+       "text": "Attachment can change with experience.",
+       "tie": "Trust can grow.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport"
+       ],
+       "src": [
+        "fraley"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "Birth order doesn’t shape personality.",
+     "read": "A hypothesis to listen for: none.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bs1",
+       "text": "No meaningful birth-order effect.",
+       "tie": "Ignore.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      },
+      {
+       "id": "bs2",
+       "text": "No research I found links siblings to adult rapport skills.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "rapport"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Responsive care builds social skills.",
+     "read": "A hypothesis to listen for: very little.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bc1",
+       "text": "Infants become distressed when carers stop responding.",
+       "tie": "Responsiveness is a deep need.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport",
+        "emotion"
+       ],
+       "src": [
+        "tronick1978"
+       ]
+      },
+      {
+       "id": "bc2",
+       "text": "Parental responsiveness predicts infant attachment security.",
+       "tie": "Early responsiveness shapes trust.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport"
+       ],
+       "src": [
+        "vanij"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "Social anxiety can start at school.",
+     "read": "A hypothesis to listen for: hesitancy may be long-standing.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bsc1",
+       "text": "Social anxiety often begins in adolescence.",
+       "tie": "Be patient with nervous people.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport",
+        "stress"
+       ],
+       "src": [
+        "stein"
+       ]
+      },
+      {
+       "id": "bsc2",
+       "text": "Exclusion threatens belonging.",
+       "tie": "Including people builds rapport.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport",
+        "needs"
+       ],
+       "src": [
+        "ostracism"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Friends build rapport skills.",
+     "read": "A hypothesis to listen for: easy rapport may reflect good friendships.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bp1",
+       "text": "Language style matching predicts closeness.",
+       "tie": "In-sync talk shows connection.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "rapport",
+        "words"
+       ],
+       "src": [
+        "ireland2011"
+       ]
+      },
+      {
+       "id": "bp2",
+       "text": "Rejection sensitivity makes rapport harder.",
+       "tie": "Reassure gently.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "rapport",
+        "stress"
+       ],
+       "src": [
+        "downey"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Culture shapes conversation norms.",
+     "read": "A hypothesis to listen for: directness and disclosure vary.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bcu1",
+       "text": "Cultures differ in independent vs interdependent selves.",
+       "tie": "Disclosure norms vary.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport",
+        "background"
+       ],
+       "src": [
+        "markus"
+       ]
+      },
+      {
+       "id": "bcu2",
+       "text": "Display rules shape expression.",
+       "tie": "Calm may be polite.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport",
+        "background"
+       ],
+       "src": [
+        "matsumoto"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "Phones affect conversation.",
+     "read": "A hypothesis to listen for: phone use is often habit.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "be1",
+       "text": "A visible phone reduced closeness and conversation quality.",
+       "tie": "Put yours away.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "rapport"
+       ],
+       "src": [
+        "przy"
+       ]
+      },
+      {
+       "id": "be2",
+       "text": "Indicators of low mood and distress rose among US young adults from the mid-2000s.",
+       "tie": "Many younger people are struggling. Connection helps.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "rapport",
+        "care"
+       ],
+       "src": [
+        "twenge2019"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Handle with care. Hard experiences affect trust.",
+     "read": "A hypothesis to listen for: very little.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bl1",
+       "text": "Most people are resilient.",
+       "tie": "Don’t assume damage.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport"
+       ],
+       "src": [
+        "bonanno2004"
+       ]
+      },
+      {
+       "id": "bl2",
+       "text": "Social support buffers stress.",
+       "tie": "Your presence helps.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "rapport",
+        "stress"
+       ],
+       "src": [
+        "coan2006"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Work needs listening.",
+     "read": "A hypothesis to listen for: work rapport may be professional.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bw1",
+       "text": "Listening at work improves trust and performance.",
+       "tie": "Listen at work too.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport"
+       ],
+       "src": [
+        "kluger2022"
+       ]
+      },
+      {
+       "id": "bw2",
+       "text": "Emotional labour shapes work warmth.",
+       "tie": "Professional warmth may be the job.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport",
+        "emotion"
+       ],
+       "src": [
+        "grandey"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "Life stage shapes social goals.",
+     "read": "A hypothesis to listen for: older people may prefer depth over breadth.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bst1",
+       "text": "Older adults focus on close, meaningful relationships.",
+       "tie": "Go deeper with older people.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport"
+       ],
+       "src": [
+        "carstensen"
+       ]
+      },
+      {
+       "id": "bst2",
+       "text": "Loneliness harms health.",
+       "tie": "Connection is care.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport",
+        "care"
+       ],
+       "src": [
+        "hawkley2010"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Responsiveness passes down.",
+     "read": "A hypothesis to listen for: hold lightly.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bi1",
+       "text": "Parents’ attachment links to their infants’ attachment.",
+       "tie": "Relationship patterns pass on.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "rapport",
+        "background"
+       ],
+       "src": [
+        "vanij"
+       ]
+      },
+      {
+       "id": "bi2",
+       "text": "Emotion styles pass on through families.",
+       "tie": "Warmth may echo parents.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "rapport",
+        "background"
+       ],
+       "src": [
+        "eisenberg"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "Relationships build resilience.",
+     "read": "A hypothesis to listen for: connected people cope better.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "br1",
+       "text": "Social relationships strongly predict survival.",
+       "tie": "Rapport is health.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport",
+        "care"
+       ],
+       "src": [
+        "holt"
+       ]
+      },
+      {
+       "id": "br2",
+       "text": "Resilience comes from relationships.",
+       "tie": "Connection builds strength.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport"
+       ],
+       "src": [
+        "masten"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-learn",
+   "label": "Learn",
+   "what": "Teachers’ cards, so a “See also” link above the cards.",
+   "mode": "link",
+   "go": {
+    "tab": "learn"
+   },
+   "anchor": "#tab-learn",
+   "place": "prepend"
+  },
+  {
+   "id": "x-talk",
+   "label": "Talk · goals",
+   "what": "Hughes only, so a “See also” link above the goal playbooks.",
+   "mode": "link",
+   "go": {
+    "tab": "talk"
+   },
+   "anchor": "#goalList"
+  },
+  {
+   "id": "x-watch",
+   "label": "Watch · Appearance & movement (Talks)",
+   "what": "The existing Talks cards on conversation.",
+   "mode": "content",
+   "go": {
+    "tab": "watch",
+    "apt": "talks"
+   }
+  },
+  {
+   "id": "x-fw",
+   "label": "Listening framework · Match",
+   "what": "The framework library has matching cards. This opens it filtered to “match”.",
+   "mode": "content",
+   "go": {
+    "href": "framework.html?q=match#fwLibBar"
+   }
+  },
+  {
+   "id": "x-ask",
+   "label": "Ask · Blend",
+   "what": "Teachers only, so a “See also” link.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "blend"
+   },
+   "anchor": "#blendPane .lede"
+  },
+  {
+   "id": "x-people",
+   "label": "People categories",
+   "what": "Points tagged mainly Rapport, Words, Emotion and Personality.",
+   "mode": "content",
+   "go": {
+    "scroll": "rs-pc"
+   }
+  },
+  {
+   "id": "x-peopletab",
+   "label": "People · saved people",
+   "what": "A “See also” link: note what someone opens up about.",
+   "mode": "link",
+   "go": {
+    "tab": "people"
+   },
+   "anchor": "#tab-people .caveat"
+  }
+ ],
+ "gaps": [
+  "Most rapport research is in lab settings with strangers.",
+  "Practitioner engagement signs aren’t tested as a set."
+ ],
+ "sources": {
+  "vve-r-introvert-questions": {
+   "t": "Van Edwards: Talking with an introvert? Start with context, swap 'fun' for 'interesting', and (Ask, Blend)",
+   "u": "ask:vve-r-introvert-questions",
+   "kind": "teacher"
+  },
+  "epley2014": {
+   "t": "Epley & Schroeder 2014: Mistakenly seeking solitude (JEP: General)",
+   "u": "https://doi.org/10.1037/a0037323",
+   "kind": "study"
+  },
+  "eisenberg": {
+   "t": "Eisenberg, Cumberland & Spinrad 1998: Parental socialization of emotion (Psychological Inquiry)",
+   "u": "https://doi.org/10.1207/s15327965pli0904_1",
+   "kind": "review"
+  },
+  "hawkley2010": {
+   "t": "Hawkley & Cacioppo 2010: Loneliness matters (Annals of Behavioral Medicine)",
+   "u": "https://doi.org/10.1007/s12160-010-9210-8",
+   "kind": "review"
+  },
+  "all-sincerity": {
+   "t": "Read the Room: the sincerity test (Ask, Blend)",
+   "u": "ask:all-sincerity",
+   "kind": "teacher"
+  },
+  "vve-same-here": {
+   "t": "Van Edwards: \"Same here!\" (Ask, Blend)",
+   "u": "ask:vve-same-here",
+   "kind": "teacher"
+  },
+  "vg-listening": {
+   "t": "Vinh Giang: listening is the bigger half (Ask, Blend)",
+   "u": "ask:vg-listening",
+   "kind": "teacher"
+  },
+  "sandstrom2014": {
+   "t": "Sandstrom & Dunn 2014: Social interactions and well-being, the power of weak ties (PSPB)",
+   "u": "https://doi.org/10.1177/0146167214529799",
+   "kind": "study"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "kardas2022": {
+   "t": "Kardas, Kumar & Epley 2022: Overly shallow? Miscalibrated expectations create a barrier to deeper conversation (JPSP)",
+   "u": "https://doi.org/10.1037/pspa0000281",
+   "kind": "study"
+  },
+  "ostracism": {
+   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
+   "kind": "review"
+  },
+  "tronick1978": {
+   "t": "Tronick et al. 1978: The infant’s response to entrapment between contradictory messages, the still-face (J American Academy of Child Psychiatry)",
+   "u": "https://doi.org/10.1016/S0002-7138(09)62273-1",
+   "kind": "study"
+  },
+  "matsumoto": {
+   "t": "Matsumoto et al. 2008: Mapping expressive differences around the world, display rules (JCCP)",
+   "u": "https://doi.org/10.1177/0022022107311854",
+   "kind": "study"
+  },
+  "kluger2022": {
+   "t": "Kluger & Itzchakov 2022: The power of listening at work (Annual Review of Organizational Psychology)",
+   "u": "https://doi.org/10.1146/annurev-orgpsych-012420-091013",
+   "kind": "review"
+  },
+  "vanij": {
+   "t": "van IJzendoorn 1995: Adult attachment representations, parental responsiveness and infant attachment (meta-analysis)",
+   "u": "https://doi.org/10.1037/0033-2909.117.3.387",
+   "kind": "review"
+  },
+  "przy": {
+   "t": "Przybylski & Weinstein 2013: Can you connect with me now? Mobile phones and face-to-face conversation quality",
+   "u": "https://doi.org/10.1177/0265407512453827",
+   "kind": "study"
+  },
+  "laurenceau1998": {
+   "t": "Laurenceau, Barrett & Pietromonaco 1998: Intimacy as an interpersonal process (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.74.5.1238",
+   "kind": "study"
+  },
+  "twenge2019": {
+   "t": "Twenge et al. 2019: Age, period and cohort trends in mood disorder indicators (J Abnormal Psychology)",
+   "u": "https://doi.org/10.1037/abn0000410",
+   "kind": "study"
+  },
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "gable2004": {
+   "t": "Gable et al. 2004: What do you do when things go right? Capitalising on positive events (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.87.2.228",
+   "kind": "study"
+  },
+  "coan2006": {
+   "t": "Coan, Schaefer & Davidson 2006: Lending a hand, social regulation of the threat response (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2006.01832.x",
+   "kind": "study"
+  },
+  "downey": {
+   "t": "Downey & Feldman 1996: Rejection sensitivity in close relationships (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.70.6.1327",
+   "kind": "study"
+  },
+  "gottman1996": {
+   "t": "Gottman, Katz & Hooven 1996: Parental meta-emotion philosophy and children’s emotional life (J Family Psychology)",
+   "u": "https://doi.org/10.1037/0893-3200.10.3.243",
+   "kind": "study"
+  },
+  "morris2007": {
+   "t": "Morris et al. 2007: The role of the family context in the development of emotion regulation (Social Development)",
+   "u": "https://doi.org/10.1111/j.1467-9507.2007.00389.x",
+   "kind": "review"
+  },
+  "markus": {
+   "t": "Markus & Kitayama 1991: Culture and the self (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.98.2.224",
+   "kind": "review"
+  },
+  "vve-m-feature-story": {
+   "t": "Van Edwards: Listen as if they'll be in your next book (Ask, Blend)",
+   "u": "ask:vve-m-feature-story",
+   "kind": "teacher"
+  },
+  "collins1994": {
+   "t": "Collins & Miller 1994: Self-disclosure and liking, a meta-analytic review (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.116.3.457",
+   "kind": "review"
+  },
+  "stein": {
+   "t": "Stein & Stein 2008: Social anxiety disorder (The Lancet)",
+   "u": "https://doi.org/10.1016/S0140-6736(08)60488-2",
+   "kind": "review"
+  },
+  "vve-charisma-cues": {
+   "t": "Van Edwards: Charisma cues: lean, no blocks, face them (Ask, Blend)",
+   "u": "ask:vve-charisma-cues",
+   "kind": "teacher"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "vg-reflection": {
+   "t": "Vinh Giang: Reflection: notice, reflect, clarify (Ask, Blend)",
+   "u": "ask:vg-reflection",
+   "kind": "teacher"
+  },
+  "vve-signature": {
+   "t": "Van Edwards: The signature question (Ask, Blend)",
+   "u": "ask:vve-signature",
+   "kind": "teacher"
+  },
+  "aron1997": {
+   "t": "Aron et al. 1997: The experimental generation of interpersonal closeness (PSPB)",
+   "u": "https://doi.org/10.1177/0146167297234003",
+   "kind": "study"
+  },
+  "kagan": {
+   "t": "Kagan, Reznick & Snidman 1988: Biological bases of childhood shyness (Science)",
+   "u": "https://doi.org/10.1126/science.3353713",
+   "kind": "study"
+  },
+  "carstensen": {
+   "t": "Charles & Carstensen 2010: Social and emotional aging (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.093008.100448",
+   "kind": "review"
+  },
+  "vg-threads": {
+   "t": "Vinh Giang: Conversational threads (Ask, Blend)",
+   "u": "ask:vg-threads",
+   "kind": "teacher"
+  },
+  "hazan": {
+   "t": "Hazan & Shaver 1987: Romantic love conceptualised as an attachment process (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.52.3.511",
+   "kind": "study"
+  },
+  "huang2017": {
+   "t": "Huang et al. 2017: It doesn’t hurt to ask, question-asking increases liking (JPSP)",
+   "u": "https://doi.org/10.1037/pspi0000097",
+   "kind": "study"
+  },
+  "lakin2003": {
+   "t": "Lakin & Chartrand 2003: Using nonconscious behavioural mimicry to create affiliation (Psychological Science)",
+   "u": "https://doi.org/10.1111/1467-9280.14481",
+   "kind": "study"
+  },
+  "all-follow-ups": {
+   "t": "Read the Room: Why follow-up questions work (Ask, Blend)",
+   "u": "ask:all-follow-ups",
+   "kind": "teacher"
+  },
+  "vve-go-deeper": {
+   "t": "Van Edwards: Go one level deeper (Ask, Blend)",
+   "u": "ask:vve-go-deeper",
+   "kind": "teacher"
+  },
+  "holt": {
+   "t": "Holt-Lunstad, Smith & Layton 2010: Social relationships and mortality risk (meta-analysis)",
+   "u": "https://doi.org/10.1371/journal.pmed.1000316",
+   "kind": "review"
+  },
+  "chartrand1999": {
+   "t": "Chartrand & Bargh 1999: The chameleon effect (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.76.6.893",
+   "kind": "study"
+  },
+  "tickle1990": {
+   "t": "Tickle-Degnen & Rosenthal 1990: The nature of rapport and its nonverbal correlates (Psychological Inquiry)",
+   "u": "https://doi.org/10.1207/s15327965pli0104_1",
+   "kind": "review"
+  },
+  "vg-traps": {
+   "t": "Vinh Giang: Name your trap: five passive listening traps (Ask, Blend)",
+   "u": "ask:vg-traps",
+   "kind": "teacher"
+  },
+  "grandey": {
+   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
+   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
+   "kind": "review"
+  },
+  "montoya2008": {
+   "t": "Montoya, Horton & Kirchner 2008: Is actual similarity necessary for attraction? A meta-analysis (JSPR)",
+   "u": "https://doi.org/10.1177/0265407508096700",
+   "kind": "review"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "ireland2011": {
+   "t": "Ireland et al. 2011: Language style matching predicts relationship initiation and stability (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797610392928",
+   "kind": "study"
+  },
+  "boothby2018": {
+   "t": "Boothby et al. 2018: The liking gap in conversations (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797618783714",
+   "kind": "study"
+  },
+  "vve-verbal-catch": {
+   "t": "Van Edwards: Verbal catch: \"How about you?\" (Ask, Blend)",
+   "u": "ask:vve-verbal-catch",
+   "kind": "teacher"
+  }
+ },
+ "order": 140
+}

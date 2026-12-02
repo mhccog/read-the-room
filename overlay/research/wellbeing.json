@@ -1,0 +1,1132 @@
+{
+ "slug": "wellbeing",
+ "short": "Wellbeing & care",
+ "title": "Wellbeing and care signs",
+ "group": "Care",
+ "kicker": "Research",
+ "added": "2026-12-02",
+ "updated": "2026-12-02",
+ "asked": "Cyrus asked on 2 Dec 2026 (t59u) for deep research, including background, on everything already on Read the Room.",
+ "summary": "When what you notice about someone might be about their health or wellbeing, and how to respond kindly. The short answer: lasting changes from someone’s normal, in mood, sleep, energy, grooming, speech or movement, are worth a gentle check-in, and sometimes worth suggesting a GP. Never diagnose. Asking directly about suicide doesn’t put the idea in someone’s head, and support lines are there 24/7.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "Five things to carry.",
+   "items": [
+    {
+     "id": "s1",
+     "text": "A lasting change from someone’s normal matters more than any single sign.",
+     "tie": "Notice change over weeks, not one bad day.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "care",
+      "baseline"
+     ],
+     "src": [
+      "ch-baseline"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "s2",
+     "text": "Depression can show as lasting low mood, loss of interest, tiredness, poor sleep, and slowed movement or speech.",
+     "tie": "A lasting change is worth a kind check-in, and maybe suggesting a GP.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care",
+      "emotion"
+     ],
+     "src": [
+      "nhs_dep"
+     ],
+     "care": "gp"
+    },
+    {
+     "id": "s3",
+     "text": "Asking about suicide does not increase suicidal thoughts and may reduce them.",
+     "tie": "If you’re worried, ask directly and kindly. It helps.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "care"
+     ],
+     "src": [
+      "dazzi2014"
+     ]
+    },
+    {
+     "id": "s4",
+     "text": "If someone is in immediate danger, call 999. Samaritans are free on 116 123, day or night.",
+     "tie": "Know where to signpost.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care"
+     ],
+     "src": [
+      "nhs_suicide",
+      "samaritans"
+     ],
+     "care": "urgent"
+    },
+    {
+     "id": "s5",
+     "text": "Mental Health First Aid training improves people’s knowledge and confidence in helping.",
+     "tie": "Helping is a learnable skill.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "care"
+     ],
+     "src": [
+      "morgan2018"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "signs",
+   "title": "Signs worth a gentle check-in",
+   "blurb": "Never a diagnosis.",
+   "items": [
+    {
+     "id": "w1",
+     "text": "Anxiety can show as restlessness, feeling on edge, trouble concentrating, irritability and poor sleep.",
+     "tie": "Ask how they’re doing. Suggest a GP if it’s lasting.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care",
+      "stress"
+     ],
+     "src": [
+      "nhs_gad"
+     ],
+     "care": "gp"
+    },
+    {
+     "id": "w2",
+     "text": "Long-term stress can cause headaches, tiredness, poor sleep and irritability.",
+     "tie": "Help them name the stress and find support.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care",
+      "stress"
+     ],
+     "src": [
+      "nhs_stress"
+     ]
+    },
+    {
+     "id": "w3",
+     "text": "Ongoing poor sleep affects mood, concentration and health.",
+     "tie": "Tiredness changes how people come across.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care"
+     ],
+     "src": [
+      "nhs_insomnia"
+     ]
+    },
+    {
+     "id": "w4",
+     "text": "Drinking that is harming someone’s health, work or relationships is alcohol misuse, and help is available.",
+     "tie": "Gently raise it if you’re close.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care"
+     ],
+     "src": [
+      "nhs_alcohol"
+     ],
+     "care": "gp"
+    },
+    {
+     "id": "w5",
+     "text": "Unexplained weight loss is worth seeing a GP about.",
+     "tie": "Suggest kindly.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care",
+      "appearance"
+     ],
+     "src": [
+      "nhs_weightloss"
+     ],
+     "care": "gp"
+    },
+    {
+     "id": "w6",
+     "text": "Gradual memory loss, confusion or word-finding problems may be early dementia.",
+     "tie": "Suggest a GP. Never diagnose.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care",
+      "words"
+     ],
+     "src": [
+      "nhs_dementia"
+     ],
+     "care": "gp"
+    },
+    {
+     "id": "w7",
+     "text": "Sudden face drooping, arm weakness or slurred speech may be a stroke. Call 999.",
+     "tie": "Act FAST.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care",
+      "face",
+      "voice"
+     ],
+     "src": [
+      "nhs_stroke"
+     ],
+     "care": "urgent"
+    },
+    {
+     "id": "w8",
+     "text": "Burnout brings exhaustion, cynicism and feeling ineffective.",
+     "tie": "A drained colleague may need support, not criticism.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "care",
+      "stress"
+     ],
+     "src": [
+      "maslach2016"
+     ]
+    },
+    {
+     "id": "w9",
+     "text": "Loneliness harms health as much as well-known risk factors.",
+     "tie": "Checking in is care.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "care",
+      "rapport"
+     ],
+     "src": [
+      "holt",
+      "hawkley2010"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bias",
+   "title": "Biases to avoid",
+   "blurb": "Where care reads go wrong.",
+   "items": [
+    {
+     "id": "b1",
+     "text": "Stigma stops many people seeking help.",
+     "tie": "Talk about mental health normally.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "care"
+     ],
+     "src": [
+      "clement2015"
+     ]
+    },
+    {
+     "id": "b2",
+     "text": "Men often seek help less, shaped by ideas about masculinity.",
+     "tie": "Make it easy for men to talk.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "addis2003"
+     ]
+    },
+    {
+     "id": "b3",
+     "text": "Autism, ADHD and other differences aren’t illnesses to fix or signs of deception.",
+     "tie": "Differences aren’t care signs.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care"
+     ],
+     "src": [
+      "nhs_autism",
+      "nhs_adhd"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "Responding kindly",
+   "blurb": "What to do.",
+   "items": [
+    {
+     "id": "k1",
+     "text": "Vinh Giang teaches three follow-ups when someone shows strong emotion.",
+     "tie": "Stay with the feeling before solving.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "care",
+      "emotion"
+     ],
+     "src": [
+      "vg-three-followups"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "k2",
+     "text": "Van Edwards teaches naming feelings rather than telling people to calm down.",
+     "tie": "Name it gently.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "care",
+      "emotion"
+     ],
+     "src": [
+      "vve-calm"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "k3",
+     "text": "Hughes offers questions to stop worrying and live in “day-tight compartments”.",
+     "tie": "Help them focus on today.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "care",
+      "stress"
+     ],
+     "src": [
+      "ch-stop-worrying"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "k4",
+     "text": "If someone is being harmed at home, signpost NHS domestic abuse support. In danger, call 999.",
+     "tie": "Never confront an abuser for them.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care",
+      "influence"
+     ],
+     "src": [
+      "nhs_dv"
+     ],
+     "care": "urgent"
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "What shapes someone’s wellbeing: genes, home, early life, culture, era, work and life stage. Hypotheses to listen for, never labels.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Mental health has a genetic part.",
+     "read": "A hypothesis to listen for: very little. Family history is theirs to share.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bf1",
+       "text": "All psychological traits, including risk of mental health conditions, show genetic influence.",
+       "tie": "It isn’t weakness.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care"
+       ],
+       "src": [
+        "plomin2016"
+       ]
+      },
+      {
+       "id": "bf2",
+       "text": "Neuroticism is about 40% heritable.",
+       "tie": "Some people are more prone to worry.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care",
+        "personality"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "Home shapes coping.",
+     "read": "A hypothesis to listen for: very little.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bh1",
+       "text": "Family emotional climate shapes emotion regulation.",
+       "tie": "Coping is learned.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care",
+        "emotion"
+       ],
+       "src": [
+        "morris2007"
+       ]
+      },
+      {
+       "id": "bh2",
+       "text": "Parental conflict affects children’s adjustment.",
+       "tie": "Home stress has long effects.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care",
+        "background"
+       ],
+       "src": [
+        "grych1990"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "Attachment shapes help-seeking.",
+     "read": "A hypothesis to listen for: some people struggle to ask for help.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "ba1",
+       "text": "Attachment styles shape closeness.",
+       "tie": "Reaching out may be hard for some.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "care"
+       ],
+       "src": [
+        "hazan"
+       ]
+      },
+      {
+       "id": "ba2",
+       "text": "Attachment can change.",
+       "tie": "Trust can grow.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care"
+       ],
+       "src": [
+        "fraley"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "Birth order doesn’t shape personality.",
+     "read": "A hypothesis to listen for: none.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bs1",
+       "text": "No meaningful birth-order effect.",
+       "tie": "Ignore.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      },
+      {
+       "id": "bs2",
+       "text": "No research I found links siblings to adult wellbeing signs.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "care"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Childhood adversity raises later risk.",
+     "read": "A hypothesis to listen for: very little. Never guess someone’s childhood.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bc1",
+       "text": "Adverse childhood experiences are linked with later health problems.",
+       "tie": "Group data only.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care",
+        "background"
+       ],
+       "src": [
+        "felitti"
+       ]
+      },
+      {
+       "id": "bc2",
+       "text": "Childhood trauma affects stress biology.",
+       "tie": "Never read history from behaviour.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care",
+        "stress"
+       ],
+       "src": [
+        "heim2001"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "Many conditions start young.",
+     "read": "A hypothesis to listen for: long-standing struggles are common.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bsc1",
+       "text": "Half of lifetime mental health conditions begin by about 14.",
+       "tie": "Struggles often have long roots.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care"
+       ],
+       "src": [
+        "kessler2005"
+       ]
+      },
+      {
+       "id": "bsc2",
+       "text": "Social anxiety usually starts in adolescence.",
+       "tie": "Be patient.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care",
+        "stress"
+       ],
+       "src": [
+        "stein"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Belonging protects.",
+     "read": "A hypothesis to listen for: isolated people may need more support.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bp1",
+       "text": "Exclusion causes distress.",
+       "tie": "Include people.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care",
+        "needs"
+       ],
+       "src": [
+        "ostracism"
+       ]
+      },
+      {
+       "id": "bp2",
+       "text": "Social relationships protect health.",
+       "tie": "Friends matter.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care",
+        "rapport"
+       ],
+       "src": [
+        "holt"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Culture shapes help-seeking.",
+     "read": "A hypothesis to listen for: stigma varies.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bcu1",
+       "text": "Stigma deters help-seeking.",
+       "tie": "Reduce stigma.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care",
+        "background"
+       ],
+       "src": [
+        "clement2015"
+       ]
+      },
+      {
+       "id": "bcu2",
+       "text": "Masculinity norms deter men from seeking help.",
+       "tie": "Make it easy to talk.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care",
+        "background"
+       ],
+       "src": [
+        "addis2003"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "Era shapes mental health.",
+     "read": "A hypothesis to listen for: recent years have been hard.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "be1",
+       "text": "Depression and anxiety rose globally during COVID-19.",
+       "tie": "Many people are still struggling.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care"
+       ],
+       "src": [
+        "santomauro2021"
+       ]
+      },
+      {
+       "id": "be2",
+       "text": "Distress indicators rose among young adults.",
+       "tie": "Take younger people’s stress seriously.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "care"
+       ],
+       "src": [
+        "twenge2019"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Handle with care. Trauma and loss.",
+     "read": "A hypothesis to listen for: very little.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bl1",
+       "text": "Most people are resilient after loss or trauma.",
+       "tie": "Don’t assume damage.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care"
+       ],
+       "src": [
+        "bonanno2004"
+       ]
+      },
+      {
+       "id": "bl2",
+       "text": "PTSD can bring startle, irritability and poor sleep.",
+       "tie": "Suggest a GP if struggling.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "care",
+        "stress"
+       ],
+       "src": [
+        "nhs_ptsd"
+       ],
+       "care": "gp"
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Work strain.",
+     "read": "A hypothesis to listen for: work may be the cause.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bw1",
+       "text": "Burnout is driven by job conditions.",
+       "tie": "Not a personal failing.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care"
+       ],
+       "src": [
+        "maslach2016"
+       ]
+      },
+      {
+       "id": "bw2",
+       "text": "Emotional labour is linked with strain.",
+       "tie": "Always-on jobs take a toll.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care"
+       ],
+       "src": [
+        "grandey"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "Life stage changes risks.",
+     "read": "A hypothesis to listen for: older people face loneliness and health changes.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bst1",
+       "text": "Loneliness in older people is common and harmful.",
+       "tie": "Check in on older neighbours.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "care"
+       ],
+       "src": [
+        "nhs_lonely_old"
+       ]
+      },
+      {
+       "id": "bst2",
+       "text": "Long-term stress wears the body.",
+       "tie": "Ongoing strain adds up.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care",
+        "stress"
+       ],
+       "src": [
+        "mcewen1998"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Effects can pass across generations.",
+     "read": "A hypothesis to listen for: hold lightly.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bi1",
+       "text": "Trauma effects may pass across generations; evidence is developing.",
+       "tie": "Never guess.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "care",
+        "background"
+       ],
+       "src": [
+        "yehuda2018"
+       ]
+      },
+      {
+       "id": "bi2",
+       "text": "Parental conflict affects children.",
+       "tie": "Patterns can pass on.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care",
+        "background"
+       ],
+       "src": [
+        "grych1990"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "Most people cope, with support.",
+     "read": "A hypothesis to listen for: support makes the difference.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "br1",
+       "text": "Resilience comes from ordinary resources.",
+       "tie": "Support helps.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care"
+       ],
+       "src": [
+        "masten"
+       ]
+      },
+      {
+       "id": "br2",
+       "text": "Handholding reduced threat responses.",
+       "tie": "Your presence helps.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "care",
+        "rapport"
+       ],
+       "src": [
+        "coan2006"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-watch",
+   "label": "Watch · Appearance & movement (Mind & behaviour)",
+   "what": "The existing Mind & behaviour cards, including when to suggest a GP.",
+   "mode": "content",
+   "go": {
+    "tab": "watch",
+    "apt": "mind"
+   }
+  },
+  {
+   "id": "x-profile",
+   "label": "Profile · six-minute read",
+   "what": "Hughes only, so a “See also” link next to the read steps.",
+   "mode": "link",
+   "go": {
+    "tab": "profile"
+   },
+   "anchor": "#tab-profile .howto"
+  },
+  {
+   "id": "x-ask",
+   "label": "Ask · Blend",
+   "what": "Teachers only, so a “See also” link.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "blend"
+   },
+   "anchor": "#blendPane .lede"
+  },
+  {
+   "id": "x-people",
+   "label": "People categories",
+   "what": "Points tagged mainly Wellbeing & care, Stress and Emotion.",
+   "mode": "content",
+   "go": {
+    "scroll": "rs-pc"
+   }
+  },
+  {
+   "id": "x-peopletab",
+   "label": "People · saved people",
+   "what": "A “See also” link: note lasting changes and check in kindly.",
+   "mode": "link",
+   "go": {
+    "tab": "people"
+   },
+   "anchor": "#tab-people .caveat"
+  }
+ ],
+ "gaps": [
+  "These are prompts for kindness, never diagnosis.",
+  "Family links are group averages."
+ ],
+ "sources": {
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "heim2001": {
+   "t": "Heim & Nemeroff 2001: The role of childhood trauma in the neurobiology of mood and anxiety disorders (Biological Psychiatry)",
+   "u": "https://doi.org/10.1016/S0006-3223(01)01157-X",
+   "kind": "review"
+  },
+  "nhs_dementia": {
+   "t": "NHS: Symptoms of dementia",
+   "u": "https://www.nhs.uk/conditions/dementia/symptoms-and-diagnosis/symptoms/",
+   "kind": "clinical"
+  },
+  "ch-baseline": {
+   "t": "Hughes: baseline and change (Ask, Blend)",
+   "u": "ask:ch-baseline",
+   "kind": "teacher"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "dazzi2014": {
+   "t": "Dazzi et al. 2014: Does asking about suicide and related behaviours induce suicidal ideation? (Psychological Medicine)",
+   "u": "https://doi.org/10.1017/S0033291714001299",
+   "kind": "review"
+  },
+  "plomin2016": {
+   "t": "Plomin et al. 2016: Top 10 replicated findings from behavioral genetics (Perspectives on Psychological Science)",
+   "u": "https://doi.org/10.1177/1745691615617439",
+   "kind": "review"
+  },
+  "vve-calm": {
+   "t": "Van Edwards: Calm someone down by naming, not suppressing (Ask, Blend)",
+   "u": "ask:vve-calm",
+   "kind": "teacher"
+  },
+  "nhs_dv": {
+   "t": "NHS: Getting help for domestic violence and abuse",
+   "u": "https://www.nhs.uk/live-well/getting-help-for-domestic-violence/",
+   "kind": "clinical"
+  },
+  "yehuda2018": {
+   "t": "Yehuda & Lehrner 2018: Intergenerational transmission of trauma effects (World Psychiatry)",
+   "u": "https://doi.org/10.1002/wps.20568",
+   "kind": "review"
+  },
+  "ostracism": {
+   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
+   "kind": "review"
+  },
+  "morris2007": {
+   "t": "Morris et al. 2007: The role of the family context in the development of emotion regulation (Social Development)",
+   "u": "https://doi.org/10.1111/j.1467-9507.2007.00389.x",
+   "kind": "review"
+  },
+  "nhs_insomnia": {
+   "t": "NHS: Insomnia",
+   "u": "https://www.nhs.uk/conditions/insomnia/",
+   "kind": "clinical"
+  },
+  "mcewen1998": {
+   "t": "McEwen 1998: Protective and damaging effects of stress mediators (NEJM)",
+   "u": "https://doi.org/10.1056/NEJM199801153380307",
+   "kind": "review"
+  },
+  "nhs_dep": {
+   "t": "NHS: Symptoms of depression in adults",
+   "u": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/",
+   "kind": "clinical"
+  },
+  "holt": {
+   "t": "Holt-Lunstad, Smith & Layton 2010: Social relationships and mortality risk (meta-analysis)",
+   "u": "https://doi.org/10.1371/journal.pmed.1000316",
+   "kind": "review"
+  },
+  "hazan": {
+   "t": "Hazan & Shaver 1987: Romantic love conceptualised as an attachment process (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.52.3.511",
+   "kind": "study"
+  },
+  "twenge2019": {
+   "t": "Twenge et al. 2019: Age, period and cohort trends in mood disorder indicators (J Abnormal Psychology)",
+   "u": "https://doi.org/10.1037/abn0000410",
+   "kind": "study"
+  },
+  "nhs_ptsd": {
+   "t": "NHS: Post-traumatic stress disorder (PTSD) symptoms",
+   "u": "https://www.nhs.uk/mental-health/conditions/post-traumatic-stress-disorder-ptsd/symptoms/",
+   "kind": "clinical"
+  },
+  "clement2015": {
+   "t": "Clement et al. 2015: What is the impact of mental health-related stigma on help-seeking? (Psychological Medicine)",
+   "u": "https://doi.org/10.1017/S0033291714000129",
+   "kind": "review"
+  },
+  "santomauro2021": {
+   "t": "COVID-19 Mental Disorders Collaborators 2021: Global prevalence and burden of depressive and anxiety disorders due to COVID-19 (The Lancet)",
+   "u": "https://doi.org/10.1016/S0140-6736(21)02143-7",
+   "kind": "study"
+  },
+  "nhs_gad": {
+   "t": "NHS: Generalised anxiety disorder in adults, symptoms",
+   "u": "https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder/symptoms/",
+   "kind": "clinical"
+  },
+  "kessler2005": {
+   "t": "Kessler et al. 2005: Lifetime prevalence and age-of-onset of DSM-IV disorders (Archives of General Psychiatry)",
+   "u": "https://doi.org/10.1001/archpsyc.62.6.593",
+   "kind": "study"
+  },
+  "nhs_stroke": {
+   "t": "NHS: Stroke symptoms (act FAST)",
+   "u": "https://www.nhs.uk/conditions/stroke/symptoms/",
+   "kind": "clinical"
+  },
+  "maslach2016": {
+   "t": "Maslach & Leiter 2016: Understanding the burnout experience (World Psychiatry)",
+   "u": "https://doi.org/10.1002/wps.20311",
+   "kind": "review"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  },
+  "stein": {
+   "t": "Stein & Stein 2008: Social anxiety disorder (The Lancet)",
+   "u": "https://doi.org/10.1016/S0140-6736(08)60488-2",
+   "kind": "review"
+  },
+  "nhs_lonely_old": {
+   "t": "NHS: Loneliness in older people",
+   "u": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/loneliness-in-older-people/",
+   "kind": "clinical"
+  },
+  "coan2006": {
+   "t": "Coan, Schaefer & Davidson 2006: Lending a hand, social regulation of the threat response (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2006.01832.x",
+   "kind": "study"
+  },
+  "nhs_autism": {
+   "t": "NHS: Signs of autism in adults",
+   "u": "https://www.nhs.uk/conditions/autism/signs/adults/",
+   "kind": "clinical"
+  },
+  "morgan2018": {
+   "t": "Morgan, Ross & Reavley 2018: Systematic review and meta-analysis of Mental Health First Aid training (PLoS ONE)",
+   "u": "https://doi.org/10.1371/journal.pone.0197102",
+   "kind": "review"
+  },
+  "ch-stop-worrying": {
+   "t": "Hughes: Stop-worrying questions and day-tight compartments (Ask, Blend)",
+   "u": "ask:ch-stop-worrying",
+   "kind": "teacher"
+  },
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "hawkley2010": {
+   "t": "Hawkley & Cacioppo 2010: Loneliness matters (Annals of Behavioral Medicine)",
+   "u": "https://doi.org/10.1007/s12160-010-9210-8",
+   "kind": "review"
+  },
+  "nhs_alcohol": {
+   "t": "NHS: Alcohol misuse",
+   "u": "https://www.nhs.uk/conditions/alcohol-misuse/",
+   "kind": "clinical"
+  },
+  "grandey": {
+   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
+   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
+   "kind": "review"
+  },
+  "addis2003": {
+   "t": "Addis & Mahalik 2003: Men, masculinity and the contexts of help seeking (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.58.1.5",
+   "kind": "review"
+  },
+  "vg-three-followups": {
+   "t": "Vinh Giang: Three follow-ups on strong emotion (Ask, Blend)",
+   "u": "ask:vg-three-followups",
+   "kind": "teacher"
+  },
+  "nhs_stress": {
+   "t": "NHS: Stress",
+   "u": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/stress/",
+   "kind": "clinical"
+  },
+  "nhs_suicide": {
+   "t": "NHS: Help for suicidal thoughts",
+   "u": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/",
+   "kind": "clinical"
+  },
+  "samaritans": {
+   "t": "Samaritans: free 24/7 support, call 116 123",
+   "u": "https://www.samaritans.org/",
+   "kind": "web"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "nhs_adhd": {
+   "t": "NHS: ADHD in adults, symptoms",
+   "u": "https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/symptoms/",
+   "kind": "clinical"
+  },
+  "grych1990": {
+   "t": "Grych & Fincham 1990: Marital conflict and children’s adjustment, a cognitive-contextual framework (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.108.2.267",
+   "kind": "review"
+  },
+  "felitti": {
+   "t": "Felitti et al. 1998: Adverse childhood experiences and adult health, the ACE study",
+   "u": "https://doi.org/10.1016/S0749-3797(98)00017-8",
+   "kind": "study"
+  },
+  "nhs_weightloss": {
+   "t": "NHS: Unintentional weight loss",
+   "u": "https://www.nhs.uk/conditions/unintentional-weight-loss/",
+   "kind": "clinical"
+  }
+ },
+ "order": 170
+}

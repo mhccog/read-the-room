@@ -69,7 +69,7 @@
       "baseline"
      ],
      "src": [
-      "vve-m-self-soothing-touch",
+      "vve-danger-cues",
       "ch-baseline"
      ],
      "who": "Van Edwards, Hughes"
@@ -126,9 +126,9 @@
      ],
      "src": [
       "ch-baseline",
-      "vve-cue-cycle"
+      "ch-move-slower"
      ],
-     "who": "Hughes, Van Edwards"
+     "who": "Chase Hughes"
     },
     {
      "id": "g3",
@@ -1037,34 +1037,24 @@
   "Family and early-life links are group averages and can’t be read in an individual."
  ],
  "sources": {
-  "tsai2007": {
-   "t": "Tsai 2007: Ideal affect, cultural causes and behavioural consequences (Perspectives on Psychological Science)",
-   "u": "https://doi.org/10.1111/j.1745-6916.2007.00043.x",
+  "stein": {
+   "t": "Stein & Stein 2008: Social anxiety disorder (The Lancet)",
+   "u": "https://doi.org/10.1016/S0140-6736(08)60488-2",
    "kind": "review"
   },
-  "matsumoto": {
-   "t": "Matsumoto et al. 2008: Mapping expressive differences around the world, display rules (JCCP)",
-   "u": "https://doi.org/10.1177/0022022107311854",
+  "downey": {
+   "t": "Downey & Feldman 1996: Rejection sensitivity in close relationships (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.70.6.1327",
    "kind": "study"
   },
-  "eisenberg": {
-   "t": "Eisenberg, Cumberland & Spinrad 1998: Parental socialization of emotion (Psychological Inquiry)",
-   "u": "https://doi.org/10.1207/s15327965pli0904_1",
-   "kind": "review"
+  "twenge2019": {
+   "t": "Twenge et al. 2019: Age, period and cohort trends in mood disorder indicators (J Abnormal Psychology)",
+   "u": "https://doi.org/10.1037/abn0000410",
+   "kind": "study"
   },
-  "vve-calm": {
-   "t": "Van Edwards: Calm someone down by naming, not suppressing (Ask, Blend)",
-   "u": "ask:vve-calm",
-   "kind": "teacher"
-  },
-  "ch-composure": {
-   "t": "Hughes: Composure: avoid collapse and posturing (Ask, Blend)",
-   "u": "ask:ch-composure",
-   "kind": "teacher"
-  },
-  "gottman1996": {
-   "t": "Gottman, Katz & Hooven 1996: Parental meta-emotion philosophy and children’s emotional life (J Family Psychology)",
-   "u": "https://doi.org/10.1037/0893-3200.10.3.243",
+  "aviezer": {
+   "t": "Aviezer, Trope & Todorov 2012: Body cues, not facial expressions, discriminate intense positive and negative emotions (Science)",
+   "u": "https://doi.org/10.1126/science.1224313",
    "kind": "study"
   },
   "lieberman2007": {
@@ -1072,254 +1062,19 @@
    "u": "https://doi.org/10.1111/j.1467-9280.2007.01916.x",
    "kind": "study"
   },
-  "russell1980": {
-   "t": "Russell 1980: A circumplex model of affect (JPSP)",
-   "u": "https://doi.org/10.1037/h0077714",
+  "gottman1996": {
+   "t": "Gottman, Katz & Hooven 1996: Parental meta-emotion philosophy and children’s emotional life (J Family Psychology)",
+   "u": "https://doi.org/10.1037/0893-3200.10.3.243",
    "kind": "study"
   },
-  "ch-nervous-excited": {
-   "t": "Hughes: Nervous = excited (Ask, Blend)",
-   "u": "ask:ch-nervous-excited",
+  "vve-danger-cues": {
+   "t": "Van Edwards: Danger-zone cues (Ask, Blend)",
+   "u": "ask:vve-danger-cues",
    "kind": "teacher"
-  },
-  "bonanno2004": {
-   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
-   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
-   "kind": "review"
-  },
-  "mcewen1998": {
-   "t": "McEwen 1998: Protective and damaging effects of stress mediators (NEJM)",
-   "u": "https://doi.org/10.1056/NEJM199801153380307",
-   "kind": "review"
-  },
-  "nhs_stress": {
-   "t": "NHS: Stress",
-   "u": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/stress/",
-   "kind": "clinical"
-  },
-  "elfenbein2002": {
-   "t": "Elfenbein & Ambady 2002: Universality and cultural specificity of emotion recognition, a meta-analysis (Psychological Bulletin)",
-   "u": "https://doi.org/10.1037/0033-2909.128.2.203",
-   "kind": "review"
-  },
-  "ch-baseline": {
-   "t": "Hughes: baseline and change (Ask, Blend)",
-   "u": "ask:ch-baseline",
-   "kind": "teacher"
-  },
-  "coan2006": {
-   "t": "Coan, Schaefer & Davidson 2006: Lending a hand, social regulation of the threat response (Psychological Science)",
-   "u": "https://doi.org/10.1111/j.1467-9280.2006.01832.x",
-   "kind": "study"
-  },
-  "gilbert": {
-   "t": "Gilbert & Malone 1995: The correspondence bias (Psychological Bulletin)",
-   "u": "https://doi.org/10.1037/0033-2909.117.1.21",
-   "kind": "review"
-  },
-  "vg-undercurrent": {
-   "t": "Vinh Giang: The undercurrent: hear what they mean (Ask, Blend)",
-   "u": "ask:vg-undercurrent",
-   "kind": "teacher"
-  },
-  "brooks2014": {
-   "t": "Brooks 2014: Get excited, reappraising pre-performance anxiety as excitement (JEP: General)",
-   "u": "https://doi.org/10.1037/a0035325",
-   "kind": "study"
-  },
-  "rohrer": {
-   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
-   "u": "https://doi.org/10.1073/pnas.1506451112",
-   "kind": "study"
-  },
-  "maslach2016": {
-   "t": "Maslach & Leiter 2016: Understanding the burnout experience (World Psychiatry)",
-   "u": "https://doi.org/10.1002/wps.20311",
-   "kind": "review"
-  },
-  "nhs_gad": {
-   "t": "NHS: Generalised anxiety disorder in adults, symptoms",
-   "u": "https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder/symptoms/",
-   "kind": "clinical"
-  },
-  "downey": {
-   "t": "Downey & Feldman 1996: Rejection sensitivity in close relationships (JPSP)",
-   "u": "https://doi.org/10.1037/0022-3514.70.6.1327",
-   "kind": "study"
-  },
-  "nhs_dep": {
-   "t": "NHS: Symptoms of depression in adults",
-   "u": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/",
-   "kind": "clinical"
-  },
-  "hazan": {
-   "t": "Hazan & Shaver 1987: Romantic love conceptualised as an attachment process (JPSP)",
-   "u": "https://doi.org/10.1037/0022-3514.52.3.511",
-   "kind": "study"
-  },
-  "fraley": {
-   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
-   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
-   "kind": "review"
-  },
-  "jamieson2012": {
-   "t": "Jamieson et al. 2012: Mind over matter, reappraising arousal (JEP: General)",
-   "u": "https://doi.org/10.1037/a0025719",
-   "kind": "study"
-  },
-  "barrett": {
-   "t": "Barrett et al. 2019: Emotional expressions reconsidered (Psychological Science in the Public Interest)",
-   "u": "https://doi.org/10.1177/1529100619832930",
-   "kind": "review"
-  },
-  "gross2003": {
-   "t": "Gross & John 2003: Individual differences in two emotion regulation processes (JPSP)",
-   "u": "https://doi.org/10.1037/0022-3514.85.2.348",
-   "kind": "study"
-  },
-  "vg-m-calm-isnt-universal": {
-   "t": "Vinh Giang: staying calm isn’t always what they need (Ask, Blend)",
-   "u": "ask:vg-m-calm-isnt-universal",
-   "kind": "teacher"
-  },
-  "vg-calm-pace": {
-   "t": "Vinh Giang: Calm someone by matching, then slowing (Ask, Blend)",
-   "u": "ask:vg-calm-pace",
-   "kind": "teacher"
-  },
-  "yehuda2018": {
-   "t": "Yehuda & Lehrner 2018: Intergenerational transmission of trauma effects (World Psychiatry)",
-   "u": "https://doi.org/10.1002/wps.20568",
-   "kind": "review"
-  },
-  "vve-m-name-it-precisely": {
-   "t": "Van Edwards: Name the feeling precisely (Ask, Blend)",
-   "u": "ask:vve-m-name-it-precisely",
-   "kind": "teacher"
-  },
-  "degelder2006": {
-   "t": "de Gelder 2006: Towards the neurobiology of emotional body language (Nature Reviews Neuroscience)",
-   "u": "https://doi.org/10.1038/nrn1872",
-   "kind": "review"
-  },
-  "nhs_ptsd": {
-   "t": "NHS: Post-traumatic stress disorder (PTSD) symptoms",
-   "u": "https://www.nhs.uk/mental-health/conditions/post-traumatic-stress-disorder-ptsd/symptoms/",
-   "kind": "clinical"
-  },
-  "carstensen": {
-   "t": "Charles & Carstensen 2010: Social and emotional aging (Annual Review of Psychology)",
-   "u": "https://doi.org/10.1146/annurev.psych.093008.100448",
-   "kind": "review"
   },
   "grandey": {
    "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
    "u": "https://doi.org/10.1037/1076-8998.5.1.95",
-   "kind": "review"
-  },
-  "ch-m-incoherence": {
-   "t": "Hughes: When the layers stop matching (Ask, Blend)",
-   "u": "ask:ch-m-incoherence",
-   "kind": "teacher"
-  },
-  "morris2007": {
-   "t": "Morris et al. 2007: The role of the family context in the development of emotion regulation (Social Development)",
-   "u": "https://doi.org/10.1111/j.1467-9507.2007.00389.x",
-   "kind": "review"
-  },
-  "vrij2019": {
-   "t": "Vrij, Hartwig & Granhag 2019: Reading lies, nonverbal communication and deception (Annual Review of Psychology)",
-   "u": "https://doi.org/10.1146/annurev-psych-010418-103135",
-   "kind": "review"
-  },
-  "heim2001": {
-   "t": "Heim & Nemeroff 2001: The role of childhood trauma in the neurobiology of mood and anxiety disorders (Biological Psychiatry)",
-   "u": "https://doi.org/10.1016/S0006-3223(01)01157-X",
-   "kind": "review"
-  },
-  "twenge2019": {
-   "t": "Twenge et al. 2019: Age, period and cohort trends in mood disorder indicators (J Abnormal Psychology)",
-   "u": "https://doi.org/10.1037/abn0000410",
-   "kind": "study"
-  },
-  "zaki2013": {
-   "t": "Zaki & Williams 2013: Interpersonal emotion regulation (Emotion)",
-   "u": "https://doi.org/10.1037/a0033839",
-   "kind": "review"
-  },
-  "vve-m-ingroup-reading": {
-   "t": "Van Edwards: You read your own group best (Ask, Blend)",
-   "u": "ask:vve-m-ingroup-reading",
-   "kind": "teacher"
-  },
-  "taylor2000": {
-   "t": "Taylor et al. 2000: Biobehavioral responses to stress in females, tend-and-befriend (Psychological Review)",
-   "u": "https://doi.org/10.1037/0033-295X.107.3.411",
-   "kind": "review"
-  },
-  "butler2003": {
-   "t": "Butler et al. 2003: The social consequences of expressive suppression (Emotion)",
-   "u": "https://doi.org/10.1037/1528-3542.3.1.48",
-   "kind": "study"
-  },
-  "vve-m-self-soothing-touch": {
-   "t": "Van Edwards: Calm yourself with gentle self-touch (Ask, Blend)",
-   "u": "ask:vve-m-self-soothing-touch",
-   "kind": "teacher"
-  },
-  "ostracism": {
-   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
-   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
-   "kind": "review"
-  },
-  "ch-move-slower": {
-   "t": "Hughes: Move slower than the room (Ask, Blend)",
-   "u": "ask:ch-move-slower",
-   "kind": "teacher"
-  },
-  "aviezer": {
-   "t": "Aviezer, Trope & Todorov 2012: Body cues, not facial expressions, discriminate intense positive and negative emotions (Science)",
-   "u": "https://doi.org/10.1126/science.1224313",
-   "kind": "study"
-  },
-  "vve-cue-cycle": {
-   "t": "Van Edwards: The Cue Cycle (Ask, Blend)",
-   "u": "ask:vve-cue-cycle",
-   "kind": "teacher"
-  },
-  "vukasovic": {
-   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
-   "u": "https://doi.org/10.1037/bul0000017",
-   "kind": "review"
-  },
-  "kessler2005": {
-   "t": "Kessler et al. 2005: Lifetime prevalence and age-of-onset of DSM-IV disorders (Archives of General Psychiatry)",
-   "u": "https://doi.org/10.1001/archpsyc.62.6.593",
-   "kind": "study"
-  },
-  "gross1998": {
-   "t": "Gross 1998: The emerging field of emotion regulation (Review of General Psychology)",
-   "u": "https://doi.org/10.1037/1089-2680.2.3.271",
-   "kind": "review"
-  },
-  "lupien2009": {
-   "t": "Lupien et al. 2009: Effects of stress throughout the lifespan on the brain, behaviour and cognition (Nature Reviews Neuroscience)",
-   "u": "https://doi.org/10.1038/nrn2639",
-   "kind": "review"
-  },
-  "masten": {
-   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
-   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
-   "kind": "review"
-  },
-  "stein": {
-   "t": "Stein & Stein 2008: Social anxiety disorder (The Lancet)",
-   "u": "https://doi.org/10.1016/S0140-6736(08)60488-2",
-   "kind": "review"
-  },
-  "chaplin2013": {
-   "t": "Chaplin & Aldao 2013: Gender differences in emotion expression in children, a meta-analysis (Psychological Bulletin)",
-   "u": "https://doi.org/10.1037/a0030737",
    "kind": "review"
   },
   "mohiyeddini2013": {
@@ -1327,14 +1082,254 @@
    "u": "https://doi.org/10.3109/10253890.2012.707709",
    "kind": "study"
   },
+  "vg-undercurrent": {
+   "t": "Vinh Giang: The undercurrent: hear what they mean (Ask, Blend)",
+   "u": "ask:vg-undercurrent",
+   "kind": "teacher"
+  },
+  "nhs_gad": {
+   "t": "NHS: Generalised anxiety disorder in adults, symptoms",
+   "u": "https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder/symptoms/",
+   "kind": "clinical"
+  },
+  "elfenbein2002": {
+   "t": "Elfenbein & Ambady 2002: Universality and cultural specificity of emotion recognition, a meta-analysis (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.128.2.203",
+   "kind": "review"
+  },
+  "vrij2019": {
+   "t": "Vrij, Hartwig & Granhag 2019: Reading lies, nonverbal communication and deception (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev-psych-010418-103135",
+   "kind": "review"
+  },
+  "kessler2005": {
+   "t": "Kessler et al. 2005: Lifetime prevalence and age-of-onset of DSM-IV disorders (Archives of General Psychiatry)",
+   "u": "https://doi.org/10.1001/archpsyc.62.6.593",
+   "kind": "study"
+  },
+  "vg-m-calm-isnt-universal": {
+   "t": "Vinh Giang: staying calm isn’t always what they need (Ask, Blend)",
+   "u": "ask:vg-m-calm-isnt-universal",
+   "kind": "teacher"
+  },
+  "ch-composure": {
+   "t": "Hughes: Composure: avoid collapse and posturing (Ask, Blend)",
+   "u": "ask:ch-composure",
+   "kind": "teacher"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  },
+  "morris2007": {
+   "t": "Morris et al. 2007: The role of the family context in the development of emotion regulation (Social Development)",
+   "u": "https://doi.org/10.1111/j.1467-9507.2007.00389.x",
+   "kind": "review"
+  },
+  "jamieson2012": {
+   "t": "Jamieson et al. 2012: Mind over matter, reappraising arousal (JEP: General)",
+   "u": "https://doi.org/10.1037/a0025719",
+   "kind": "study"
+  },
+  "ch-nervous-excited": {
+   "t": "Hughes: Nervous = excited (Ask, Blend)",
+   "u": "ask:ch-nervous-excited",
+   "kind": "teacher"
+  },
+  "zaki2013": {
+   "t": "Zaki & Williams 2013: Interpersonal emotion regulation (Emotion)",
+   "u": "https://doi.org/10.1037/a0033839",
+   "kind": "review"
+  },
+  "matsumoto": {
+   "t": "Matsumoto et al. 2008: Mapping expressive differences around the world, display rules (JCCP)",
+   "u": "https://doi.org/10.1177/0022022107311854",
+   "kind": "study"
+  },
+  "brooks2014": {
+   "t": "Brooks 2014: Get excited, reappraising pre-performance anxiety as excitement (JEP: General)",
+   "u": "https://doi.org/10.1037/a0035325",
+   "kind": "study"
+  },
+  "butler2003": {
+   "t": "Butler et al. 2003: The social consequences of expressive suppression (Emotion)",
+   "u": "https://doi.org/10.1037/1528-3542.3.1.48",
+   "kind": "study"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "ch-baseline": {
+   "t": "Hughes: baseline and change (Ask, Blend)",
+   "u": "ask:ch-baseline",
+   "kind": "teacher"
+  },
+  "gross2003": {
+   "t": "Gross & John 2003: Individual differences in two emotion regulation processes (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.85.2.348",
+   "kind": "study"
+  },
+  "chaplin2013": {
+   "t": "Chaplin & Aldao 2013: Gender differences in emotion expression in children, a meta-analysis (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/a0030737",
+   "kind": "review"
+  },
+  "ch-m-incoherence": {
+   "t": "Hughes: When the layers stop matching (Ask, Blend)",
+   "u": "ask:ch-m-incoherence",
+   "kind": "teacher"
+  },
+  "eisenberg": {
+   "t": "Eisenberg, Cumberland & Spinrad 1998: Parental socialization of emotion (Psychological Inquiry)",
+   "u": "https://doi.org/10.1207/s15327965pli0904_1",
+   "kind": "review"
+  },
+  "maslach2016": {
+   "t": "Maslach & Leiter 2016: Understanding the burnout experience (World Psychiatry)",
+   "u": "https://doi.org/10.1002/wps.20311",
+   "kind": "review"
+  },
+  "vve-m-ingroup-reading": {
+   "t": "Van Edwards: You read your own group best (Ask, Blend)",
+   "u": "ask:vve-m-ingroup-reading",
+   "kind": "teacher"
+  },
   "kagan": {
    "t": "Kagan, Reznick & Snidman 1988: Biological bases of childhood shyness (Science)",
    "u": "https://doi.org/10.1126/science.3353713",
    "kind": "study"
   },
+  "nhs_dep": {
+   "t": "NHS: Symptoms of depression in adults",
+   "u": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/",
+   "kind": "clinical"
+  },
+  "degelder2006": {
+   "t": "de Gelder 2006: Towards the neurobiology of emotional body language (Nature Reviews Neuroscience)",
+   "u": "https://doi.org/10.1038/nrn1872",
+   "kind": "review"
+  },
+  "gross1998": {
+   "t": "Gross 1998: The emerging field of emotion regulation (Review of General Psychology)",
+   "u": "https://doi.org/10.1037/1089-2680.2.3.271",
+   "kind": "review"
+  },
+  "nhs_stress": {
+   "t": "NHS: Stress",
+   "u": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/stress/",
+   "kind": "clinical"
+  },
+  "yehuda2018": {
+   "t": "Yehuda & Lehrner 2018: Intergenerational transmission of trauma effects (World Psychiatry)",
+   "u": "https://doi.org/10.1002/wps.20568",
+   "kind": "review"
+  },
+  "russell1980": {
+   "t": "Russell 1980: A circumplex model of affect (JPSP)",
+   "u": "https://doi.org/10.1037/h0077714",
+   "kind": "study"
+  },
+  "tsai2007": {
+   "t": "Tsai 2007: Ideal affect, cultural causes and behavioural consequences (Perspectives on Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1745-6916.2007.00043.x",
+   "kind": "review"
+  },
+  "coan2006": {
+   "t": "Coan, Schaefer & Davidson 2006: Lending a hand, social regulation of the threat response (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2006.01832.x",
+   "kind": "study"
+  },
+  "hazan": {
+   "t": "Hazan & Shaver 1987: Romantic love conceptualised as an attachment process (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.52.3.511",
+   "kind": "study"
+  },
+  "nhs_ptsd": {
+   "t": "NHS: Post-traumatic stress disorder (PTSD) symptoms",
+   "u": "https://www.nhs.uk/mental-health/conditions/post-traumatic-stress-disorder-ptsd/symptoms/",
+   "kind": "clinical"
+  },
+  "taylor2000": {
+   "t": "Taylor et al. 2000: Biobehavioral responses to stress in females, tend-and-befriend (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.107.3.411",
+   "kind": "review"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "vg-calm-pace": {
+   "t": "Vinh Giang: Calm someone by matching, then slowing (Ask, Blend)",
+   "u": "ask:vg-calm-pace",
+   "kind": "teacher"
+  },
+  "carstensen": {
+   "t": "Charles & Carstensen 2010: Social and emotional aging (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.093008.100448",
+   "kind": "review"
+  },
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "heim2001": {
+   "t": "Heim & Nemeroff 2001: The role of childhood trauma in the neurobiology of mood and anxiety disorders (Biological Psychiatry)",
+   "u": "https://doi.org/10.1016/S0006-3223(01)01157-X",
+   "kind": "review"
+  },
+  "vve-m-name-it-precisely": {
+   "t": "Van Edwards: Name the feeling precisely (Ask, Blend)",
+   "u": "ask:vve-m-name-it-precisely",
+   "kind": "teacher"
+  },
+  "lupien2009": {
+   "t": "Lupien et al. 2009: Effects of stress throughout the lifespan on the brain, behaviour and cognition (Nature Reviews Neuroscience)",
+   "u": "https://doi.org/10.1038/nrn2639",
+   "kind": "review"
+  },
   "dickerson2004": {
    "t": "Dickerson & Kemeny 2004: Acute stressors and cortisol responses, a meta-analysis (Psychological Bulletin)",
    "u": "https://doi.org/10.1037/0033-2909.130.3.355",
+   "kind": "review"
+  },
+  "vve-calm": {
+   "t": "Van Edwards: Calm someone down by naming, not suppressing (Ask, Blend)",
+   "u": "ask:vve-calm",
+   "kind": "teacher"
+  },
+  "mcewen1998": {
+   "t": "McEwen 1998: Protective and damaging effects of stress mediators (NEJM)",
+   "u": "https://doi.org/10.1056/NEJM199801153380307",
+   "kind": "review"
+  },
+  "ch-move-slower": {
+   "t": "Hughes: Move slower than the room (Ask, Blend)",
+   "u": "ask:ch-move-slower",
+   "kind": "teacher"
+  },
+  "gilbert": {
+   "t": "Gilbert & Malone 1995: The correspondence bias (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.117.1.21",
+   "kind": "review"
+  },
+  "barrett": {
+   "t": "Barrett et al. 2019: Emotional expressions reconsidered (Psychological Science in the Public Interest)",
+   "u": "https://doi.org/10.1177/1529100619832930",
+   "kind": "review"
+  },
+  "ostracism": {
+   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
    "kind": "review"
   }
  },

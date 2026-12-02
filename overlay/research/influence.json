@@ -1,0 +1,1125 @@
+{
+ "slug": "influence",
+ "short": "Influence (defensive)",
+ "title": "Spotting influence, pressure and manipulation",
+ "group": "Conversation",
+ "kicker": "Research",
+ "added": "2026-12-02",
+ "updated": "2026-12-02",
+ "asked": "Cyrus asked on 2 Dec 2026 (t59u) for deep research, including background, on everything already on Read the Room. Defensive only, per Read the Room’s rules.",
+ "summary": "How to notice pressure tactics, scams, gaslighting and coercive control, and how to protect yourself and others. Defensive only: this page explains what to watch for and how to respond, never how to do it. The short answer: everyone is open to influence, knowing the common tactics and slowing down are the best protection, and patterns of control are about the relationship, not one moment.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "Five things to carry.",
+   "items": [
+    {
+     "id": "s1",
+     "text": "Social influence often works through a few shared pressures: wanting to be consistent, to like and be liked, to follow others, to respect authority, and to grab scarce things.",
+     "tie": "Knowing these helps you notice when you’re being pushed.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "influence"
+     ],
+     "src": [
+      "cialdini2004"
+     ]
+    },
+    {
+     "id": "s2",
+     "text": "People are hardest to sway when they are motivated and able to think a message through. Rushed, tired or distracted people rely on shortcuts.",
+     "tie": "When you feel rushed, slow down. That’s your best defence.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "influence",
+      "stress"
+     ],
+     "src": [
+      "petty1986"
+     ]
+    },
+    {
+     "id": "s3",
+     "text": "People build up “persuasion knowledge” over time and use it to spot and resist tactics.",
+     "tie": "Learning the tactics protects you.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "influence"
+     ],
+     "src": [
+      "friestad1994"
+     ]
+    },
+    {
+     "id": "s4",
+     "text": "Warning people about misleading tactics in advance (inoculation) made them more resistant to misinformation.",
+     "tie": "Pre-warning works. Share what you know with people you care about.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "influence"
+     ],
+     "src": [
+      "vanderlinden2017",
+      "roozenbeek2019"
+     ]
+    },
+    {
+     "id": "s5",
+     "text": "Read the Room leaves out covert and coercive techniques, such as steering people by their needs or fears, because they fail the sincerity test.",
+     "tie": "If a technique only works when the other person doesn’t know, don’t use it.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "influence"
+     ],
+     "src": [
+      "lo-overview",
+      "all-sincerity",
+      "lo-needs-steering"
+     ],
+     "who": "Read the Room"
+    }
+   ]
+  },
+  {
+   "id": "spot",
+   "title": "Red flags to notice",
+   "blurb": "What research says, for protection.",
+   "items": [
+    {
+     "id": "f1",
+     "text": "Pressure to decide now, “only today”, limited stock: scarcity raises how much people want something.",
+     "tie": "Urgency is a red flag. Say “I’ll think about it.”",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "influence",
+      "stress"
+     ],
+     "src": [
+      "lynn1991",
+      "lo-scarcity"
+     ],
+     "who": "Research, Read the Room"
+    },
+    {
+     "id": "f2",
+     "text": "A small request followed by a bigger one (foot in the door) increases compliance.",
+     "tie": "Notice when small yeses are leading somewhere bigger.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "influence"
+     ],
+     "src": [
+      "burger1999"
+     ]
+    },
+    {
+     "id": "f3",
+     "text": "People obeyed authority to a disturbing degree in Milgram’s studies.",
+     "tie": "Uniforms, titles and confident tone aren’t proof of legitimacy.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "influence"
+     ],
+     "src": [
+      "milgram1963",
+      "bickman1974"
+     ]
+    },
+    {
+     "id": "f4",
+     "text": "People conformed to a clearly wrong group answer in about a third of trials in Asch’s studies.",
+     "tie": "“Everyone’s doing it” is pressure, not evidence.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "influence"
+     ],
+     "src": [
+      "asch1956"
+     ]
+    },
+    {
+     "id": "f5",
+     "text": "Romance scams follow stages: an ideal profile, grooming with attention and affection, a crisis, then requests for money.",
+     "tie": "Love plus a money request from someone you haven’t met is a red flag. Report it to Action Fraud.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "influence",
+      "care"
+     ],
+     "src": [
+      "whitty2013",
+      "actionfraud"
+     ]
+    },
+    {
+     "id": "f6",
+     "text": "People vary in susceptibility to persuasion, and those more susceptible were more likely to fall for scams.",
+     "tie": "Anyone can be targeted. Know your weak spots.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "influence",
+      "personality"
+     ],
+     "src": [
+      "modic2018"
+     ]
+    },
+    {
+     "id": "f7",
+     "text": "Gaslighting makes someone doubt their own perceptions and often draws on inequalities of power, such as gender.",
+     "tie": "If you keep doubting your memory around one person, trust that signal and talk to someone outside it.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "influence",
+      "care"
+     ],
+     "src": [
+      "sweet2019"
+     ]
+    },
+    {
+     "id": "f8",
+     "text": "Controlling or coercive behaviour in an intimate or family relationship is a crime in England and Wales.",
+     "tie": "Isolation, monitoring, controlling money and threats are abuse. Help is available.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "influence",
+      "care",
+      "conflict"
+     ],
+     "src": [
+      "uk_s76",
+      "nhs_dv"
+     ],
+     "care": "urgent"
+    }
+   ]
+  },
+  {
+   "id": "who",
+   "title": "Who manipulates?",
+   "blurb": "What research says, carefully.",
+   "items": [
+    {
+     "id": "w1",
+     "text": "Dark traits (narcissism, Machiavellianism, psychopathy) exist on a spectrum in ordinary people.",
+     "tie": "Look at patterns of behaviour over time, not labels.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "influence",
+      "personality"
+     ],
+     "src": [
+      "paulhus2002"
+     ]
+    },
+    {
+     "id": "w2",
+     "text": "Narcissists are often charming at first sight, which fades over time.",
+     "tie": "Early charm alone isn’t trust.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "influence",
+      "impressions"
+     ],
+     "src": [
+      "back2010n"
+     ]
+    },
+    {
+     "id": "w3",
+     "text": "Hughes asks three questions before influencing anyone, testing whether it serves them.",
+     "tie": "Apply the same test to people influencing you.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "influence"
+     ],
+     "src": [
+      "ch-m-ethics-three"
+     ],
+     "who": "Chase Hughes"
+    }
+   ]
+  },
+  {
+   "id": "bias",
+   "title": "Biases to avoid",
+   "blurb": "Where reads go wrong.",
+   "items": [
+    {
+     "id": "b1",
+     "text": "People see bias in others much more readily than in themselves (the bias blind spot).",
+     "tie": "Assume you’re open to it too.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "influence"
+     ],
+     "src": [
+      "pronin2002"
+     ]
+    },
+    {
+     "id": "b2",
+     "text": "Labelling ordinary persuasion as “manipulation” can damage relationships.",
+     "tie": "Persuasion is normal. Manipulation hides intent or works against your interests.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "influence"
+     ],
+     "src": [
+      "all-sincerity"
+     ],
+     "who": "Read the Room"
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "Protecting yourself and others",
+   "blurb": "What to do.",
+   "items": [
+    {
+     "id": "k1",
+     "text": "Slow down, take time to think, and talk to someone you trust before big decisions.",
+     "tie": "Distance breaks pressure.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "influence"
+     ],
+     "src": [
+      "petty1986"
+     ]
+    },
+    {
+     "id": "k2",
+     "text": "Report fraud to Action Fraud.",
+     "tie": "Reporting helps you and others.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "influence",
+      "care"
+     ],
+     "src": [
+      "actionfraud"
+     ]
+    },
+    {
+     "id": "k3",
+     "text": "If someone is controlling, isolating or threatening, NHS guidance lists support services. In danger, call 999.",
+     "tie": "Never confront an abuser for someone. Signpost support.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "influence",
+      "care"
+     ],
+     "src": [
+      "nhs_dv"
+     ],
+     "care": "urgent"
+    },
+    {
+     "id": "k4",
+     "text": "Vinh Giang teaches pausing and clarifying before answering when put on the spot.",
+     "tie": "A pause is your right.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "influence",
+      "voice"
+     ],
+     "src": [
+      "vg-m-pause-clarify"
+     ],
+     "who": "Vinh Giang"
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "What shapes how open someone is to pressure: personality, approval needs, belonging, era, loneliness, work and health. Hypotheses to listen for, never labels.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Susceptibility has a personality part.",
+     "read": "A hypothesis to listen for: some people are more trusting by nature.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bf1",
+       "text": "Traits like agreeableness are about 40% heritable.",
+       "tie": "Trusting people may need extra protection.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "influence",
+        "personality"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      },
+      {
+       "id": "bf2",
+       "text": "People vary in persuasion susceptibility.",
+       "tie": "Know your weak spots.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "influence",
+        "personality"
+       ],
+       "src": [
+        "modic2018"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "Home shapes approval-seeking.",
+     "read": "A hypothesis to listen for: people who needed approval at home may be easier to pressure.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bh1",
+       "text": "Parents’ conditional regard is linked with approval-seeking and fragile self-worth.",
+       "tie": "People-pleasers can be targets. Be gentle.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "influence",
+        "needs"
+       ],
+       "src": [
+        "assor"
+       ]
+      },
+      {
+       "id": "bh2",
+       "text": "Contingent self-worth makes people sensitive to others’ approval.",
+       "tie": "Approval needs can be exploited.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "influence",
+        "needs"
+       ],
+       "src": [
+        "crocker"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "Attachment shapes vulnerability in relationships.",
+     "read": "A hypothesis to listen for: anxious attachment can make leaving harder.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "ba1",
+       "text": "Attachment styles shape closeness.",
+       "tie": "Some people fear abandonment more.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "influence"
+       ],
+       "src": [
+        "hazan"
+       ]
+      },
+      {
+       "id": "ba2",
+       "text": "No study I found links attachment directly to scam risk.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "influence"
+       ],
+       "src": [
+        "fraley"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "Birth order doesn’t shape personality.",
+     "read": "A hypothesis to listen for: none.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bs1",
+       "text": "No meaningful birth-order effect.",
+       "tie": "Ignore.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      },
+      {
+       "id": "bs2",
+       "text": "No research I found links siblings to susceptibility.",
+       "tie": "A gap.",
+       "stream": "main",
+       "strength": "none",
+       "pc": [
+        "influence"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Punitive homes teach hiding.",
+     "read": "A hypothesis to listen for: very little.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bc1",
+       "text": "Children in punitive environments lied more.",
+       "tie": "Fear shapes behaviour.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "influence",
+        "deception"
+       ],
+       "src": [
+        "talwar2011"
+       ]
+      },
+      {
+       "id": "bc2",
+       "text": "Parents lying to children is linked with later adjustment problems.",
+       "tie": "Trust lessons start early.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "influence",
+        "deception"
+       ],
+       "src": [
+        "setoh2020"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "Peer pressure peaks in adolescence.",
+     "read": "A hypothesis to listen for: conformity is human.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bsc1",
+       "text": "People conform to group pressure.",
+       "tie": "Everyone feels it.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "influence"
+       ],
+       "src": [
+        "asch1956"
+       ]
+      },
+      {
+       "id": "bsc2",
+       "text": "Exclusion threatens belonging, which can drive conformity.",
+       "tie": "Fear of exclusion is powerful.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "influence",
+        "needs"
+       ],
+       "src": [
+        "ostracism"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Peers can pressure.",
+     "read": "A hypothesis to listen for: group pressure explains a lot.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bp1",
+       "text": "Conformity is common.",
+       "tie": "Group pressure is real.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "influence"
+       ],
+       "src": [
+        "asch1956"
+       ]
+      },
+      {
+       "id": "bp2",
+       "text": "Need to belong is fundamental.",
+       "tie": "Belonging can be exploited.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "influence",
+        "needs"
+       ],
+       "src": [
+        "belong"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Culture shapes influence norms.",
+     "read": "A hypothesis to listen for: deference may be respect.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bcu1",
+       "text": "Cultures differ in independent vs interdependent selves.",
+       "tie": "Deference may be cultural.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "influence",
+        "background"
+       ],
+       "src": [
+        "markus"
+       ]
+      },
+      {
+       "id": "bcu2",
+       "text": "Gaslighting draws on social inequalities like gender.",
+       "tie": "Power imbalances matter.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "influence",
+        "background"
+       ],
+       "src": [
+        "sweet2019"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "Online life brings new scams and misinformation.",
+     "read": "A hypothesis to listen for: everyone is exposed.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "be1",
+       "text": "Inoculation games build resistance to online misinformation.",
+       "tie": "Practice spotting fake news.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "influence"
+       ],
+       "src": [
+        "roozenbeek2019"
+       ]
+      },
+      {
+       "id": "be2",
+       "text": "Romance scams thrive online.",
+       "tie": "Be wary of online-only relationships asking for money.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "influence"
+       ],
+       "src": [
+        "whitty2013"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Handle with care. Loneliness and loss raise risk.",
+     "read": "A hypothesis to listen for: lonely or grieving people may be targeted.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bl1",
+       "text": "Loneliness affects health and decisions.",
+       "tie": "Check in on lonely people.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "influence",
+        "care"
+       ],
+       "src": [
+        "hawkley2010"
+       ]
+      },
+      {
+       "id": "bl2",
+       "text": "Most people are resilient.",
+       "tie": "Don’t assume vulnerability.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "influence"
+       ],
+       "src": [
+        "bonanno2004"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Work hierarchies bring authority pressure.",
+     "read": "A hypothesis to listen for: obedience at work is common.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bw1",
+       "text": "People obey authority strongly.",
+       "tie": "Question orders that feel wrong.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "influence"
+       ],
+       "src": [
+        "milgram1963"
+       ]
+      },
+      {
+       "id": "bw2",
+       "text": "Uniforms increase compliance.",
+       "tie": "Check credentials.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "influence",
+        "appearance"
+       ],
+       "src": [
+        "bickman1974"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "Age and health affect risk.",
+     "read": "A hypothesis to listen for: older or ill people may be targeted.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bst1",
+       "text": "Dementia affects judgement.",
+       "tie": "Protect people with memory problems. Suggest a GP if new.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "influence",
+        "care"
+       ],
+       "src": [
+        "nhs_dementia"
+       ],
+       "care": "gp"
+      },
+      {
+       "id": "bst2",
+       "text": "Loneliness in older people is common.",
+       "tie": "Connection protects.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "influence",
+        "care"
+       ],
+       "src": [
+        "nhs_lonely_old"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Patterns of control can repeat.",
+     "read": "A hypothesis to listen for: hold lightly.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bi1",
+       "text": "Parental conflict affects children.",
+       "tie": "Patterns can pass on.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "influence",
+        "background"
+       ],
+       "src": [
+        "grych1990"
+       ]
+      },
+      {
+       "id": "bi2",
+       "text": "Adverse childhood experiences are common and linked to later health.",
+       "tie": "Never read someone’s history.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "influence",
+        "care"
+       ],
+       "src": [
+        "felitti"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "Knowledge and connection protect.",
+     "read": "A hypothesis to listen for: informed, connected people resist better.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "br1",
+       "text": "Inoculation builds resistance.",
+       "tie": "Knowing tactics protects.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "influence"
+       ],
+       "src": [
+        "vanderlinden2017"
+       ]
+      },
+      {
+       "id": "br2",
+       "text": "Social relationships protect health.",
+       "tie": "Connection is protection.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "influence",
+        "care"
+       ],
+       "src": [
+        "holt"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-ask",
+   "label": "Ask · Blend",
+   "what": "Teachers only, so a “See also” link. Its “What Read the Room leaves out” notes explain the excluded techniques.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "blend"
+   },
+   "anchor": "#blendPane .lede"
+  },
+  {
+   "id": "x-talk",
+   "label": "Talk · goals",
+   "what": "Hughes only, so a “See also” link above the goal playbooks.",
+   "mode": "link",
+   "go": {
+    "tab": "talk"
+   },
+   "anchor": "#goalList"
+  },
+  {
+   "id": "x-people",
+   "label": "People categories",
+   "what": "Points tagged mainly Spotting influence, Care, Needs and Personality.",
+   "mode": "content",
+   "go": {
+    "scroll": "rs-pc"
+   }
+  },
+  {
+   "id": "x-peopletab",
+   "label": "People · saved people",
+   "what": "A “See also” link: note red flags as patterns over time.",
+   "mode": "link",
+   "go": {
+    "tab": "people"
+   },
+   "anchor": "#tab-people .caveat"
+  }
+ ],
+ "gaps": [
+  "Defensive only: no covert or coercive techniques are described here, by design.",
+  "Little research links family background directly to scam risk."
+ ],
+ "sources": {
+  "actionfraud": {
+   "t": "Action Fraud: the UK’s national reporting centre for fraud and cyber crime",
+   "u": "https://www.actionfraud.police.uk/",
+   "kind": "web"
+  },
+  "vanderlinden2017": {
+   "t": "van der Linden et al. 2017: Inoculating the public against misinformation about climate change (Global Challenges)",
+   "u": "https://doi.org/10.1002/gch2.201600008",
+   "kind": "study"
+  },
+  "setoh2020": {
+   "t": "Setoh et al. 2020: Parenting by lying in childhood and adult outcomes (J Experimental Child Psychology)",
+   "u": "https://doi.org/10.1016/j.jecp.2019.104680",
+   "kind": "study"
+  },
+  "hawkley2010": {
+   "t": "Hawkley & Cacioppo 2010: Loneliness matters (Annals of Behavioral Medicine)",
+   "u": "https://doi.org/10.1007/s12160-010-9210-8",
+   "kind": "review"
+  },
+  "assor": {
+   "t": "Assor, Roth & Deci 2004: The emotional costs of parents’ conditional regard (Journal of Personality)",
+   "u": "https://doi.org/10.1111/j.0022-3506.2004.00256.x",
+   "kind": "study"
+  },
+  "paulhus2002": {
+   "t": "Paulhus & Williams 2002: The Dark Triad of personality (J Research in Personality)",
+   "u": "https://doi.org/10.1016/S0092-6566(02)00505-6",
+   "kind": "study"
+  },
+  "pronin2002": {
+   "t": "Pronin, Lin & Ross 2002: The bias blind spot (PSPB)",
+   "u": "https://doi.org/10.1177/0146167202286008",
+   "kind": "study"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  },
+  "nhs_lonely_old": {
+   "t": "NHS: Loneliness in older people",
+   "u": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/loneliness-in-older-people/",
+   "kind": "clinical"
+  },
+  "nhs_dv": {
+   "t": "NHS: Getting help for domestic violence and abuse",
+   "u": "https://www.nhs.uk/live-well/getting-help-for-domestic-violence/",
+   "kind": "clinical"
+  },
+  "asch1956": {
+   "t": "Asch 1956: Studies of independence and conformity (Psychological Monographs)",
+   "u": "https://doi.org/10.1037/h0093718",
+   "kind": "study"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "burger1999": {
+   "t": "Burger 1999: The foot-in-the-door compliance procedure, a multiple-process analysis and review (PSPR)",
+   "u": "https://doi.org/10.1207/s15327957pspr0304_2",
+   "kind": "review"
+  },
+  "crocker": {
+   "t": "Crocker & Wolfe 2001: Contingencies of self-worth (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.108.3.593",
+   "kind": "review"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "markus": {
+   "t": "Markus & Kitayama 1991: Culture and the self (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.98.2.224",
+   "kind": "review"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "bickman1974": {
+   "t": "Bickman 1974: The social power of a uniform (J Applied Social Psychology)",
+   "u": "https://doi.org/10.1111/j.1559-1816.1974.tb02807.x",
+   "kind": "study"
+  },
+  "uk_s76": {
+   "t": "UK law: Serious Crime Act 2015, section 76, controlling or coercive behaviour",
+   "u": "https://www.legislation.gov.uk/ukpga/2015/9/section/76",
+   "kind": "web"
+  },
+  "lo-needs-steering": {
+   "t": "Read the Room: using needs to steer people (left out) (Ask, Blend)",
+   "u": "ask:lo-needs-steering",
+   "kind": "teacher"
+  },
+  "lo-overview": {
+   "t": "Hughes: What Read the Room leaves out (Ask, Blend)",
+   "u": "ask:lo-overview",
+   "kind": "teacher"
+  },
+  "felitti": {
+   "t": "Felitti et al. 1998: Adverse childhood experiences and adult health, the ACE study",
+   "u": "https://doi.org/10.1016/S0749-3797(98)00017-8",
+   "kind": "study"
+  },
+  "holt": {
+   "t": "Holt-Lunstad, Smith & Layton 2010: Social relationships and mortality risk (meta-analysis)",
+   "u": "https://doi.org/10.1371/journal.pmed.1000316",
+   "kind": "review"
+  },
+  "ostracism": {
+   "t": "Williams 2007: Ostracism (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.58.110405.085641",
+   "kind": "review"
+  },
+  "friestad1994": {
+   "t": "Friestad & Wright 1994: The persuasion knowledge model (J Consumer Research)",
+   "u": "https://doi.org/10.1086/209380",
+   "kind": "review"
+  },
+  "belong": {
+   "t": "Baumeister & Leary 1995: The need to belong (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.117.3.497",
+   "kind": "review"
+  },
+  "milgram1963": {
+   "t": "Milgram 1963: Behavioural study of obedience (J Abnormal and Social Psychology)",
+   "u": "https://doi.org/10.1037/h0040525",
+   "kind": "study"
+  },
+  "petty1986": {
+   "t": "Petty & Cacioppo 1986: The elaboration likelihood model of persuasion (Advances in Experimental Social Psychology)",
+   "u": "https://doi.org/10.1016/S0065-2601(08)60214-2",
+   "kind": "review"
+  },
+  "all-sincerity": {
+   "t": "Read the Room: the sincerity test (Ask, Blend)",
+   "u": "ask:all-sincerity",
+   "kind": "teacher"
+  },
+  "whitty2013": {
+   "t": "Whitty 2013: The scammers persuasive techniques model, romance scams (British J Criminology)",
+   "u": "https://doi.org/10.1093/bjc/azt009",
+   "kind": "study"
+  },
+  "vg-m-pause-clarify": {
+   "t": "Vinh Giang: Pause, clarify, then answer slowly (Ask, Blend)",
+   "u": "ask:vg-m-pause-clarify",
+   "kind": "teacher"
+  },
+  "roozenbeek2019": {
+   "t": "Roozenbeek & van der Linden 2019: A fake news game confers psychological resistance against online misinformation (Palgrave Communications)",
+   "u": "https://doi.org/10.1057/s41599-019-0279-9",
+   "kind": "study"
+  },
+  "hazan": {
+   "t": "Hazan & Shaver 1987: Romantic love conceptualised as an attachment process (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.52.3.511",
+   "kind": "study"
+  },
+  "lo-scarcity": {
+   "t": "Hughes: Scarcity, fear and strategic absence (left out) (Ask, Blend)",
+   "u": "ask:lo-scarcity",
+   "kind": "teacher"
+  },
+  "cialdini2004": {
+   "t": "Cialdini & Goldstein 2004: Social influence, compliance and conformity (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.55.090902.142015",
+   "kind": "review"
+  },
+  "back2010n": {
+   "t": "Back, Schmukle & Egloff 2010: Why are narcissists so charming at first sight? (JPSP)",
+   "u": "https://doi.org/10.1037/a0016338",
+   "kind": "study"
+  },
+  "lynn1991": {
+   "t": "Lynn 1991: Scarcity effects on value, a quantitative review of the commodity theory literature (Psychology & Marketing)",
+   "u": "https://doi.org/10.1002/mar.4220080105",
+   "kind": "review"
+  },
+  "ch-m-ethics-three": {
+   "t": "Hughes: Three questions before you influence anyone (Ask, Blend)",
+   "u": "ask:ch-m-ethics-three",
+   "kind": "teacher"
+  },
+  "talwar2011": {
+   "t": "Talwar & Lee 2011: A punitive environment fosters children’s dishonesty (Child Development)",
+   "u": "https://doi.org/10.1111/j.1467-8624.2011.01663.x",
+   "kind": "study"
+  },
+  "modic2018": {
+   "t": "Modic, Anderson & Palomäki 2018: A susceptibility-to-persuasion scale (PLoS ONE)",
+   "u": "https://doi.org/10.1371/journal.pone.0194119",
+   "kind": "study"
+  },
+  "nhs_dementia": {
+   "t": "NHS: Symptoms of dementia",
+   "u": "https://www.nhs.uk/conditions/dementia/symptoms-and-diagnosis/symptoms/",
+   "kind": "clinical"
+  },
+  "sweet2019": {
+   "t": "Sweet 2019: The sociology of gaslighting (American Sociological Review)",
+   "u": "https://doi.org/10.1177/0003122419874843",
+   "kind": "study"
+  },
+  "grych1990": {
+   "t": "Grych & Fincham 1990: Marital conflict and children’s adjustment, a cognitive-contextual framework (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.108.2.267",
+   "kind": "review"
+  }
+ },
+ "order": 160
+}
