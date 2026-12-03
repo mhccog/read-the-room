@@ -22,9 +22,9 @@ $('#drill').innerHTML=`<b>Today's drill</b> · ${esc(BO.drills[day%BO.drills.len
 function renderGroups(){
   $('#groups').innerHTML=BO.profileGroups.map((g,i)=>{
     const n=g.chips.filter(c=>sel.has(c.id)).length;
-    return `<details class="group" ${i===0||n?'open':''}><summary>${esc(g.title)}<span class="count">${n?n+' picked':'tap ▸'}</span></summary>
+    return `<details class="group" id="pg-${g.id}" ${i===0||n?'open':''}><summary>${esc(g.title)}<span class="count">${n?n+' picked':'tap ▸'}</span></summary>
     <div class="hint">${esc(g.hint)}</div>
-    <div class="chips">${g.chips.map(c=>`<button class="chip ${c.good?'good':(c.s.stress?'bad':'')} ${sel.has(c.id)?'on':''}" data-chip="${c.id}">${esc(c.l)}</button>`).join('')}</div></details>`}).join('');
+    <div class="chips">${g.chips.map(c=>`<button class="chip ${c.good?'good':(c.s.stress?'bad':'')} ${sel.has(c.id)?'on':''}" data-chip="${c.id}" id="chip-${c.id}">${esc(c.l)}</button>`).join('')}</div></details>`}).join('');
   $$('[data-chip]').forEach(b=>b.onclick=()=>{const id=b.dataset.chip;sel.has(id)?sel.delete(id):sel.add(id);b.classList.toggle('on');localStorage.setItem(CUR,JSON.stringify([...sel]));
     const g=b.closest('.group'),n=g.querySelectorAll('.chip.on').length;g.querySelector('.count').textContent=n?n+' picked':'tap ▸';renderCard()});
 }
@@ -123,7 +123,7 @@ function renderCues(){
   const q=$('#cueSearch').value.toLowerCase().trim();
   const list=BO.cues.filter(c=>(region==='All'||c.r===region)&&(!q||(c.n+' '+c.m+' '+c.r).toLowerCase().includes(q)));
   $('#cueList').innerHTML=`<div class="legend">${lvl.map((l,i)=>`<span><i class="dot s${i}"></i>${l}${i?' stress':''}</span>`).join('')}</div>`+
-   (list.map(c=>`<div class="cue"><i class="dot s${c.s}"></i><div><b>${esc(c.n)}</b><div class="m">${esc(c.m)}</div><div class="ref">${esc(c.r)} · ${lvl[c.s]}${c.s?' stress':''}${c.drs?` · rated ${c.drs}/4 on the book's deception scale`:''} · ${c.y?`<a href="https://www.youtube.com/watch?v=${esc(c.y)}&t=${c.yt||1}" target="_blank" rel="noopener">Hughes video</a>`:'p. '+esc(c.p)}</div>${cueActs(c)}</div></div>`).join('')||'<div class="empty">No cues match.</div>');
+   (list.map(c=>`<div class="cue" id="cue-${c.n.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}"><i class="dot s${c.s}"></i><div><b>${esc(c.n)}</b><div class="m">${esc(c.m)}</div><div class="ref">${esc(c.r)} · ${lvl[c.s]}${c.s?' stress':''}${c.drs?` · rated ${c.drs}/4 on the book's deception scale`:''} · ${c.y?`<a href="https://www.youtube.com/watch?v=${esc(c.y)}&t=${c.yt||1}" target="_blank" rel="noopener">Hughes video</a>`:'p. '+esc(c.p)}</div>${cueActs(c)}</div></div>`).join('')||'<div class="empty">No cues match.</div>');
   figList=list.filter(c=>has3d(c)||hasPhoto(c)).map(c=>BO.cues.indexOf(c));
   $$('[data-fig]').forEach(b=>b.onclick=()=>openFig(+b.dataset.fig,'3d'));
   $$('[data-photo]').forEach(b=>b.onclick=()=>openFig(+b.dataset.photo,'photo'));
@@ -216,14 +216,14 @@ function closeFig(fromPop){const el=$('#fig');if(!el||!el.classList.contains('op
 $('#cueSearch').oninput=renderCues;
 
 /* ---------- talk ---------- */
-function acc(sum,inner){return `<details class="acc"><summary>${sum}</summary><div class="in">${inner}</div></details>`}
+function acc(sum,inner,id){return `<details class="acc"${id?` id="${id}"`:''}><summary>${sum}</summary><div class="in">${inner}</div></details>`}
 function renderTalk(){
-  $('#goalList').innerHTML=BO.goals.map(g=>acc(`${g.e} ${esc(g.t)}`,`<ol>${g.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><div class="caveat">pp. ${esc(g.p)}</div>`)).join('');
-  $('#needList').innerHTML=Object.values(BO.needs).map(x=>acc(`${x.emoji} ${esc(x.name)} <small>${esc(x.tier)}</small>`,
-    `<div class="q">${esc(x.q)}</div><b>Signs</b><ul>${x.signs.map(s=>`<li>${esc(s)}</li>`).join('')}</ul><b>Give them:</b> ${esc(x.give)}<br><b>Fear:</b> ${esc(x.fear)}<br>${x.say.map(copyBtn).join('')}<b>Avoid</b><ul>${x.avoid.map(s=>`<li>${esc(s)}</li>`).join('')}</ul><b>Asking:</b> ${esc(x.ask)}<div class="caveat">p. ${x.p}</div>`)).join('');
-  $('#decList').innerHTML=Object.values(BO.decisions).map(x=>acc(`${x.emoji} ${esc(x.name)}`,`<div class="q">${esc(x.q)}</div><b>Signs</b><ul>${x.signs.map(s=>`<li>${esc(s)}</li>`).join('')}</ul><b>Frame:</b> ${esc(x.frame)}${x.lines.map(copyBtn).join('')}<div class="caveat">p. ${x.p}</div>`)).join('');
-  $('#valList').innerHTML=Object.values(BO.values).map(x=>acc(`${x.emoji} ${esc(x.name)}`,`<div class="q">You'll hear: ${esc(x.hear)}</div>${esc(x.tie)}<div class="caveat">pp. 386–389</div>`)).join('');
-  $('#animalList').innerHTML=acc('🐾 The 8 conflict animals',`<p class="caveat">How people protect themselves under pressure (p. 284). Spot theirs and meet the fear underneath.</p><ul>${BO.animals.map(a=>`<li>${a.e} <b>${esc(a.n)}</b>: ${esc(a.m)}</li>`).join('')}</ul>`);
+  $('#goalList').innerHTML=BO.goals.map(g=>acc(`${g.e} ${esc(g.t)}`,`<ol>${g.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><div class="caveat">pp. ${esc(g.p)}</div>`,'talk-goal-'+g.id)).join('');
+  $('#needList').innerHTML=Object.entries(BO.needs).map(([k,x])=>acc(`${x.emoji} ${esc(x.name)} <small>${esc(x.tier)}</small>`,
+    `<div class="q">${esc(x.q)}</div><b>Signs</b><ul>${x.signs.map(s=>`<li>${esc(s)}</li>`).join('')}</ul><b>Give them:</b> ${esc(x.give)}<br><b>Fear:</b> ${esc(x.fear)}<br>${x.say.map(copyBtn).join('')}<b>Avoid</b><ul>${x.avoid.map(s=>`<li>${esc(s)}</li>`).join('')}</ul><b>Asking:</b> ${esc(x.ask)}<div class="caveat">p. ${x.p}</div>`,'talk-need-'+k)).join('');
+  $('#decList').innerHTML=Object.entries(BO.decisions).map(([k,x])=>acc(`${x.emoji} ${esc(x.name)}`,`<div class="q">${esc(x.q)}</div><b>Signs</b><ul>${x.signs.map(s=>`<li>${esc(s)}</li>`).join('')}</ul><b>Frame:</b> ${esc(x.frame)}${x.lines.map(copyBtn).join('')}<div class="caveat">p. ${x.p}</div>`,'talk-dec-'+k)).join('');
+  $('#valList').innerHTML=Object.entries(BO.values).map(([k,x])=>acc(`${x.emoji} ${esc(x.name)}`,`<div class="q">You'll hear: ${esc(x.hear)}</div>${esc(x.tie)}<div class="caveat">pp. 386–389</div>`,'talk-val-'+k)).join('');
+  $('#animalList').innerHTML=acc('🐾 The 8 conflict animals',`<p class="caveat">How people protect themselves under pressure (p. 284). Spot theirs and meet the fear underneath.</p><ul>${BO.animals.map(a=>`<li>${a.e} <b>${esc(a.n)}</b>: ${esc(a.m)}</li>`).join('')}</ul>`,'talk-animals');
 }
 
 /* ---------- about ---------- */

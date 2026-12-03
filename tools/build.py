@@ -51,6 +51,27 @@ a = sub(a, "const h=location.hash.slice(1);if(['profile','cues','talk','ask','wa
 a = sub(a, "if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});",
         "if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});", where=W)
 a = sub(a, "Everything works except playing Watch videos.", "Everything works except playing Watch videos.", where=W)
+# Deep-link ids so site-wide search can jump to a cue, chip or Talk section
+a = sub(a, 'list.map(c=>`<div class="cue"><i class="dot s${c.s}"></i>',
+        'list.map(c=>`<div class="cue" id="cue-${c.n.toLowerCase().replace(/[^a-z0-9]+/g,\'-\').replace(/^-|-$/g,\'\')}"><i class="dot s${c.s}"></i>', where=W)
+a = sub(a, 'return `<details class="group" ${i===0||n?\'open\':\'\'}><summary>${esc(g.title)}',
+        'return `<details class="group" id="pg-${g.id}" ${i===0||n?\'open\':\'\'}><summary>${esc(g.title)}', where=W)
+a = sub(a, 'data-chip="${c.id}">${esc(c.l)}', 'data-chip="${c.id}" id="chip-${c.id}">${esc(c.l)}', where=W)
+a = sub(a, 'function acc(sum,inner){return `<details class="acc"><summary>${sum}</summary><div class="in">${inner}</div></details>`}',
+        'function acc(sum,inner,id){return `<details class="acc"${id?` id="${id}"`:\'\'}><summary>${sum}</summary><div class="in">${inner}</div></details>`}', where=W)
+a = sub(a, "$('#goalList').innerHTML=BO.goals.map(g=>acc(`${g.e} ${esc(g.t)}`,`<ol>${g.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><div class=\"caveat\">pp. ${esc(g.p)}</div>`)).join('');",
+        "$('#goalList').innerHTML=BO.goals.map(g=>acc(`${g.e} ${esc(g.t)}`,`<ol>${g.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><div class=\"caveat\">pp. ${esc(g.p)}</div>`,'talk-goal-'+g.id)).join('');", where=W)
+a = sub(a, "$('#needList').innerHTML=Object.values(BO.needs).map(x=>acc(`${x.emoji} ${esc(x.name)} <small>${esc(x.tier)}</small>`,",
+        "$('#needList').innerHTML=Object.entries(BO.needs).map(([k,x])=>acc(`${x.emoji} ${esc(x.name)} <small>${esc(x.tier)}</small>`,", where=W)
+a = sub(a, "<b>Asking:</b> ${esc(x.ask)}<div class=\"caveat\">p. ${x.p}</div>`)).join('');",
+        "<b>Asking:</b> ${esc(x.ask)}<div class=\"caveat\">p. ${x.p}</div>`,'talk-need-'+k)).join('');", where=W)
+a = sub(a, "$('#decList').innerHTML=Object.values(BO.decisions).map(x=>acc(`${x.emoji} ${esc(x.name)}`,`<div class=\"q\">${esc(x.q)}</div><b>Signs</b><ul>${x.signs.map(s=>`<li>${esc(s)}</li>`).join('')}</ul><b>Frame:</b> ${esc(x.frame)}${x.lines.map(copyBtn).join('')}<div class=\"caveat\">p. ${x.p}</div>`)).join('');",
+        "$('#decList').innerHTML=Object.entries(BO.decisions).map(([k,x])=>acc(`${x.emoji} ${esc(x.name)}`,`<div class=\"q\">${esc(x.q)}</div><b>Signs</b><ul>${x.signs.map(s=>`<li>${esc(s)}</li>`).join('')}</ul><b>Frame:</b> ${esc(x.frame)}${x.lines.map(copyBtn).join('')}<div class=\"caveat\">p. ${x.p}</div>`,'talk-dec-'+k)).join('');", where=W)
+a = sub(a, "$('#valList').innerHTML=Object.values(BO.values).map(x=>acc(`${x.emoji} ${esc(x.name)}`,`<div class=\"q\">You'll hear: ${esc(x.hear)}</div>${esc(x.tie)}<div class=\"caveat\">pp. 386–389</div>`)).join('');",
+        "$('#valList').innerHTML=Object.entries(BO.values).map(([k,x])=>acc(`${x.emoji} ${esc(x.name)}`,`<div class=\"q\">You'll hear: ${esc(x.hear)}</div>${esc(x.tie)}<div class=\"caveat\">pp. 386–389</div>`,'talk-val-'+k)).join('');", where=W)
+a = sub(a, "${BO.animals.map(a=>`<li>${a.e} <b>${esc(a.n)}</b>: ${esc(a.m)}</li>`).join('')}</ul>`);",
+        "${BO.animals.map(a=>`<li>${a.e} <b>${esc(a.n)}</b>: ${esc(a.m)}</li>`).join('')}</ul>`,'talk-animals');", where=W)
+
 wr(os.path.join(OUT, 'app.js'), a)
 
 u = rd(os.path.join(BO, 'ask/ui.js')); W = 'ask/ui.js'
@@ -210,6 +231,10 @@ print('learn cards', st['total'], st['by_teacher'], 'with versions', st['with_ve
 # ---------- 5d. Research sections (tools/research_build.py + overlay/research/*.json) ----------
 import research_build
 print('research', research_build.build(OVER, OUT))
+
+# ---------- 5e. Site-wide search index (from the files just written) ----------
+import search_build
+print('search index', search_build.build(OUT, OVER))
 
 # ---------- 6. Service worker: precache everything ----------
 files = []

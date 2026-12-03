@@ -1,0 +1,58 @@
+/* Site-wide search: header button + off-white Apple-style sheet. */
+#searchBtn{width:36px;height:36px;padding:0;background:transparent;color:var(--acc);flex:none}
+#searchBtn:hover{background:var(--fill)}
+#searchBtn:active{transform:scale(.96)}
+#searchBtn svg{display:block}
+#searchBtn:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+
+dialog#rtrSearch{max-width:560px;width:94vw;max-height:88vh;padding:0;overflow:hidden;display:flex;flex-direction:column;background:#f5f5f7;color:var(--text)}
+dialog#rtrSearch[open]{animation:sheetPop .42s var(--spring)}
+.rtr-s-top{position:sticky;top:0;z-index:2;background:linear-gradient(#f5f5f7 80%,rgba(245,245,247,0));padding:14px 16px 10px}
+.rtr-s-row{display:flex;align-items:center;gap:8px}
+.rtr-s-field{flex:1;min-width:0;display:flex;align-items:center;gap:8px;background:#fff;border-radius:14px;padding:0 12px;box-shadow:var(--sh);min-height:48px}
+.rtr-s-field svg{flex:none;color:var(--mute)}
+.rtr-s-field input{flex:1;min-width:0;border:0;background:none;font:inherit;font-size:16px;color:var(--text);padding:12px 0;caret-color:var(--acc)}
+.rtr-s-field input:focus{outline:none}
+.rtr-s-field input[type=search]::-webkit-search-cancel-button,.rtr-s-field input[type=search]::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
+.rtr-s-field:focus-within{box-shadow:0 0 0 3px rgba(0,113,227,.28),var(--sh)}
+.rtr-s-clear{flex:none;width:28px;height:28px;border:0;border-radius:50%;background:rgba(118,118,128,.16);color:#6e6e73;display:inline-grid;place-items:center;padding:0}
+.rtr-s-clear[hidden]{display:none}
+.rtr-s-done{flex:none;border:0;border-radius:999px;background:none;color:var(--acc-ink);font:inherit;font-weight:600;font-size:16px;padding:8px 6px;min-height:44px}
+.rtr-s-hint{margin:8px 4px 0;font-size:12px;color:var(--mute)}
+.rtr-s-hint kbd{display:inline-block;padding:0 5px;border-radius:5px;background:rgba(118,118,128,.14);font:inherit;font-size:11px;font-weight:600}
+
+.rtr-s-body{flex:1;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:4px 12px calc(18px + env(safe-area-inset-bottom))}
+.rtr-s-empty{margin:28px 16px;text-align:center;color:var(--mute);font-size:15px;line-height:1.45}
+.rtr-s-empty b{display:block;color:var(--text);font-size:17px;font-weight:650;letter-spacing:-.02em;margin:0 0 6px}
+
+.rtr-s-group{margin:0 0 14px}
+.rtr-s-glab{position:sticky;top:0;z-index:1;margin:0;padding:8px 6px 6px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);background:linear-gradient(#f5f5f7 70%,rgba(245,245,247,0))}
+.rtr-s-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.rtr-s-item{display:block;width:100%;text-align:left;border:0;border-radius:16px;background:#fff;box-shadow:var(--sh);padding:12px 14px;color:inherit;font:inherit;cursor:pointer}
+.rtr-s-item:hover{background:#fafafa}
+.rtr-s-item.is-on,.rtr-s-item:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(0,113,227,.35),var(--sh);background:#fff}
+.rtr-s-item b{display:block;font-size:15.5px;font-weight:650;letter-spacing:-.015em;line-height:1.3;color:var(--text)}
+.rtr-s-item small{display:block;margin:4px 0 0;font-size:13.5px;line-height:1.4;color:#3a3a3c}
+.rtr-s-item mark{background:#ffe08a;color:inherit;border-radius:3px;padding:0 .1em}
+
+.rtr-flash{animation:rtrFlash 1.6s var(--ease)}
+@keyframes rtrFlash{0%,40%{box-shadow:0 0 0 3px rgba(0,113,227,.45)}100%{box-shadow:none}}
+
+/* Found line / word on the Say tab */
+.from-card.search-hit{background:linear-gradient(135deg,#eef5ff,#f3f0ff)}
+
+@media (max-width:759px){
+  dialog#rtrSearch{margin:auto 0 0;width:100%;max-width:100%;max-height:calc(100% - 44px - env(safe-area-inset-top));border-radius:22px 22px 0 0}
+  dialog#rtrSearch::before{content:"";position:sticky;top:0;display:block;width:36px;height:5px;border-radius:3px;background:#c7c7cc;margin:6px auto -8px;z-index:3}
+  dialog#rtrSearch[open]{animation:sheetUp .5s var(--spring)}
+  .rtr-s-top{padding-top:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  dialog#rtrSearch[open],.rtr-flash{animation:none!important}
+}
+
+/* Leave room for the frosted header and the tab bar when a result is scrolled into view */
+.cue,.need-card,.say-need,.acc,.group,.rs-item,.rs-sub,.rs-part,.vcard,.from-card,.person,.msg.bot,.lx-sheet-wrap{
+  scroll-margin-top:calc(68px + env(safe-area-inset-top));
+  scroll-margin-bottom:calc(84px + env(safe-area-inset-bottom));
+}

@@ -156,7 +156,7 @@ function needDeepHTML(n){
   const btn=$('#needsBtn'), panel=$('#sayNeedsPanel'), body=$('#sayNeedsBody'), close=$('#needsClose');
   if(!btn||!panel||!body)return;
   body.innerHTML='<p class="say-needs-note">Hunches to listen for, never labels.</p>'+
-    SAY_NEEDS.map(n=>`<details class="say-need">
+    SAY_NEEDS.map(n=>`<details class="say-need" id="say-need-${n.k}">
       <summary><span class="need-emoji" aria-hidden="true">${n.emoji}</span><div>
         <h3>${esc(n.name)}</h3>
         <p class="say-need-is">${esc(n.is)}</p>

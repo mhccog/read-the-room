@@ -24,7 +24,7 @@ The site is *generated* from the two source repos so it stays in step with them:
 ```
 overlay/        the hub's own files: index.html, hub.js, hub.css, design.css (Apple-style design layer, loaded last), migrate.js, manifest, icons
 tools/build.py  copies Behavior Ops, ports the generator to say/ and the blended Ask to blend/,
-                scopes Read Anyone's styles to .ra (say.css), adds overlay/, writes sw.js
+                scopes Read Anyone's styles to .ra (say.css), adds overlay/, writes sw.js and a site-wide search index (search-index.json)
 docs/           the built site (GitHub Pages serves this folder)
 ```
 
