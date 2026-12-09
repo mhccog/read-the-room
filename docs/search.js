@@ -305,6 +305,7 @@ function jump(it,g){
   if(g.about){const b=$('#infoBtn'); b&&b.click();return}
   if(g.href){location.href=g.href;return}
   if(it._el){APP.show&&APP.show(g.tab||'people');setTimeout(()=>flash(it._el),80);return}
+  if(g.home){const H=window.RTR_HOME_UI;if(H)H.view(g.home);else APP.show&&APP.show('home');return}
 
   if(g.learn){
     if(APP.show)APP.show('learn');

@@ -252,6 +252,28 @@ def index_generator(items, counts, out):
                         go={'tab': 'ask', 'gen': mode, 'sit': s_['id'], 'line': l['id']})
 
 
+def index_home(items, counts, out):
+    """Home: the learning path levels, topic hubs, daily review and weekly practice challenges."""
+    import subprocess
+    js = os.path.join(out, 'home', 'data.js')
+    if not os.path.exists(js): return
+    raw = subprocess.run(['node', '-e', 'global.window={};require(process.argv[1]);process.stdout.write(JSON.stringify(window.RTR_HOME))', os.path.abspath(js)], capture_output=True, text=True, check=True).stdout
+    d = json.loads(raw)
+    add(items, counts, 'home', id='home', tab='home', area='Home', title='Start here: your learning path',
+        text='A step-by-step path in seven levels, topic hubs, daily review, practise this week, saved items and recently viewed.',
+        extra=hay('home', 'start here', 'learning path', 'progress', 'continue', 'saved', 'bookmarks', 'recent', 'listen'), go={'tab': 'home', 'home': 'home'})
+    for m in d['path']:
+        add(items, counts, 'home', id='path-' + m['id'], tab='home', area='Home · Learning path', title=f"Level {m['n']} · {m['title']}",
+            text=m['sub'] + '. ' + m['intro'], extra=hay(' '.join(m['keys']), ' '.join(s['t'] + ' ' + s['why'] for s in m['steps'])), go={'tab': 'home', 'home': 'path-' + m['id']})
+    for h in d['hubs']:
+        add(items, counts, 'home', id='hub-' + h['id'], tab='home', area='Home · Topic hub', title=h['title'],
+            text=h['intro'], extra=hay(h['sub'], 'topic hub', 'deep dive'), go={'tab': 'home', 'home': 'hub-' + h['id']})
+    add(items, counts, 'home', id='review', tab='home', area='Home', title='Daily review',
+        text='A few Learn cards a day on a spaced schedule (1, 3, 7, 14, 30 and 60 days).', extra=hay('spaced repetition', 'flashcards', 'revise', 'review'), go={'tab': 'home', 'home': 'review'})
+    for x in d['practise']:
+        add(items, counts, 'home', id='practise-' + x['id'], tab='home', area='Home · Practise this week', title=x['t'],
+            text=x['do'], extra=hay(x['why'], x['reflect'], 'challenge', 'practice', 'reflection'), go={'tab': 'home', 'home': 'practise'})
+
 def index_watch(items, counts, out):
     w = load_json_js(os.path.join(out, 'watch', 'videos.js'), 'window.WATCH=')
     for group, area in (('hughes', 'Watch · Hughes'), ('others', 'Watch · Other analysts')):
@@ -367,6 +389,7 @@ def build(out, over=None):
               'askb', 'Generator · Ask · Blend', 'blend', 'ask-blend')
     index_generator(items, counts, out)
     index_watch(items, counts, out)
+    index_home(items, counts, out)
     index_research(items, counts, out)
     index_framework(items, counts, out)
     index_static(items, counts)

@@ -47,7 +47,7 @@ a = sub(a, "out.push(`<div class=\"blk\"><h4>Things to say</h4>${x.say.map(copyB
 a = sub(a, '<button class="ghost" data-view="${p.id}">How to talk to them</button>',
         '<button class="ghost" data-view="${p.id}">How to talk to them</button>${P.needs[0]?`<button class="ghost" data-tosay="${P.needs[0]}|${P.stress>P.comfort?1:0}" data-who="${esc(p.name)}">✦ Lines</button>`:\'\'}', where=W)
 a = sub(a, "const h=location.hash.slice(1);if(['profile','cues','talk','ask','watch','people'].includes(h))show(h);",
-        "const h=location.hash.slice(1);show(['say','learn','profile','cues','talk','ask','watch','people'].includes(h)?h:'say');\nwindow.HUB_APP={show,compute,people,dialog,toast};", where=W)
+        "const h=location.hash.slice(1);show(['home','say','learn','profile','cues','talk','ask','watch','people'].includes(h)?h:'home');\nwindow.HUB_APP={show,compute,people,dialog,toast};", where=W)
 a = sub(a, "if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});",
         "if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});", where=W)
 a = sub(a, "Everything works except playing Watch videos.", "Everything works except playing Watch videos.", where=W)
