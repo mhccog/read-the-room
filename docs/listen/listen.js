@@ -143,10 +143,11 @@ const wait=ms=>new Promise(r=>setTimeout(r,ms));
 /* ---------- 4. The speech engine ---------- */
 let Q=null, I=0, CH=[], CI=0, playing=false, token=0, voices=[], keep=null, startedAt=0;
 function loadVoices(){if(!HAS)return;voices=SS.getVoices().filter(v=>/^en/i.test(v.lang));voices.sort((a,b)=>(/en-GB/i.test(b.lang)-/en-GB/i.test(a.lang))||(b.localService-a.localService)||a.name.localeCompare(b.name))}
-if(HAS){loadVoices();SS.addEventListener&&SS.addEventListener('voiceschanged',loadVoices)}
+if(HAS){loadVoices();try{if(SS.addEventListener)SS.addEventListener('voiceschanged',loadVoices);else SS.onvoiceschanged=loadVoices}catch(e){}[400,1500,4000].forEach(t=>setTimeout(()=>{if(!voices.length)loadVoices()},t))}
 const pickVoice=()=>voices.find(v=>v.voiceURI===ST.voice)||voices.find(v=>/en-GB/i.test(v.lang)&&v.localService)||voices.find(v=>/en-GB/i.test(v.lang))||voices[0]||null;
-function chunks(t){const out=[];String(t).split(/(?<=[.!?…])\s+/).forEach(s=>{while(s.length>220){let k=s.lastIndexOf(', ',220);if(k<80)k=s.lastIndexOf(' ',220);if(k<40)k=220;out.push(s.slice(0,k+1));s=s.slice(k+1).trim()}if(s.trim())out.push(s.trim())});return out}
+function chunks(t){const out=[];String(t).split(/(?<=[.!?…])\s+/).forEach(s=>{while(s.length>170){let k=s.lastIndexOf(', ',170);if(k<70)k=s.lastIndexOf(' ',170);if(k<40)k=170;out.push(s.slice(0,k+1));s=s.slice(k+1).trim()}if(s.trim())out.push(s.trim())});return out}
 const U=[];
+let spoke=0;
 function speakChunk(noRec){
   const my=++token;
   if(rec&&!rec.paused)rec.pause();
@@ -154,11 +155,23 @@ function speakChunk(noRec){
   if(r){playRec(r,my);return}
   keepAlive(true);
   if(!HAS){setTimeout(()=>{if(my===token)afterChunk()},900);return}
-  const u=new SpeechSynthesisUtterance(CH[CI]||'');const v=pickVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang='en-GB';
-  u.rate=ST.rate;u.onend=()=>{if(my===token&&playing)afterChunk()};
-  u.onerror=e=>{if(my!==token||!playing)return;if(e&&(e.error==='interrupted'||e.error==='canceled'))return;setTimeout(()=>{if(my===token&&playing)afterChunk()},250)};
+  const text=CH[CI]||'';
+  const u=new SpeechSynthesisUtterance(text);const v=pickVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang='en-GB';
+  u.rate=ST.rate;let began=false,tries=0;
+  u.onstart=()=>{began=true;spoke=Date.now()};
+  u.onend=()=>{began=true;if(my===token&&playing)afterChunk()};
+  u.onerror=e=>{if(my!==token||!playing)return;const er=e&&e.error;if(er==='interrupted'||er==='canceled')return;
+    // the browser refused to speak (it wants a fresh tap): stop here and say so, rather than racing through every card in silence
+    if(er==='not-allowed'||er==='audio-busy'||er==='audio-hardware'){pause();toast('Tap play to start the voice');return}
+    setTimeout(()=>{if(my===token&&playing)afterChunk()},250)};
   U.push(u);if(U.length>8)U.shift();startedAt=Date.now();
-  try{SS.cancel();SS.speak(u)}catch(e){setTimeout(()=>{if(my===token)afterChunk()},300)}
+  const go=()=>{if(my!==token||!playing)return;try{if(SS.paused)SS.resume();SS.speak(u)}catch(e){setTimeout(()=>{if(my===token)afterChunk()},300)}};
+  // iPhone and some desktop browsers drop a speak() that comes straight after cancel(): wait a beat when something is still queued
+  let busy=false;try{busy=SS.speaking||SS.pending||SS.paused}catch(e){}
+  if(busy){try{SS.cancel()}catch(e){}setTimeout(go,90)}else go();
+  // if nothing has started after a few seconds, try once more; then tell the user instead of staying silent
+  setTimeout(()=>{if(my!==token||!playing||began||SS.speaking)return;if(tries++<1){try{SS.cancel()}catch(e){}setTimeout(()=>{if(my===token&&playing)try{SS.speak(u)}catch(e){}},120);
+    setTimeout(()=>{if(my===token&&playing&&!began&&!SS.speaking){pause();toast('No sound? Check the volume and the silent switch, then tap play')}},3500)}},2800);
 }
 function afterChunk(){if(CI+1<CH.length){CI++;speakChunk()}else next(true)}
 function startItem(i){
@@ -171,25 +184,35 @@ function startItem(i){
 }
 /* recorded audio (pre-rendered for the learning-path levels): plays through a real audio element, so it keeps going
    with the screen locked on phones that pause speech in the background */
-let rec=null,recURL='';
+let rec=null;
 function recPlayer(){if(!rec){rec=new Audio();rec.setAttribute('playsinline','');rec.preload='auto';
   rec.addEventListener('ended',()=>{if(playing&&rec.dataset.tok==String(token))next(true)});
   rec.addEventListener('error',()=>{if(playing&&rec.dataset.tok==String(token)){rec.dataset.bad='1';speakChunk(true)}})}return rec}
+// recordings are fetched whole and played from a blob (no range requests through the service worker), and the next one is fetched
+// ahead of time so it can start the instant one ends, even with the screen locked
+const RBU=new Map(),RBP=new Map();
+function recBlob(f){if(RBP.has(f))return RBP.get(f);
+  const p=fetch(f).then(r=>{if(!r.ok)throw new Error('http '+r.status);return r.blob()}).then(b=>{const u=URL.createObjectURL(new Blob([b],{type:'audio/mpeg'}));RBU.set(f,u);return u});
+  RBP.set(f,p);p.catch(()=>{RBP.delete(f)});
+  if(RBU.size>5){for(const [k,u] of RBU){if(k!==(rec&&rec.dataset.f)&&RBU.size>5){RBU.delete(k);RBP.delete(k);try{URL.revokeObjectURL(u)}catch(e){}}}}
+  return p}
+function prefetchRec(){if(!Q)return;for(let j=I+1;j<=I+2&&j<Q.items.length;j++){const r=recOf(Q.items[j]);if(r)recBlob(r.f).catch(()=>{})}}
 async function playRec(r,my){
   const a=recPlayer();a.dataset.tok=String(my);
   try{
-    if(a.dataset.f!==r.f){const res=await fetch(r.f);if(!res.ok)throw 0;const bl=await res.blob();if(my!==token)return;if(recURL)URL.revokeObjectURL(recURL);recURL=URL.createObjectURL(bl);a.src=recURL;a.dataset.f=r.f}
+    if(a.dataset.f!==r.f){let url=RBU.get(r.f);if(!url){url=await recBlob(r.f);if(my!==token)return}a.loop=false;a.src=url;a.dataset.f=r.f}
     a.playbackRate=ST.rate;a.defaultPlaybackRate=ST.rate;
     if(CI===0&&a.currentTime>0&&a.dataset.resume!=='1')a.currentTime=0;a.dataset.resume='';
-    keepAlive(false);await a.play();
-  }catch(e){if(my===token)speakChunk(true)}
+    keepAlive(false);const p=a.play();if(p)await p;
+    if(my===token)prefetchRec();
+  }catch(e){if(my===token&&!(e&&e.name==='AbortError'))speakChunk(true)}
 }
 function play(){if(!Q)return;playing=true;paint();if(!CH.length)startItem(I);else speakChunk()}
 function pause(){playing=false;token++;try{HAS&&SS.cancel()}catch(e){}if(rec&&!rec.paused){rec.pause();rec.dataset.resume='1'}keepAlive(false);paint()}
 function toggle(){playing?pause():play()}
 function next(auto){if(!Q)return;if(I+1>=Q.items.length){if(auto){stop(true);return}return}startItem(I+1)}
 function prev(){if(!Q)return;if(rec&&!rec.paused&&rec.currentTime>3){rec.currentTime=0;return}if(CI>0&&Date.now()-startedAt>2500){CI=0;if(playing)speakChunk();return}startItem(Math.max(0,I-1))}
-function stop(finished){playing=false;token++;try{HAS&&SS.cancel()}catch(e){}if(rec){rec.pause();rec.dataset.f='';rec.removeAttribute('src')}keepAlive(false);clearNow();
+function stop(finished){playing=false;token++;try{HAS&&SS.cancel()}catch(e){}if(rec){rec.pause();rec.dataset.f='';rec.removeAttribute('src');try{rec.load()}catch(e){}}keepAlive(false);clearNow();
   if(finished){ST.pl=null;ST.i=0;saveST();toast('Finished: '+(Q?Q.title:''))}
   Q=null;paint();try{navigator.mediaSession&&(navigator.mediaSession.playbackState='none')}catch(e){}}
 async function start(id,at){
@@ -252,7 +275,7 @@ function drawSheet(){
    <div class="lsn-fl"><span>Speed</span><div class="regions lsn-rates">${RATES.map(r=>`<button type="button" class="${+ST.rate===r?'on':''}" data-lsn-rate="${r}">${String(r).replace(/^0/,'')}×</button>`).join('')}</div></div>
    ${Object.keys(REC()).length?`<label class="lsn-fl lsn-row"><input type="checkbox" data-lsn-rec ${ST.rec!==false?'checked':''}> <span>Use the recorded voice for learning-path levels (${esc((window.RTR_AUDIO||{}).voice||'')})</span></label>`:''}
    <label class="lsn-fl lsn-row"><input type="checkbox" data-lsn-follow ${ST.follow?'checked':''}> <span>Scroll to follow along</span></label>
-   <p class="caveat">Speech uses your device’s own voices, so it works offline. The learning-path levels also have a recorded voice that plays like a podcast, including with the screen locked; save a level for offline from its page. Voices marked “online” need a connection. With the screen locked or the app in the background, Android Chrome usually keeps reading. iPhone and iPad may pause when the screen locks. If that happens, tap play on the lock screen or in the app.</p>
+   <p class="caveat">Speech uses your device’s own voices, so it works offline. The learning-path levels also have a recorded voice that plays like a podcast, including with the screen locked; save a level for offline from its page. Voices marked “online” need a connection. With the screen locked or the app in the background, Android Chrome usually keeps reading. iPhone and iPad may pause when the screen locks. If that happens, tap play on the lock screen or in the app. No sound on an iPhone? Check the volume and that the silent switch is off.</p>
   </div>`;
 }
 bar.addEventListener('click',e=>{const b=e.target.closest('[data-lsn-a]');if(!b)return;const a=b.dataset.lsnA;
@@ -277,6 +300,21 @@ function keepAlive(on){
     else if(keep)keep.pause();
   }catch(e){}
 }
+/* iPhone/iPad only let speech and audio start from a tap. Our start-up has a few async steps in it, so the very first thing every
+   listen tap does is "unlock" the voice and both audio players while it is still inside the tap. */
+const LSN_TAP='[data-lsn-one],[data-lsn-pl],[data-lsn-a],[data-hm-relisten],[data-hm-lsn]';
+let unlockedAt=0;
+function unlock(){
+  if(Date.now()-unlockedAt<1500)return;unlockedAt=Date.now();
+  try{if(HAS){const u=new SpeechSynthesisUtterance(' ');u.volume=0;u.lang='en-GB';U.push(u);SS.speak(u)}}catch(e){}
+  try{keepURL=keepURL||silentWav();
+    if(!keep){keep=new Audio(keepURL);keep.loop=true;keep.setAttribute('playsinline','');keep.volume=0.01}
+    const p=keep.play();p&&p.catch(()=>{});
+    const a=recPlayer();if(!a.src){a.src=keepURL;a.dataset.f='';const q=a.play();q&&q.then(()=>{if(a.dataset.f==='')a.pause()},()=>{})}
+  }catch(e){}
+}
+document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest(LSN_TAP))unlock()},true);
+document.addEventListener('touchend',e=>{if(e.target.closest&&e.target.closest(LSN_TAP))unlock()},{capture:true,passive:true});
 function meta(){
   if(!('mediaSession' in navigator)||!Q)return;
   try{navigator.mediaSession.metadata=new MediaMetadata({title:Q.items[I]?Q.items[I].label:Q.title,artist:'Read the Room',album:Q.title,artwork:[{src:'icon-192.png',sizes:'192x192',type:'image/png'},{src:'icon-512.png',sizes:'512x512',type:'image/png'}]})}catch(e){}
@@ -314,5 +352,5 @@ async function resume(){const s=get(LK,{});if(!s.pl)return;await start(s.pl.id,s
 document.addEventListener('rtr:rendered',()=>decorate());
 document.addEventListener('tabshow',()=>setTimeout(()=>decorate(),80));
 decorate();
-window.RTR_LISTEN={key:hkey,start,resume,pause,play,toggle,next,prev,stop,textOf,collect,state:()=>({id:Q&&Q.id,title:Q&&Q.title,i:I,n:Q?Q.items.length:0,playing,label:Q&&Q.items[I]&&Q.items[I].label,text:Q&&Q.items[I]&&Q.items[I].text,rate:ST.rate,voices:voices.length,has:HAS,rec:!!(rec&&!rec.paused),recSrc:rec&&rec.dataset.f||''})};
+window.RTR_LISTEN={key:hkey,start,resume,pause,play,toggle,next,prev,stop,textOf,collect,state:()=>({id:Q&&Q.id,title:Q&&Q.title,i:I,n:Q?Q.items.length:0,playing,label:Q&&Q.items[I]&&Q.items[I].label,text:Q&&Q.items[I]&&Q.items[I].text,rate:ST.rate,voices:voices.length,has:HAS,rec:!!(rec&&!rec.paused),recSrc:rec&&rec.dataset.f||'',t:rec?+rec.currentTime.toFixed(2):0,keepOn:!!(keep&&!keep.paused),rerr:rec&&rec.error?rec.error.code:0})};
 })();
