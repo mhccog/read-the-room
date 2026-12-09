@@ -875,7 +875,7 @@
   },
   {
    "id": "x-ask",
-   "label": "Ask · Blend",
+   "label": "Generator · Blend Ask",
    "what": "Teachers only, so a “See also” link.",
    "mode": "link",
    "go": {
@@ -925,7 +925,7 @@
    "kind": "review"
   },
   "all-myth-93": {
-   "t": "Read the Room: Myth: 93% of communication is non-verbal (Ask, Blend)",
+   "t": "Read the Room: Myth: 93% of communication is non-verbal (Generator Ask, Blend)",
    "u": "ask:all-myth-93",
    "kind": "teacher"
   },
@@ -940,7 +940,7 @@
    "kind": "study"
   },
   "vg-reflection": {
-   "t": "Vinh Giang: Reflection: notice, reflect, clarify (Ask, Blend)",
+   "t": "Vinh Giang: Reflection: notice, reflect, clarify (Generator Ask, Blend)",
    "u": "ask:vg-reflection",
    "kind": "teacher"
   },
@@ -1000,12 +1000,12 @@
    "kind": "clinical"
   },
   "vve-tell-me-more": {
-   "t": "Van Edwards: \"Tell me more?\" (Ask, Blend)",
+   "t": "Van Edwards: \"Tell me more?\" (Generator Ask, Blend)",
    "u": "ask:vve-tell-me-more",
    "kind": "teacher"
   },
   "ch-decision-style": {
-   "t": "Hughes: decision styles, spoken honestly (Ask, Blend)",
+   "t": "Hughes: decision styles, spoken honestly (Generator Ask, Blend)",
    "u": "ask:ch-decision-style",
    "kind": "teacher"
   },
@@ -1065,12 +1065,12 @@
    "kind": "study"
   },
   "vve-m-should-check": {
-   "t": "Van Edwards: Catch the word 'should' and ask where it came from (Ask, Blend)",
+   "t": "Van Edwards: Catch the word 'should' and ask where it came from (Generator Ask, Blend)",
    "u": "ask:vve-m-should-check",
    "kind": "teacher"
   },
   "ch-m-incoherence": {
-   "t": "Hughes: When the layers stop matching (Ask, Blend)",
+   "t": "Hughes: When the layers stop matching (Generator Ask, Blend)",
    "u": "ask:ch-m-incoherence",
    "kind": "teacher"
   },
@@ -1080,7 +1080,7 @@
    "kind": "study"
   },
   "all-follow-ups": {
-   "t": "Read the Room: Why follow-up questions work (Ask, Blend)",
+   "t": "Read the Room: Why follow-up questions work (Generator Ask, Blend)",
    "u": "ask:all-follow-ups",
    "kind": "teacher"
   },
@@ -1105,7 +1105,7 @@
    "kind": "study"
   },
   "ch-mammal": {
-   "t": "Hughes: Speak to the mammal: descriptive language (Ask, Blend)",
+   "t": "Hughes: Speak to the mammal: descriptive language (Generator Ask, Blend)",
    "u": "ask:ch-mammal",
    "kind": "teacher"
   }

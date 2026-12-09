@@ -833,7 +833,7 @@
   },
   {
    "id": "x-ask",
-   "label": "Ask · Blend",
+   "label": "Generator · Blend Ask",
    "what": "Teachers only, so a “See also” link.",
    "mode": "link",
    "go": {
@@ -898,7 +898,7 @@
    "kind": "review"
   },
   "vve-m-charged-talks": {
-   "t": "Van Edwards: Three moves for an emotionally charged talk (Ask, Blend)",
+   "t": "Van Edwards: Three moves for an emotionally charged talk (Generator Ask, Blend)",
    "u": "ask:vve-m-charged-talks",
    "kind": "teacher"
   },
@@ -913,7 +913,7 @@
    "kind": "study"
   },
   "vg-relinking": {
-   "t": "Vinh Giang: Relinking and the second arrow (Ask, Blend)",
+   "t": "Vinh Giang: Relinking and the second arrow (Generator Ask, Blend)",
    "u": "ask:vg-relinking",
    "kind": "teacher"
   },
@@ -938,7 +938,7 @@
    "kind": "review"
   },
   "ch-m-do-right": {
-   "t": "Hughes: Do right instead of being right (Ask, Blend)",
+   "t": "Hughes: Do right instead of being right (Generator Ask, Blend)",
    "u": "ask:ch-m-do-right",
    "kind": "teacher"
   },
@@ -953,7 +953,7 @@
    "kind": "study"
   },
   "vve-calm": {
-   "t": "Van Edwards: Calm someone down by naming, not suppressing (Ask, Blend)",
+   "t": "Van Edwards: Calm someone down by naming, not suppressing (Generator Ask, Blend)",
    "u": "ask:vve-calm",
    "kind": "teacher"
   },
@@ -988,7 +988,7 @@
    "kind": "review"
   },
   "vve-curious-critical": {
-   "t": "Van Edwards: Curious before critical (Ask, Blend)",
+   "t": "Van Edwards: Curious before critical (Generator Ask, Blend)",
    "u": "ask:vve-curious-critical",
    "kind": "teacher"
   },
@@ -1003,12 +1003,12 @@
    "kind": "study"
   },
   "vg-situation-not-person": {
-   "t": "Vinh Giang: Argue at the situation, not the person (Ask, Blend)",
+   "t": "Vinh Giang: Argue at the situation, not the person (Generator Ask, Blend)",
    "u": "ask:vg-situation-not-person",
    "kind": "teacher"
   },
   "ch-composure": {
-   "t": "Hughes: Composure: avoid collapse and posturing (Ask, Blend)",
+   "t": "Hughes: Composure: avoid collapse and posturing (Generator Ask, Blend)",
    "u": "ask:ch-composure",
    "kind": "teacher"
   },
@@ -1023,7 +1023,7 @@
    "kind": "clinical"
   },
   "vve-high-stakes": {
-   "t": "Van Edwards: High-stakes conversations: affirm, safety, shared mission (Ask, Blend)",
+   "t": "Van Edwards: High-stakes conversations: affirm, safety, shared mission (Generator Ask, Blend)",
    "u": "ask:vve-high-stakes",
    "kind": "teacher"
   },
@@ -1063,7 +1063,7 @@
    "kind": "study"
   },
   "vve-danger-cues": {
-   "t": "Van Edwards: Danger-zone cues (Ask, Blend)",
+   "t": "Van Edwards: Danger-zone cues (Generator Ask, Blend)",
    "u": "ask:vve-danger-cues",
    "kind": "teacher"
   },

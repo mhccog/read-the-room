@@ -42,7 +42,7 @@ function card(v){
   const mom=v.moments.map(m=>`<li class="mom${cue&&m.cue===cue?' hit':''}">
     <button class="ts" data-seek="${secs(m.t)}" aria-label="Play from ${esc(m.t)}">▶ ${esc(m.t)}</button>
     <div class="mtx"><b>${esc(m.label)}</b>${m.note?`<span>${esc(m.note)}</span>`:''}
-    <div class="mlinks">${m.cue?`<button class="lnk" data-cue="${esc(m.cue)}">👁 ${esc(m.cue)}</button>`:''}${m.ask?`<button class="lnk" data-ask="${esc(m.ask)}">✦ Ask</button>`:''}</div></div></li>`).join('');
+    <div class="mlinks">${m.cue?`<button class="lnk" data-cue="${esc(m.cue)}">👁 ${esc(m.cue)}</button>`:''}${m.ask?`<button class="lnk" data-ask="${esc(m.ask)}">✦ Generator · Ask</button>`:''}</div></div></li>`).join('');
   return `<article class="vcard" id="v-${esc(v.id)}">
     <div class="vframe" data-yt="${esc(v.id)}">
       <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg" alt="Thumbnail: ${esc(v.title)}">
@@ -76,7 +76,7 @@ function play(frame,s){
 }
 const tab=t=>{const b=document.querySelector('.tabs button[data-tab="'+t+'"]');if(b)b.click()};
 function goCue(name){tab('cues');const s=$('#cueSearch');if(s){s.value=name;s.dispatchEvent(new Event('input'))}}
-function goAsk(id){tab('ask');if(window.HUB)HUB.askMode('hughes');if(window.ASK_UI)window.ASK_UI.ask('',id)}
+function goAsk(id){tab('ask');if(window.HUB)HUB.askMode('hughes','ask');if(window.ASK_UI)window.ASK_UI.ask('',id)}
 function init(){
   const root=$('#tab-watch');if(!root)return;
   root.addEventListener('click',ev=>{

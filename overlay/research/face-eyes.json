@@ -976,7 +976,7 @@
   },
   {
    "id": "x-ask",
-   "label": "Ask · Blend",
+   "label": "Generator · Blend Ask",
    "what": "Teachers only, so a “See also” link.",
    "mode": "link",
    "go": {
@@ -1072,7 +1072,7 @@
    "kind": "study"
   },
   "vve-decoder": {
-   "t": "Van Edwards: The Decoder: seven microexpressions (Ask, Blend)",
+   "t": "Van Edwards: The Decoder: seven microexpressions (Generator Ask, Blend)",
    "u": "ask:vve-decoder",
    "kind": "teacher"
   },
@@ -1107,7 +1107,7 @@
    "kind": "review"
   },
   "vve-m-face-at-rest": {
-   "t": "Van Edwards: Check what your face does at rest (Ask, Blend)",
+   "t": "Van Edwards: Check what your face does at rest (Generator Ask, Blend)",
    "u": "ask:vve-m-face-at-rest",
    "kind": "teacher"
   },
@@ -1132,7 +1132,7 @@
    "kind": "clinical"
   },
   "vve-m-mute-listening": {
-   "t": "Van Edwards: Look engaged on mute (Ask, Blend)",
+   "t": "Van Edwards: Look engaged on mute (Generator Ask, Blend)",
    "u": "ask:vve-m-mute-listening",
    "kind": "teacher"
   },
@@ -1162,7 +1162,7 @@
    "kind": "study"
   },
   "vve-r-encouraging-listener": {
-   "t": "Van Edwards: show you’re listening with an ‘up face’ (Ask, Blend)",
+   "t": "Van Edwards: show you’re listening with an ‘up face’ (Generator Ask, Blend)",
    "u": "ask:vve-r-encouraging-listener",
    "kind": "teacher"
   },
@@ -1207,7 +1207,7 @@
    "kind": "study"
   },
   "ch-display": {
-   "t": "Hughes: Display: let your face show their story (Ask, Blend)",
+   "t": "Hughes: Display: let your face show their story (Generator Ask, Blend)",
    "u": "ask:ch-display",
    "kind": "teacher"
   },
@@ -1237,7 +1237,7 @@
    "kind": "review"
   },
   "vg-eye-contact": {
-   "t": "Vinh Giang: Eye contact: triangle and one thought, one person (Ask, Blend)",
+   "t": "Vinh Giang: Eye contact: triangle and one thought, one person (Generator Ask, Blend)",
    "u": "ask:vg-eye-contact",
    "kind": "teacher"
   },

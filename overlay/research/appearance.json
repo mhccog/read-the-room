@@ -823,7 +823,7 @@
   },
   {
    "id": "x-ask",
-   "label": "Ask · Blend",
+   "label": "Generator · Blend Ask",
    "what": "Teachers only, so a “See also” link.",
    "mode": "link",
    "go": {
@@ -923,7 +923,7 @@
    "kind": "study"
   },
   "ch-lifestyle": {
-   "t": "Hughes: Lifestyle traits (Ask, Blend)",
+   "t": "Hughes: Lifestyle traits (Generator Ask, Blend)",
    "u": "ask:ch-lifestyle",
    "kind": "teacher"
   },
@@ -948,7 +948,7 @@
    "kind": "review"
   },
   "vve-m-awkward-truth": {
-   "t": "Van Edwards: Telling someone about bad breath or body odour (Ask, Blend)",
+   "t": "Van Edwards: Telling someone about bad breath or body odour (Generator Ask, Blend)",
    "u": "ask:vve-m-awkward-truth",
    "kind": "teacher"
   },
@@ -973,7 +973,7 @@
    "kind": "review"
   },
   "ch-baseline": {
-   "t": "Hughes: baseline and change (Ask, Blend)",
+   "t": "Hughes: baseline and change (Generator Ask, Blend)",
    "u": "ask:ch-baseline",
    "kind": "teacher"
   },

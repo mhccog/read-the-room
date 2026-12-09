@@ -951,7 +951,7 @@
   },
   {
    "id": "x-ask",
-   "label": "Ask · Blend",
+   "label": "Generator · Blend Ask",
    "what": "Teachers only, so a “See also” link.",
    "mode": "link",
    "go": {
@@ -1002,12 +1002,12 @@
    "kind": "review"
   },
   "vg-power-sphere": {
-   "t": "Vinh Giang: Gestures: the Power Sphere and five gestures (Ask, Blend)",
+   "t": "Vinh Giang: Gestures: the Power Sphere and five gestures (Generator Ask, Blend)",
    "u": "ask:vg-power-sphere",
    "kind": "teacher"
   },
   "vve-warmth-cues": {
-   "t": "Van Edwards: Warmth cues (Ask, Blend)",
+   "t": "Van Edwards: Warmth cues (Generator Ask, Blend)",
    "u": "ask:vve-warmth-cues",
    "kind": "teacher"
   },
@@ -1037,7 +1037,7 @@
    "kind": "review"
   },
   "vve-charisma-cues": {
-   "t": "Van Edwards: Charisma cues: lean, no blocks, face them (Ask, Blend)",
+   "t": "Van Edwards: Charisma cues: lean, no blocks, face them (Generator Ask, Blend)",
    "u": "ask:vve-charisma-cues",
    "kind": "teacher"
   },
@@ -1087,7 +1087,7 @@
    "kind": "study"
   },
   "vg-presence": {
-   "t": "Vinh Giang: Presence: stillness (Ask, Blend)",
+   "t": "Vinh Giang: Presence: stillness (Generator Ask, Blend)",
    "u": "ask:vg-presence",
    "kind": "teacher"
   },
@@ -1107,7 +1107,7 @@
    "kind": "review"
   },
   "ch-baseline": {
-   "t": "Hughes: baseline and change (Ask, Blend)",
+   "t": "Hughes: baseline and change (Generator Ask, Blend)",
    "u": "ask:ch-baseline",
    "kind": "teacher"
   },
@@ -1132,12 +1132,12 @@
    "kind": "study"
   },
   "vve-mirror": {
-   "t": "Van Edwards: Be a mirror (mirroring) (Ask, Blend)",
+   "t": "Van Edwards: Be a mirror (mirroring) (Generator Ask, Blend)",
    "u": "ask:vve-mirror",
    "kind": "teacher"
   },
   "ch-role": {
-   "t": "Hughes: Role application (Ask, Blend)",
+   "t": "Hughes: Role application (Generator Ask, Blend)",
    "u": "ask:ch-role",
    "kind": "teacher"
   },
@@ -1162,12 +1162,12 @@
    "kind": "clinical"
   },
   "all-sincerity": {
-   "t": "Read the Room: the sincerity test (Ask, Blend)",
+   "t": "Read the Room: the sincerity test (Generator Ask, Blend)",
    "u": "ask:all-sincerity",
    "kind": "teacher"
   },
   "vve-m-space-touch": {
-   "t": "Van Edwards: Space, eye contact and touch: the top pet peeves (Ask, Blend)",
+   "t": "Van Edwards: Space, eye contact and touch: the top pet peeves (Generator Ask, Blend)",
    "u": "ask:vve-m-space-touch",
    "kind": "teacher"
   },
@@ -1182,7 +1182,7 @@
    "kind": "study"
   },
   "vg-match-mirror-lead": {
-   "t": "Vinh Giang: Match, Mirror and Lead (Ask, Blend)",
+   "t": "Vinh Giang: Match, Mirror and Lead (Generator Ask, Blend)",
    "u": "ask:vg-match-mirror-lead",
    "kind": "teacher"
   },
@@ -1232,7 +1232,7 @@
    "kind": "study"
   },
   "vve-triple-threat": {
-   "t": "Van Edwards: The Triple Threat (Ask, Blend)",
+   "t": "Van Edwards: The Triple Threat (Generator Ask, Blend)",
    "u": "ask:vve-triple-threat",
    "kind": "teacher"
   },

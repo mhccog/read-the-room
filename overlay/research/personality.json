@@ -875,7 +875,7 @@
   },
   {
    "id": "x-ask",
-   "label": "Ask · Blend",
+   "label": "Generator · Blend Ask",
    "what": "Teachers only, so a “See also” link.",
    "mode": "link",
    "go": {
@@ -950,7 +950,7 @@
    "kind": "clinical"
   },
   "vg-m-instrument-not-type": {
-   "t": "Vinh Giang: Introvert or extrovert, the instrument is the same (Ask, Blend)",
+   "t": "Vinh Giang: Introvert or extrovert, the instrument is the same (Generator Ask, Blend)",
    "u": "ask:vg-m-instrument-not-type",
    "kind": "teacher"
   },
@@ -960,7 +960,7 @@
    "kind": "study"
   },
   "ch-lifestyle": {
-   "t": "Hughes: Lifestyle traits (Ask, Blend)",
+   "t": "Hughes: Lifestyle traits (Generator Ask, Blend)",
    "u": "ask:ch-lifestyle",
    "kind": "teacher"
   },
@@ -975,7 +975,7 @@
    "kind": "study"
   },
   "all-sincerity": {
-   "t": "Read the Room: the sincerity test (Ask, Blend)",
+   "t": "Read the Room: the sincerity test (Generator Ask, Blend)",
    "u": "ask:all-sincerity",
    "kind": "teacher"
   },
@@ -1015,7 +1015,7 @@
    "kind": "study"
   },
   "ch-decision-style": {
-   "t": "Hughes: decision styles, spoken honestly (Ask, Blend)",
+   "t": "Hughes: decision styles, spoken honestly (Generator Ask, Blend)",
    "u": "ask:ch-decision-style",
    "kind": "teacher"
   },
@@ -1035,7 +1035,7 @@
    "kind": "review"
   },
   "ch-values-map": {
-   "t": "Hughes: Values Map: \"so I can finally…\" (Ask, Blend)",
+   "t": "Hughes: Values Map: \"so I can finally…\" (Generator Ask, Blend)",
    "u": "ask:ch-values-map",
    "kind": "teacher"
   },
@@ -1075,7 +1075,7 @@
    "kind": "review"
   },
   "vve-speed-read": {
-   "t": "Van Edwards: Speed-Reading personality (Big Five) (Ask, Blend)",
+   "t": "Van Edwards: Speed-Reading personality (Big Five) (Generator Ask, Blend)",
    "u": "ask:vve-speed-read",
    "kind": "teacher"
   },
@@ -1090,7 +1090,7 @@
    "kind": "study"
   },
   "vve-m-trait-stories": {
-   "t": "Van Edwards: Talk about yourself through stories, not boasts (Ask, Blend)",
+   "t": "Van Edwards: Talk about yourself through stories, not boasts (Generator Ask, Blend)",
    "u": "ask:vve-m-trait-stories",
    "kind": "teacher"
   },
@@ -1115,7 +1115,7 @@
    "kind": "review"
   },
   "vve-primary-value": {
-   "t": "Van Edwards: Primary Value (Ask, Blend)",
+   "t": "Van Edwards: Primary Value (Generator Ask, Blend)",
    "u": "ask:vve-primary-value",
    "kind": "teacher"
   },
@@ -1125,7 +1125,7 @@
    "kind": "review"
   },
   "vve-r-introvert-questions": {
-   "t": "Van Edwards: Talking with an introvert? Start with context, swap 'fun' for 'interesting', and (Ask, Blend)",
+   "t": "Van Edwards: Talking with an introvert? Start with context, swap 'fun' for 'interesting', and (Generator Ask, Blend)",
    "u": "ask:vve-r-introvert-questions",
    "kind": "teacher"
   },

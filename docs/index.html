@@ -24,7 +24,8 @@
 <link rel="stylesheet" href="design.css">
 <link rel="stylesheet" href="research/research.css">
 <link rel="stylesheet" href="search.css">
-<script>window.RTR_HASH0=location.hash;</script>
+<link rel="stylesheet" href="generator/gen.css">
+<script>window.RTR_HASH0=location.hash;/* Generator: #generator is the tab's link; the tab id stays "ask" inside, and old #ask links still work */if(/^#generator$/.test(location.hash))history.replaceState(null,"","#ask");</script>
 <!-- three.js is only fetched when a 3D figure is opened -->
 <script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/jsm/"}}</script>
 <script src="migrate.js"></script>
@@ -50,6 +51,7 @@
       </div>
     </div>
     <div id="sayApp" class="ra"></div>
+    <p class="say-genlink" id="sayGenLink"><button type="button" data-gen-from-say>Need a whole conversation, with how to say each line? <b>Open the Generator →</b></button></p>
   </section>
 
   <!-- LEARN (bite-sized cards from all three teachers; data in learn/cards.js) -->
@@ -99,10 +101,18 @@
     <div id="animalList"></div>
   </section>
 
-  <!-- ASK: two separate knowledge bases behind one switch -->
-  <section id="tab-ask" class="tab">
-    <div class="wseg askseg" id="askSeg" role="tablist" aria-label="Ask source"><i></i><button data-am="hughes" role="tab">Hughes only</button><button data-am="blend" role="tab">Blend · 3 teachers</button></div>
+  <!-- GENERATOR (was Ask; the tab id stays "ask" so old links and cross-links keep working).
+       Two strictly separate modes behind one switch; each mode has Lines (the generator) and Ask & glossary. -->
+  <section id="tab-ask" class="tab gen-tab">
+    <div class="gen-tabhead"><h2 class="sec">Generator</h2><p>Connected lines for different people, with how to say each one. Rule-based and offline, no AI.</p></div>
+    <div class="wseg askseg" id="askSeg" role="tablist" aria-label="Generator source"><i></i><button data-am="hughes" role="tab">Hughes only</button><button data-am="blend" role="tab">Blend · 3 teachers</button></div>
+    <div class="wseg genview" id="genView" role="tablist" aria-label="Generator view"><i></i><button data-gv="lines" role="tab">Lines</button><button data-gv="ask" role="tab">Ask &amp; glossary</button></div>
     <div id="askHughes">
+      <div id="genHughes" class="gen" data-mode="hughes" aria-label="Generator, Hughes only">
+        <div class="gen-body"></div>
+        <p class="gen-foot">Hughes only: every line and delivery note is in my own words, built on a note from Chase Hughes’ own work (tap a source to open it in Ask). Where his notes set no rule, such as a higher pitch for warmth, the card says so. Every line passes the sincerity test: would they, knowing your full intent, agree it was in their interest? Coercive and covert techniques are left out. The six needs are listening prompts, never labels.</p>
+      </div>
+      <div id="askHughesChat" hidden>
       <div class="ask-head">
         <div><h2 class="sec">Ask · Hughes only</h2><p class="caveat">Answers come only from Chase Hughes’ work: <i>The Behavior Ops Manual</i> plus his own videos and site. Written in my own words, with page refs and links. Runs on your device, with no AI service.</p></div>
         <div class="ask-tools"><button class="ghost" id="askPeople">Browse</button><button class="ghost" id="askGloss">Glossary</button><button class="ghost" id="askClear">Clear</button></div>
@@ -113,11 +123,17 @@
         <input id="askInput" type="text" placeholder="Ask about a cue, term or situation…" enterkeyhint="send" aria-label="Your question">
         <button type="submit" class="send" aria-label="Send"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 4 5 11l1.4 1.4L11 7.8V20h2V7.8l4.6 4.6L19 11z"/></svg></button>
       </form>
+      </div>
     </div>
-    <div id="blendPane" class="ra blend" hidden aria-label="Ask: blend of Van Edwards, Hughes and Giang">
+    <div id="blendPane" class="ra blend" hidden aria-label="Generator: blend of Van Edwards, Hughes and Giang">
+      <div id="genBlend" class="gen" data-mode="blend" aria-label="Generator, Blend">
+        <div class="gen-body"></div>
+        <p class="gen-foot">Blend: lines and delivery notes in my own words, built on notes from Vanessa Van Edwards, Vinh Giang and Chase Hughes (tap a source to open it in Ask). Every line passes the sincerity test: would they, knowing your full intent, agree it was in their interest? Coercive and covert techniques are left out. The six needs are listening prompts, never labels.</p>
+      </div>
+      <div id="blendChat" hidden>
       <div class="ask-wrap">
         <div class="top">
-          <div><div class="kicker">Blend · Van Edwards, Hughes, Vinh Giang</div><h1>Ask</h1></div>
+          <div><div class="kicker">Generator · Blend · Van Edwards, Hughes, Vinh Giang</div><h1>Ask</h1></div>
           <button type="button" class="saved-btn" id="blGloss">Glossary</button>
         </div>
         <p class="lede">One blended answer from all three teachers: a direct answer, a few moves, lines to try and how to say them. Separate from the Hughes-only notes.</p>
@@ -138,13 +154,14 @@
           <div id="blDlgBody"></div>
         </div>
       </dialog>
+      </div>
     </div>
   </section>
 
   <!-- WATCH -->
   <section id="tab-watch" class="tab">
     <h2 class="sec">Watch</h2>
-    <p class="caveat">Real-life examples of behaviour profiling, played from YouTube. Each cue moment links to the matching Body cue and Ask entry. <b>Cues are indicators, not proof.</b> Analysts are reading stress and behaviour, not handing down a verdict. Courts and investigators decide facts.</p>
+    <p class="caveat">Real-life examples of behaviour profiling, played from YouTube. Each cue moment links to the matching Body cue and Generator · Ask entry. <b>Cues are indicators, not proof.</b> Analysts are reading stress and behaviour, not handing down a verdict. Courts and investigators decide facts.</p>
     <div class="wseg" id="watchSeg" role="tablist"><i></i><button data-g="hughes" role="tab">Chase Hughes</button><button data-g="others" role="tab">Other analysts</button><button data-ap="1" role="tab">Appearance &amp; movement</button></div>
     <p class="caveat wnote" id="watchNote"></p>
     <p class="wlbl wlbl-w">What are you noticing about the person?</p>
@@ -154,7 +171,7 @@
     <p class="caveat wstream-note">Every analyst video here is <b>Non-mainstream</b>: practitioner reading, not a research study. One cue is never proof.</p>
     <div id="watchList"></div>
     <div id="apPane">
-      <p class="caveat"><b>One cue on its own is not a profile.</b> Everything here is a prompt to ask, not a verdict. Teachers come first. Outside sources are other experts and researchers, shown for comparison only. They don’t feed Ask or Learn.</p>
+      <p class="caveat"><b>One cue on its own is not a profile.</b> Everything here is a prompt to ask, not a verdict. Teachers come first. Outside sources are other experts and researchers, shown for comparison only. They don’t feed the Generator, Ask or Learn.</p>
       <details class="ap-legend"><summary>What the tags mean</summary>
         <p><b>Mainstream</b>: peer-reviewed research, universities, health services such as the NHS, major outlets and established experts on them.</p>
         <p><b>Non-mainstream</b>: practitioner coaches, style and image consultants, influencers, and alternative takes such as colour analysis or face reading. Often useful, but opinion or experience, not tested evidence. Fringe items carry a short caution.</p>
@@ -205,7 +222,7 @@
   <button data-tab="profile"><span class="tico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="o"><circle cx="12" cy="12" r="9.25"/><circle cx="12" cy="10" r="3.1"/><path d="M6.4 18.4c1.35-1.95 3.35-3.05 5.6-3.05s4.25 1.1 5.6 3.05"/></g><g class="f"><circle class="fl" cx="12" cy="12" r="9.25"/><circle class="kf" cx="12" cy="10" r="3.1"/><path class="kf" d="M6.4 18.4c1.35-1.95 3.35-3.05 5.6-3.05s4.25 1.1 5.6 3.05A9.2 9.2 0 0 1 12 21.25a9.2 9.2 0 0 1-5.6-2.85Z"/></g></svg></span>Profile</button>
   <button data-tab="cues"><span class="tico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="o"><path d="M2.75 12S6.25 5.5 12 5.5 21.25 12 21.25 12 17.75 18.5 12 18.5 2.75 12 2.75 12Z"/><circle cx="12" cy="12" r="3"/></g><g class="f"><path class="fl" d="M2.75 12S6.25 5.5 12 5.5 21.25 12 21.25 12 17.75 18.5 12 18.5 2.75 12 2.75 12Z"/><circle class="kf" cx="12" cy="12" r="3.4"/><circle class="fl" cx="12" cy="12" r="1.5"/></g></svg></span>Body</button>
   <button data-tab="talk"><span class="tico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="o"><path d="M3.75 8.5A3.5 3.5 0 0 1 7.25 5h6A3.5 3.5 0 0 1 16.75 8.5v2.75a3.5 3.5 0 0 1-3.5 3.5H9.5L6 17.5v-2.9a3.5 3.5 0 0 1-2.25-3.3Z"/><path d="M16.75 9.25h.25a3.25 3.25 0 0 1 3.25 3.25v2.25a3.25 3.25 0 0 1-1.75 2.9v2.6l-3.1-2.25H13a3.25 3.25 0 0 1-2.9-1.75"/></g><g class="f"><path class="fl" d="M3.75 8.5A3.5 3.5 0 0 1 7.25 5h6A3.5 3.5 0 0 1 16.75 8.5v2.75a3.5 3.5 0 0 1-3.5 3.5H9.5L6 17.5v-2.9a3.5 3.5 0 0 1-2.25-3.3Z"/><path d="M16.75 9.25h.25a3.25 3.25 0 0 1 3.25 3.25v2.25a3.25 3.25 0 0 1-1.75 2.9v2.6l-3.1-2.25H13a3.25 3.25 0 0 1-2.9-1.75"/></g></svg></span>Talk</button>
-  <button data-tab="ask"><span class="tico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="o"><path d="M11 3.5c.6 4.2 2.6 6.2 6.75 6.75-4.15.6-6.15 2.6-6.75 6.75-.6-4.15-2.6-6.15-6.75-6.75C8.4 9.7 10.4 7.7 11 3.5Z"/><path d="M18.25 15c.22 1.4.8 2 2.25 2.25-1.45.22-2.03.8-2.25 2.25-.22-1.45-.8-2.03-2.25-2.25 1.45-.25 2.03-.85 2.25-2.25Z"/></g><g class="f"><path class="fl" d="M11 3.5c.6 4.2 2.6 6.2 6.75 6.75-4.15.6-6.15 2.6-6.75 6.75-.6-4.15-2.6-6.15-6.75-6.75C8.4 9.7 10.4 7.7 11 3.5Z"/><path class="fl" d="M18.25 15c.22 1.4.8 2 2.25 2.25-1.45.22-2.03.8-2.25 2.25-.22-1.45-.8-2.03-2.25-2.25 1.45-.25 2.03-.85 2.25-2.25Z"/></g></svg></span>Ask</button>
+  <button data-tab="ask"><span class="tico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="o"><path d="M11 3.5c.6 4.2 2.6 6.2 6.75 6.75-4.15.6-6.15 2.6-6.75 6.75-.6-4.15-2.6-6.15-6.75-6.75C8.4 9.7 10.4 7.7 11 3.5Z"/><path d="M18.25 15c.22 1.4.8 2 2.25 2.25-1.45.22-2.03.8-2.25 2.25-.22-1.45-.8-2.03-2.25-2.25 1.45-.25 2.03-.85 2.25-2.25Z"/></g><g class="f"><path class="fl" d="M11 3.5c.6 4.2 2.6 6.2 6.75 6.75-4.15.6-6.15 2.6-6.75 6.75-.6-4.15-2.6-6.15-6.75-6.75C8.4 9.7 10.4 7.7 11 3.5Z"/><path class="fl" d="M18.25 15c.22 1.4.8 2 2.25 2.25-1.45.22-2.03.8-2.25 2.25-.22-1.45-.8-2.03-2.25-2.25 1.45-.25 2.03-.85 2.25-2.25Z"/></g></svg></span>Generator</button>
   <button data-tab="watch"><span class="tico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="o"><rect x="2.75" y="5" width="18.5" height="14" rx="4"/><path d="M10.1 9.3v5.4l4.6-2.7Z"/></g><g class="f"><rect class="fl" x="2.75" y="5" width="18.5" height="14" rx="4"/><path class="kf" d="M10.1 9.3v5.4l4.6-2.7Z"/></g></svg></span>Watch</button>
   <button data-tab="people"><span class="tico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="o"><circle cx="9" cy="8.5" r="3.25"/><path d="M3.5 19.25c.5-3.1 2.8-5.25 5.5-5.25s5 2.15 5.5 5.25"/><circle cx="16.75" cy="9.25" r="2.6"/><path d="M16 14.1c2.55-.3 4.55 1.55 5 4.4"/></g><g class="f"><circle class="fl" cx="9" cy="8.5" r="3.25"/><path class="fl" d="M3.5 19.25c.5-3.1 2.8-5.25 5.5-5.25s5 2.15 5.5 5.25Z"/><circle class="fl" cx="16.75" cy="9.25" r="2.6"/><path class="fl" d="M16 14.1c2.55-.3 4.55 1.55 5 4.4h-5.1a6.9 6.9 0 0 0-1.6-4.1Z"/></g></svg></span>People</button>
 </nav>
@@ -219,6 +236,9 @@
 <script src="app.js"></script>
 <script src="ask/ui.js"></script>
 <script src="blend/ui.js"></script>
+<script src="generator/hughes.js"></script>
+<script src="generator/blend.js"></script>
+<script src="generator/gen.js"></script>
 <script src="watch/ui.js"></script>
 <script src="watch/appearance.js"></script>
 <script src="hub.js"></script>

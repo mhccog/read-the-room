@@ -1198,7 +1198,7 @@
   },
   {
    "id": "x-ask",
-   "label": "Ask · Blend",
+   "label": "Generator · Blend Ask",
    "what": "Teachers only, so a “See also” link. The teacher notes used here open from the source list.",
    "mode": "link",
    "go": {
@@ -1406,57 +1406,57 @@
    "kind": "study"
   },
   "vg-vulnerability": {
-   "t": "Vinh Giang: vulnerability builds trust (Ask, Blend)",
+   "t": "Vinh Giang: vulnerability builds trust (Generator Ask, Blend)",
    "u": "ask:vg-vulnerability",
    "kind": "teacher"
   },
   "ch-m-costly-honesty": {
-   "t": "Hughes: trust the honesty that costs them (Ask, Blend)",
+   "t": "Hughes: trust the honesty that costs them (Generator Ask, Blend)",
    "u": "ask:ch-m-costly-honesty",
    "kind": "teacher"
   },
   "lo-needs-steering": {
-   "t": "Read the Room: using needs to steer people (left out) (Ask, Blend)",
+   "t": "Read the Room: using needs to steer people (left out) (Generator Ask, Blend)",
    "u": "ask:lo-needs-steering",
    "kind": "teacher"
   },
   "all-warmth-first": {
-   "t": "Van Edwards: warmth first, then competence (Ask, Blend)",
+   "t": "Van Edwards: warmth first, then competence (Generator Ask, Blend)",
    "u": "ask:all-warmth-first",
    "kind": "teacher"
   },
   "ch-baseline": {
-   "t": "Hughes: baseline and change (Ask, Blend)",
+   "t": "Hughes: baseline and change (Generator Ask, Blend)",
    "u": "ask:ch-baseline",
    "kind": "teacher"
   },
   "all-sincerity": {
-   "t": "Read the Room: the sincerity test (Ask, Blend)",
+   "t": "Read the Room: the sincerity test (Generator Ask, Blend)",
    "u": "ask:all-sincerity",
    "kind": "teacher"
   },
   "vve-power-cues": {
-   "t": "Van Edwards: power cues (Ask, Blend)",
+   "t": "Van Edwards: power cues (Generator Ask, Blend)",
    "u": "ask:vve-power-cues",
    "kind": "teacher"
   },
   "vve-believe": {
-   "t": "Van Edwards: “I believe in you” (Ask, Blend)",
+   "t": "Van Edwards: “I believe in you” (Generator Ask, Blend)",
    "u": "ask:vve-believe",
    "kind": "teacher"
   },
   "vve-charisma": {
-   "t": "Van Edwards: charisma is warmth plus competence (Ask, Blend)",
+   "t": "Van Edwards: charisma is warmth plus competence (Generator Ask, Blend)",
    "u": "ask:vve-charisma",
    "kind": "teacher"
   },
   "vg-low-status": {
-   "t": "Vinh Giang: low-status habits (Ask, Blend)",
+   "t": "Vinh Giang: low-status habits (Generator Ask, Blend)",
    "u": "ask:vg-low-status",
    "kind": "teacher"
   },
   "all-six-needs": {
-   "t": "Hughes: the six needs as listening prompts (Ask, Blend)",
+   "t": "Hughes: the six needs as listening prompts (Generator Ask, Blend)",
    "u": "ask:all-six-needs",
    "kind": "teacher"
   }

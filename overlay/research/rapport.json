@@ -905,7 +905,7 @@
   },
   {
    "id": "x-ask",
-   "label": "Ask · Blend",
+   "label": "Generator · Blend Ask",
    "what": "Teachers only, so a “See also” link.",
    "mode": "link",
    "go": {
@@ -940,7 +940,7 @@
  ],
  "sources": {
   "vve-r-introvert-questions": {
-   "t": "Van Edwards: Talking with an introvert? Start with context, swap 'fun' for 'interesting', and (Ask, Blend)",
+   "t": "Van Edwards: Talking with an introvert? Start with context, swap 'fun' for 'interesting', and (Generator Ask, Blend)",
    "u": "ask:vve-r-introvert-questions",
    "kind": "teacher"
   },
@@ -960,17 +960,17 @@
    "kind": "review"
   },
   "all-sincerity": {
-   "t": "Read the Room: the sincerity test (Ask, Blend)",
+   "t": "Read the Room: the sincerity test (Generator Ask, Blend)",
    "u": "ask:all-sincerity",
    "kind": "teacher"
   },
   "vve-same-here": {
-   "t": "Van Edwards: \"Same here!\" (Ask, Blend)",
+   "t": "Van Edwards: \"Same here!\" (Generator Ask, Blend)",
    "u": "ask:vve-same-here",
    "kind": "teacher"
   },
   "vg-listening": {
-   "t": "Vinh Giang: listening is the bigger half (Ask, Blend)",
+   "t": "Vinh Giang: listening is the bigger half (Generator Ask, Blend)",
    "u": "ask:vg-listening",
    "kind": "teacher"
   },
@@ -1065,7 +1065,7 @@
    "kind": "review"
   },
   "vve-m-feature-story": {
-   "t": "Van Edwards: Listen as if they'll be in your next book (Ask, Blend)",
+   "t": "Van Edwards: Listen as if they'll be in your next book (Generator Ask, Blend)",
    "u": "ask:vve-m-feature-story",
    "kind": "teacher"
   },
@@ -1080,7 +1080,7 @@
    "kind": "review"
   },
   "vve-charisma-cues": {
-   "t": "Van Edwards: Charisma cues: lean, no blocks, face them (Ask, Blend)",
+   "t": "Van Edwards: Charisma cues: lean, no blocks, face them (Generator Ask, Blend)",
    "u": "ask:vve-charisma-cues",
    "kind": "teacher"
   },
@@ -1095,12 +1095,12 @@
    "kind": "review"
   },
   "vg-reflection": {
-   "t": "Vinh Giang: Reflection: notice, reflect, clarify (Ask, Blend)",
+   "t": "Vinh Giang: Reflection: notice, reflect, clarify (Generator Ask, Blend)",
    "u": "ask:vg-reflection",
    "kind": "teacher"
   },
   "vve-signature": {
-   "t": "Van Edwards: The signature question (Ask, Blend)",
+   "t": "Van Edwards: The signature question (Generator Ask, Blend)",
    "u": "ask:vve-signature",
    "kind": "teacher"
   },
@@ -1120,7 +1120,7 @@
    "kind": "review"
   },
   "vg-threads": {
-   "t": "Vinh Giang: Conversational threads (Ask, Blend)",
+   "t": "Vinh Giang: Conversational threads (Generator Ask, Blend)",
    "u": "ask:vg-threads",
    "kind": "teacher"
   },
@@ -1140,12 +1140,12 @@
    "kind": "study"
   },
   "all-follow-ups": {
-   "t": "Read the Room: Why follow-up questions work (Ask, Blend)",
+   "t": "Read the Room: Why follow-up questions work (Generator Ask, Blend)",
    "u": "ask:all-follow-ups",
    "kind": "teacher"
   },
   "vve-go-deeper": {
-   "t": "Van Edwards: Go one level deeper (Ask, Blend)",
+   "t": "Van Edwards: Go one level deeper (Generator Ask, Blend)",
    "u": "ask:vve-go-deeper",
    "kind": "teacher"
   },
@@ -1165,7 +1165,7 @@
    "kind": "review"
   },
   "vg-traps": {
-   "t": "Vinh Giang: Name your trap: five passive listening traps (Ask, Blend)",
+   "t": "Vinh Giang: Name your trap: five passive listening traps (Generator Ask, Blend)",
    "u": "ask:vg-traps",
    "kind": "teacher"
   },
@@ -1195,7 +1195,7 @@
    "kind": "study"
   },
   "vve-verbal-catch": {
-   "t": "Van Edwards: Verbal catch: \"How about you?\" (Ask, Blend)",
+   "t": "Van Edwards: Verbal catch: \"How about you?\" (Generator Ask, Blend)",
    "u": "ask:vve-verbal-catch",
    "kind": "teacher"
   }

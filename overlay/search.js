@@ -199,7 +199,7 @@ function draw(query){
   const hint=$('#rtrSearchHint');
   if(!String(query||'').trim()){
     cur=[]; active=-1;
-    box.innerHTML='<div class="rtr-s-empty"><b>Search the whole site</b>Lines, cues, Learn cards, Ask notes, Watch clips, research — type a word to jump to it.</div>';
+    box.innerHTML='<div class="rtr-s-empty"><b>Search the whole site</b>Lines, cues, Learn cards, Generator lines and Ask notes, Watch clips, research — type a word to jump to it.</div>';
     if(hint)hint.hidden=false;
     return;
   }
@@ -312,6 +312,13 @@ function jump(it,g){
       LEARN.open(g.learn);
       whenReady(()=>$('#lxSheet')&&!$('#lxSheet').hidden,()=>flash($('#lxSheet .lx-sheet')||$('#lxSheetTitle')||$('#lxSheet')));
     });
+    return;
+  }
+
+  if(g.gen){
+    if(APP.show)APP.show('ask');
+    if(window.HUB&&HUB.askMode)HUB.askMode(g.gen==='blend'?'blend':'hughes','lines');
+    setTimeout(()=>{const el=window.GEN_UI&&GEN_UI.open(g.gen==='blend'?'blend':'hughes',g.type||'',g.sit!=null?g.sit:null,g.line||'');el&&flash(el)},120);
     return;
   }
 

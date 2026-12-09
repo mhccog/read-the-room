@@ -951,7 +951,7 @@
   },
   {
    "id": "x-ask",
-   "label": "Ask · Blend",
+   "label": "Generator · Blend Ask",
    "what": "Teachers only. The Blend’s “lie-spotting (left out)” note opens from the source list.",
    "mode": "link",
    "go": {
@@ -1102,27 +1102,27 @@
    "kind": "review"
   },
   "ch-objections": {
-   "t": "Hughes: honest objection handling (Ask, Blend)",
+   "t": "Hughes: honest objection handling (Generator Ask, Blend)",
    "u": "ask:ch-objections",
    "kind": "teacher"
   },
   "ch-baseline": {
-   "t": "Hughes: baseline and change (Ask, Blend)",
+   "t": "Hughes: baseline and change (Generator Ask, Blend)",
    "u": "ask:ch-baseline",
    "kind": "teacher"
   },
   "all-sincerity": {
-   "t": "Read the Room: the sincerity test (Ask, Blend)",
+   "t": "Read the Room: the sincerity test (Generator Ask, Blend)",
    "u": "ask:all-sincerity",
    "kind": "teacher"
   },
   "lo-lie-spotting": {
-   "t": "Read the Room: why lie-spotting is left out (Ask, Blend)",
+   "t": "Read the Room: why lie-spotting is left out (Generator Ask, Blend)",
    "u": "ask:lo-lie-spotting",
    "kind": "teacher"
   },
   "ch-m-costly-honesty": {
-   "t": "Hughes: trust the honesty that costs them (Ask, Blend)",
+   "t": "Hughes: trust the honesty that costs them (Generator Ask, Blend)",
    "u": "ask:ch-m-costly-honesty",
    "kind": "teacher"
   }

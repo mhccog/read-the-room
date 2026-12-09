@@ -2850,7 +2850,7 @@
   },
   {
    "id": "x-ask",
-   "label": "Ask · Blend",
+   "label": "Generator · Blend Ask",
    "what": "The Blend is only the three teachers, so it gets a ‘See also’ link rather than outside research. Their notes used here open from the teacher section.",
    "mode": "link",
    "go": {
@@ -3134,72 +3134,72 @@
    "kind": "study"
   },
   "ch-baseline": {
-   "t": "Hughes: baseline and change (Ask, Blend)",
+   "t": "Hughes: baseline and change (Generator Ask, Blend)",
    "u": "ask:ch-baseline",
    "kind": "teacher"
   },
   "all-six-needs": {
-   "t": "Hughes: the six needs as listening prompts (Ask, Blend)",
+   "t": "Hughes: the six needs as listening prompts (Generator Ask, Blend)",
    "u": "ask:all-six-needs",
    "kind": "teacher"
   },
   "all-sincerity": {
-   "t": "Read the Room: the sincerity test (Ask, Blend)",
+   "t": "Read the Room: the sincerity test (Generator Ask, Blend)",
    "u": "ask:all-sincerity",
    "kind": "teacher"
   },
   "all-warmth-first": {
-   "t": "Van Edwards: warmth first, then competence (Ask, Blend)",
+   "t": "Van Edwards: warmth first, then competence (Generator Ask, Blend)",
    "u": "ask:all-warmth-first",
    "kind": "teacher"
   },
   "vve-charisma": {
-   "t": "Van Edwards: charisma is warmth plus competence (Ask, Blend)",
+   "t": "Van Edwards: charisma is warmth plus competence (Generator Ask, Blend)",
    "u": "ask:vve-charisma",
    "kind": "teacher"
   },
   "vve-r-encouraging-listener": {
-   "t": "Van Edwards: show you’re listening with an ‘up face’ (Ask, Blend)",
+   "t": "Van Edwards: show you’re listening with an ‘up face’ (Generator Ask, Blend)",
    "u": "ask:vve-r-encouraging-listener",
    "kind": "teacher"
   },
   "vve-m-pause-is-normal": {
-   "t": "Van Edwards: a short pause before you answer is normal (Ask, Blend)",
+   "t": "Van Edwards: a short pause before you answer is normal (Generator Ask, Blend)",
    "u": "ask:vve-m-pause-is-normal",
    "kind": "teacher"
   },
   "vg-instrument": {
-   "t": "Vinh Giang: your voice is an instrument (Ask, Blend)",
+   "t": "Vinh Giang: your voice is an instrument (Generator Ask, Blend)",
    "u": "ask:vg-instrument",
    "kind": "teacher"
   },
   "vg-pause": {
-   "t": "Vinh Giang: the pause (Ask, Blend)",
+   "t": "Vinh Giang: the pause (Generator Ask, Blend)",
    "u": "ask:vg-pause",
    "kind": "teacher"
   },
   "all-awkward-silence": {
-   "t": "All three: awkward silences and pauses (Ask, Blend)",
+   "t": "All three: awkward silences and pauses (Generator Ask, Blend)",
    "u": "ask:all-awkward-silence",
    "kind": "teacher"
   },
   "vg-listening": {
-   "t": "Vinh Giang: listening is the bigger half (Ask, Blend)",
+   "t": "Vinh Giang: listening is the bigger half (Generator Ask, Blend)",
    "u": "ask:vg-listening",
    "kind": "teacher"
   },
   "vg-traps": {
-   "t": "Vinh Giang: five passive listening traps (Ask, Blend)",
+   "t": "Vinh Giang: five passive listening traps (Generator Ask, Blend)",
    "u": "ask:vg-traps",
    "kind": "teacher"
   },
   "vg-m-grammar-check": {
-   "t": "Vinh Giang: asking a speech pathologist for his top errors (Ask, Blend)",
+   "t": "Vinh Giang: asking a speech pathologist for his top errors (Generator Ask, Blend)",
    "u": "ask:vg-m-grammar-check",
    "kind": "teacher"
   },
   "vg-m-interrupted-kindly": {
-   "t": "Vinh Giang: when someone keeps interrupting you (Ask, Blend)",
+   "t": "Vinh Giang: when someone keeps interrupting you (Generator Ask, Blend)",
    "u": "ask:vg-m-interrupted-kindly",
    "kind": "teacher"
   },

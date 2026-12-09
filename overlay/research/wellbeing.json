@@ -863,7 +863,7 @@
   },
   {
    "id": "x-ask",
-   "label": "Ask · Blend",
+   "label": "Generator · Blend Ask",
    "what": "Teachers only, so a “See also” link.",
    "mode": "link",
    "go": {
@@ -913,7 +913,7 @@
    "kind": "clinical"
   },
   "ch-baseline": {
-   "t": "Hughes: baseline and change (Ask, Blend)",
+   "t": "Hughes: baseline and change (Generator Ask, Blend)",
    "u": "ask:ch-baseline",
    "kind": "teacher"
   },
@@ -933,7 +933,7 @@
    "kind": "review"
   },
   "vve-calm": {
-   "t": "Van Edwards: Calm someone down by naming, not suppressing (Ask, Blend)",
+   "t": "Van Edwards: Calm someone down by naming, not suppressing (Generator Ask, Blend)",
    "u": "ask:vve-calm",
    "kind": "teacher"
   },
@@ -1053,7 +1053,7 @@
    "kind": "review"
   },
   "ch-stop-worrying": {
-   "t": "Hughes: Stop-worrying questions and day-tight compartments (Ask, Blend)",
+   "t": "Hughes: Stop-worrying questions and day-tight compartments (Generator Ask, Blend)",
    "u": "ask:ch-stop-worrying",
    "kind": "teacher"
   },
@@ -1083,7 +1083,7 @@
    "kind": "review"
   },
   "vg-three-followups": {
-   "t": "Vinh Giang: Three follow-ups on strong emotion (Ask, Blend)",
+   "t": "Vinh Giang: Three follow-ups on strong emotion (Generator Ask, Blend)",
    "u": "ask:vg-three-followups",
    "kind": "teacher"
   },

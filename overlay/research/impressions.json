@@ -928,7 +928,7 @@
   },
   {
    "id": "x-ask",
-   "label": "Ask · Blend",
+   "label": "Generator · Blend Ask",
    "what": "Teachers only, so a “See also” link.",
    "mode": "link",
    "go": {
@@ -963,7 +963,7 @@
  ],
  "sources": {
   "vve-m-assume-a-story": {
-   "t": "Van Edwards: Assume they have a fascinating story (Ask, Blend)",
+   "t": "Van Edwards: Assume they have a fascinating story (Generator Ask, Blend)",
    "u": "ask:vve-m-assume-a-story",
    "kind": "teacher"
   },
@@ -973,7 +973,7 @@
    "kind": "study"
   },
   "vg-posture-doorway": {
-   "t": "Vinh Giang: Posture: the doorway reset (Ask, Blend)",
+   "t": "Vinh Giang: Posture: the doorway reset (Generator Ask, Blend)",
    "u": "ask:vg-posture-doorway",
    "kind": "teacher"
   },
@@ -993,7 +993,7 @@
    "kind": "study"
   },
   "ch-m-authority-not-rank": {
-   "t": "Hughes: Authority isn't rank (Ask, Blend)",
+   "t": "Hughes: Authority isn't rank (Generator Ask, Blend)",
    "u": "ask:ch-m-authority-not-rank",
    "kind": "teacher"
   },
@@ -1038,7 +1038,7 @@
    "kind": "study"
   },
   "vve-warmth-cues": {
-   "t": "Van Edwards: Warmth cues (Ask, Blend)",
+   "t": "Van Edwards: Warmth cues (Generator Ask, Blend)",
    "u": "ask:vve-warmth-cues",
    "kind": "teacher"
   },
@@ -1098,12 +1098,12 @@
    "kind": "study"
   },
   "ch-m-same-with-everyone": {
-   "t": "Hughes: Treat a CEO and a barista the same (Ask, Blend)",
+   "t": "Hughes: Treat a CEO and a barista the same (Generator Ask, Blend)",
    "u": "ask:ch-m-same-with-everyone",
    "kind": "teacher"
   },
   "ch-composure": {
-   "t": "Hughes: Composure: avoid collapse and posturing (Ask, Blend)",
+   "t": "Hughes: Composure: avoid collapse and posturing (Generator Ask, Blend)",
    "u": "ask:ch-composure",
    "kind": "teacher"
   },
@@ -1113,7 +1113,7 @@
    "kind": "study"
   },
   "vve-power-cues": {
-   "t": "Van Edwards: power cues (Ask, Blend)",
+   "t": "Van Edwards: power cues (Generator Ask, Blend)",
    "u": "ask:vve-power-cues",
    "kind": "teacher"
   },
@@ -1123,7 +1123,7 @@
    "kind": "review"
   },
   "vg-generosity-energy": {
-   "t": "Vinh Giang: Generosity of energy (Ask, Blend)",
+   "t": "Vinh Giang: Generosity of energy (Generator Ask, Blend)",
    "u": "ask:vg-generosity-energy",
    "kind": "teacher"
   },
@@ -1193,7 +1193,7 @@
    "kind": "review"
   },
   "all-warmth-first": {
-   "t": "Van Edwards: warmth first, then competence (Ask, Blend)",
+   "t": "Van Edwards: warmth first, then competence (Generator Ask, Blend)",
    "u": "ask:all-warmth-first",
    "kind": "teacher"
   },
@@ -1208,7 +1208,7 @@
    "kind": "study"
   },
   "vve-charisma": {
-   "t": "Van Edwards: charisma is warmth plus competence (Ask, Blend)",
+   "t": "Van Edwards: charisma is warmth plus competence (Generator Ask, Blend)",
    "u": "ask:vve-charisma",
    "kind": "teacher"
   },

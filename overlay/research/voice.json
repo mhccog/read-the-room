@@ -926,7 +926,7 @@
   },
   {
    "id": "x-ask",
-   "label": "Ask · Blend",
+   "label": "Generator · Blend Ask",
    "what": "Teachers only, so a “See also” link.",
    "mode": "link",
    "go": {
@@ -976,7 +976,7 @@
    "kind": "review"
   },
   "vg-vocal-radar": {
-   "t": "Vinh Giang: Vocal radar: the five vocal signals (Ask, Blend)",
+   "t": "Vinh Giang: Vocal radar: the five vocal signals (Generator Ask, Blend)",
    "u": "ask:vg-vocal-radar",
    "kind": "teacher"
   },
@@ -1031,22 +1031,22 @@
    "kind": "clinical"
   },
   "vve-m-outbreath-hello": {
-   "t": "Van Edwards: Say hello on the out-breath (Ask, Blend)",
+   "t": "Van Edwards: Say hello on the out-breath (Generator Ask, Blend)",
    "u": "ask:vve-m-outbreath-hello",
    "kind": "teacher"
   },
   "vg-calm-pace": {
-   "t": "Vinh Giang: Calm someone by matching, then slowing (Ask, Blend)",
+   "t": "Vinh Giang: Calm someone by matching, then slowing (Generator Ask, Blend)",
    "u": "ask:vg-calm-pace",
    "kind": "teacher"
   },
   "vg-m-vocal-image": {
-   "t": "Vinh Giang: Your vocal image is earned (Ask, Blend)",
+   "t": "Vinh Giang: Your vocal image is earned (Generator Ask, Blend)",
    "u": "ask:vg-m-vocal-image",
    "kind": "teacher"
   },
   "vve-m-warm-voice": {
-   "t": "Van Edwards: Warm voice comes from what you say (Ask, Blend)",
+   "t": "Van Edwards: Warm voice comes from what you say (Generator Ask, Blend)",
    "u": "ask:vve-m-warm-voice",
    "kind": "teacher"
   },
@@ -1071,7 +1071,7 @@
    "kind": "clinical"
   },
   "vg-tonality": {
-   "t": "Vinh Giang: Tonality: your face drives your tone (Ask, Blend)",
+   "t": "Vinh Giang: Tonality: your face drives your tone (Generator Ask, Blend)",
    "u": "ask:vg-tonality",
    "kind": "teacher"
   },
@@ -1116,7 +1116,7 @@
    "kind": "review"
   },
   "ch-tonality": {
-   "t": "Hughes: Tonality and pauses (Hughes) (Ask, Blend)",
+   "t": "Hughes: Tonality and pauses (Hughes) (Generator Ask, Blend)",
    "u": "ask:ch-tonality",
    "kind": "teacher"
   },
@@ -1136,7 +1136,7 @@
    "kind": "review"
   },
   "vg-instrument": {
-   "t": "Vinh Giang: Your voice is an instrument (Ask, Blend)",
+   "t": "Vinh Giang: Your voice is an instrument (Generator Ask, Blend)",
    "u": "ask:vg-instrument",
    "kind": "teacher"
   },
@@ -1166,7 +1166,7 @@
    "kind": "study"
   },
   "ch-baseline": {
-   "t": "Hughes: baseline and change (Ask, Blend)",
+   "t": "Hughes: baseline and change (Generator Ask, Blend)",
    "u": "ask:ch-baseline",
    "kind": "teacher"
   }

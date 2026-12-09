@@ -942,7 +942,7 @@
   },
   {
    "id": "x-ask",
-   "label": "Ask · Blend",
+   "label": "Generator · Blend Ask",
    "what": "Teachers only, so a “See also” link.",
    "mode": "link",
    "go": {
@@ -1113,27 +1113,27 @@
    "kind": "review"
   },
   "all-sincerity": {
-   "t": "Read the Room: the sincerity test (Ask, Blend)",
+   "t": "Read the Room: the sincerity test (Generator Ask, Blend)",
    "u": "ask:all-sincerity",
    "kind": "teacher"
   },
   "vve-m-own-baseline": {
-   "t": "Van Edwards: film your own baseline (Ask, Blend)",
+   "t": "Van Edwards: film your own baseline (Generator Ask, Blend)",
    "u": "ask:vve-m-own-baseline",
    "kind": "teacher"
   },
   "vve-r-encouraging-listener": {
-   "t": "Van Edwards: show you’re listening with an ‘up face’ (Ask, Blend)",
+   "t": "Van Edwards: show you’re listening with an ‘up face’ (Generator Ask, Blend)",
    "u": "ask:vve-r-encouraging-listener",
    "kind": "teacher"
   },
   "ch-baseline": {
-   "t": "Hughes: baseline and change (Ask, Blend)",
+   "t": "Hughes: baseline and change (Generator Ask, Blend)",
    "u": "ask:ch-baseline",
    "kind": "teacher"
   },
   "vg-m-calm-isnt-universal": {
-   "t": "Vinh Giang: staying calm isn’t always what they need (Ask, Blend)",
+   "t": "Vinh Giang: staying calm isn’t always what they need (Generator Ask, Blend)",
    "u": "ask:vg-m-calm-isnt-universal",
    "kind": "teacher"
   }

@@ -2567,7 +2567,7 @@
   },
   {
    "id": "x-ask",
-   "label": "Ask · Blend",
+   "label": "Generator · Blend Ask",
    "what": "Teachers only, so a “See also” link. Teacher notes used here open from the reading part.",
    "mode": "link",
    "go": {
@@ -2902,12 +2902,12 @@
    "kind": "review"
   },
   "vve-mirror": {
-   "t": "Van Edwards: Be a mirror (mirroring) (Ask, Blend)",
+   "t": "Van Edwards: Be a mirror (mirroring) (Generator Ask, Blend)",
    "u": "ask:vve-mirror",
    "kind": "teacher"
   },
   "all-six-needs": {
-   "t": "Hughes: the six needs as listening prompts (Ask, Blend)",
+   "t": "Hughes: the six needs as listening prompts (Generator Ask, Blend)",
    "u": "ask:all-six-needs",
    "kind": "teacher"
   },
@@ -2932,7 +2932,7 @@
    "kind": "study"
   },
   "all-sincerity": {
-   "t": "Read the Room: the sincerity test (Ask, Blend)",
+   "t": "Read the Room: the sincerity test (Generator Ask, Blend)",
    "u": "ask:all-sincerity",
    "kind": "teacher"
   },
@@ -2952,7 +2952,7 @@
    "kind": "review"
   },
   "vve-r-core-values": {
-   "t": "Van Edwards: Know your five core values, and ask the people close to you for theirs (Ask, Blend)",
+   "t": "Van Edwards: Know your five core values, and ask the people close to you for theirs (Generator Ask, Blend)",
    "u": "ask:vve-r-core-values",
    "kind": "teacher"
   },
@@ -2982,7 +2982,7 @@
    "kind": "study"
   },
   "vve-m-name-story": {
-   "t": "Van Edwards: Ask about the story behind their name (Ask, Blend)",
+   "t": "Van Edwards: Ask about the story behind their name (Generator Ask, Blend)",
    "u": "ask:vve-m-name-story",
    "kind": "teacher"
   },
@@ -3007,7 +3007,7 @@
    "kind": "study"
   },
   "ch-baseline": {
-   "t": "Hughes: baseline and change (Ask, Blend)",
+   "t": "Hughes: baseline and change (Generator Ask, Blend)",
    "u": "ask:ch-baseline",
    "kind": "teacher"
   },
@@ -3022,17 +3022,17 @@
    "kind": "study"
   },
   "vve-compliments": {
-   "t": "Van Edwards: Memorable compliments (Ask, Blend)",
+   "t": "Van Edwards: Memorable compliments (Generator Ask, Blend)",
    "u": "ask:vve-compliments",
    "kind": "teacher"
   },
   "vg-match-mirror-lead": {
-   "t": "Vinh Giang: Match, Mirror and Lead (Ask, Blend)",
+   "t": "Vinh Giang: Match, Mirror and Lead (Generator Ask, Blend)",
    "u": "ask:vg-match-mirror-lead",
    "kind": "teacher"
   },
   "vve-m-assume-a-story": {
-   "t": "Van Edwards: Assume they have a fascinating story (Ask, Blend)",
+   "t": "Van Edwards: Assume they have a fascinating story (Generator Ask, Blend)",
    "u": "ask:vve-m-assume-a-story",
    "kind": "teacher"
   },
@@ -3052,12 +3052,12 @@
    "kind": "review"
   },
   "vg-listening": {
-   "t": "Vinh Giang: listening is the bigger half (Ask, Blend)",
+   "t": "Vinh Giang: listening is the bigger half (Generator Ask, Blend)",
    "u": "ask:vg-listening",
    "kind": "teacher"
   },
   "ch-m-old-broadcast": {
-   "t": "Hughes: The inner critic is an old broadcast (Ask, Blend)",
+   "t": "Hughes: The inner critic is an old broadcast (Generator Ask, Blend)",
    "u": "ask:ch-m-old-broadcast",
    "kind": "teacher"
   },
@@ -3092,7 +3092,7 @@
    "kind": "review"
   },
   "ch-people-are-reasons": {
-   "t": "Hughes: People are reasons (Ask, Blend)",
+   "t": "Hughes: People are reasons (Generator Ask, Blend)",
    "u": "ask:ch-people-are-reasons",
    "kind": "teacher"
   },
@@ -3102,7 +3102,7 @@
    "kind": "study"
   },
   "vg-m-vocal-image": {
-   "t": "Vinh Giang: Your vocal image is earned (Ask, Blend)",
+   "t": "Vinh Giang: Your vocal image is earned (Generator Ask, Blend)",
    "u": "ask:vg-m-vocal-image",
    "kind": "teacher"
   },

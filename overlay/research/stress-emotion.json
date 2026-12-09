@@ -1002,7 +1002,7 @@
   },
   {
    "id": "x-ask",
-   "label": "Ask · Blend",
+   "label": "Generator · Blend Ask",
    "what": "Teachers only, so a “See also” link. Their notes used here open from the source list.",
    "mode": "link",
    "go": {
@@ -1068,7 +1068,7 @@
    "kind": "study"
   },
   "vve-danger-cues": {
-   "t": "Van Edwards: Danger-zone cues (Ask, Blend)",
+   "t": "Van Edwards: Danger-zone cues (Generator Ask, Blend)",
    "u": "ask:vve-danger-cues",
    "kind": "teacher"
   },
@@ -1083,7 +1083,7 @@
    "kind": "study"
   },
   "vg-undercurrent": {
-   "t": "Vinh Giang: The undercurrent: hear what they mean (Ask, Blend)",
+   "t": "Vinh Giang: The undercurrent: hear what they mean (Generator Ask, Blend)",
    "u": "ask:vg-undercurrent",
    "kind": "teacher"
   },
@@ -1108,12 +1108,12 @@
    "kind": "study"
   },
   "vg-m-calm-isnt-universal": {
-   "t": "Vinh Giang: staying calm isn’t always what they need (Ask, Blend)",
+   "t": "Vinh Giang: staying calm isn’t always what they need (Generator Ask, Blend)",
    "u": "ask:vg-m-calm-isnt-universal",
    "kind": "teacher"
   },
   "ch-composure": {
-   "t": "Hughes: Composure: avoid collapse and posturing (Ask, Blend)",
+   "t": "Hughes: Composure: avoid collapse and posturing (Generator Ask, Blend)",
    "u": "ask:ch-composure",
    "kind": "teacher"
   },
@@ -1133,7 +1133,7 @@
    "kind": "study"
   },
   "ch-nervous-excited": {
-   "t": "Hughes: Nervous = excited (Ask, Blend)",
+   "t": "Hughes: Nervous = excited (Generator Ask, Blend)",
    "u": "ask:ch-nervous-excited",
    "kind": "teacher"
   },
@@ -1168,7 +1168,7 @@
    "kind": "study"
   },
   "ch-baseline": {
-   "t": "Hughes: baseline and change (Ask, Blend)",
+   "t": "Hughes: baseline and change (Generator Ask, Blend)",
    "u": "ask:ch-baseline",
    "kind": "teacher"
   },
@@ -1183,7 +1183,7 @@
    "kind": "review"
   },
   "ch-m-incoherence": {
-   "t": "Hughes: When the layers stop matching (Ask, Blend)",
+   "t": "Hughes: When the layers stop matching (Generator Ask, Blend)",
    "u": "ask:ch-m-incoherence",
    "kind": "teacher"
   },
@@ -1198,7 +1198,7 @@
    "kind": "review"
   },
   "vve-m-ingroup-reading": {
-   "t": "Van Edwards: You read your own group best (Ask, Blend)",
+   "t": "Van Edwards: You read your own group best (Generator Ask, Blend)",
    "u": "ask:vve-m-ingroup-reading",
    "kind": "teacher"
   },
@@ -1268,7 +1268,7 @@
    "kind": "review"
   },
   "vg-calm-pace": {
-   "t": "Vinh Giang: Calm someone by matching, then slowing (Ask, Blend)",
+   "t": "Vinh Giang: Calm someone by matching, then slowing (Generator Ask, Blend)",
    "u": "ask:vg-calm-pace",
    "kind": "teacher"
   },
@@ -1288,7 +1288,7 @@
    "kind": "review"
   },
   "vve-m-name-it-precisely": {
-   "t": "Van Edwards: Name the feeling precisely (Ask, Blend)",
+   "t": "Van Edwards: Name the feeling precisely (Generator Ask, Blend)",
    "u": "ask:vve-m-name-it-precisely",
    "kind": "teacher"
   },
@@ -1303,7 +1303,7 @@
    "kind": "review"
   },
   "vve-calm": {
-   "t": "Van Edwards: Calm someone down by naming, not suppressing (Ask, Blend)",
+   "t": "Van Edwards: Calm someone down by naming, not suppressing (Generator Ask, Blend)",
    "u": "ask:vve-calm",
    "kind": "teacher"
   },
@@ -1313,7 +1313,7 @@
    "kind": "review"
   },
   "ch-move-slower": {
-   "t": "Hughes: Move slower than the room (Ask, Blend)",
+   "t": "Hughes: Move slower than the room (Generator Ask, Blend)",
    "u": "ask:ch-move-slower",
    "kind": "teacher"
   },

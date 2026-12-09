@@ -861,7 +861,7 @@
  "crossLinks": [
   {
    "id": "x-ask",
-   "label": "Ask · Blend",
+   "label": "Generator · Blend Ask",
    "what": "Teachers only, so a “See also” link. Its “What Read the Room leaves out” notes explain the excluded techniques.",
    "mode": "link",
    "go": {
@@ -1001,12 +1001,12 @@
    "kind": "web"
   },
   "lo-needs-steering": {
-   "t": "Read the Room: using needs to steer people (left out) (Ask, Blend)",
+   "t": "Read the Room: using needs to steer people (left out) (Generator Ask, Blend)",
    "u": "ask:lo-needs-steering",
    "kind": "teacher"
   },
   "lo-overview": {
-   "t": "Hughes: What Read the Room leaves out (Ask, Blend)",
+   "t": "Hughes: What Read the Room leaves out (Generator Ask, Blend)",
    "u": "ask:lo-overview",
    "kind": "teacher"
   },
@@ -1046,7 +1046,7 @@
    "kind": "review"
   },
   "all-sincerity": {
-   "t": "Read the Room: the sincerity test (Ask, Blend)",
+   "t": "Read the Room: the sincerity test (Generator Ask, Blend)",
    "u": "ask:all-sincerity",
    "kind": "teacher"
   },
@@ -1056,7 +1056,7 @@
    "kind": "study"
   },
   "vg-m-pause-clarify": {
-   "t": "Vinh Giang: Pause, clarify, then answer slowly (Ask, Blend)",
+   "t": "Vinh Giang: Pause, clarify, then answer slowly (Generator Ask, Blend)",
    "u": "ask:vg-m-pause-clarify",
    "kind": "teacher"
   },
@@ -1071,7 +1071,7 @@
    "kind": "study"
   },
   "lo-scarcity": {
-   "t": "Hughes: Scarcity, fear and strategic absence (left out) (Ask, Blend)",
+   "t": "Hughes: Scarcity, fear and strategic absence (left out) (Generator Ask, Blend)",
    "u": "ask:lo-scarcity",
    "kind": "teacher"
   },
@@ -1091,7 +1091,7 @@
    "kind": "review"
   },
   "ch-m-ethics-three": {
-   "t": "Hughes: Three questions before you influence anyone (Ask, Blend)",
+   "t": "Hughes: Three questions before you influence anyone (Generator Ask, Blend)",
    "u": "ask:ch-m-ethics-three",
    "kind": "teacher"
   },

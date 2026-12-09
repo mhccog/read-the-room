@@ -221,6 +221,37 @@ def index_ask(items, counts, path, assign, prefix, area, mode, section):
                 go={'tab': 'ask', 'ask': mode, 'entry': eid, 'gloss': True})
 
 
+def index_generator(items, counts, out):
+    """Generator: each person type and situation, and every line, per mode. The two modes are indexed apart."""
+    for mode, var, area in (('hughes', 'window.GEN_HUGHES=', 'Generator · Hughes only'), ('blend', 'window.GEN_BLEND=', 'Generator · Blend')):
+        d = load_json_js(os.path.join(out, 'generator', mode + '.js'), var)
+        sec = 'gen-' + mode
+        add(items, counts, sec, id=f'gen-{mode}', tab='ask', area=area, title='Generator',
+            text='Connected lines for different people: opener, follow-ups, bridges and a close, with how to say each one.',
+            extra=hay('generator', 'ask', 'what to say', 'lines', 'tone', 'pitch', 'melody', 'body language', 'voice'),
+            go={'tab': 'ask', 'gen': mode})
+        for t in d['types']:
+            add(items, counts, sec, id=f"gen-{mode}-{t['id']}", tab='ask', area=area,
+                title=f"Lines for: {t['label']}", text=t['listen'], extra=hay(t.get('hint'), t['first']['t']),
+                go={'tab': 'ask', 'gen': mode, 'type': t['id']})
+            for slot in ('open', 'follow', 'bridge', 'close'):
+                for l in t[slot]:
+                    r = d['rules'][l['i']]
+                    add(items, counts, sec, id=f"gen-{l['id']}", tab='ask', area=area, title=l['t'],
+                        text=f"{t['label']} · {r['pitch'][0]}", extra=hay(slot, r['melody'][0], r['body'][0]),
+                        go={'tab': 'ask', 'gen': mode, 'type': t['id'], 'sit': '', 'line': l['id']})
+        for s_ in d['sits']:
+            add(items, counts, sec, id=f"gen-{mode}-s-{s_['id']}", tab='ask', area=area,
+                title=f"Situation: {s_['label']}", text=s_['note'],
+                go={'tab': 'ask', 'gen': mode, 'sit': s_['id']})
+            for slot in ('open', 'follow', 'bridge', 'close'):
+                for l in s_[slot]:
+                    r = d['rules'][l['i']]
+                    add(items, counts, sec, id=f"gen-{l['id']}", tab='ask', area=area, title=l['t'],
+                        text=f"{s_['label']} · {r['pitch'][0]}", extra=hay(slot, r['melody'][0]),
+                        go={'tab': 'ask', 'gen': mode, 'sit': s_['id'], 'line': l['id']})
+
+
 def index_watch(items, counts, out):
     w = load_json_js(os.path.join(out, 'watch', 'videos.js'), 'window.WATCH=')
     for group, area in (('hughes', 'Watch · Hughes'), ('others', 'Watch · Other analysts')):
@@ -312,7 +343,7 @@ def index_framework(items, counts, out):
 def index_static(items, counts):
     add(items, counts, 'meta', id='about', tab='say', area='About',
         title='About Read the Room',
-        text='Say, Learn, Profile, Body, Talk, Watch, People, and Ask: Hughes only or Blend. Ethics, offline, no server.',
+        text='Say, Learn, Profile, Body, Talk, Watch, People, and the Generator (Hughes only or Blend, with Ask answers). Ethics, offline, no server.',
         go={'about': True})
     add(items, counts, 'profile', id='fw-enter', tab='profile', area='Profile',
         title='Listening framework',
@@ -331,9 +362,10 @@ def build(out, over=None):
     index_say(items, counts, out)
     index_learn(items, counts, out)
     index_ask(items, counts, os.path.join(out, 'ask', 'kb.js'), 'window.ASK_KB=',
-              'askh', 'Ask · Hughes only', 'hughes', 'ask-hughes')
+              'askh', 'Generator · Ask · Hughes only', 'hughes', 'ask-hughes')
     index_ask(items, counts, os.path.join(out, 'blend', 'kb.js'), 'window.ASK_KB_BLEND=',
-              'askb', 'Ask · Blend', 'blend', 'ask-blend')
+              'askb', 'Generator · Ask · Blend', 'blend', 'ask-blend')
+    index_generator(items, counts, out)
     index_watch(items, counts, out)
     index_research(items, counts, out)
     index_framework(items, counts, out)

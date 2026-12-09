@@ -195,7 +195,7 @@ function flash(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.class
 const STRENGTH={strong:'Strong evidence',moderate:'Moderate evidence',weak:'Weak evidence',clinical:'Clinical guidance',practice:'Practitioner view',none:'Not rated'};
 const SCLASS={strong:'ap-s-strong',moderate:'ap-s-moderate',weak:'ap-s-weak',clinical:'ap-s-strong',practice:'ap-s-none',none:'ap-s-none'};
 const CARE={gp:'Worth gently suggesting a GP. A prompt to ask kindly, never a diagnosis.',urgent:'Act, don’t read: call 999 if speech suddenly slurs with face or arm weakness, even if it passes.'};
-const KIND={clinical:'Clinical bodies and health services',review:'Reviews and meta-analyses',study:'Studies',practitioner:'Practitioners',web:'Other web pages',teacher:'Teacher notes on Read the Room (open in Ask)'};
+const KIND={clinical:'Clinical bodies and health services',review:'Reviews and meta-analyses',study:'Studies',practitioner:'Practitioners',web:'Other web pages',teacher:'Teacher notes on Read the Room (open in Ask, inside the Generator)'};
 const PCL=Object.fromEntries(PEOPLE.map(p=>[p.k,p.l]));
 const VS=new Map();   // per-topic view state
 function vs(t){
@@ -214,7 +214,7 @@ function pass(t,it){const v=vs(t);
   if(v.q){const hay=(it.text+' '+(it.tie||'')+' '+(it.who||'')+' '+(it.src||[]).map(s=>t.sources[s].t).join(' ')+' '+(it.pc||[]).map(k=>PCL[k]).join(' ')).toLowerCase();if(!v.q.split(/\s+/).every(w=>hay.includes(w)))return false}
   return true}
 function srcLink(t,k,n){const s=t.sources[k];const short=esc(s.t.split(':')[0]);
-  if(s.u.startsWith('ask:'))return `<button type="button" class="rs-src rs-ask" data-rs-ask="${esc(s.u.slice(4))}" title="${esc(s.t)}">[${n}] ${short} · open in Ask</button>`;
+  if(s.u.startsWith('ask:'))return `<button type="button" class="rs-src rs-ask" data-rs-ask="${esc(s.u.slice(4))}" title="${esc(s.t)}">[${n}] ${short} · open in Ask (Generator)</button>`;
   return `<a class="rs-src" href="${esc(s.u)}" target="_blank" rel="noopener" title="${esc(s.t)}">[${n}] ${short} ↗</a>`}
 function card(t,it,N){
   const v=vs(t),b=[];
@@ -305,7 +305,7 @@ function render(t){
   ${v.hidden.length?`<div class="rs-hiddenparts"><span>Hidden parts:</span>${v.hidden.map(id=>{const p=t.parts.find(x=>x.id===id);return p?`<button type="button" class="rs-chip" data-rs-unhide="${esc(id)}">${esc(p.title.split(':')[0])} · show</button>`:''}).join('')}</div>`:''}
   <section class="rs-where vcard${v.what?' show-what':''}" id="rs-${esc(t.slug)}-where"><div class="vbody">
     <div class="rs-whead"><div class="vsrc">Where else this lives <span class="apn">${where.length}</span></div><button type="button" class="rs-tg${v.what?' on':''}" data-rs-act="what" aria-pressed="${!!v.what}">${v.what?'Hide details':'What’s in each'}</button></div>
-    <p class="vsum">Outside research never goes into the Hughes-only parts (Profile, Body, Talk, Hughes Ask) or the teachers-only Blend. Those get a “See also” link back here instead.</p>
+    <p class="vsum">Outside research never goes into the Hughes-only parts (Profile, Body, Talk, the Hughes-only Generator) or the teachers-only Blend Generator. Those get a “See also” link back here instead.</p>
     <div class="rs-wgrid">${where.map(x=>`<button type="button" class="rs-wbtn" data-rs-x="${esc(x.id)}"><b>${esc(x.label)}</b><span class="rs-wmode ${x.mode==='content'?'is-c':'is-l'}">${x.mode==='content'?'Content':'See-also link'}</span><small>${esc(x.what)}</small></button>`).join('')}</div>
   </div></section>
   ${shownParts.map(({p,items,subs,all:pall},i)=>`<details class="group rs-part" id="rs-${esc(t.slug)}-p-${esc(p.id)}" data-part="${esc(p.id)}" ${isOpen(p.id)||v.q?'open':''}>
@@ -371,14 +371,14 @@ main.addEventListener('click',e=>{
   if(act==='hide'){const h=!LAY.hidden.includes(TID(t.slug));if(setHidden(TID(t.slug),h)){rerender(t);toast(h?'Unpinned from the tab bar. It stays in the Research tab.':'Pinned to the tab bar.',h?'Undo':'',()=>{setHidden(TID(t.slug),false);rerender(t)})}return}
   if(act==='delete'){del(t.slug);return}
 });
-function openAsk(id){APP.show('ask');if(window.HUB&&HUB.askMode)HUB.askMode('blend');setTimeout(()=>{window.ASK_UI_BLEND&&ASK_UI_BLEND.ask('',id)},60)}
+function openAsk(id){APP.show('ask');if(window.HUB&&HUB.askMode)HUB.askMode('blend','ask');setTimeout(()=>{window.ASK_UI_BLEND&&ASK_UI_BLEND.ask('',id)},60)}
 function whenReady(test,fn,tries){tries=tries||40;if(test())return fn();if(tries<=0)return;setTimeout(()=>whenReady(test,fn,tries-1),100)}
 function goCross(t,x){
   if(!x)return;const g=x.go||{};
   if(g.rs){openItem(g.rs);return}
   if(g.href){location.href=g.href;return}
   if(g.scroll){const el=document.getElementById(g.scroll);if(el){if(el.tagName==='DETAILS')el.open=true;flash(el)}return}
-  if(g.ask){APP.show('ask');window.HUB&&HUB.askMode&&HUB.askMode(g.ask);setTimeout(()=>{const s=$(`.rtr-seealso [data-rs-go="${t.slug}"]`,$('#tab-ask'));s&&flash(s.parentNode)},200);return}
+  if(g.ask){APP.show('ask');window.HUB&&HUB.askMode&&HUB.askMode(g.ask,g.gen?'lines':'ask');setTimeout(()=>{const s=$(`.rtr-seealso [data-rs-go="${t.slug}"]`,$('#tab-ask'));s&&flash(s.parentNode)},200);return}
   if(g.ap||g.apt){APP.show('watch');const seg=$('#watchSeg [data-ap]');seg&&seg.click();
     whenReady(()=>$('#apTopics button[data-ap-t="all"]'),()=>{const tb=$(`#apTopics button[data-ap-t="${g.apt||'all'}"]`)||$('#apTopics button[data-ap-t="all"]');tb&&tb.click();const s=$('#apSearch');if(s){s.value=g.apt?'':g.ap;s.dispatchEvent(new Event('input',{bubbles:true}))}
       setTimeout(()=>{const l=$('#apList');l&&l.scrollIntoView({behavior:'smooth',block:'start'})},150)});return}

@@ -1,0 +1,1187 @@
+{
+ "slug": "prosody",
+ "short": "Pitch & melody",
+ "title": "How to say it: pitch, melody, pace and pauses",
+ "group": "Voice & words",
+ "kicker": "Research",
+ "added": "2026-12-09",
+ "updated": "2026-12-09",
+ "asked": "Cyrus asked on 8 Dec 2026 (RTR-15) to rename Ask to Generator and ground its voice and prosody advice in real research and open repos, with licences checked.",
+ "summary": "What research says about how you sound when you speak: when a lower or higher pitch helps, falling versus rising endings, uptalk, vocal fry, pace, pauses and the melody of emotion. It sits behind the Generator’s delivery notes. The short answer: lower, falling, steady speech sounds calm and sure; a lift in pitch sounds warm, curious and friendly; a real question can rise. All of it reflects listener bias, so use your voice to steady and include people, never to dominate.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "Six things to carry into any conversation.",
+   "items": [
+    {
+     "id": "s1",
+     "text": "Listeners form impressions of trust and dominance from a single short “hello”, and they largely agree with each other.",
+     "tie": "Your first word sets the tone. Their agreement isn’t accuracy, so hold your own voice reads loosely.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "impressions"
+     ],
+     "src": [
+      "mcaleer2014"
+     ]
+    },
+    {
+     "id": "s2",
+     "text": "Lower-pitched voices, in both men and women, are heard as more dominant and more leader-like.",
+     "tie": "Go a little lower for calm authority. It works on a listener bias, so use it to steady people, not to dominate them.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "impressions"
+     ],
+     "src": [
+      "klofstad2012",
+      "puts2006"
+     ]
+    },
+    {
+     "id": "s3",
+     "text": "Pitch at the end of a word shapes how it lands: a fall sounds more decided and dominant, a rise more trustworthy and open.",
+     "tie": "Let statements fall. Let a genuine question or an invitation rise.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "impressions",
+      "rapport"
+     ],
+     "src": [
+      "ponsot2018"
+     ]
+    },
+    {
+     "id": "s4",
+     "text": "Across species and languages, a higher pitch tends to signal friendliness and “I’m no threat”, and a lower pitch size and assertiveness.",
+     "tie": "Lift for warmth, curiosity and excitement; settle lower when you need calm and weight.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "rapport"
+     ],
+     "src": [
+      "ohala1984"
+     ]
+    },
+    {
+     "id": "s5",
+     "text": "Hearing someone say their case out loud made them seem more thoughtful and competent than reading the same words.",
+     "tie": "Say important things out loud where you can, and mind how they sound.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "impressions"
+     ],
+     "src": [
+      "schroeder2015"
+     ]
+    },
+    {
+     "id": "s6",
+     "text": "Vinh Giang teaches five vocal foundations (tonality, rate, melody, volume and pause), and Van Edwards teaches letting your pitch drop on names and statements.",
+     "tie": "The Generator’s delivery notes in Blend use these; the Hughes-only notes use only his rules.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "voice"
+     ],
+     "src": [
+      "vg-instrument",
+      "vve-m-name-statement"
+     ],
+     "who": "Vinh Giang, Van Edwards"
+    }
+   ]
+  },
+  {
+   "id": "pitch",
+   "title": "Lower or higher?",
+   "blurb": "When to go lower, and when higher helps.",
+   "items": [
+    {
+     "id": "p1",
+     "text": "In experiments, people chose lower-pitched versions of the same candidates’ voices more often.",
+     "tie": "Lower reads as leadership, but it says nothing about real skill.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "impressions"
+     ],
+     "src": [
+      "tigue2012",
+      "klofstad2012"
+     ]
+    },
+    {
+     "id": "p2",
+     "text": "In a group task, people who lowered their pitch early on were seen as more dominant and gained more influence over the group.",
+     "tie": "A steady, slightly lower voice helps when you need to lead a decision.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "impressions",
+      "influence"
+     ],
+     "src": [
+      "cheng2016"
+     ]
+    },
+    {
+     "id": "p3",
+     "text": "Men lowered their pitch when they felt more dominant than a rival, and raised it when they felt less so.",
+     "tie": "Pitch moves with how you feel about your status. Notice it in yourself under pressure.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "stress",
+      "impressions"
+     ],
+     "src": [
+      "puts2006"
+     ]
+    },
+    {
+     "id": "p4",
+     "text": "People can deliberately lower their voices to sound bigger and more formidable.",
+     "tie": "Lowering is a skill. Use it to sound calm and steady, never to intimidate.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "influence"
+     ],
+     "src": [
+      "pisanski2016"
+     ]
+    },
+    {
+     "id": "p5",
+     "text": "The “frequency code” idea: high pitch is linked to smallness, friendliness and deference, low pitch to size and confidence.",
+     "tie": "Why a lift sounds warm and a drop sounds sure. A theory with good cross-language support, not a law.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "rapport"
+     ],
+     "src": [
+      "ohala1984"
+     ]
+    },
+    {
+     "id": "p6",
+     "text": "Higher pitch and slower speech made speakers seem less truthful, less persuasive and more nervous in a classic study.",
+     "tie": "Too high and too slow at once can read as nervous. Warmth is a small lift, not a squeak.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "stress",
+      "deception"
+     ],
+     "src": [
+      "apple1979"
+     ]
+    },
+    {
+     "id": "p7",
+     "text": "Vinh Giang says most people use only about a fifth of their pitch range, and teaches a “siren” to widen it.",
+     "tie": "More melody keeps people with you.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "voice"
+     ],
+     "src": [
+      "vg-melody"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "p8",
+     "text": "Van Edwards teaches saying hello on the out-breath, which keeps your voice out of a tight, high pitch.",
+     "tie": "A relaxed voice sounds warmer than a strained high one.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "voice",
+      "stress"
+     ],
+     "src": [
+      "vve-m-outbreath-hello"
+     ],
+     "who": "Vanessa Van Edwards"
+    }
+   ]
+  },
+  {
+   "id": "melody",
+   "title": "Rising, falling and uptalk",
+   "blurb": "Melody and intonation: how the ends of sentences land.",
+   "items": [
+    {
+     "id": "m1",
+     "text": "When the pitch of one recorded “bonjour” was varied, a rising end sounded more trustworthy and a falling one more dominant.",
+     "tie": "Rise to invite; fall to sound decided.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "impressions",
+      "rapport"
+     ],
+     "src": [
+      "ponsot2018"
+     ]
+    },
+    {
+     "id": "m2",
+     "text": "Statements heard as confident were generally lower in pitch and louder than ones heard as doubtful, which were higher.",
+     "tie": "If you mean it, let it sit lower and land.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "impressions"
+     ],
+     "src": [
+      "jiang2017"
+     ]
+    },
+    {
+     "id": "m3",
+     "text": "On the quiz show Jeopardy!, contestants used uptalk (a rise at the end of a statement) more when they were less sure, and women used it more than men.",
+     "tie": "Uptalk often signals uncertainty or checking in. Listeners may hear doubt, which is their bias, but worth knowing.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "background",
+      "impressions"
+     ],
+     "src": [
+      "linneman2013"
+     ]
+    },
+    {
+     "id": "m4",
+     "text": "Mothers’ melodies carry intent across languages: rising contours to get attention, big rise-falls to praise, low smooth falls to comfort, short sharp ones to warn.",
+     "tie": "Comfort low and smooth; praise with a rise-fall.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "voice",
+      "emotion",
+      "care"
+     ],
+     "src": [
+      "fernald1989"
+     ]
+    },
+    {
+     "id": "m5",
+     "text": "Van Edwards notes that a name, number or price said with a rising, question-like tone invites people to doubt you or bargain.",
+     "tie": "Say your name and your number as statements.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "voice",
+      "impressions"
+     ],
+     "src": [
+      "vve-m-name-statement"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "m6",
+     "text": "Vinh Giang teaches that rising endings sound like questions, while level or falling ones sound sure, especially with senior people.",
+     "tie": "Steady endings with someone senior.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "voice",
+      "impressions"
+     ],
+     "src": [
+      "vg-r-senior-respect"
+     ],
+     "who": "Vinh Giang"
+    }
+   ]
+  },
+  {
+   "id": "pace",
+   "title": "Fry, pace and pauses",
+   "blurb": "Voice quality, speed and silence.",
+   "items": [
+    {
+     "id": "q1",
+     "text": "In one study, a creaky “vocal fry” voice was rated less competent, trustworthy and hireable than a normal voice, more so for young women.",
+     "tie": "A listener bias, but worth knowing before an interview.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "impressions",
+      "background"
+     ],
+     "src": [
+      "anderson2014"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "Faster speakers were rated more competent, while warmth peaked at a normal pace and dropped when speech was very slow or very fast.",
+     "tie": "Slow down for weight and comfort, but don’t drag.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "impressions"
+     ],
+     "src": [
+      "smith1975"
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "Across ten languages, the typical gap between one person finishing and the next starting is about a fifth of a second.",
+     "tie": "So a long pause stands out. Use it on purpose.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "voice",
+      "rapport",
+      "background"
+     ],
+     "src": [
+      "stivers2009"
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "Quick replies in conversation went with, and signalled, a feeling of connection between the speakers.",
+     "tie": "In easy chat, reply readily; save the long pause for the line that matters.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "rapport"
+     ],
+     "src": [
+      "templeton2022"
+     ]
+    },
+    {
+     "id": "q5",
+     "text": "Vinh Giang teaches replacing fillers with a pause, and pausing before and after the key word.",
+     "tie": "A pause makes you sound considered.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "voice",
+      "words"
+     ],
+     "src": [
+      "vg-pause"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "q6",
+     "text": "Hughes teaches that where the emphasis falls changes what a sentence means, and that pauses frame key words.",
+     "tie": "Choose the word you stress.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "voice",
+      "words"
+     ],
+     "src": [
+      "ch-tonality"
+     ],
+     "who": "Chase Hughes"
+    }
+   ]
+  },
+  {
+   "id": "emotion",
+   "title": "The melody of emotion",
+   "blurb": "Emotional prosody: what feelings sound like.",
+   "items": [
+    {
+     "id": "e1",
+     "text": "Anger and joy tend to sound higher, louder and faster; sadness and tenderness lower, softer and slower.",
+     "tie": "Match the feeling you want to show: soft and slow to comfort, brighter to celebrate.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "voice",
+      "emotion"
+     ],
+     "src": [
+      "banse1996",
+      "juslin2003"
+     ]
+    },
+    {
+     "id": "e2",
+     "text": "People recognise emotions in voices from other cultures above chance, but best within their own.",
+     "tie": "Be humble reading, and being read, across cultures.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "voice",
+      "emotion",
+      "background"
+     ],
+     "src": [
+      "laukka2021"
+     ]
+    },
+    {
+     "id": "e3",
+     "text": "People read others’ feelings more accurately from voice alone than from voice plus face.",
+     "tie": "Your voice carries your feeling, even on the phone.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "kraus2017"
+     ]
+    },
+    {
+     "id": "e4",
+     "text": "Vinh Giang teaches that your face drives your tone: put the feeling on your face and you’ll hear it.",
+     "tie": "Before a warm line, warm your face.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "voice",
+      "face",
+      "emotion"
+     ],
+     "src": [
+      "vg-tonality"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "e5",
+     "text": "Van Edwards says the easiest route to a warm voice is warm content: real feelings and stories.",
+     "tie": "Say something you mean.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "voice",
+      "rapport"
+     ],
+     "src": [
+      "vve-m-warm-voice"
+     ],
+     "who": "Vanessa Van Edwards"
+    }
+   ]
+  },
+  {
+   "id": "open",
+   "title": "Open data and code",
+   "blurb": "Datasets and tools behind voice research, with their licences. Read the Room cites findings only: no audio, data or code is copied.",
+   "items": [
+    {
+     "id": "o1",
+     "text": "RAVDESS has 24 actors saying and singing lines in eight emotions. It is free under CC BY-NC-SA 4.0: non-commercial, credit, share-alike.",
+     "tie": "A standard emotional-speech set. Only cited here.",
+     "stream": "main",
+     "strength": "none",
+     "pc": [
+      "voice",
+      "emotion"
+     ],
+     "src": [
+      "livingstone2018",
+      "gh_ravdess"
+     ]
+    },
+    {
+     "id": "o2",
+     "text": "CREMA-D has 7,442 clips from 91 actors in six emotions, rated by crowds. It uses the Open Database License.",
+     "tie": "Shows how differently people hear the same emotion. Only cited here.",
+     "stream": "main",
+     "strength": "none",
+     "pc": [
+      "voice",
+      "emotion"
+     ],
+     "src": [
+      "cao2014",
+      "gh_cremad"
+     ]
+    },
+    {
+     "id": "o3",
+     "text": "Praat and its Python wrapper Parselmouth are the usual free tools for measuring pitch and intonation. Both are GPL-3.0.",
+     "tie": "How most pitch studies are measured. No code copied.",
+     "stream": "main",
+     "strength": "none",
+     "pc": [
+      "voice"
+     ],
+     "src": [
+      "jadoul2018",
+      "gh_parselmouth",
+      "gh_praat"
+     ]
+    },
+    {
+     "id": "o4",
+     "text": "CREPE (MIT) and librosa’s pYIN (ISC) are open pitch trackers with permissive licences.",
+     "tie": "Candidates for a future on-device listening mode.",
+     "stream": "main",
+     "strength": "none",
+     "pc": [
+      "voice"
+     ],
+     "src": [
+      "kim2018",
+      "gh_crepe",
+      "gh_librosa"
+     ]
+    },
+    {
+     "id": "o5",
+     "text": "CLEESE (MIT) bends pitch on chosen syllables. It was used to find what a trustworthy or dominant “bonjour” sounds like.",
+     "tie": "The tool behind the rising-versus-falling finding.",
+     "stream": "main",
+     "strength": "none",
+     "pc": [
+      "voice",
+      "impressions"
+     ],
+     "src": [
+      "burred2019",
+      "gh_cleese"
+     ]
+    },
+    {
+     "id": "o6",
+     "text": "GeMAPS is a standard minimal set of voice measures (pitch, loudness, rate, voice quality). Its openSMILE toolkit is licensed for research and non-commercial use only.",
+     "tie": "A useful checklist of what to listen for. Nothing borrowed.",
+     "stream": "main",
+     "strength": "none",
+     "pc": [
+      "voice"
+     ],
+     "src": [
+      "eyben2016",
+      "gh_opensmile"
+     ]
+    },
+    {
+     "id": "o7",
+     "text": "DisVoice (MIT) extracts prosody and voice-quality features from recordings.",
+     "tie": "Another permissive option for future listening features.",
+     "stream": "main",
+     "strength": "none",
+     "pc": [
+      "voice"
+     ],
+     "src": [
+      "gh_disvoice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "Where someone’s pitch and melody habits come from: body, home language, culture, era, work and health. Hypotheses to listen for, never labels.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Pitch is mostly body.",
+     "read": "A hypothesis to listen for: a deep or high voice is built in, not attitude.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "pf1",
+       "text": "Voice pitch differences between men and women are large and largely biological.",
+       "tie": "Don’t read character from someone’s natural pitch.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "puts2006"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "The melody of speech starts at home.",
+     "read": "A hypothesis to listen for: rising or falling habits may be their home language’s melody.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "ph1",
+       "text": "Newborns’ cries already carry the melody of their parents’ language.",
+       "tie": "Intonation habits are learned extremely early.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "mampe2009"
+       ]
+      },
+      {
+       "id": "ph2",
+       "text": "Caregivers use melody to comfort, praise and warn long before words matter.",
+       "tie": "We learn what melody means at home.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "emotion"
+       ],
+       "src": [
+        "fernald1989"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Culture shapes melody and how it is heard.",
+     "read": "A hypothesis to listen for: a rise or a loud voice may be normal where they’re from.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "pc1",
+       "text": "Emotion in voices is recognised best within one’s own culture.",
+       "tie": "Your read of a foreign melody may be off.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "laukka2021"
+       ]
+      },
+      {
+       "id": "pc2",
+       "text": "Turn-taking timing is similar across languages, with small cultural differences.",
+       "tie": "A slightly longer or shorter gap can be cultural.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "stivers2009"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "Era and trend: uptalk and vocal fry.",
+     "read": "A hypothesis to listen for: generational voice habits aren’t attitude.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "pe1",
+       "text": "Uptalk varies with certainty and gender, and carries social meaning.",
+       "tie": "Don’t hear it only as weakness.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "linneman2013"
+       ]
+      },
+      {
+       "id": "pe2",
+       "text": "Vocal fry is judged harshly, especially in young women.",
+       "tie": "Notice the bias before judging.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "voice",
+        "background",
+        "impressions"
+       ],
+       "src": [
+        "anderson2014"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Jobs train voices.",
+     "read": "A hypothesis to listen for: a presenter or phone voice is learned, not personality.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "pw1",
+       "text": "Managing your voice at work is part of emotional labour.",
+       "tie": "A polished voice is work.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "emotion"
+       ],
+       "src": [
+        "grandey"
+       ]
+      },
+      {
+       "id": "pw2",
+       "text": "Vinh Giang says your “natural” voice is mostly habits picked up growing up, and can be retrained.",
+       "tie": "Voice skills grow with practice.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "voice"
+       ],
+       "src": [
+        "vg-instrument"
+       ],
+       "who": "Vinh Giang"
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "Health and tiredness change melody.",
+     "read": "A hypothesis to listen for: a flat voice may be tiredness or low mood.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "ps1",
+       "text": "Sleep loss can flatten intonation.",
+       "tie": "Flat may mean tired.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "voice",
+        "stress",
+        "baseline"
+       ],
+       "src": [
+        "harrison"
+       ]
+      },
+      {
+       "id": "ps2",
+       "text": "Depression is linked with slower, flatter, quieter speech.",
+       "tie": "If it lasts, it may be worth gently suggesting a GP. Never a diagnosis.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "voice",
+        "care"
+       ],
+       "src": [
+        "cummins2015"
+       ],
+       "care": "gp"
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "A steady voice is learnable.",
+     "read": "A hypothesis to listen for: calm delivery may be practised coping.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "pr1",
+       "text": "People can choose to lower and steady their voices.",
+       "tie": "Calm can be learned, by them and by you.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "voice",
+        "stress"
+       ],
+       "src": [
+        "pisanski2016"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "",
+     "gap": "No study I found links attachment style to how people use pitch or melody when speaking.",
+     "items": []
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "",
+     "gap": "No study I found links birth order or siblings to pitch or melody habits.",
+     "items": []
+    },
+    {
+     "id": "bg-child",
+     "blurb": "",
+     "gap": "No study I found tracks when childhood intonation habits settle, beyond early language learning (see Parents and home).",
+     "items": []
+    },
+    {
+     "id": "bg-school",
+     "blurb": "",
+     "gap": "No study I found on teachers’ responses shaping pitch or melody.",
+     "items": []
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "",
+     "gap": "No study I found linking peers or bullying to pitch or melody use.",
+     "items": []
+    },
+    {
+     "id": "bg-life",
+     "blurb": "",
+     "gap": "No study I found linking big life events to speaking melody, beyond mood and health (see Current life stage).",
+     "items": []
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "",
+     "gap": "No study I found tracking melody habits across generations, beyond home language (see Parents and home).",
+     "items": []
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-gen-h",
+   "label": "Generator · Hughes only",
+   "what": "Hughes only, so a “See also” link under the lines. Its delivery notes use only Hughes’ rules.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "hughes",
+    "gen": 1
+   },
+   "anchor": "#genHughes .gen-foot"
+  },
+  {
+   "id": "x-gen-b",
+   "label": "Generator · Blend",
+   "what": "Teachers only, so a “See also” link under the lines. Its delivery notes use the three teachers’ rules.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "blend",
+    "gen": 1
+   },
+   "anchor": "#genBlend .gen-foot"
+  },
+  {
+   "id": "x-r-voice",
+   "label": "Research · Voice, tone and accent",
+   "what": "Reading other people’s voices. A “See also” link both ways.",
+   "mode": "content",
+   "go": {
+    "rs": "voice"
+   },
+   "anchor": "#tab-r-voice .rs-head"
+  },
+  {
+   "id": "x-fw",
+   "label": "Listening framework · Pitch, pace, volume, melody",
+   "what": "Opens the voice library filtered to “pitch”.",
+   "mode": "content",
+   "go": {
+    "href": "framework.html?q=pitch#fwLibBar"
+   }
+  }
+ ],
+ "gaps": [
+  "Most pitch studies use recorded or altered voices rated by strangers, not real conversations.",
+  "Many findings come from English and French speakers."
+ ],
+ "sources": {
+  "tigue2012": {
+   "t": "Tigue et al. 2012: Voice pitch influences voting behavior (Evolution and Human Behavior)",
+   "u": "https://doi.org/10.1016/j.evolhumbehav.2011.09.004",
+   "kind": "study"
+  },
+  "cheng2016": {
+   "t": "Cheng, Tracy, Ho & Henrich 2016: Listen, follow me: dynamic vocal signals of dominance predict emergent social rank (J Exp Psychol: General)",
+   "u": "https://doi.org/10.1037/xge0000166",
+   "kind": "study"
+  },
+  "ponsot2018": {
+   "t": "Ponsot, Burred, Belin & Aucouturier 2018: Cracking the social code of speech prosody using reverse correlation (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1716090115",
+   "kind": "study"
+  },
+  "ohala1984": {
+   "t": "Ohala 1984: An ethological perspective on common cross-language utilization of F0 of voice (Phonetica)",
+   "u": "https://doi.org/10.1159/000261706",
+   "kind": "review"
+  },
+  "jiang2017": {
+   "t": "Jiang & Pell 2017: The sound of confidence and doubt (Speech Communication)",
+   "u": "https://doi.org/10.1016/j.specom.2017.01.011",
+   "kind": "study"
+  },
+  "linneman2013": {
+   "t": "Linneman 2013: Gender in Jeopardy!: intonation variation on a television game show (Gender & Society)",
+   "u": "https://doi.org/10.1177/0891243212464905",
+   "kind": "study"
+  },
+  "smith1975": {
+   "t": "Smith, Brown, Strong & Rencher 1975: Effects of speech rate on personality perception (Language and Speech)",
+   "u": "https://doi.org/10.1177/002383097501800203",
+   "kind": "study"
+  },
+  "apple1979": {
+   "t": "Apple, Streeter & Krauss 1979: Effects of pitch and speech rate on personal attributions (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.37.5.715",
+   "kind": "study"
+  },
+  "schroeder2015": {
+   "t": "Schroeder & Epley 2015: The sound of intellect: speech reveals a thoughtful mind (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797615572906",
+   "kind": "study"
+  },
+  "fernald1989": {
+   "t": "Fernald 1989: Intonation and communicative intent in mothers’ speech to infants: is the melody the message? (Child Development)",
+   "u": "https://doi.org/10.2307/1130938",
+   "kind": "study"
+  },
+  "stivers2009": {
+   "t": "Stivers et al. 2009: Universals and cultural variation in turn-taking in conversation (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.0903616106",
+   "kind": "study"
+  },
+  "templeton2022": {
+   "t": "Templeton et al. 2022: Fast response times signal social connection in conversation (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.2116915119",
+   "kind": "study"
+  },
+  "pisanski2016": {
+   "t": "Pisanski et al. 2016: Volitional exaggeration of body size through fundamental and formant frequency modulation (Scientific Reports)",
+   "u": "https://doi.org/10.1038/srep34389",
+   "kind": "study"
+  },
+  "livingstone2018": {
+   "t": "Livingstone & Russo 2018: The RAVDESS emotional speech and song database (PLoS ONE)",
+   "u": "https://doi.org/10.1371/journal.pone.0196391",
+   "kind": "study"
+  },
+  "cao2014": {
+   "t": "Cao et al. 2014: CREMA-D, crowd-sourced emotional multimodal actors dataset (IEEE Trans Affective Computing)",
+   "u": "https://doi.org/10.1109/TAFFC.2014.2336244",
+   "kind": "study"
+  },
+  "jadoul2018": {
+   "t": "Jadoul, Thompson & de Boer 2018: Introducing Parselmouth, a Python interface to Praat (Journal of Phonetics)",
+   "u": "https://doi.org/10.1016/j.wocn.2018.07.001",
+   "kind": "study"
+  },
+  "eyben2016": {
+   "t": "Eyben et al. 2016: The Geneva Minimalistic Acoustic Parameter Set (GeMAPS) for voice research (IEEE Trans Affective Computing)",
+   "u": "https://doi.org/10.1109/TAFFC.2015.2457417",
+   "kind": "study"
+  },
+  "kim2018": {
+   "t": "Kim, Salamon, Li & Bello 2018: CREPE, a convolutional representation for pitch estimation (ICASSP)",
+   "u": "https://doi.org/10.1109/ICASSP.2018.8461329",
+   "kind": "study"
+  },
+  "burred2019": {
+   "t": "Burred et al. 2019: CLEESE, an open-source audio-transformation toolbox for speech and music cognition (PLoS ONE)",
+   "u": "https://doi.org/10.1371/journal.pone.0205943",
+   "kind": "study"
+  },
+  "gh_ravdess": {
+   "t": "RAVDESS on Zenodo (licence CC BY-NC-SA 4.0)",
+   "u": "https://zenodo.org/records/1188976",
+   "kind": "web"
+  },
+  "gh_cremad": {
+   "t": "CREMA-D on GitHub (Open Database License + Database Contents License)",
+   "u": "https://github.com/CheyneyComputerScience/CREMA-D",
+   "kind": "web"
+  },
+  "gh_parselmouth": {
+   "t": "Parselmouth on GitHub (GPL-3.0)",
+   "u": "https://github.com/YannickJadoul/Parselmouth",
+   "kind": "web"
+  },
+  "gh_praat": {
+   "t": "Praat: doing phonetics by computer (GPL-3.0)",
+   "u": "https://www.fon.hum.uva.nl/praat/",
+   "kind": "web"
+  },
+  "gh_crepe": {
+   "t": "CREPE pitch tracker on GitHub (MIT)",
+   "u": "https://github.com/marl/crepe",
+   "kind": "web"
+  },
+  "gh_librosa": {
+   "t": "librosa on GitHub (ISC), includes the pYIN pitch tracker",
+   "u": "https://github.com/librosa/librosa",
+   "kind": "web"
+  },
+  "gh_cleese": {
+   "t": "CLEESE on GitHub (MIT)",
+   "u": "https://github.com/neuro-team-femto/cleese",
+   "kind": "web"
+  },
+  "gh_opensmile": {
+   "t": "openSMILE on GitHub (audEERING research-only, non-commercial licence)",
+   "u": "https://github.com/audeering/opensmile",
+   "kind": "web"
+  },
+  "gh_disvoice": {
+   "t": "DisVoice on GitHub (MIT), prosody and voice-quality features",
+   "u": "https://github.com/jcvasquezc/DisVoice",
+   "kind": "web"
+  },
+  "vg-r-senior-respect": {
+   "t": "Vinh Giang: speaking with someone senior, with steady endings (Generator Ask, Blend)",
+   "u": "ask:vg-r-senior-respect",
+   "kind": "teacher"
+  },
+  "cummins2015": {
+   "t": "Cummins et al. 2015: A review of depression and suicide risk assessment using speech analysis (Speech Communication)",
+   "u": "https://doi.org/10.1016/j.specom.2015.03.004",
+   "kind": "review"
+  },
+  "laukka2021": {
+   "t": "Laukka & Elfenbein 2021: Cross-cultural emotion recognition and in-group advantage in vocal expression, a meta-analysis (Emotion Review)",
+   "u": "https://doi.org/10.1177/1754073919897295",
+   "kind": "review"
+  },
+  "vve-m-outbreath-hello": {
+   "t": "Van Edwards: Say hello on the out-breath (Generator Ask, Blend)",
+   "u": "ask:vve-m-outbreath-hello",
+   "kind": "teacher"
+  },
+  "anderson2014": {
+   "t": "Anderson, Klofstad, Mayew & Venkatachalam 2014: Vocal fry may undermine the success of young women in the labour market (PLoS ONE)",
+   "u": "https://doi.org/10.1371/journal.pone.0097506",
+   "kind": "study"
+  },
+  "banse1996": {
+   "t": "Banse & Scherer 1996: Acoustic profiles in vocal emotion expression (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.70.3.614",
+   "kind": "study"
+  },
+  "vg-melody": {
+   "t": "Vinh Giang: Melody: break the monotone (siren technique) (Generator Ask, Blend)",
+   "u": "ask:vg-melody",
+   "kind": "teacher"
+  },
+  "vg-pause": {
+   "t": "Vinh Giang: The pause: replace the filler (Generator Ask, Blend)",
+   "u": "ask:vg-pause",
+   "kind": "teacher"
+  },
+  "vve-m-warm-voice": {
+   "t": "Van Edwards: Warm voice comes from what you say (Generator Ask, Blend)",
+   "u": "ask:vve-m-warm-voice",
+   "kind": "teacher"
+  },
+  "mampe2009": {
+   "t": "Mampe et al. 2009: Newborns’ cry melody is shaped by their native language (Current Biology)",
+   "u": "https://doi.org/10.1016/j.cub.2009.09.064",
+   "kind": "study"
+  },
+  "puts2006": {
+   "t": "Puts, Gaulin & Verdolini 2006: Dominance and the evolution of sexual dimorphism in human voice pitch (Evolution and Human Behavior)",
+   "u": "https://doi.org/10.1016/j.evolhumbehav.2005.11.003",
+   "kind": "study"
+  },
+  "vg-tonality": {
+   "t": "Vinh Giang: Tonality: your face drives your tone (Generator Ask, Blend)",
+   "u": "ask:vg-tonality",
+   "kind": "teacher"
+  },
+  "harrison": {
+   "t": "Harrison & Horne 1997: Sleep deprivation affects speech (Sleep)",
+   "u": "https://doi.org/10.1093/sleep/20.10.871",
+   "kind": "study"
+  },
+  "grandey": {
+   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
+   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
+   "kind": "review"
+  },
+  "vg-instrument": {
+   "t": "Vinh Giang: Your voice is an instrument (Generator Ask, Blend)",
+   "u": "ask:vg-instrument",
+   "kind": "teacher"
+  },
+  "mcaleer2014": {
+   "t": "McAleer, Todorov & Belin 2014: How do you say ‘hello’? Personality impressions from brief novel voices (PLoS ONE)",
+   "u": "https://doi.org/10.1371/journal.pone.0090779",
+   "kind": "study"
+  },
+  "vve-m-name-statement": {
+   "t": "Van Edwards: Say your name as a statement (Generator Ask, Blend)",
+   "u": "ask:vve-m-name-statement",
+   "kind": "teacher"
+  },
+  "ch-tonality": {
+   "t": "Hughes: Tonality and pauses (Hughes) (Generator Ask, Blend)",
+   "u": "ask:ch-tonality",
+   "kind": "teacher"
+  },
+  "kraus2017": {
+   "t": "Kraus 2017: Voice-only communication enhances empathic accuracy (American Psychologist)",
+   "u": "https://doi.org/10.1037/amp0000147",
+   "kind": "study"
+  },
+  "klofstad2012": {
+   "t": "Klofstad, Anderson & Peters 2012: Sounds like a winner, voice pitch and perceived leadership (Proc Royal Society B)",
+   "u": "https://doi.org/10.1098/rspb.2012.0311",
+   "kind": "study"
+  },
+  "juslin2003": {
+   "t": "Juslin & Laukka 2003: Communication of emotions in vocal expression and music performance (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.129.5.770",
+   "kind": "review"
+  }
+ },
+ "order": 71
+}

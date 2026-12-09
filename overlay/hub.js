@@ -1,25 +1,46 @@
-/* Read the Room: glue between the line generator (Say), the Hughes field guide and the two Ask modes. */
+/* Read the Room: glue between the line generator (Say), the Hughes field guide and the Generator's two modes (with their Ask answers). */
 (function(){
 'use strict';
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const APP=window.HUB_APP||{};
 
-/* ---- Ask: Hughes only vs Blend (kept fully separate) ---- */
-const AMK='rtr.ask.mode';
+/* ---- Generator (was Ask): Hughes only vs Blend (kept fully separate), each with Lines and Ask & glossary ---- */
+// The tab id stays "ask" inside the app, so older cross-links keep working; the address bar shows #generator.
+const AMK='rtr.ask.mode', GVK='rtr.gen.view';
 let mode='hughes';try{if(localStorage.getItem(AMK)==='blend')mode='blend'}catch(e){}
-function askMode(m){
-  mode=m==='blend'?'blend':'hughes';try{localStorage.setItem(AMK,mode)}catch(e){}
+let view='lines';try{if(localStorage.getItem(GVK)==='ask')view='ask'}catch(e){}
+function genHash(){if(location.hash==='#ask'||location.hash==='')try{history.replaceState(null,'','#generator')}catch(e){}}
+function paint(){
   $('#askHughes').hidden=mode!=='hughes';$('#blendPane').hidden=mode!=='blend';
+  const lines=view==='lines';
+  $('#genHughes').hidden=!lines;$('#askHughesChat').hidden=lines;$('#genBlend').hidden=!lines;$('#blendChat').hidden=lines;
   $$('#askSeg button').forEach(b=>{const on=b.dataset.am===mode;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)});
   $('#askSeg').classList.toggle('right',mode==='blend');
-  if(mode==='blend'&&window.ASK_UI_BLEND)window.ASK_UI_BLEND.load();
-  if(mode==='hughes'&&window.ASK_UI&&$('#tab-ask').classList.contains('active'))window.ASK_UI.load();
+  $$('#genView button').forEach(b=>{const on=b.dataset.gv===view;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)});
+  $('#genView').classList.toggle('right',!lines);
+  document.body.classList.toggle('gen-lines',lines);
+  const active=$('#tab-ask').classList.contains('active');
+  if(!lines&&mode==='blend'&&window.ASK_UI_BLEND)window.ASK_UI_BLEND.load();
+  if(!lines&&mode==='hughes'&&window.ASK_UI&&active)window.ASK_UI.load();
+  if(lines&&window.GEN_UI&&!$((mode==='blend'?'#genBlend':'#genHughes')+' .gen-set'))window.GEN_UI.render(mode);
 }
+function askMode(m,v){
+  mode=m==='blend'?'blend':'hughes';try{localStorage.setItem(AMK,mode)}catch(e){}
+  if(v==='lines'||v==='ask'){view=v;try{localStorage.setItem(GVK,view)}catch(e){}}
+  paint();
+}
+function genView(v){askMode(mode,v)}
+// Anything that opens an Ask answer (search, Watch, research, a Generator source chip) switches to the Ask view first.
+function wrapAsk(){['ASK_UI','ASK_UI_BLEND'].forEach(n=>{const u=window[n];if(u&&u.ask&&!u.__gv){const f=u.ask;u.ask=function(){if(view!=='ask')genView('ask');return f.apply(this,arguments)};u.__gv=1}})}
+wrapAsk();
 $$('#askSeg button').forEach(b=>b.onclick=()=>askMode(b.dataset.am));
-document.addEventListener('tabshow',e=>{document.body.dataset.tab=e.detail;if(e.detail==='ask')askMode(mode)});
+$$('#genView button').forEach(b=>b.onclick=()=>genView(b.dataset.gv));
+document.addEventListener('tabshow',e=>{document.body.dataset.tab=e.detail;if(e.detail==='ask'){wrapAsk();askMode(mode);genHash()}});
 askMode(mode);
 document.body.dataset.tab=(location.hash.slice(1)||'say');
+if(location.hash==='#ask'){document.body.dataset.tab='ask';genHash()}
+document.addEventListener('click',e=>{if(e.target.closest('[data-gen-from-say]')){APP.show&&APP.show('ask');genView('lines');window.scrollTo({top:0})}});
 
 /* ---- Profile / People -> Say ---- */
 const NEED={sig:'significance',app:'approval',acc:'acceptance',int:'intelligence',pit:'pity',str:'power'};
@@ -210,7 +231,7 @@ if(info)info.onclick=()=>APP.dialog(`<h3 style="margin-top:0">About Read the Roo
 <p><b>Learn</b> turns all three teachers into bite-sized cards: a quick Deck for out and about, Browse to search, and a Go deeper sheet with steps, lines, traps and earlier vs updated versions. Every card is tagged with one teacher, and the teacher filter keeps Hughes on his own.</p>
 <p><b>Profile, Body, Talk, Watch and People</b> are a study aid for <b>Chase Hughes, <i>The Behavior Ops Manual</i></b>, summarised in my own words with page references (a few Body cues and Watch clips come from his own videos and link to them). All credit for the frameworks goes to Hughes. Buy the book for the full depth.</p>
 <p>The <a href="framework.html">listening framework</a> gathers word choice, voice, body and how to put a read together. Every line is something to listen for, never a label.</p>
-<p><b>Ask</b> has two separate modes. <b>Hughes only</b> answers strictly from Hughes’ own book, videos and site. <b>Blend</b> mixes all three teachers into one answer. The two never share notes.</p>
+<p><b>Generator</b> builds connected lines for different people (an opener, follow-ups, bridges and a close), each with how to say it: body language, tone, melody, pitch, pace, volume and pauses. It has two separate modes. <b>Hughes only</b> uses strictly Hughes’ own book, videos and site. <b>Blend</b> mixes all three teachers. The two never share notes. Its <b>Ask &amp; glossary</b> view keeps the original Ask answers for both modes. The pitch and melody research sits in Research · Pitch &amp; melody.</p>
 <p><b>Ethics:</b> use this to understand people and connect better, not to manipulate them. Covert-coercion material (interrogation, false-memory and “enhanced” tactics, covert hypnosis, embedded commands) is deliberately left out, or covered only as how to spot it. Needs are listening prompts, not labels. No single cue proves a lie: always baseline, look for clusters, and consider context. Only say what you mean.</p>
 <p class="caveat">Your saved people, lines and chats stay in this browser only. Nothing is sent anywhere. Works offline once opened.</p>`);
 /* ---- Service worker: pick up new versions on an installed / cached app ---- */
@@ -236,7 +257,7 @@ if(info)info.onclick=()=>APP.dialog(`<h3 style="margin-top:0">About Read the Roo
   }).catch(()=>{});
 })();
 
-window.HUB={askMode};
+window.HUB={askMode,genView};
 })();
 
 
