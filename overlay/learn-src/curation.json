@@ -515,7 +515,9 @@
   "vg-r-self-touch-misread": "body",
   "vve-r-understand-not-liked": "listening",
   "vg-r-photo-reel-stories": "stories",
-  "vve-r-social-media-skips-discovery": "openers"
+  "vve-r-social-media-skips-discovery": "openers",
+  "vve-r-know-your-cringe": "presence",
+  "vg-r-outgrowing-friends": "groups"
  },
  "tech_map": {
   "'Are you lucky?'": "V53",
