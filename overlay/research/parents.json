@@ -1,0 +1,3131 @@
+{
+ "slug": "parents",
+ "short": "Parents",
+ "title": "How children resemble their parents: looks, traits and what’s inherited",
+ "group": "People",
+ "kicker": "Research",
+ "added": "2026-12-09",
+ "updated": "2026-12-09",
+ "asked": "Cyrus asked on 3 Dec 2026 (t67u) for research on how children resemble their parents in looks, the traits they pick up and what’s heritable, dug deeper. His standing rule (t68u): dig as deep as possible and organise it all into the page.",
+ "summary": "What children take from their parents, in their looks, their voice, their habits and their character, and how much of it is inherited and how much learned. The short answer: faces, height and voice pitch lean heavily on genes; accent, ways of speaking and many everyday habits lean on learning; personality, temperament and mental-health tendencies are a mix, with genes and each person’s own experiences both mattering more than the home all siblings share. Resemblance is always partial, siblings often turn out very different, and people tend to see more family likeness than is really there. Treat any family likeness as a question to listen for, never a label.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "Six things to carry.",
+   "items": [
+    {
+     "id": "s1",
+     "text": "Across fifty years of twin studies, almost every human trait shows some genetic influence, with an average heritability of about 49%. No trait is 100% inherited, and none is 0%.",
+     "tie": "Family likeness is real and always partial. Hold both at once.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "background",
+      "personality"
+     ],
+     "src": [
+      "polderman2015",
+      "plomin2016"
+     ]
+    },
+    {
+     "id": "s2",
+     "text": "The face is strongly genetic, especially the nose and upper face. In 3D scans, some of those areas were up to about 80% heritable.",
+     "tie": "A nose or brow like a parent’s is mostly built in, not learned.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "hoskens2018",
+      "naqvi2022"
+     ]
+    },
+    {
+     "id": "s3",
+     "text": "Some expression patterns run in families even in people blind from birth, who never saw their relatives’ faces. So part of a “family face” is inherited, not copied.",
+     "tie": "A shared frown or grin may be built in. Don’t read it as learned attitude.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "emotion"
+     ],
+     "src": [
+      "peleg2006"
+     ]
+    },
+    {
+     "id": "s4",
+     "text": "Personality traits are about 40% heritable. The home that siblings share explains surprisingly little of adult personality; experiences unique to each child matter more.",
+     "tie": "Siblings can be very different people. Don’t expect someone to be like their brother or sister.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "personality",
+      "background"
+     ],
+     "src": [
+      "vukasovic",
+      "plomin1987"
+     ]
+    },
+    {
+     "id": "s5",
+     "text": "Accent, ways of talking, emotion habits and values are mostly learned, from parents early on and increasingly from friends and peers as children grow.",
+     "tie": "How someone talks and handles feelings often echoes the people they grew up around.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "words",
+      "emotion"
+     ],
+     "src": [
+      "kuhl2004",
+      "eisenberg",
+      "narche2013"
+     ]
+    },
+    {
+     "id": "s6",
+     "text": "People tend to see more parent–child resemblance than measurements support, especially when they already expect it.",
+     "tie": "“You’re so like your mum” is a warm thing to say and a weak piece of evidence.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "impressions",
+      "background"
+     ],
+     "src": [
+      "bressan2002",
+      "kaminski2010"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "looks",
+   "title": "Looks: face, eyes, height and voice",
+   "blurb": "Which physical resemblances lean on genes.",
+   "items": [
+    {
+     "id": "l1",
+     "text": "3D scans of 762 father–child pairs found the strongest heritability in the global face, the upper face (forehead, brow and cheekbones) and the nose, up to 82% in boys and 72% in girls. The lower face showed low to moderate heritability.",
+     "tie": "If someone has a parent’s nose or brow, that’s mostly genes.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "hoskens2018"
+     ]
+    },
+    {
+     "id": "l2",
+     "text": "A twin study of 952 British women made heritability maps of the face and found high heritability around the chin, nose, upper lip and cheekbones.",
+     "tie": "Same pattern from a different design: the middle and upper face carry the family look.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "tsagkrasoulis2017"
+     ]
+    },
+    {
+     "id": "l3",
+     "text": "A 2022 review found strong genetic influence on the middle of the face, with some estimates above 80%, especially nose shape. Cheeks, jaw and mouth showed more environmental influence from nutrition, ageing and how the mouth is used.",
+     "tie": "Lower-face likeness is less reliable as a family marker, because life changes it.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "naqvi2022"
+     ]
+    },
+    {
+     "id": "l4",
+     "text": "Heritability estimates for faces vary a lot between studies, and twin designs can overestimate them because twins share a womb and a home. Estimates also differ between populations.",
+     "tie": "Treat “strongly heritable” as a direction, not an exact percentage.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face"
+     ],
+     "src": [
+      "naqvi2022"
+     ]
+    },
+    {
+     "id": "l5",
+     "text": "Adult height is highly heritable in wealthy countries, often around 80% in twin studies, but less so where childhood nutrition and illness vary more.",
+     "tie": "Being tall or short like a parent is mostly genes, plus growing-up conditions.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "appearance",
+      "background"
+     ],
+     "src": [
+      "silventoinen2003"
+     ]
+    },
+    {
+     "id": "l6",
+     "text": "Identical twins’ speaking pitch is more alike than non-identical twins’, which points to a genetic contribution to voice pitch.",
+     "tie": "A deep or high voice like a parent’s may be built in.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice"
+     ],
+     "src": [
+      "debruyne2002"
+     ]
+    },
+    {
+     "id": "l7",
+     "text": "In a 2024 Brazilian twin study, twinship plus being identical explained over half of the variation in average speaking pitch, but some pitch measures showed no genetic effect.",
+     "tie": "Voice pitch is partly inherited, partly life and language. Don’t over-read it.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice"
+     ],
+     "src": [
+      "luchesi2024"
+     ]
+    },
+    {
+     "id": "l8",
+     "text": "Walking has heritable parts. In nearly 3,000 older adults, gait variability was about 61% heritable and rhythm about 37%, partly through height and weight.",
+     "tie": "A family walk may be partly body build. It’s not a personality read.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "posture"
+     ],
+     "src": [
+      "adams2015"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "expr",
+   "title": "Expressions, gestures and mannerisms: genes or imitation?",
+   "blurb": "Where built-in and picked-up overlap.",
+   "items": [
+    {
+     "id": "e1",
+     "text": "People blind from birth showed facial-movement patterns like their sighted relatives. Across all emotions, a computer matched them to their own family 80% of the time, and anger showed the clearest family signature.",
+     "tie": "Some expression habits are inherited. A family “look” of concentration or anger may be built in.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "emotion"
+     ],
+     "src": [
+      "peleg2006"
+     ]
+    },
+    {
+     "id": "e2",
+     "text": "In that study, joy, surprise and disgust showed no clear family signature, perhaps because those expressions are more alike across people.",
+     "tie": "Not every expression carries a family stamp.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "face",
+      "emotion"
+     ],
+     "src": [
+      "peleg2006"
+     ]
+    },
+    {
+     "id": "e3",
+     "text": "Children blind from birth still gesture while they talk, in similar ways to sighted children, so gesture doesn’t depend on seeing others gesture.",
+     "tie": "Gesturing is natural to speech, not just copied.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "body",
+      "words"
+     ],
+     "src": [
+      "iverson1997"
+     ]
+    },
+    {
+     "id": "e4",
+     "text": "Infants often match their mothers’ hand use when playing with toys, showing that the adults around a baby can nudge early habits.",
+     "tie": "Small habits can be picked up very early at home.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "body"
+     ],
+     "src": [
+      "michel1992"
+     ]
+    },
+    {
+     "id": "e5",
+     "text": "In two-year-old twins, imitation ability itself was modestly heritable (about 30%), and the shared environment explained a large share (about 42%).",
+     "tie": "How readily a child copies others is partly built in and partly home.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "body",
+      "personality"
+     ],
+     "src": [
+      "mcewen2007"
+     ]
+    },
+    {
+     "id": "e6",
+     "text": "In the classic Bobo doll experiments, children who watched an adult hit and shout at a doll were more likely to copy those actions afterwards.",
+     "tie": "Children copy what they see adults do, including behaviour adults wouldn’t want copied.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "body",
+      "conflict"
+     ],
+     "src": [
+      "bandura1961"
+     ]
+    },
+    {
+     "id": "e7",
+     "text": "People unconsciously copy the postures, gestures and mannerisms of people they interact with, and this “chameleon effect” goes with liking and rapport.",
+     "tie": "Copying happens between adults too. Two people who mirror each other may simply be getting on.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "body",
+      "rapport"
+     ],
+     "src": [
+      "chartrand1999"
+     ]
+    },
+    {
+     "id": "e8",
+     "text": "People also catch feelings from others by automatically copying their expressions, voice and posture.",
+     "tie": "A shared mood in a room can spread without anyone choosing it.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "hatfield1993"
+     ]
+    },
+    {
+     "id": "e9",
+     "text": "I found no twin study that cleanly separates inherited from copied everyday mannerisms such as a shrug, a laugh or a way of sitting.",
+     "tie": "A gap. Treat “he’s got his dad’s laugh” as a fond observation, not a finding.",
+     "stream": "main",
+     "strength": "none",
+     "pc": [
+      "body"
+     ],
+     "src": [
+      "peleg2006"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "genes",
+   "title": "The science of heritability",
+   "blurb": "Twin and adoption studies, what they show and where they fall short.",
+   "items": [
+    {
+     "id": "g1",
+     "text": "Twin studies compare identical twins (nearly all genes shared) with non-identical twins (about half). If identical twins are more alike, genes play a bigger part.",
+     "tie": "This is how most heritability numbers on this page were worked out.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "background",
+      "personality"
+     ],
+     "src": [
+      "polderman2015"
+     ]
+    },
+    {
+     "id": "g2",
+     "text": "Adoption studies compare children with their birth parents (shared genes) and their adoptive parents (shared home). Twins raised apart combine both ideas.",
+     "tie": "These designs help separate genes from upbringing, but never perfectly.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "background"
+     ],
+     "src": [
+      "bouchard1990",
+      "matteson2013"
+     ]
+    },
+    {
+     "id": "g3",
+     "text": "Behaviour geneticists sum up the field in three “laws”: all human behavioural traits are heritable; growing up in the same family has a smaller effect than genes; and much of the variation isn’t explained by genes or shared family.",
+     "tie": "Genes matter, shared home matters less than people assume, and a lot is unexplained.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "personality",
+      "background"
+     ],
+     "src": [
+      "turkheimer2000"
+     ]
+    },
+    {
+     "id": "g4",
+     "text": "Heritability is about differences between people in a particular population at a particular time. It doesn’t say how much of one person’s trait came from genes.",
+     "tie": "“40% heritable” never means 40% of this person. Don’t apply it to an individual.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "personality"
+     ],
+     "src": [
+      "turkheimer2000",
+      "plomin2016"
+     ]
+    },
+    {
+     "id": "g5",
+     "text": "Personality traits are about 40% heritable on average across twin and family studies.",
+     "tie": "Part of someone’s temperament may be built in. Be patient with it.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "personality"
+     ],
+     "src": [
+      "vukasovic"
+     ]
+    },
+    {
+     "id": "g6",
+     "text": "Using twin and adoption data together, shared family environment did matter for some personality traits, such as traditionalism (about 26%) and absorption, even though it’s small for most.",
+     "tie": "Values-linked traits like traditionalism may carry more of the family home.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality"
+     ],
+     "src": [
+      "matteson2013"
+     ]
+    },
+    {
+     "id": "g7",
+     "text": "Children in the same family are often very different, largely because of experiences unique to each child.",
+     "tie": "Don’t read one sibling from another.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "personality",
+      "background"
+     ],
+     "src": [
+      "plomin1987"
+     ]
+    },
+    {
+     "id": "g8",
+     "text": "The heritability of intelligence rises from childhood to adulthood, as people increasingly choose and shape environments that fit their tendencies.",
+     "tie": "Genes and environment work together over time, not as rivals.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality",
+      "background"
+     ],
+     "src": [
+      "briley2013",
+      "deary2006"
+     ]
+    },
+    {
+     "id": "g9",
+     "text": "Twin studies of childhood temperament generally find moderate heritability, but parent ratings can inflate it, because parents may contrast their twins.",
+     "tie": "A parent saying “she’s always been the shy one” is a view, not a measurement.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality"
+     ],
+     "src": [
+      "saudino2005"
+     ]
+    },
+    {
+     "id": "g10",
+     "text": "Shy, inhibited infants react more strongly to unfamiliar situations, and this temperament has a biological basis.",
+     "tie": "A watchful, reserved adult may have been that way since infancy. It isn’t coldness or evasiveness.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality",
+      "stress"
+     ],
+     "src": [
+      "kagan"
+     ]
+    },
+    {
+     "id": "g11",
+     "text": "A meta-analysis of twin studies put the heritability of major depression at about 37%, with individual-specific environment the rest and little shared-family effect.",
+     "tie": "A family history can raise risk, but it’s never destiny. If someone is struggling, it’s worth suggesting a GP.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "care",
+      "emotion"
+     ],
+     "src": [
+      "sullivan2000"
+     ],
+     "care": "gp"
+    },
+    {
+     "id": "g12",
+     "text": "Anxiety disorders are also moderately heritable, roughly 30–40% in twin studies.",
+     "tie": "Worry can run in families. It’s worth a kind check-in, never a diagnosis.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "care",
+      "stress"
+     ],
+     "src": [
+      "hettema2001"
+     ],
+     "care": "gp"
+    },
+    {
+     "id": "g13",
+     "text": "For children’s and teenagers’ behaviour and mood problems, shared family environment explained about 10–19% of differences, more than for adult personality.",
+     "tie": "The family home matters more while children are still in it.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "background",
+      "care"
+     ],
+     "src": [
+      "burt2009"
+     ]
+    },
+    {
+     "id": "g14",
+     "text": "Children’s genes and their environments are correlated: parents pass on genes and also create the home, and children draw different reactions from people around them.",
+     "tie": "“Genes or upbringing” is often a false choice. They tangle together.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "background"
+     ],
+     "src": [
+      "jaffee2007"
+     ]
+    },
+    {
+     "id": "g15",
+     "text": "Adoption studies often include a narrow range of mostly stable, well-off families, which can make shared environment look smaller than it is.",
+     "tie": "Be careful with precise numbers. They’re estimates from particular samples.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "background"
+     ],
+     "src": [
+      "stoolmiller1999"
+     ]
+    },
+    {
+     "id": "g16",
+     "text": "Identical twins raised apart were strikingly alike in many traits, but some critics argue they often shared early environments or met before the study.",
+     "tie": "Reared-apart twin findings are strong but debated. Hold the details lightly.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality"
+     ],
+     "src": [
+      "bouchard1990"
+     ]
+    },
+    {
+     "id": "g17",
+     "text": "Epigenetics studies how life experiences can switch genes up or down. In humans, evidence that such changes pass across generations is limited and contested.",
+     "tie": "“Inherited trauma in the genes” is a popular claim, not a settled finding.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "background",
+      "care"
+     ],
+     "src": [
+      "horsthemke2018",
+      "zhou2023"
+     ]
+    },
+    {
+     "id": "g18",
+     "text": "Effects of parents’ trauma can show in children through parenting, stress and possibly biological routes, but the evidence is still developing.",
+     "tie": "Never guess at someone’s family trauma.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "care",
+      "stress"
+     ],
+     "src": [
+      "yehuda2018"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "learned",
+   "title": "What children learn at home",
+   "blurb": "Modelling, attachment, parenting styles, feelings and values.",
+   "items": [
+    {
+     "id": "n1",
+     "text": "Children learn by watching and copying the people around them, including how adults handle frustration.",
+     "tie": "How someone reacts under pressure may echo what they saw at home.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "emotion",
+      "conflict"
+     ],
+     "src": [
+      "bandura1961"
+     ]
+    },
+    {
+     "id": "n2",
+     "text": "Parents shape children’s emotional lives through their own expressiveness, how they react to children’s feelings, and how the family talks about emotions.",
+     "tie": "Someone who finds feelings hard to name may have grown up where feelings weren’t talked about. Be gentle, not judging.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "eisenberg",
+      "morris2007"
+     ]
+    },
+    {
+     "id": "n3",
+     "text": "Parents who notice and coach children’s emotions, rather than dismissing them, tend to have children who understand and regulate feelings better.",
+     "tie": "Emotional skill is partly learned. It can also be learned later.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "gottman1996"
+     ]
+    },
+    {
+     "id": "n4",
+     "text": "Parents’ warmth or coldness and their strictness or looseness combine into parenting styles: authoritative (warm and firm), authoritarian (strict, less warm), permissive and neglectful.",
+     "tie": "These describe patterns across families, never a verdict on one person’s parents.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "background"
+     ],
+     "src": [
+      "baumrind1971",
+      "darling1993"
+     ]
+    },
+    {
+     "id": "n5",
+     "text": "Parenting style is the emotional climate in which parenting happens, which changes how specific practices, like rules or praise, affect a child.",
+     "tie": "The same words can land differently depending on the warmth behind them.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "background",
+      "rapport"
+     ],
+     "src": [
+      "darling1993"
+     ]
+    },
+    {
+     "id": "n6",
+     "text": "In meta-analyses, warm, firm (authoritative) parenting was linked with fewer behaviour problems and better school results, and harsh or neglectful parenting with more problems. The effects are modest averages.",
+     "tie": "Averages across thousands of families don’t tell you about one person.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "background"
+     ],
+     "src": [
+      "pinquart2017"
+     ]
+    },
+    {
+     "id": "n7",
+     "text": "How parenting styles link to outcomes varies somewhat by culture.",
+     "tie": "Don’t judge someone’s upbringing by one culture’s parenting ideal.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "background"
+     ],
+     "src": [
+      "pinquart2018"
+     ]
+    },
+    {
+     "id": "n8",
+     "text": "Parents’ attachment patterns predict their infants’ attachment, but only moderately. The “transmission gap” means much of the link isn’t explained by parental sensitivity alone.",
+     "tie": "Attachment passes on partly, not fully. People can build secure bonds later.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "rapport",
+      "emotion"
+     ],
+     "src": [
+      "vanij",
+      "verhage2016"
+     ]
+    },
+    {
+     "id": "n9",
+     "text": "Attachment security is moderately stable from infancy to adulthood, but it can change with experience.",
+     "tie": "Someone guarded at first may open up as trust grows.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "rapport"
+     ],
+     "src": [
+      "fraley"
+     ]
+    },
+    {
+     "id": "n10",
+     "text": "Students who felt their parents’ affection depended on meeting expectations reported more internal pressure and fragile self-worth.",
+     "tie": "Harsh self-criticism may be an old echo. Don’t add to it.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "needs",
+      "emotion"
+     ],
+     "src": [
+      "assor"
+     ]
+    },
+    {
+     "id": "n11",
+     "text": "Values pass from parents to children, but only partly. In one experiment, mothers’ and sons’ values were linked but far from identical.",
+     "tie": "Ask about someone’s own values rather than assuming their family’s.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality"
+     ],
+     "src": [
+      "cipriani2013"
+     ]
+    },
+    {
+     "id": "n12",
+     "text": "In a study of families, parents’ and teenagers’ religious and social values were moderately similar.",
+     "tie": "Values often echo home and are still the person’s own.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality"
+     ],
+     "src": [
+      "hoge1982"
+     ]
+    },
+    {
+     "id": "n13",
+     "text": "Children whose parents lied to get them to behave later reported more lying to their parents and more adjustment problems.",
+     "tie": "Honesty habits can be learned at home, in both directions.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "deception"
+     ],
+     "src": [
+      "setoh2020"
+     ]
+    },
+    {
+     "id": "n14",
+     "text": "Children exposed to frequent, intense, unresolved conflict between parents are more affected than children whose parents’ conflict gets resolved.",
+     "tie": "How someone handles conflict may echo home. It’s a possibility to listen for.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "conflict"
+     ],
+     "src": [
+      "grych1990"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "generations",
+   "title": "Birth order, family systems and patterns across generations",
+   "blurb": "Siblings, roles and what passes down.",
+   "items": [
+    {
+     "id": "d1",
+     "text": "A study of over 20,000 people found no meaningful birth-order effect on the Big Five personality traits.",
+     "tie": "Skip “typical eldest” or “middle child” reads.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "personality"
+     ],
+     "src": [
+      "rohrer"
+     ]
+    },
+    {
+     "id": "d2",
+     "text": "Birth-order effects on intelligence are small, and later-born children score slightly lower in some large studies, probably through family circumstances rather than birth order itself.",
+     "tie": "Birth order tells you little about a person.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality"
+     ],
+     "src": [
+      "botzet2020"
+     ]
+    },
+    {
+     "id": "d3",
+     "text": "Family systems theory treats a family as an emotional unit and looks at how anxiety and relationship patterns move between members and across generations. This is a clinical framework, not a tested measurement.",
+     "tie": "A practitioner lens. Useful for curiosity about family roles, not for labelling them.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "background",
+      "conflict"
+     ],
+     "src": [
+      "keller2019"
+     ]
+    },
+    {
+     "id": "d4",
+     "text": "Across two generations, parenting styles pass on only modestly: a meta-analysis of 24 three-generation datasets found an average correlation of about 0.12.",
+     "tie": "People often parent differently from how they were parented.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "background"
+     ],
+     "src": [
+      "geeraerts2025"
+     ]
+    },
+    {
+     "id": "d5",
+     "text": "Values are shared across grandparents, parents and teenage grandchildren, but similarity is moderate.",
+     "tie": "Family values echo, and each generation reshapes them.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality",
+      "background"
+     ],
+     "src": [
+      "barni2012"
+     ]
+    },
+    {
+     "id": "d6",
+     "text": "A leading researcher argued that peers, not parents, are the main shapers of children’s personality outside the genes. This “group socialization” view is influential but debated.",
+     "tie": "Friends matter too. “Like their parents” may really be “like their friends”.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality",
+      "background"
+     ],
+     "src": [
+      "harris1995"
+     ]
+    },
+    {
+     "id": "d7",
+     "text": "Adverse childhood experiences are linked with later health problems, but most people who face hardship are resilient.",
+     "tie": "Don’t assume damage. If someone is struggling, it may be worth suggesting a GP.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "care",
+      "stress"
+     ],
+     "src": [
+      "felitti",
+      "bonanno2004"
+     ],
+     "care": "gp"
+    }
+   ]
+  },
+  {
+   "id": "families",
+   "title": "Other relatives, adoption, step and blended families",
+   "blurb": "Who else children resemble, and families made in different ways.",
+   "items": [
+    {
+     "id": "f1",
+     "text": "In three-generation families, values were shared between grandparents, parents and grandchildren, though only moderately.",
+     "tie": "A grandparent’s outlook can echo in a grandchild without anyone noticing.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality",
+      "background"
+     ],
+     "src": [
+      "barni2012"
+     ]
+    },
+    {
+     "id": "f2",
+     "text": "Children who looked like their relatives shared facial-expression patterns too, even when blind from birth, so family signatures can skip the need for visual copying.",
+     "tie": "A likeness to an aunt or grandparent may be inherited.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face"
+     ],
+     "src": [
+      "peleg2006"
+     ]
+    },
+    {
+     "id": "f3",
+     "text": "Adopted children catch up strongly in growth, attachment and school results compared with peers left in institutions, which shows how much environment can change development.",
+     "tie": "A child’s start doesn’t fix their future.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "background",
+      "care"
+     ],
+     "src": [
+      "vanij2006",
+      "vanij2005"
+     ]
+    },
+    {
+     "id": "f4",
+     "text": "Adopted children’s understanding of adoption develops with age, and many think about their birth family. Adoption brings both gains and losses, and feelings about it vary widely.",
+     "tie": "If someone mentions being adopted, follow their lead on how they feel about it.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "background",
+      "emotion"
+     ],
+     "src": [
+      "brodzinsky2011"
+     ]
+    },
+    {
+     "id": "f5",
+     "text": "In transracial adoption, families vary in how much they help children connect with their birth culture, and that cultural socialisation matters for identity.",
+     "tie": "Someone adopted across cultures may carry more than one cultural home.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "background"
+     ],
+     "src": [
+      "vonk2010"
+     ]
+    },
+    {
+     "id": "f6",
+     "text": "A meta-analysis found small average differences in outcomes for children after a parent remarried, and most stepchildren do well.",
+     "tie": "Don’t assume a blended family means problems.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "background"
+     ],
+     "src": [
+      "jeynes2006"
+     ]
+    },
+    {
+     "id": "f7",
+     "text": "I found no solid research on whether stepchildren pick up the mannerisms or speech of a step-parent.",
+     "tie": "A gap. Don’t guess who someone “got it from”.",
+     "stream": "main",
+     "strength": "none",
+     "pc": [
+      "background"
+     ],
+     "src": [
+      "jeynes2006"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "title": "Culture, class, voice and accent",
+   "blurb": "How culture and class shape what children pick up.",
+   "items": [
+    {
+     "id": "c1",
+     "text": "Newborns’ cries already follow the melody of the language they heard in the womb.",
+     "tie": "Voice melody is tuned to the home language before birth.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "voice",
+      "background"
+     ],
+     "src": [
+      "mampe2009"
+     ]
+    },
+    {
+     "id": "c2",
+     "text": "In the first year, infants tune into the sounds of the language around them and lose sensitivity to sound differences their language doesn’t use.",
+     "tie": "Accent starts in infancy.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "voice",
+      "background"
+     ],
+     "src": [
+      "kuhl2004"
+     ]
+    },
+    {
+     "id": "c3",
+     "text": "Children learn language alongside the social rules of how to use it in their family and culture: who speaks, how politeness works, how feelings are voiced.",
+     "tie": "Ways of talking, like being direct or indirect, often reflect family culture.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "background"
+     ],
+     "src": [
+      "ochs2017"
+     ]
+    },
+    {
+     "id": "c4",
+     "text": "Children pick up local dialect features from very early, and as they grow, peers increasingly shape their accent, especially when parents come from another dialect area.",
+     "tie": "An accent can show where someone grew up and who their friends were, not just their parents.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "background"
+     ],
+     "src": [
+      "roberts1995",
+      "narche2013"
+     ]
+    },
+    {
+     "id": "c5",
+     "text": "Middle-class parents tend to organise children’s activities and reason with them, while working-class and poor parents more often let children grow through everyday play and give clear directives. Both are forms of care.",
+     "tie": "How someone talks to authority may reflect class background. It’s not a measure of ability.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "background",
+      "words"
+     ],
+     "src": [
+      "lareau2002"
+     ]
+    },
+    {
+     "id": "c6",
+     "text": "Listeners can pick up social class from a few seconds of speech, and class cues in speech are reproduced across generations.",
+     "tie": "Class cues in speech are real but invite bias. Don’t judge worth from them.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "background",
+      "impressions"
+     ],
+     "src": [
+      "kraus2019"
+     ]
+    },
+    {
+     "id": "c7",
+     "text": "Early vocabulary gaps by family income show up by 18 months and are linked to how much and how varied the speech children hear is.",
+     "tie": "Vocabulary reflects early opportunity, not intelligence.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "background"
+     ],
+     "src": [
+      "fernald2013",
+      "hoff2003"
+     ]
+    },
+    {
+     "id": "c8",
+     "text": "Cultures differ in whether they value an independent or interdependent sense of self, which shapes how people talk about themselves and their families.",
+     "tie": "Talking about “we” and family duty may be cultural, not a lack of confidence.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "background"
+     ],
+     "src": [
+      "markus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "perceive",
+   "title": "How resemblance is perceived",
+   "blurb": "Why people over-read family likeness.",
+   "items": [
+    {
+     "id": "p1",
+     "text": "One famous study reported that one-year-olds were matched to their fathers more often than to unrelated men, but not to their mothers.",
+     "tie": "The “babies look like dad” idea started here.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "face"
+     ],
+     "src": [
+      "christenfeld1995"
+     ]
+    },
+    {
+     "id": "p2",
+     "text": "Later studies failed to replicate it: children aged 1, 3 and 5 were matched to both parents above chance, with no clear father advantage.",
+     "tie": "The idea that babies look more like their fathers isn’t supported.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face"
+     ],
+     "src": [
+      "bredart1999",
+      "bressan2002"
+     ]
+    },
+    {
+     "id": "p3",
+     "text": "People who believed in a family link rated resemblance higher, so expectations shape what we see in faces.",
+     "tie": "Knowing two people are related makes them look more alike to us.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "impressions"
+     ],
+     "src": [
+      "bressan2002"
+     ]
+    },
+    {
+     "id": "p4",
+     "text": "Adults struggle to judge resemblance between newborns and parents reliably, partly because newborn faces change quickly.",
+     "tie": "Newborn likeness is hard to judge, even for experts.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face"
+     ],
+     "src": [
+      "kaminski2010"
+     ]
+    },
+    {
+     "id": "p5",
+     "text": "Children’s ability to spot kinship from facial resemblance develops gradually through childhood.",
+     "tie": "Seeing family likeness is a learned skill, and not a precise one.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face"
+     ],
+     "src": [
+      "kaminski2011"
+     ]
+    },
+    {
+     "id": "p6",
+     "text": "Faces morphed to resemble the viewer’s own face were trusted more in economic games.",
+     "tie": "Looking like someone can make them feel familiar and trustworthy. That’s a bias to notice in yourself.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "impressions"
+     ],
+     "src": [
+      "debruine2002"
+     ]
+    },
+    {
+     "id": "p7",
+     "text": "People are better at recognising faces of their own ethnic group, a bias that can colour judgements of likeness.",
+     "tie": "Be humble judging likeness across groups.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "background"
+     ],
+     "src": [
+      "meissner2001"
+     ]
+    },
+    {
+     "id": "p8",
+     "text": "People find patterns in vague descriptions that fit almost anyone.",
+     "tie": "“You’ve got your dad’s stubbornness” may feel true because it’s broad.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "impressions"
+     ],
+     "src": [
+      "forer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Reading someone through their family background",
+   "blurb": "How to use all this when you’re with someone.",
+   "items": [
+    {
+     "id": "r1",
+     "text": "Hughes teaches reading change from someone’s baseline, looking for clusters in context, and then asking, never concluding.",
+     "tie": "A family likeness is part of their baseline, not a clue to their mood or honesty.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "baseline",
+      "clusters"
+     ],
+     "src": [
+      "ch-baseline"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "r2",
+     "text": "Hughes says the inner critic often sounds like an old broadcast, sometimes like a much younger you.",
+     "tie": "Harsh self-talk may echo an old voice from home. Respond with warmth, not correction.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "voice",
+      "stress"
+     ],
+     "src": [
+      "ch-m-old-broadcast"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "r3",
+     "text": "Hughes’ idea that “people are reasons” asks you to look for the reasons behind someone’s behaviour instead of judging it.",
+     "tie": "If a reaction seems odd, wonder what it made sense for, possibly long ago.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "ch-people-are-reasons"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "r4",
+     "text": "Van Edwards teaches mirroring: subtly reflecting someone’s positive gestures, posture or words. Light mimicry raises liking, and obvious copying backfires.",
+     "tie": "Mirroring is a rapport tool between adults. It’s different from a child picking up a parent’s mannerisms over years.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "body",
+      "rapport"
+     ],
+     "src": [
+      "vve-mirror"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "r5",
+     "text": "Van Edwards suggests asking about the story behind someone’s name, and assuming everyone has a fascinating story.",
+     "tie": "A gentle way to invite family background: “Is there a story behind your name?”",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "background"
+     ],
+     "src": [
+      "vve-m-name-story",
+      "vve-m-assume-a-story"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "r6",
+     "text": "Van Edwards encourages knowing your core values and asking people close to you for theirs.",
+     "tie": "Values often echo family, but ask the person, don’t assume.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "personality",
+      "rapport"
+     ],
+     "src": [
+      "vve-r-core-values"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "r7",
+     "text": "Vinh Giang teaches Match, Mirror and Lead: match someone’s pace and volume first, then gently lead.",
+     "tie": "Matching someone’s rhythm meets them where they are, whatever family they came from.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "voice",
+      "rapport"
+     ],
+     "src": [
+      "vg-match-mirror-lead"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "r8",
+     "text": "Vinh Giang teaches that your vocal image is built through practice.",
+     "tie": "A voice can change with practice. It isn’t fixed by family.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "voice"
+     ],
+     "src": [
+      "vg-m-vocal-image"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "r9",
+     "text": "Vinh Giang teaches that listening is the bigger half, and warns against the traps of judging and mind-reading.",
+     "tie": "Guessing someone’s childhood from a mannerism is mind-reading. Listen instead.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport"
+     ],
+     "src": [
+      "vg-listening"
+     ],
+     "who": "Vinh Giang"
+    }
+   ]
+  },
+  {
+   "id": "bias",
+   "title": "Biases to avoid",
+   "blurb": "Where family reads go wrong.",
+   "items": [
+    {
+     "id": "b1",
+     "text": "People see more resemblance when they expect it.",
+     "tie": "Knowing they’re related makes likeness stand out. Check yourself.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "impressions"
+     ],
+     "src": [
+      "bressan2002"
+     ]
+    },
+    {
+     "id": "b2",
+     "text": "Heritability describes populations, not individuals.",
+     "tie": "Don’t say “he’s 40% his father”.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "personality"
+     ],
+     "src": [
+      "turkheimer2000"
+     ]
+    },
+    {
+     "id": "b3",
+     "text": "Siblings raised in the same home often differ a lot.",
+     "tie": "“She’s just like her sister” is often wrong.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "personality",
+      "background"
+     ],
+     "src": [
+      "plomin1987"
+     ]
+    },
+    {
+     "id": "b4",
+     "text": "Birth order doesn’t shape personality in any meaningful way.",
+     "tie": "Ignore birth-order types.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "personality"
+     ],
+     "src": [
+      "rohrer"
+     ]
+    },
+    {
+     "id": "b5",
+     "text": "The claim that babies resemble their fathers more than their mothers failed to replicate.",
+     "tie": "Don’t repeat it as fact.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face"
+     ],
+     "src": [
+      "bredart1999"
+     ]
+    },
+    {
+     "id": "b6",
+     "text": "Claims that trauma is inherited through epigenetic changes across generations in humans are not settled.",
+     "tie": "Don’t tell someone their struggles are “in their genes”.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "horsthemke2018"
+     ]
+    },
+    {
+     "id": "b7",
+     "text": "Accent and class cues in speech invite listener bias.",
+     "tie": "A family accent is heritage, not ability.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "voice",
+      "background"
+     ],
+     "src": [
+      "fuertes2012",
+      "kraus2019"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "Talking about family kindly",
+   "blurb": "What to say, and what not to.",
+   "items": [
+    {
+     "id": "k1",
+     "text": "Read the Room’s sincerity test: would the other person, knowing your full intent, agree that what you said was in their interest?",
+     "tie": "“You’re just like your mother” can be a compliment or a sting. Say it only if it’s kind.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport"
+     ],
+     "src": [
+      "all-sincerity"
+     ]
+    },
+    {
+     "id": "k2",
+     "text": "Ask open questions about family only if they bring it up or seem happy to share.",
+     "tie": "“What’s your family like?” is fine when invited. Don’t probe.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "background"
+     ],
+     "src": [
+      "vg-listening"
+     ]
+    },
+    {
+     "id": "k3",
+     "text": "Family can be a painful subject: adoption, loss, estrangement or blended families all carry different feelings.",
+     "tie": "Follow their lead. If they change the subject, let them.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "background"
+     ],
+     "src": [
+      "brodzinsky2011"
+     ]
+    },
+    {
+     "id": "k4",
+     "text": "Praise what people worked on rather than what they were born with.",
+     "tie": "“You handled that so calmly” lands better than “You’re so like your dad”.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "needs"
+     ],
+     "src": [
+      "vve-compliments"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "k5",
+     "text": "Lasting low mood, anxiety or big changes in behaviour are worth suggesting a GP, whatever the family history.",
+     "tie": "Kindly suggest support. Never diagnose.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care"
+     ],
+     "src": [
+      "nhs_gad"
+     ],
+     "care": "gp"
+    }
+   ]
+  },
+  {
+   "id": "needs",
+   "title": "The six needs, as listening prompts",
+   "blurb": "Hughes’ six needs, applied to moments when family comes up. Each is a hunch to test by listening, never a label.",
+   "items": [
+    {
+     "id": "nd1",
+     "text": "Acceptance: if someone jokes “I’m just like my dad”, they may be checking whether you accept that part of them.",
+     "tie": "Smile with them, then ask what they mean.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "rapport"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "nd2",
+     "text": "Approval: if someone mentions living up to a family name, they may want recognition for who they are.",
+     "tie": "Recognise their own effort.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "nd3",
+     "text": "Significance: if someone is always compared with a sibling, they may want to be seen as themselves.",
+     "tie": "Notice what makes them distinct.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "nd4",
+     "text": "Intelligence: if someone shares a family story in detail, they may enjoy thinking it through with you.",
+     "tie": "Ask a thoughtful follow-up.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "words"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "nd5",
+     "text": "Hardship: if someone mentions a hard childhood, listen.",
+     "tie": "Don’t play it down or pile on sympathy. “That sounds tough. How was it for you?”",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "emotion"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "nd6",
+     "text": "Power and control: if someone is firm about doing things differently from their parents, they may value control over their own path.",
+     "tie": "Respect their choice and don’t compare them to family.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "What may have shaped how someone resembles, or differs from, their family: genes, home, siblings, school, friends, culture, era and life events. Each angle is a hypothesis to listen for, never a label.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Family history and genetics. What’s passed on biologically.",
+     "read": "A hypothesis to listen for: a look, voice pitch or temperament may be built in. Never assume what someone inherited.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bf1",
+       "text": "Across fifty years of twin studies, almost every trait showed some genetic influence, averaging about 49% heritable.",
+       "tie": "Family likeness is real and never total.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "personality"
+       ],
+       "src": [
+        "polderman2015"
+       ]
+      },
+      {
+       "id": "bf2",
+       "text": "The nose and upper face are among the most heritable facial features.",
+       "tie": "A shared nose is mostly genes.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "face"
+       ],
+       "src": [
+        "hoskens2018",
+        "naqvi2022"
+       ]
+      },
+      {
+       "id": "bf3",
+       "text": "Adult height is highly heritable in wealthy countries.",
+       "tie": "Height like a parent’s is mostly built in.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "appearance"
+       ],
+       "src": [
+        "silventoinen2003"
+       ]
+      },
+      {
+       "id": "bf4",
+       "text": "Personality is about 40% heritable.",
+       "tie": "Temperament is partly built in.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "Parents and home. How parents’ behaviour shapes children.",
+     "read": "A hypothesis to listen for: how someone handles feelings or conflict may echo home. It’s a possibility, not a fact about their parents.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bh1",
+       "text": "Children copy adult behaviour, including aggression, as shown in the Bobo doll experiments.",
+       "tie": "Reactions under pressure may be learned from adults.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "conflict",
+        "emotion"
+       ],
+       "src": [
+        "bandura1961"
+       ]
+      },
+      {
+       "id": "bh2",
+       "text": "Parents’ expressiveness and reactions to children’s feelings shape children’s emotional expression and regulation.",
+       "tie": "Emotional habits often echo home.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "emotion"
+       ],
+       "src": [
+        "eisenberg",
+        "morris2007"
+       ]
+      },
+      {
+       "id": "bh3",
+       "text": "Warm, firm parenting links with fewer behaviour problems; harsh or neglectful parenting with more. Effects are modest averages.",
+       "tie": "Don’t judge someone’s parents from their behaviour.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "pinquart2017"
+       ]
+      },
+      {
+       "id": "bh4",
+       "text": "The shared home explains less of adult personality than experiences unique to each child.",
+       "tie": "Siblings differ.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "plomin1987",
+        "turkheimer2000"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "Attachment and early caregiving.",
+     "read": "A hypothesis to listen for: comfort with closeness varies and can grow. Don’t guess attachment style from a mannerism.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "ba1",
+       "text": "Parents’ attachment predicts infants’ attachment moderately; much of the link is unexplained (the transmission gap).",
+       "tie": "Attachment passes on partly.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport"
+       ],
+       "src": [
+        "verhage2016",
+        "vanij"
+       ]
+      },
+      {
+       "id": "ba2",
+       "text": "Attachment is moderately stable from infancy to adulthood but can change.",
+       "tie": "Trust can grow.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport"
+       ],
+       "src": [
+        "fraley"
+       ]
+      },
+      {
+       "id": "ba3",
+       "text": "Adopted children show strong catch-up in attachment after leaving institutions.",
+       "tie": "Early bonds can be rebuilt.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport",
+        "care"
+       ],
+       "src": [
+        "vanij2006"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "Birth order and siblings.",
+     "read": "A hypothesis to listen for: none from birth order. Each sibling is their own person.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bs1",
+       "text": "No meaningful birth-order effect on Big Five personality in over 20,000 people.",
+       "tie": "Skip birth-order types.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      },
+      {
+       "id": "bs2",
+       "text": "Siblings differ largely because of experiences unique to each child.",
+       "tie": "Don’t read one sibling from another.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality",
+        "background"
+       ],
+       "src": [
+        "plomin1987"
+       ]
+      },
+      {
+       "id": "bs3",
+       "text": "Family systems theory looks at how roles and relationship patterns work within a family, a clinical lens, not a measurement.",
+       "tie": "A practitioner idea to be curious about, not a label.",
+       "stream": "non",
+       "strength": "practice",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "keller2019"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Childhood development.",
+     "read": "A hypothesis to listen for: early patterns can last or change.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bc1",
+       "text": "Newborns’ cries follow the melody of their parents’ language.",
+       "tie": "Voice melody tunes to home before birth.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice"
+       ],
+       "src": [
+        "mampe2009"
+       ]
+      },
+      {
+       "id": "bc2",
+       "text": "Infants tune into their language’s sounds in the first year.",
+       "tie": "Accent starts early.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice"
+       ],
+       "src": [
+        "kuhl2004"
+       ]
+      },
+      {
+       "id": "bc3",
+       "text": "The heritability of intelligence rises from childhood to adulthood.",
+       "tie": "Genes and environment interact over time.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "briley2013"
+       ]
+      },
+      {
+       "id": "bc4",
+       "text": "Shy, inhibited temperament shows early in some children and has a biological basis; many children change.",
+       "tie": "Shy kids aren’t destined to be shy adults.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "personality",
+        "stress"
+       ],
+       "src": [
+        "kagan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "Schooling and teachers.",
+     "read": "A hypothesis to listen for: how someone relates to authority may reflect school as well as home.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bsc1",
+       "text": "Support and expectations from parents, teachers and peers all predict teenagers’ competence at school.",
+       "tie": "School adults shape children alongside parents.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "wentzel2016"
+       ]
+      },
+      {
+       "id": "bsc2",
+       "text": "Parenting style links with school achievement, with modest effects.",
+       "tie": "Don’t judge ability from family background.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "pinquart2015"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Early friendships and peers.",
+     "read": "A hypothesis to listen for: some habits may come from friends, not family.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bp1",
+       "text": "A leading theory argued peers are the main environmental shapers of personality outside the genes. It’s debated.",
+       "tie": "Friends matter too.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "harris1995"
+       ]
+      },
+      {
+       "id": "bp2",
+       "text": "Children’s accent increasingly follows peers rather than parents, especially when parents are from another dialect area.",
+       "tie": "An accent may reflect childhood friends.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "narche2013",
+        "roberts1995"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Culture, class and region.",
+     "read": "A hypothesis to listen for: ways of talking and relating may reflect culture and class.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bcu1",
+       "text": "Middle-class and working-class families tend to raise children differently, both with care.",
+       "tie": "Style with authority may reflect class.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "lareau2002"
+       ]
+      },
+      {
+       "id": "bcu2",
+       "text": "Parenting-style effects vary somewhat by culture.",
+       "tie": "Don’t apply one culture’s ideal.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "pinquart2018"
+       ]
+      },
+      {
+       "id": "bcu3",
+       "text": "Cultures differ in independent and interdependent self-views.",
+       "tie": "Family-first talk may be cultural.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "markus"
+       ]
+      },
+      {
+       "id": "bcu4",
+       "text": "Class cues in speech are reproduced across generations.",
+       "tie": "Don’t judge worth from class cues.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "kraus2019"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "The era they grew up in.",
+     "read": "A hypothesis to listen for: parenting norms change across generations.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "be1",
+       "text": "Anxiety and neuroticism rose across US birth cohorts from the 1950s to the 1990s.",
+       "tie": "Era shapes averages, not individuals.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "stress",
+        "background"
+       ],
+       "src": [
+        "twenge2000"
+       ]
+      },
+      {
+       "id": "be2",
+       "text": "Parenting practices pass down only modestly across generations, so each era’s parents partly do things their own way.",
+       "tie": "Don’t assume someone parents like their parents.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "geeraerts2025"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Big life events and ACEs (with care).",
+     "read": "A hypothesis to listen for: hardship may be part of someone’s story, and so may resilience. Never guess.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bl1",
+       "text": "Adverse childhood experiences are linked with later health problems.",
+       "tie": "If someone is struggling, it may be worth suggesting a GP.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care"
+       ],
+       "src": [
+        "felitti"
+       ],
+       "care": "gp"
+      },
+      {
+       "id": "bl2",
+       "text": "Most people are resilient after trauma.",
+       "tie": "Don’t assume damage.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress"
+       ],
+       "src": [
+        "bonanno2004"
+       ]
+      },
+      {
+       "id": "bl3",
+       "text": "Even life events are partly heritable, because people’s traits influence the events they meet.",
+       "tie": "Genes and life events tangle together.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "bemmels2008"
+       ]
+      },
+      {
+       "id": "bl4",
+       "text": "Evidence that trauma passes across generations through epigenetic changes in humans is limited and contested.",
+       "tie": "Hold “inherited trauma” claims lightly.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "care",
+        "background"
+       ],
+       "src": [
+        "horsthemke2018",
+        "zhou2023"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Work and occupation.",
+     "read": "A hypothesis to listen for: adult roles shape people beyond their family.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bw1",
+       "text": "Taking on adult roles like work links with rising conscientiousness and emotional stability worldwide.",
+       "tie": "Work can mature people beyond their upbringing.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "bleidorn2013"
+       ]
+      },
+      {
+       "id": "bw2",
+       "text": "Managing emotions at work, including voice and expression, is a learned skill.",
+       "tie": "A “work manner” may be trained, not family.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "emotion",
+        "voice"
+       ],
+       "src": [
+        "grandey"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "Current life stage and stressors.",
+     "read": "A hypothesis to listen for: people change across life, including when they become parents themselves.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bst1",
+       "text": "On average, people become more conscientious, agreeable and emotionally stable with age.",
+       "tie": "Someone may be unlike their younger self.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "roberts2006"
+       ]
+      },
+      {
+       "id": "bst2",
+       "text": "Life events like starting a relationship or job are linked with small personality changes.",
+       "tie": "People change.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "bleidorn2018"
+       ]
+      },
+      {
+       "id": "bst3",
+       "text": "Becoming a parent often brings up memories of one’s own childhood, and parenting passes down only modestly.",
+       "tie": "New parents may be reworking family patterns.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "geeraerts2025"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Passing patterns down the generations.",
+     "read": "A hypothesis to listen for: patterns can echo across generations, and often don’t.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bi1",
+       "text": "Parenting styles pass from one generation of parents to the next only modestly (average r ≈ 0.12).",
+       "tie": "Many people break family patterns.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "geeraerts2025"
+       ]
+      },
+      {
+       "id": "bi2",
+       "text": "Values are moderately shared across grandparents, parents and grandchildren.",
+       "tie": "Family values echo, partly.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "barni2012"
+       ]
+      },
+      {
+       "id": "bi3",
+       "text": "Attachment passes between generations moderately.",
+       "tie": "Bonds can change across generations.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport"
+       ],
+       "src": [
+        "verhage2016"
+       ]
+      },
+      {
+       "id": "bi4",
+       "text": "Trauma effects may pass on through parenting and possibly biology; evidence is developing.",
+       "tie": "Never guess at family trauma.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "care"
+       ],
+       "src": [
+        "yehuda2018"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "Resilience and protective factors.",
+     "read": "A hypothesis to listen for: steadiness often reflects ordinary strengths and support.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "br1",
+       "text": "Resilience comes mostly from ordinary resources: caring relationships, skills and support.",
+       "tie": "A calm person may have had support, or built it.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "stress"
+       ],
+       "src": [
+        "masten"
+       ]
+      },
+      {
+       "id": "br2",
+       "text": "Adopted children show massive catch-up after leaving deprivation.",
+       "tie": "Change is possible.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "vanij2006"
+       ]
+      },
+      {
+       "id": "br3",
+       "text": "People can deliberately change personality traits with effort.",
+       "tie": "Nobody is fixed by their family.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "hudson2015"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-adopt",
+     "blurb": "Adoption, step and blended families",
+     "read": "A hypothesis to listen for: someone may resemble people who raised them, people they’re born to, or neither. Let them tell you.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bad1",
+       "text": "Adopted children catch up strongly in growth, attachment and school results after leaving institutions.",
+       "tie": "Environment changes development.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "vanij2006"
+       ]
+      },
+      {
+       "id": "bad2",
+       "text": "Adopted people’s feelings about adoption and birth families vary widely and change with age.",
+       "tie": "Follow their lead.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "brodzinsky2011"
+       ]
+      },
+      {
+       "id": "bad3",
+       "text": "Children after a parent remarried show small average differences in outcomes; most do well.",
+       "tie": "Don’t assume problems in blended families.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "jeynes2006"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-voice",
+     "blurb": "Voice, accent and ways of speaking",
+     "read": "A hypothesis to listen for: voice pitch may be built in; accent and speaking style are mostly learned, from home and peers.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bv1",
+       "text": "Identical twins’ speaking pitch is more alike than non-identical twins’.",
+       "tie": "Voice pitch is partly inherited.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "voice"
+       ],
+       "src": [
+        "debruyne2002",
+        "luchesi2024"
+       ]
+      },
+      {
+       "id": "bv2",
+       "text": "Accent is learned early from the language and people around a child, and later shaped by peers.",
+       "tie": "Accent shows background and belonging.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "voice",
+        "background"
+       ],
+       "src": [
+        "kuhl2004",
+        "narche2013"
+       ]
+      },
+      {
+       "id": "bv3",
+       "text": "Children learn the social rules of speaking within their family and culture.",
+       "tie": "Politeness style may be family culture.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "words",
+        "background"
+       ],
+       "src": [
+        "ochs2017"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-r-personality",
+   "label": "Research · Personality",
+   "what": "Heritability of personality, siblings differing, birth order and change over life are covered there in more depth. Tap to open it. That page has a “See also: Research · Parents” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "personality"
+   },
+   "anchor": "#tab-r-personality .rs-head"
+  },
+  {
+   "id": "x-r-voice",
+   "label": "Research · Voice",
+   "what": "Voice, tone and accent, including how accent starts in infancy. Tap to open it. That page has a “See also: Research · Parents” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "voice"
+   },
+   "anchor": "#tab-r-voice .rs-head"
+  },
+  {
+   "id": "x-r-stress",
+   "label": "Research · Stress & emotion",
+   "what": "How families shape emotion regulation, and trauma across generations (with care). Tap to open it. That page has a “See also: Research · Parents” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "stress-emotion"
+   },
+   "anchor": "#tab-r-stress-emotion .rs-head"
+  },
+  {
+   "id": "x-r-background",
+   "label": "Research · Age & origin",
+   "what": "Age, origin, class and background cues, and the biases around them. Tap to open it. That page has a “See also: Research · Parents” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "background-cues"
+   },
+   "anchor": "#tab-r-background-cues .rs-head"
+  },
+  {
+   "id": "x-r-baseline",
+   "label": "Research · Baseline",
+   "what": "Reading change from someone’s normal: a family likeness is part of baseline. Tap to open it. That page has a “See also: Research · Parents” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "baseline"
+   },
+   "anchor": "#tab-r-baseline .rs-head"
+  },
+  {
+   "id": "x-watch",
+   "label": "Watch · Appearance & movement",
+   "what": "1 new evidence card: family likeness in faces and expressions, and why people over-read it.",
+   "mode": "content",
+   "go": {
+    "tab": "watch",
+    "ap": "family likeness"
+   }
+  },
+  {
+   "id": "x-fw",
+   "label": "Listening framework · Baseline",
+   "what": "1 new evidence card: a family likeness is baseline, not a mood or honesty cue.",
+   "mode": "content",
+   "go": {
+    "href": "framework.html?q=family%20likeness#fwLibBar"
+   }
+  },
+  {
+   "id": "x-profile",
+   "label": "Profile · six-minute read",
+   "what": "Hughes only, so a “See also” link next to the baseline steps.",
+   "mode": "link",
+   "go": {
+    "tab": "profile"
+   },
+   "anchor": "#tab-profile .howto"
+  },
+  {
+   "id": "x-body",
+   "label": "Body · cues",
+   "what": "Hughes only, so a “See also” link under the cue caveat.",
+   "mode": "link",
+   "go": {
+    "tab": "cues"
+   },
+   "anchor": "#tab-cues .caveat"
+  },
+  {
+   "id": "x-ask",
+   "label": "Ask · Blend",
+   "what": "Teachers only, so a “See also” link. Teacher notes used here open from the reading part.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "blend"
+   },
+   "anchor": "#blendPane .lede"
+  },
+  {
+   "id": "x-people",
+   "label": "People categories",
+   "what": "Points tagged mainly Age, origin & background, Personality, Face & expressions, Voice & tone and Wellbeing & care signs.",
+   "mode": "content",
+   "go": {
+    "scroll": "rs-pc"
+   }
+  },
+  {
+   "id": "x-peopletab",
+   "label": "People · saved people",
+   "what": "A “See also” link: note family background only as someone tells it, never as a guess.",
+   "mode": "link",
+   "go": {
+    "tab": "people"
+   },
+   "anchor": "#tab-people .caveat"
+  }
+ ],
+ "gaps": [
+  "No twin study I found cleanly separates inherited from copied everyday mannerisms such as a shrug, a laugh or a way of sitting.",
+  "No solid study I found on whether children copy a parent’s walking style, or whether stepchildren pick up a step-parent’s mannerisms or speech.",
+  "Voice resemblance between parents and children has only small studies; the twin evidence is stronger for pitch than for voice quality.",
+  "Human evidence that epigenetic changes pass trauma across generations is limited and contested.",
+  "Heritability estimates vary between populations and study designs, so the percentages here are guides, not exact figures.",
+  "Some sources are reviews or book chapters read through their abstracts: the Bowen family systems handbook and the language socialization overview.",
+  "As far as I could find, none of the three teachers has spoken specifically about children resembling their parents. The teacher points apply their general ideas."
+ ],
+ "sources": {
+  "polderman2015": {
+   "t": "Polderman et al. 2015: Meta-analysis of the heritability of human traits based on fifty years of twin studies (Nature Genetics)",
+   "u": "https://doi.org/10.1038/ng.3285",
+   "kind": "review"
+  },
+  "turkheimer2000": {
+   "t": "Turkheimer 2000: Three laws of behavior genetics and what they mean (Current Directions in Psychological Science)",
+   "u": "https://doi.org/10.1111/1467-8721.00084",
+   "kind": "review"
+  },
+  "hoskens2018": {
+   "t": "Hoskens et al. 2018: Spatially dense 3D facial heritability in a father–offspring design (Frontiers in Genetics)",
+   "u": "https://doi.org/10.3389/fgene.2018.00554",
+   "kind": "study"
+  },
+  "tsagkrasoulis2017": {
+   "t": "Tsagkrasoulis et al. 2017: Heritability maps of human face morphology from 3D twin scans (Scientific Reports)",
+   "u": "https://doi.org/10.1038/srep45885",
+   "kind": "study"
+  },
+  "naqvi2022": {
+   "t": "Naqvi et al. 2022: Decoding the human face, genetics of craniofacial morphology (Annual Review of Genomics and Human Genetics)",
+   "u": "https://doi.org/10.1146/annurev-genom-120121-102607",
+   "kind": "review"
+  },
+  "christenfeld1995": {
+   "t": "Christenfeld & Hill 1995: Whose baby are you? (Nature)",
+   "u": "https://doi.org/10.1038/378669a0",
+   "kind": "study"
+  },
+  "bredart1999": {
+   "t": "Brédart & French 1999: Do babies resemble their fathers more than their mothers? A failure to replicate (Evolution and Human Behavior)",
+   "u": "https://doi.org/10.1016/S1090-5138(98)00047-6",
+   "kind": "study"
+  },
+  "bressan2002": {
+   "t": "Bressan & Dal Martello 2002: Perceived resemblance and the belief in genetic relatedness (Psychological Science)",
+   "u": "https://doi.org/10.1111/1467-9280.00440",
+   "kind": "study"
+  },
+  "kaminski2010": {
+   "t": "Kaminski et al. 2010: Perceptual factors affecting the ability to assess facial resemblance between parents and newborns (Perception)",
+   "u": "https://doi.org/10.1068/p6372",
+   "kind": "study"
+  },
+  "kaminski2011": {
+   "t": "Kaminski et al. 2011: Development of children’s ability to detect kinship through facial resemblance (Animal Cognition)",
+   "u": "https://doi.org/10.1007/s10071-011-0461-y",
+   "kind": "study"
+  },
+  "debruine2002": {
+   "t": "DeBruine 2002: Facial resemblance enhances trust (Proceedings of the Royal Society B)",
+   "u": "https://doi.org/10.1098/rspb.2002.2034",
+   "kind": "study"
+  },
+  "peleg2006": {
+   "t": "Peleg et al. 2006: Hereditary family signature of facial expression (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.0607551103",
+   "kind": "study"
+  },
+  "silventoinen2003": {
+   "t": "Silventoinen et al. 2003: Heritability of adult body height, twin cohorts in eight countries (Twin Research)",
+   "u": "https://doi.org/10.1375/136905203770326402",
+   "kind": "study"
+  },
+  "debruyne2002": {
+   "t": "Debruyne et al. 2002: Speaking fundamental frequency in monozygotic and dizygotic twins (Journal of Voice)",
+   "u": "https://doi.org/10.1016/S0892-1997(02)00121-2",
+   "kind": "study"
+  },
+  "luchesi2024": {
+   "t": "Luchesi et al. 2024: Zygosity effects on human voice, fundamental frequency in Brazilian twins (Twin Research and Human Genetics)",
+   "u": "https://doi.org/10.1017/thg.2024.33",
+   "kind": "study"
+  },
+  "adams2015": {
+   "t": "Adams et al. 2015: Heritability and genome-wide association analyses of human gait (Journals of Gerontology A)",
+   "u": "https://doi.org/10.1093/gerona/glv081",
+   "kind": "study"
+  },
+  "iverson1997": {
+   "t": "Iverson & Goldin-Meadow 1997: Gesture in children blind from birth (Developmental Psychology)",
+   "u": "https://doi.org/10.1037/0012-1649.33.3.453",
+   "kind": "study"
+  },
+  "michel1992": {
+   "t": "Michel 1992: Maternal influences on infant hand-use during play with toys (Behavior Genetics)",
+   "u": "https://doi.org/10.1007/BF01066995",
+   "kind": "study"
+  },
+  "mcewen2007": {
+   "t": "McEwen et al. 2007: Origins of individual differences in imitation in two-year-old twins (Child Development)",
+   "u": "https://doi.org/10.1111/j.1467-8624.2007.01010.x",
+   "kind": "study"
+  },
+  "bandura1961": {
+   "t": "Bandura, Ross & Ross 1961: Transmission of aggression through imitation of aggressive models (J Abnormal and Social Psychology)",
+   "u": "https://doi.org/10.1037/h0045925",
+   "kind": "study"
+  },
+  "chartrand1999": {
+   "t": "Chartrand & Bargh 1999: The chameleon effect, the perception-behavior link and social interaction (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.76.6.893",
+   "kind": "study"
+  },
+  "hatfield1993": {
+   "t": "Hatfield, Cacioppo & Rapson 1993: Emotional contagion (Current Directions in Psychological Science)",
+   "u": "https://doi.org/10.1111/1467-8721.ep10770953",
+   "kind": "review"
+  },
+  "bouchard1990": {
+   "t": "Bouchard et al. 1990: Sources of human psychological differences, the Minnesota Study of Twins Reared Apart (Science)",
+   "u": "https://doi.org/10.1126/science.2218526",
+   "kind": "study"
+  },
+  "matteson2013": {
+   "t": "Matteson, McGue & Iacono 2013: Shared environmental influences on personality, a combined twin and adoption approach (Behavior Genetics)",
+   "u": "https://doi.org/10.1007/s10519-013-9616-8",
+   "kind": "study"
+  },
+  "deary2006": {
+   "t": "Deary, Spinath & Bates 2006: Genetics of intelligence (European Journal of Human Genetics)",
+   "u": "https://doi.org/10.1038/sj.ejhg.5201588",
+   "kind": "review"
+  },
+  "briley2013": {
+   "t": "Briley & Tucker-Drob 2013: Explaining the increasing heritability of cognitive ability across development (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797613478618",
+   "kind": "study"
+  },
+  "saudino2005": {
+   "t": "Saudino 2005: Behavioral genetics and child temperament (J Developmental & Behavioral Pediatrics)",
+   "u": "https://doi.org/10.1097/00004703-200506000-00010",
+   "kind": "review"
+  },
+  "sullivan2000": {
+   "t": "Sullivan, Neale & Kendler 2000: Genetic epidemiology of major depression, review and meta-analysis (American J Psychiatry)",
+   "u": "https://doi.org/10.1176/appi.ajp.157.10.1552",
+   "kind": "review"
+  },
+  "hettema2001": {
+   "t": "Hettema, Neale & Kendler 2001: Genetic epidemiology of anxiety disorders, review and meta-analysis (American J Psychiatry)",
+   "u": "https://doi.org/10.1176/appi.ajp.158.10.1568",
+   "kind": "review"
+  },
+  "burt2009": {
+   "t": "Burt 2009: Rethinking environmental contributions to child and adolescent psychopathology, shared environment meta-analysis (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/a0015702",
+   "kind": "review"
+  },
+  "jaffee2007": {
+   "t": "Jaffee & Price 2007: Gene–environment correlations, review of the evidence (Molecular Psychiatry)",
+   "u": "https://doi.org/10.1038/sj.mp.4001950",
+   "kind": "review"
+  },
+  "stoolmiller1999": {
+   "t": "Stoolmiller 1999: Restricted range of family environments and estimates of heritability in adoption studies (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.125.4.392",
+   "kind": "review"
+  },
+  "horsthemke2018": {
+   "t": "Horsthemke 2018: A critical view on transgenerational epigenetic inheritance in humans (Nature Communications)",
+   "u": "https://doi.org/10.1038/s41467-018-05445-5",
+   "kind": "review"
+  },
+  "zhou2023": {
+   "t": "Zhou & Ryan 2023: Biological embedding of early-life adversity and intergenerational epigenetic transmission, scoping review (Genes)",
+   "u": "https://doi.org/10.3390/genes14081639",
+   "kind": "review"
+  },
+  "baumrind1971": {
+   "t": "Baumrind 1971: Current patterns of parental authority (Developmental Psychology)",
+   "u": "https://doi.org/10.1037/h0030372",
+   "kind": "study"
+  },
+  "darling1993": {
+   "t": "Darling & Steinberg 1993: Parenting style as context, an integrative model (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.113.3.487",
+   "kind": "review"
+  },
+  "pinquart2017": {
+   "t": "Pinquart 2017: Parenting dimensions and styles and externalising problems, an updated meta-analysis (Developmental Psychology)",
+   "u": "https://doi.org/10.1037/dev0000295",
+   "kind": "review"
+  },
+  "pinquart2018": {
+   "t": "Pinquart & Kauser 2018: Do parenting-style associations vary by culture? (Cultural Diversity and Ethnic Minority Psychology)",
+   "u": "https://doi.org/10.1037/cdp0000149",
+   "kind": "review"
+  },
+  "verhage2016": {
+   "t": "Verhage et al. 2016: Narrowing the transmission gap, synthesis of three decades on intergenerational transmission of attachment (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/bul0000038",
+   "kind": "review"
+  },
+  "cipriani2013": {
+   "t": "Cipriani, Giuliano & Jeanne 2013: Like mother like son? Experimental evidence on the transmission of values (J Economic Behavior & Organization)",
+   "u": "https://doi.org/10.1016/j.jebo.2013.03.002",
+   "kind": "study"
+  },
+  "hoge1982": {
+   "t": "Hoge, Petrillo & Smith 1982: Transmission of religious and social values from parents to teenage children (J Marriage and the Family)",
+   "u": "https://doi.org/10.2307/351580",
+   "kind": "study"
+  },
+  "barni2012": {
+   "t": "Barni, Ranieri & Scabini 2012: Value similarity among grandparents, parents and adolescent children (Family Science)",
+   "u": "https://doi.org/10.1080/19424620.2011.671499",
+   "kind": "study"
+  },
+  "geeraerts2025": {
+   "t": "Geeraerts et al. 2025: Intergenerational stability in parenting across two generations, multilevel meta-analysis (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/bul0000494",
+   "kind": "review"
+  },
+  "keller2019": {
+   "t": "Handbook of Bowen Family Systems Theory and Research Methods 2019 (Routledge)",
+   "u": "https://doi.org/10.4324/9781351103282",
+   "kind": "practitioner"
+  },
+  "harris1995": {
+   "t": "Harris 1995: Where is the child’s environment? A group socialization theory of development (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.102.3.458",
+   "kind": "review"
+  },
+  "vanij2006": {
+   "t": "van IJzendoorn & Juffer 2006: Adoption as intervention, meta-analytic evidence for massive catch-up (J Child Psychology and Psychiatry)",
+   "u": "https://doi.org/10.1111/j.1469-7610.2006.01675.x",
+   "kind": "review"
+  },
+  "vanij2005": {
+   "t": "van IJzendoorn, Juffer & Klein Poelhuis 2005: Adoption and cognitive development, meta-analytic comparison of adopted and nonadopted children (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.131.2.301",
+   "kind": "review"
+  },
+  "brodzinsky2011": {
+   "t": "Brodzinsky 2011: Children’s understanding of adoption, developmental and clinical implications (Professional Psychology: Research and Practice)",
+   "u": "https://doi.org/10.1037/a0022415",
+   "kind": "review"
+  },
+  "jeynes2006": {
+   "t": "Jeynes 2006: The impact of parental remarriage on children, a meta-analysis (Marriage & Family Review)",
+   "u": "https://doi.org/10.1300/J002v40n04_05",
+   "kind": "review"
+  },
+  "vonk2010": {
+   "t": "Vonk, Lee & Crolley-Simic 2010: Cultural socialization practices in domestic and international transracial adoption (Adoption Quarterly)",
+   "u": "https://doi.org/10.1080/10926755.2010.524875",
+   "kind": "review"
+  },
+  "lareau2002": {
+   "t": "Lareau 2002: Invisible inequality, social class and childrearing (American Sociological Review)",
+   "u": "https://doi.org/10.1177/000312240206700507",
+   "kind": "study"
+  },
+  "narche2013": {
+   "t": "Nardy, Chevrot & Barbu 2013: The acquisition of sociolinguistic variation, looking back and thinking ahead (Linguistics)",
+   "u": "https://doi.org/10.1515/ling-2013-0011",
+   "kind": "review"
+  },
+  "roberts1995": {
+   "t": "Roberts & Labov 1995: Learning to talk Philadelphian, acquisition of short a by preschool children (Language Variation and Change)",
+   "u": "https://doi.org/10.1017/S0954394500000910",
+   "kind": "study"
+  },
+  "ochs2017": {
+   "t": "Ochs & Schieffelin 2017: Language socialization, an historical overview (Springer reference)",
+   "u": "https://doi.org/10.1007/978-3-319-02255-0_1",
+   "kind": "review"
+  },
+  "botzet2020": {
+   "t": "Botzet et al. 2020: Birth order and intelligence, education, Big Five and risk aversion in an Indonesian sample (European Journal of Personality)",
+   "u": "https://doi.org/10.1002/per.2285",
+   "kind": "study"
+  },
+  "wentzel2016": {
+   "t": "Wentzel, Russell & Baker 2016: Emotional support and expectations from parents, teachers and peers predict adolescent competence at school (J Educational Psychology)",
+   "u": "https://doi.org/10.1037/edu0000049",
+   "kind": "study"
+  },
+  "pinquart2015": {
+   "t": "Pinquart 2015: Parenting styles and dimensions and academic achievement, a meta-analysis (Educational Psychology Review)",
+   "u": "https://doi.org/10.1007/s10648-015-9338-y",
+   "kind": "review"
+  },
+  "bemmels2008": {
+   "t": "Bemmels et al. 2008: The heritability of life events, an adolescent twin and adoption study (Twin Research and Human Genetics)",
+   "u": "https://doi.org/10.1375/twin.11.3.257",
+   "kind": "study"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  },
+  "vve-mirror": {
+   "t": "Van Edwards: Be a mirror (mirroring) (Ask, Blend)",
+   "u": "ask:vve-mirror",
+   "kind": "teacher"
+  },
+  "all-six-needs": {
+   "t": "Hughes: the six needs as listening prompts (Ask, Blend)",
+   "u": "ask:all-six-needs",
+   "kind": "teacher"
+  },
+  "kagan": {
+   "t": "Kagan, Reznick & Snidman 1988: Biological bases of childhood shyness (Science)",
+   "u": "https://doi.org/10.1126/science.3353713",
+   "kind": "study"
+  },
+  "assor": {
+   "t": "Assor, Roth & Deci 2004: The emotional costs of parents’ conditional regard (Journal of Personality)",
+   "u": "https://doi.org/10.1111/j.0022-3506.2004.00256.x",
+   "kind": "study"
+  },
+  "grych1990": {
+   "t": "Grych & Fincham 1990: Marital conflict and children’s adjustment, a cognitive-contextual framework (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.108.2.267",
+   "kind": "review"
+  },
+  "felitti": {
+   "t": "Felitti et al. 1998: Adverse childhood experiences and adult health, the ACE study",
+   "u": "https://doi.org/10.1016/S0749-3797(98)00017-8",
+   "kind": "study"
+  },
+  "all-sincerity": {
+   "t": "Read the Room: the sincerity test (Ask, Blend)",
+   "u": "ask:all-sincerity",
+   "kind": "teacher"
+  },
+  "meissner2001": {
+   "t": "Meissner & Brigham 2001: Thirty years of the own-race bias in memory for faces, a meta-analysis (Psychology, Public Policy, and Law)",
+   "u": "https://doi.org/10.1037/1076-8971.7.1.3",
+   "kind": "review"
+  },
+  "markus": {
+   "t": "Markus & Kitayama 1991: Culture and the self (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.98.2.224",
+   "kind": "review"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "vve-r-core-values": {
+   "t": "Van Edwards: Know your five core values, and ask the people close to you for theirs (Ask, Blend)",
+   "u": "ask:vve-r-core-values",
+   "kind": "teacher"
+  },
+  "fernald2013": {
+   "t": "Fernald, Marchman & Weisleder 2013: SES differences in language processing skill and vocabulary are evident at 18 months (Developmental Science)",
+   "u": "https://doi.org/10.1111/desc.12019",
+   "kind": "study"
+  },
+  "morris2007": {
+   "t": "Morris et al. 2007: The role of the family context in the development of emotion regulation (Social Development)",
+   "u": "https://doi.org/10.1111/j.1467-9507.2007.00389.x",
+   "kind": "review"
+  },
+  "kuhl2004": {
+   "t": "Kuhl 2004: Early language acquisition, cracking the speech code (Nature Reviews Neuroscience)",
+   "u": "https://doi.org/10.1038/nrn1533",
+   "kind": "review"
+  },
+  "twenge2000": {
+   "t": "Twenge 2000: The age of anxiety? Birth cohort change in anxiety and neuroticism (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.79.6.1007",
+   "kind": "review"
+  },
+  "forer": {
+   "t": "Forer 1949: The fallacy of personal validation (the Barnum effect)",
+   "u": "https://doi.org/10.1037/h0059240",
+   "kind": "study"
+  },
+  "vve-m-name-story": {
+   "t": "Van Edwards: Ask about the story behind their name (Ask, Blend)",
+   "u": "ask:vve-m-name-story",
+   "kind": "teacher"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "hudson2015": {
+   "t": "Hudson & Fraley 2015: Volitional personality trait change (JPSP)",
+   "u": "https://doi.org/10.1037/pspp0000021",
+   "kind": "study"
+  },
+  "kraus2019": {
+   "t": "Kraus et al. 2019: Evidence for the reproduction of social class in brief speech (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1900500116",
+   "kind": "study"
+  },
+  "bleidorn2013": {
+   "t": "Bleidorn et al. 2013: Personality maturation around the world, social investment theory (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797613498396",
+   "kind": "study"
+  },
+  "ch-baseline": {
+   "t": "Hughes: baseline and change (Ask, Blend)",
+   "u": "ask:ch-baseline",
+   "kind": "teacher"
+  },
+  "plomin1987": {
+   "t": "Plomin & Daniels 1987: Why are children in the same family so different from one another? (Behavioral and Brain Sciences)",
+   "u": "https://doi.org/10.1017/S0140525X00055941",
+   "kind": "review"
+  },
+  "setoh2020": {
+   "t": "Setoh et al. 2020: Parenting by lying in childhood and adult outcomes (J Experimental Child Psychology)",
+   "u": "https://doi.org/10.1016/j.jecp.2019.104680",
+   "kind": "study"
+  },
+  "vve-compliments": {
+   "t": "Van Edwards: Memorable compliments (Ask, Blend)",
+   "u": "ask:vve-compliments",
+   "kind": "teacher"
+  },
+  "vg-match-mirror-lead": {
+   "t": "Vinh Giang: Match, Mirror and Lead (Ask, Blend)",
+   "u": "ask:vg-match-mirror-lead",
+   "kind": "teacher"
+  },
+  "vve-m-assume-a-story": {
+   "t": "Van Edwards: Assume they have a fascinating story (Ask, Blend)",
+   "u": "ask:vve-m-assume-a-story",
+   "kind": "teacher"
+  },
+  "hoff2003": {
+   "t": "Hoff 2003: How socioeconomic status affects early vocabulary development via maternal speech (Child Development)",
+   "u": "https://doi.org/10.1111/1467-8624.00612",
+   "kind": "study"
+  },
+  "bleidorn2018": {
+   "t": "Bleidorn, Hopwood & Lucas 2018: Life events and personality trait change (Journal of Personality)",
+   "u": "https://doi.org/10.1111/jopy.12286",
+   "kind": "review"
+  },
+  "grandey": {
+   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
+   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
+   "kind": "review"
+  },
+  "vg-listening": {
+   "t": "Vinh Giang: listening is the bigger half (Ask, Blend)",
+   "u": "ask:vg-listening",
+   "kind": "teacher"
+  },
+  "ch-m-old-broadcast": {
+   "t": "Hughes: The inner critic is an old broadcast (Ask, Blend)",
+   "u": "ask:ch-m-old-broadcast",
+   "kind": "teacher"
+  },
+  "mampe2009": {
+   "t": "Mampe et al. 2009: Newborns’ cry melody is shaped by their native language (Current Biology)",
+   "u": "https://doi.org/10.1016/j.cub.2009.09.064",
+   "kind": "study"
+  },
+  "nhs_gad": {
+   "t": "NHS: Generalised anxiety disorder in adults, symptoms",
+   "u": "https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder/symptoms/",
+   "kind": "clinical"
+  },
+  "plomin2016": {
+   "t": "Plomin et al. 2016: Top 10 replicated findings from behavioral genetics (Perspectives on Psychological Science)",
+   "u": "https://doi.org/10.1177/1745691615617439",
+   "kind": "review"
+  },
+  "roberts2006": {
+   "t": "Roberts, Walton & Viechtbauer 2006: Patterns of mean-level change in personality traits across the life course (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.132.1.1",
+   "kind": "review"
+  },
+  "vanij": {
+   "t": "van IJzendoorn 1995: Adult attachment representations, parental responsiveness and infant attachment (meta-analysis)",
+   "u": "https://doi.org/10.1037/0033-2909.117.3.387",
+   "kind": "review"
+  },
+  "eisenberg": {
+   "t": "Eisenberg, Cumberland & Spinrad 1998: Parental socialization of emotion (Psychological Inquiry)",
+   "u": "https://doi.org/10.1207/s15327965pli0904_1",
+   "kind": "review"
+  },
+  "ch-people-are-reasons": {
+   "t": "Hughes: People are reasons (Ask, Blend)",
+   "u": "ask:ch-people-are-reasons",
+   "kind": "teacher"
+  },
+  "gottman1996": {
+   "t": "Gottman, Katz & Hooven 1996: Parental meta-emotion philosophy and children’s emotional life (J Family Psychology)",
+   "u": "https://doi.org/10.1037/0893-3200.10.3.243",
+   "kind": "study"
+  },
+  "vg-m-vocal-image": {
+   "t": "Vinh Giang: Your vocal image is earned (Ask, Blend)",
+   "u": "ask:vg-m-vocal-image",
+   "kind": "teacher"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "yehuda2018": {
+   "t": "Yehuda & Lehrner 2018: Intergenerational transmission of trauma effects (World Psychiatry)",
+   "u": "https://doi.org/10.1002/wps.20568",
+   "kind": "review"
+  },
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "fuertes2012": {
+   "t": "Fuertes et al. 2012: A meta-analysis of the effects of speakers’ accents on interpersonal evaluations (European J Social Psychology)",
+   "u": "https://doi.org/10.1002/ejsp.862",
+   "kind": "review"
+  }
+ },
+ "order": 105
+}

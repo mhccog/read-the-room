@@ -2560,6 +2560,41 @@
         "voice",
         "background"
       ]
+    },
+    {
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "stream": "main",
+      "rtr": "parents",
+      "rtrLabel": "Parents",
+      "id": "p-par-baseline",
+      "title": "If they sound or move like a parent…",
+      "heading": "communication",
+      "get": "Voice pitch is partly inherited, while accent and speaking style are mostly learned, from home early on and from friends later. Treat a family likeness as part of their baseline. Only a change from their own normal, with other changes, is worth a question.",
+      "strength": "moderate",
+      "topics": [
+        "baseline"
+      ],
+      "primary": "baseline",
+      "type": "research",
+      "sources": [
+        {
+          "t": "Debruyne and colleagues 2002",
+          "u": "https://doi.org/10.1016/S0892-1997(02)00121-2"
+        },
+        {
+          "t": "Nardy, Chevrot and Barbu 2013",
+          "u": "https://doi.org/10.1515/ling-2013-0011"
+        }
+      ],
+      "pcx": [
+        "baseline",
+        "voice",
+        "background"
+      ]
     }
   ]
 }

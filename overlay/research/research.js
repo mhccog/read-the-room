@@ -174,7 +174,7 @@ dlg.addEventListener('pointerup',endDrag);dlg.addEventListener('pointercancel',e
 function seeAlso(){
   $$('.rtr-seealso').forEach(x=>x.remove());
   const by={};
-  TOPICS.filter(t=>!deleted(t.slug)).forEach(t=>(t.crossLinks||[]).filter(x=>x.mode==='link'&&x.anchor).forEach(x=>{(by[x.anchor+'|'+(x.place||'after')]=by[x.anchor+'|'+(x.place||'after')]||[]).push([t,x])}));
+  TOPICS.filter(t=>!deleted(t.slug)).forEach(t=>(t.crossLinks||[]).filter(x=>(x.mode==='link'||(x.go&&x.go.rs))&&x.anchor).forEach(x=>{(by[x.anchor+'|'+(x.place||'after')]=by[x.anchor+'|'+(x.place||'after')]||[]).push([t,x])}));
   Object.entries(by).forEach(([k,list])=>{
     const [sel,place]=k.split('|');const a=$(sel);if(!a)return;
     const d=document.createElement('div');d.className='rtr-seealso';
@@ -330,6 +330,7 @@ function render(t){
   </section>
   </div>`;
   sec.dataset.rendered='1';
+  seeAlso();   // See-also chips anchored inside this research page (e.g. links from other research topics)
 }
 function rerender(t,keepFocus){
   const sec=document.getElementById('tab-'+TID(t.slug));const a=document.activeElement;const pos=a&&a.classList.contains('rs-search')?a.selectionStart:null;
@@ -374,6 +375,7 @@ function openAsk(id){APP.show('ask');if(window.HUB&&HUB.askMode)HUB.askMode('ble
 function whenReady(test,fn,tries){tries=tries||40;if(test())return fn();if(tries<=0)return;setTimeout(()=>whenReady(test,fn,tries-1),100)}
 function goCross(t,x){
   if(!x)return;const g=x.go||{};
+  if(g.rs){openItem(g.rs);return}
   if(g.href){location.href=g.href;return}
   if(g.scroll){const el=document.getElementById(g.scroll);if(el){if(el.tagName==='DETAILS')el.open=true;flash(el)}return}
   if(g.ask){APP.show('ask');window.HUB&&HUB.askMode&&HUB.askMode(g.ask);setTimeout(()=>{const s=$(`.rtr-seealso [data-rs-go="${t.slug}"]`,$('#tab-ask'));s&&flash(s.parentNode)},200);return}

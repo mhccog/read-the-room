@@ -5524,6 +5524,45 @@
     "voice",
     "impressions"
    ]
+  },
+  {
+   "fmt": "point",
+   "kind": "point",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "stream": "main",
+   "rtr": "parents",
+   "rtrLabel": "Parents",
+   "id": "p-par-face",
+   "title": "If someone has a family likeness, in their face or expressions…",
+   "get": "The nose and upper face are strongly inherited, and people blind from birth share expression patterns with their relatives. But people also see more likeness when they expect it, and the idea that babies look more like their fathers didn’t hold up. A family likeness is a fond observation, not a read of character.",
+   "strength": "moderate",
+   "topics": [
+    "face",
+    "impressions"
+   ],
+   "primary": "face",
+   "type": "research",
+   "sources": [
+    {
+     "t": "Hoskens and colleagues 2018",
+     "u": "https://doi.org/10.3389/fgene.2018.00554"
+    },
+    {
+     "t": "Peleg and colleagues 2006",
+     "u": "https://doi.org/10.1073/pnas.0607551103"
+    },
+    {
+     "t": "Bressan and Dal Martello 2002",
+     "u": "https://doi.org/10.1111/1467-9280.00440"
+    }
+   ],
+   "pcx": [
+    "face",
+    "background",
+    "impressions"
+   ]
   }
  ]
 }
