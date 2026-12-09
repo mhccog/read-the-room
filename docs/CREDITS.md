@@ -148,3 +148,6 @@ All Ask entries summarise Chase Hughes' own work in our own words: *The Behavior
 
 ## Watch tab videos
 All videos are embedded from YouTube and belong to their creators: [The Behavior Panel](https://www.youtube.com/@TheBehaviorPanel), [Chase Hughes](https://www.youtube.com/@chasehughesofficial), [WIRED](https://www.youtube.com/@WIRED), The Nerve with Maureen Callahan, Mark Bowden and Scott Rouse. Nothing is downloaded or re-hosted. The summaries and cue-moment notes are written in our own words.
+
+## Recorded audio (learning-path levels)
+The recorded voice for the seven learning-path levels was generated on our own machine with [Piper](https://github.com/OHF-Voice/piper1-gpl) (text to speech) using the en_GB “cori” medium voice ([model card](https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/cori/medium)), trained on the [Hi-Fi Multi-Speaker English TTS dataset](https://www.openslr.org/109/) (NVIDIA, CC BY 4.0) from the public-domain LibriVox readings of Cori Samuel. The words are our own (the same text the player reads). Everything else is read aloud by your device’s own voices.

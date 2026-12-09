@@ -182,15 +182,26 @@ function pathView(m){
   return `<div class="hm">${backBtn}
   <header class="hm-mhead"><div class="hm-kicker">Level ${m.n} of ${D.path.length}</div><h2 class="hm-title">${esc(m.title)}</h2><p class="hm-lede">${esc(m.sub)}</p>
     <div class="hm-prog">${ring(n/m.steps.length,44)}<div><b>${n} of ${m.steps.length} steps learned</b><small>Tick a step when it’s sunk in</small></div></div>
-    <button type="button" class="primary hm-playbig" data-lsn-pl="path:${m.id}">▶ Listen to this level</button></header>
-  <section class="hm-card" data-lsn data-lsn-text="${esc(m.title+'. '+m.intro)}"><p>${esc(m.intro)}</p></section>
-  <section class="hm-card hm-keys" data-lsn data-lsn-text="${esc('Key ideas. '+m.keys.join(' '))}"><h3 class="hm-h">Key ideas</h3><ul>${m.keys.map(k=>`<li>${esc(k)}</li>`).join('')}</ul></section>
+    <button type="button" class="primary hm-playbig" data-lsn-pl="path:${m.id}">▶ Listen to this level</button>${audioRow(m)}</header>
+  <section class="hm-card" data-lsn data-lsn-k="intro:${m.id}" data-lsn-text="${esc(m.title+'. '+m.intro)}"><p>${esc(m.intro)}</p></section>
+  <section class="hm-card hm-keys" data-lsn data-lsn-k="keys:${m.id}" data-lsn-text="${esc('Key ideas. '+m.keys.join(' '))}"><h3 class="hm-h">Key ideas</h3><ul>${m.keys.map(k=>`<li>${esc(k)}</li>`).join('')}</ul></section>
   <h3 class="hm-h">Steps</h3><ol class="hm-list hm-steps">${m.steps.map(s=>linkRow(s.k,{check:1,t:s.t,why:s.why})).join('')}</ol>
   <section class="hm-card hm-reflect"><h3 class="hm-h">Reflect</h3><p>After this level, what will you do differently in your next conversation? One sentence is enough.</p>
     <textarea class="hm-note" data-hm-note="${esc(m.id)}" rows="3" placeholder="Saved on this device only">${esc(H.notes[m.id]||'')}</textarea></section>
   <div class="hm-pn">${pv?`<button type="button" class="ghost" data-hm-view="path-${pv.id}">‹ Level ${pv.n}</button>`:'<span></span>'}${nx?`<button type="button" class="ghost" data-hm-view="path-${nx.id}">Level ${nx.n} ›</button>`:'<span></span>'}</div>
   </div>`;
 }
+/* recorded audio for a level: size, length and Save for offline (kept in its own cache, so app updates don't wipe it) */
+const AC='rtr-audio';
+function audioFiles(m){const A=window.RTR_AUDIO;if(!A||!A.levels||!A.levels[m.id])return [];return [...new Set(A.levels[m.id])].map(k=>A.items[k]).filter(Boolean)}
+function audioRow(m){const fs=audioFiles(m);if(!fs.length||!('caches' in window))return '';const mb=fs.reduce((a,x)=>a+x.b,0)/1e6,min=Math.round(fs.reduce((a,x)=>a+x.d,0)/60);
+  setTimeout(()=>audioState(m),0);
+  return `<p class="hm-audio"><span>Recorded voice · ${min} min · ${mb.toFixed(1)} MB</span><button type="button" class="link" data-hm-saveaudio="${m.id}">Save for offline</button></p>`}
+async function audioState(m){try{const c=await caches.open(AC);const fs=audioFiles(m);let n=0;for(const x of fs)if(await c.match(new URL(x.f,location.href).href))n++;
+  const b=$(`[data-hm-saveaudio="${m.id}"]`);if(!b)return;if(n===fs.length){b.textContent='✓ Saved for offline';b.disabled=true}else if(n)b.textContent=`Save the rest for offline (${n} of ${fs.length} saved)`}catch(e){}}
+async function saveAudio(id){const m=D.path.find(x=>x.id===id);const b=$(`[data-hm-saveaudio="${id}"]`);const fs=audioFiles(m);if(!fs.length)return;
+  try{const c=await caches.open(AC);let i=0;for(const x of fs){const u=new URL(x.f,location.href).href;if(!(await c.match(u)))await c.add(u);i++;if(b)b.textContent=`Saving… ${i} of ${fs.length}`}toast('Level '+m.n+' saved for offline listening');audioState(m)}
+  catch(e){toast('Couldn’t save the audio. Check your connection and try again.');if(b)b.textContent='Save for offline'}}
 function hubView(h){
   const groups={};h.links.forEach(k=>{const x=info(k);if(!x.ok)return;(groups[x.g]=groups[x.g]||[]).push(k)});
   return `<div class="hm">${backBtn}
@@ -246,6 +257,7 @@ sec.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b||!sec.contains(b))return;
   const d=b.dataset;
   if(d.hmView){view(d.hmView);return}
+  if(d.hmSaveaudio){saveAudio(d.hmSaveaudio);return}
   if(d.hmGo){go(d.hmGo);return}
   if('hmSearch' in d){window.RTR_SEARCH&&RTR_SEARCH.open();return}
   if(d.hmLearn){setL(d.hmLearn,!isL(d.hmLearn));if(VIEW.startsWith('hub-'))render();return}
@@ -343,8 +355,8 @@ async function contentFor(k,deep){
   out.push({label:x.l,text:x.l+'. '+(x.m||'')});return out;
 }
 async function pathPlaylist(id){const m=D.path.find(x=>x.id===id);if(!m)return null;
-  const items=[{label:'Level '+m.n+' · '+m.title,text:'Level '+m.n+'. '+m.title+'. '+m.sub+'. '+m.intro,go:'path:'+m.id},{label:'Key ideas',text:'Key ideas. '+m.keys.join(' '),go:'path:'+m.id}];
-  for(const s of m.steps){items.push({label:s.t,text:'Step: '+s.t+'. '+s.why,go:'path:'+m.id,lsnK:s.k});(await contentFor(s.k,true)).slice(s.k.startsWith('r:')?0:1).forEach(i=>items.push(i))}
+  const items=[{label:'Level '+m.n+' · '+m.title,text:'Level '+m.n+'. '+m.title+'. '+m.sub+'. '+m.intro,go:'path:'+m.id,lsnK:'intro:'+m.id},{label:'Key ideas',text:'Key ideas. '+m.keys.join(' '),go:'path:'+m.id,lsnK:'keys:'+m.id}];
+  for(const s of m.steps){items.push({label:s.t,text:'Step: '+s.t+'. '+s.why,go:'path:'+m.id,lsnK:s.k});(await contentFor(s.k,true)).slice(s.k.startsWith('r:')?0:1).forEach(i=>{i.lsnK=i.lsnK||(i.elId?'':s.k);items.push(i)})}
   if(m.id==='m7'){const w=thisWeek();items.push({label:'Practise this week',text:'This week’s practice: '+w.t+'. '+w.do+' Reflect: '+w.reflect})}
   return {id:'path:'+id,title:'Level '+m.n+' · '+m.title,items}}
 async function hubPlaylist(id){const h=D.hubs.find(x=>x.id===id);if(!h)return null;

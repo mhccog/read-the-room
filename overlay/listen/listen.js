@@ -44,6 +44,11 @@ function textOf(el){
   return lines.map(s=>/[.!?:;…”"’)]$/.test(s)?s:s+'.').join(' ').replace(/\.\s*\./g,'.').replace(/\s+/g,' ').trim();
 }
 
+// stable key for a piece of text: recorded audio (audio/manifest.js) is matched by this, so edited text falls back to speech
+function hkey(t){const s=clean(t);let a=0x811c9dc5,b=0x9e3779b9;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);a=Math.imul(a^c,16777619)>>>0;b=Math.imul(b^c,2246822519)>>>0}return a.toString(16).padStart(8,'0')+b.toString(16).padStart(8,'0')}
+const REC=()=>window.RTR_AUDIO&&window.RTR_AUDIO.items||{};
+const recOf=it=>{if(!it||ST.rec===false)return null;const k=it.key||(it.key=hkey(it.text));return REC()[k]||null};
+
 /* ---------- 2. Which things get a play button ---------- */
 const RULES=[
   {s:'.rs-item',host:'.vbody',at:'start',save:1,g:'Research'},
@@ -60,6 +65,7 @@ const RULES=[
   {s:'#askLog .msg.bot, #blLog .msg.bot',host:'.bub',at:'start',g:'Ask'},
   {s:'#lxCard',host:'.lx-pills',at:'end',g:'Learn'},
   {s:'#sayApp .say-first, #sayApp .result',at:'start',g:'Say'},
+  {s:'#tab-home .hm-card[data-lsn]',at:'start',g:'Home'},
   {s:'#tab-home [data-lsn]',at:'end',g:'Home'}
 ];
 const SEL=RULES.map(r=>r.s).join(',');
@@ -141,8 +147,12 @@ if(HAS){loadVoices();SS.addEventListener&&SS.addEventListener('voiceschanged',lo
 const pickVoice=()=>voices.find(v=>v.voiceURI===ST.voice)||voices.find(v=>/en-GB/i.test(v.lang)&&v.localService)||voices.find(v=>/en-GB/i.test(v.lang))||voices[0]||null;
 function chunks(t){const out=[];String(t).split(/(?<=[.!?…])\s+/).forEach(s=>{while(s.length>220){let k=s.lastIndexOf(', ',220);if(k<80)k=s.lastIndexOf(' ',220);if(k<40)k=220;out.push(s.slice(0,k+1));s=s.slice(k+1).trim()}if(s.trim())out.push(s.trim())});return out}
 const U=[];
-function speakChunk(){
+function speakChunk(noRec){
   const my=++token;
+  if(rec&&!rec.paused)rec.pause();
+  const r=!noRec&&Q&&recOf(Q.items[I]);
+  if(r){playRec(r,my);return}
+  keepAlive(true);
   if(!HAS){setTimeout(()=>{if(my===token)afterChunk()},900);return}
   const u=new SpeechSynthesisUtterance(CH[CI]||'');const v=pickVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang='en-GB';
   u.rate=ST.rate;u.onend=()=>{if(my===token&&playing)afterChunk()};
@@ -159,12 +169,27 @@ function startItem(i){
   markNow(true);paint();meta();
   if(playing)speakChunk();
 }
-function play(){if(!Q)return;playing=true;keepAlive(true);paint();if(!CH.length)startItem(I);else speakChunk()}
-function pause(){playing=false;token++;try{HAS&&SS.cancel()}catch(e){}keepAlive(false);paint()}
+/* recorded audio (pre-rendered for the learning-path levels): plays through a real audio element, so it keeps going
+   with the screen locked on phones that pause speech in the background */
+let rec=null,recURL='';
+function recPlayer(){if(!rec){rec=new Audio();rec.setAttribute('playsinline','');rec.preload='auto';
+  rec.addEventListener('ended',()=>{if(playing&&rec.dataset.tok==String(token))next(true)});
+  rec.addEventListener('error',()=>{if(playing&&rec.dataset.tok==String(token)){rec.dataset.bad='1';speakChunk(true)}})}return rec}
+async function playRec(r,my){
+  const a=recPlayer();a.dataset.tok=String(my);
+  try{
+    if(a.dataset.f!==r.f){const res=await fetch(r.f);if(!res.ok)throw 0;const bl=await res.blob();if(my!==token)return;if(recURL)URL.revokeObjectURL(recURL);recURL=URL.createObjectURL(bl);a.src=recURL;a.dataset.f=r.f}
+    a.playbackRate=ST.rate;a.defaultPlaybackRate=ST.rate;
+    if(CI===0&&a.currentTime>0&&a.dataset.resume!=='1')a.currentTime=0;a.dataset.resume='';
+    keepAlive(false);await a.play();
+  }catch(e){if(my===token)speakChunk(true)}
+}
+function play(){if(!Q)return;playing=true;paint();if(!CH.length)startItem(I);else speakChunk()}
+function pause(){playing=false;token++;try{HAS&&SS.cancel()}catch(e){}if(rec&&!rec.paused){rec.pause();rec.dataset.resume='1'}keepAlive(false);paint()}
 function toggle(){playing?pause():play()}
 function next(auto){if(!Q)return;if(I+1>=Q.items.length){if(auto){stop(true);return}return}startItem(I+1)}
-function prev(){if(!Q)return;if(CI>0&&Date.now()-startedAt>2500){CI=0;if(playing)speakChunk();return}startItem(Math.max(0,I-1))}
-function stop(finished){playing=false;token++;try{HAS&&SS.cancel()}catch(e){}keepAlive(false);clearNow();
+function prev(){if(!Q)return;if(rec&&!rec.paused&&rec.currentTime>3){rec.currentTime=0;return}if(CI>0&&Date.now()-startedAt>2500){CI=0;if(playing)speakChunk();return}startItem(Math.max(0,I-1))}
+function stop(finished){playing=false;token++;try{HAS&&SS.cancel()}catch(e){}if(rec){rec.pause();rec.dataset.f='';rec.removeAttribute('src')}keepAlive(false);clearNow();
   if(finished){ST.pl=null;ST.i=0;saveST();toast('Finished: '+(Q?Q.title:''))}
   Q=null;paint();try{navigator.mediaSession&&(navigator.mediaSession.playbackState='none')}catch(e){}}
 async function start(id,at){
@@ -225,20 +250,21 @@ function drawSheet(){
    <div class="ar-top"><div><div class="rs-kicker">Listening</div><h2>Voice and speed</h2></div><button type="button" class="primary" data-lsn-a="sheet-done">Done</button></div>
    <label class="lsn-fl"><span>Voice</span><select data-lsn-voice>${voices.length?voices.map(x=>`<option value="${esc(x.voiceURI)}" ${v&&x.voiceURI===v.voiceURI?'selected':''}>${esc(x.name)} (${esc(x.lang)})${x.localService?'':' · online'}</option>`).join(''):'<option>Your device’s default voice</option>'}</select></label>
    <div class="lsn-fl"><span>Speed</span><div class="regions lsn-rates">${RATES.map(r=>`<button type="button" class="${+ST.rate===r?'on':''}" data-lsn-rate="${r}">${String(r).replace(/^0/,'')}×</button>`).join('')}</div></div>
+   ${Object.keys(REC()).length?`<label class="lsn-fl lsn-row"><input type="checkbox" data-lsn-rec ${ST.rec!==false?'checked':''}> <span>Use the recorded voice for learning-path levels (${esc((window.RTR_AUDIO||{}).voice||'')})</span></label>`:''}
    <label class="lsn-fl lsn-row"><input type="checkbox" data-lsn-follow ${ST.follow?'checked':''}> <span>Scroll to follow along</span></label>
-   <p class="caveat">Speech uses your device’s own voices, so it works offline. Voices marked “online” need a connection. With the screen locked or the app in the background, Android Chrome usually keeps reading. iPhone and iPad may pause when the screen locks. If that happens, tap play on the lock screen or in the app.</p>
+   <p class="caveat">Speech uses your device’s own voices, so it works offline. The learning-path levels also have a recorded voice that plays like a podcast, including with the screen locked; save a level for offline from its page. Voices marked “online” need a connection. With the screen locked or the app in the background, Android Chrome usually keeps reading. iPhone and iPad may pause when the screen locks. If that happens, tap play on the lock screen or in the app.</p>
   </div>`;
 }
 bar.addEventListener('click',e=>{const b=e.target.closest('[data-lsn-a]');if(!b)return;const a=b.dataset.lsnA;
   if(a==='toggle')toggle();else if(a==='next')next();else if(a==='prev')prev();else if(a==='close')stop();
-  else if(a==='rate'){const i=RATES.indexOf(+ST.rate);ST.rate=RATES[(i+1)%RATES.length];saveST();paint();if(playing)speakChunk()}
+  else if(a==='rate'){const i=RATES.indexOf(+ST.rate);ST.rate=RATES[(i+1)%RATES.length];saveST();paint();if(rec&&!rec.paused){rec.playbackRate=ST.rate}else if(playing)speakChunk()}
   else if(a==='more'){drawSheet();sheet.showModal?sheet.showModal():sheet.setAttribute('open','')}
   else if(a==='where'){const it=Q&&Q.items[I];const el=itemEl(it);if(el&&el.closest('main > .tab')){const t=tabOf(el);if(t&&!el.closest('.tab').classList.contains('active'))APP.show(t);setTimeout(()=>{markNow(true)},250)}else if(it&&it.go&&HOME().go){HOME().go(it.go);setTimeout(()=>markNow(true),500)}}
 });
 sheet.addEventListener('click',e=>{if(e.target===sheet){sheet.close();return}const b=e.target.closest('button');if(!b)return;
   if(b.dataset.lsnA==='sheet-done'){sheet.close();return}
-  if(b.dataset.lsnRate){ST.rate=+b.dataset.lsnRate;saveST();drawSheet();paint();if(playing)speakChunk()}});
-sheet.addEventListener('change',e=>{const s=e.target.closest('[data-lsn-voice]');if(s){ST.voice=s.value;saveST();if(playing)speakChunk()}const f=e.target.closest('[data-lsn-follow]');if(f){ST.follow=f.checked;saveST()}});
+  if(b.dataset.lsnRate){ST.rate=+b.dataset.lsnRate;saveST();drawSheet();paint();if(rec&&!rec.paused){rec.playbackRate=ST.rate}else if(playing)speakChunk()}});
+sheet.addEventListener('change',e=>{const s=e.target.closest('[data-lsn-voice]');if(s){ST.voice=s.value;saveST();if(playing)speakChunk()}const f=e.target.closest('[data-lsn-follow]');if(f){ST.follow=f.checked;saveST()}const rc=e.target.closest('[data-lsn-rec]');if(rc){ST.rec=rc.checked;saveST()}});
 
 /* ---------- 7. Lock screen and background: Media Session + a near-silent loop ---------- */
 let keepURL='';
@@ -259,8 +285,8 @@ if('mediaSession' in navigator){const ms=navigator.mediaSession;const set=(a,f)=
   set('play',()=>play());set('pause',()=>pause());set('stop',()=>stop());set('nexttrack',()=>next());set('previoustrack',()=>prev());
   set('seekforward',()=>next());set('seekbackward',()=>prev());}
 // some browsers silently stop speaking when the page is hidden; pick up again when it's visible
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&playing&&HAS&&!SS.speaking&&!SS.pending&&Date.now()-startedAt>1500)speakChunk()});
-setInterval(()=>{if(playing&&HAS&&!SS.speaking&&!SS.pending&&Date.now()-startedAt>4000){const my=token;setTimeout(()=>{if(my===token&&playing&&!SS.speaking&&!SS.pending)afterChunk()},800)}},2000);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&playing&&HAS&&!(rec&&!rec.paused)&&!SS.speaking&&!SS.pending&&Date.now()-startedAt>1500)speakChunk()});
+setInterval(()=>{if(playing&&HAS&&!(rec&&!rec.paused)&&!(Q&&recOf(Q.items[I]))&&!SS.speaking&&!SS.pending&&Date.now()-startedAt>4000){const my=token;setTimeout(()=>{if(my===token&&playing&&!SS.speaking&&!SS.pending)afterChunk()},800)}},2000);
 
 /* ---------- 8. Clicks: card ▶, ☆ save, playlist buttons ---------- */
 document.addEventListener('click',e=>{
@@ -288,5 +314,5 @@ async function resume(){const s=get(LK,{});if(!s.pl)return;await start(s.pl.id,s
 document.addEventListener('rtr:rendered',()=>decorate());
 document.addEventListener('tabshow',()=>setTimeout(()=>decorate(),80));
 decorate();
-window.RTR_LISTEN={start,resume,pause,play,toggle,next,prev,stop,textOf,collect,state:()=>({id:Q&&Q.id,title:Q&&Q.title,i:I,n:Q?Q.items.length:0,playing,label:Q&&Q.items[I]&&Q.items[I].label,text:Q&&Q.items[I]&&Q.items[I].text,rate:ST.rate,voices:voices.length,has:HAS})};
+window.RTR_LISTEN={key:hkey,start,resume,pause,play,toggle,next,prev,stop,textOf,collect,state:()=>({id:Q&&Q.id,title:Q&&Q.title,i:I,n:Q?Q.items.length:0,playing,label:Q&&Q.items[I]&&Q.items[I].label,text:Q&&Q.items[I]&&Q.items[I].text,rate:ST.rate,voices:voices.length,has:HAS,rec:!!(rec&&!rec.paused),recSrc:rec&&rec.dataset.f||''})};
 })();

@@ -94,3 +94,6 @@
 .tabs button.grp-start::before{content:"";position:absolute;left:0;top:22%;height:44%;border-left:1px solid rgba(0,0,0,.1)}
 @media (min-width:760px){.tabs button.grp-start{margin-left:6px}.tabs button.grp-start::before{left:-4px}}
 .hm-lsn{flex:0 0 28px}
+.hm-audio{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:8px 2px 0;font-size:13px;color:var(--mute)}
+.hm-audio .link{font-size:13.5px;font-weight:600}
+.hm-audio .link[disabled]{color:#1f7a3a;opacity:1;border:0;background:none;box-shadow:none;padding:0}
