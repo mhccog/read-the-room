@@ -528,7 +528,11 @@
   "vg-r-keep-going-no-restart": "presence",
   "vve-r-shared-vision": "groups",
   "vg-r-aim-for-a-level": "presence",
-  "vve-r-playful-question-game": "openers"
+  "vve-r-playful-question-game": "openers",
+  "vg-r-words-vs-voice": "listening",
+  "vg-r-blank-broad-question": "presence",
+  "vve-r-say-the-weird-nice-thing": "warmth",
+  "vve-r-number-not-handle": "openers"
  },
  "tech_map": {
   "'Are you lucky?'": "V53",
