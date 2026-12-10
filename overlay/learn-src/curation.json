@@ -534,7 +534,11 @@
   "vve-r-say-the-weird-nice-thing": "warmth",
   "vve-r-number-not-handle": "openers",
   "vg-r-say-i-miss-you": "groups",
-  "vg-r-pull-the-thread-that-lit-up": "listening"
+  "vg-r-pull-the-thread-that-lit-up": "listening",
+  "vg-r-preframe-the-nudge": "tough",
+  "vve-r-warmth-goes-first-when-stressed": "warmth",
+  "vve-r-the-lottery-question": "deeper",
+  "vve-r-late-bloomer": "presence"
  },
  "tech_map": {
   "'Are you lucky?'": "V53",
