@@ -11143,5 +11143,35 @@
   "basis": "adapted",
   "delivery": "Warm, unhurried, even when busy.",
   "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p774",
+  "need": "acceptance",
+  "feeling": "at ease",
+  "situation": "rapport",
+  "sources": [
+   "VGYT-Q9PFbh8IQro@0:00:00"
+  ],
+  "text": "Take your time. I'm in no rush.",
+  "technique": "Hold space",
+  "why": "Vinh: depth needs time, so give people room to think before they answer.",
+  "basis": "adapted",
+  "delivery": "Slow, warm, then wait.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p775",
+  "need": "intelligence",
+  "feeling": "engaged",
+  "situation": "opener",
+  "sources": [
+   "VVEYT-XooDphqb7JE@0:00:00"
+  ],
+  "text": "What are you hoping we get out of today?",
+  "technique": "Plan the first question",
+  "why": "Vanessa: a prepared, specific first question beats a stock opener.",
+  "basis": "adapted",
+  "delivery": "Calm, curious, relaxed eye contact.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
  }
 ]
