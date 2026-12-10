@@ -11038,5 +11038,50 @@
   "basis": "adapted",
   "delivery": "Light, smiling, then wait a few seconds.",
   "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p767",
+  "need": "acceptance",
+  "feeling": "heard",
+  "situation": "rapport",
+  "sources": [
+   "VGYT-U74HLzaGSvg@0:00:00"
+  ],
+  "text": "You said that's fine, but it sounded a bit flat. Is it really?",
+  "technique": "Match words to voice",
+  "why": "Vinh channel clip: when voice and words disagree, notice and ask gently.",
+  "basis": "adapted",
+  "delivery": "Soft, curious, no accusation.",
+  "deliveryBy": "Vinh Giang's channel (video)"
+ },
+ {
+  "id": "p768",
+  "need": "approval",
+  "feeling": "appreciated",
+  "situation": "rapport",
+  "sources": [
+   "VVEYT-CcEEjIkAwgo@0:00:00"
+  ],
+  "text": "Your energy made me feel really welcome.",
+  "technique": "Say the specific nice thing",
+  "why": "Vanessa: a specific, non-obvious compliment strengthens connection.",
+  "basis": "adapted",
+  "delivery": "Warm and sincere.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
+ },
+ {
+  "id": "p769",
+  "need": "intelligence",
+  "feeling": "clear",
+  "situation": "rapport",
+  "sources": [
+   "VGYT-_dxGTPeOK68@0:00:00"
+  ],
+  "text": "Good question. Do you mean at work, or in general?",
+  "technique": "Pause, then narrow it",
+  "why": "Vinh: broad questions make us blank, so ask for specifics.",
+  "basis": "adapted",
+  "delivery": "Calm, unhurried, a short pause first.",
+  "deliveryBy": "Vinh Giang (video)"
  }
 ]
