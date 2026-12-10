@@ -11008,5 +11008,35 @@
   "basis": "adapted",
   "delivery": "Light, slightly hesitant, friendly smile.",
   "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p765",
+  "need": "acceptance",
+  "feeling": "appreciated",
+  "situation": "close",
+  "sources": [
+   "VGYT-mnE-UjwPUUQ@0:00:00"
+  ],
+  "text": "Thank you for making this. I know it took a lot of effort.",
+  "technique": "Name the care",
+  "why": "Vinh: affection can arrive as actions, so notice it and say thanks out loud.",
+  "basis": "adapted",
+  "delivery": "Warm, slow, eye contact.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p766",
+  "need": "acceptance",
+  "feeling": "curious",
+  "situation": "opener",
+  "sources": [
+   "VVEYT-qNAa6EcXxyU@0:00:00"
+  ],
+  "text": "What would be your walk-in song, and why?",
+  "technique": "Playful question",
+  "why": "Vanessa: silly, specific questions break the script and spark real stories.",
+  "basis": "adapted",
+  "delivery": "Light, smiling, then wait a few seconds.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
  }
 ]
