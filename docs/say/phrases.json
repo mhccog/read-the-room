@@ -11113,5 +11113,35 @@
   "basis": "adapted",
   "delivery": "Warm, curious, unhurried.",
   "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p772",
+  "need": "acceptance",
+  "feeling": "respected",
+  "situation": "opener",
+  "sources": [
+   "VGYT-sYm7fo_XxeM@0:00:00"
+  ],
+  "text": "I might nudge us along so we cover everything. It's not because I'm not interested.",
+  "technique": "Pre-frame the nudge",
+  "why": "Vinh: ask permission up front, so moving them on later feels fair.",
+  "basis": "adapted",
+  "delivery": "Warm, matter-of-fact, smile.",
+  "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p773",
+  "need": "approval",
+  "feeling": "appreciated",
+  "situation": "rapport",
+  "sources": [
+   "VVEYT-13l0Bfz1ALM@0:00:00"
+  ],
+  "text": "Thanks for the quick turnaround. I really appreciate it.",
+  "technique": "Add one warm line",
+  "why": "Vanessa: warmth is the first thing to drop under stress, so add it back on purpose.",
+  "basis": "adapted",
+  "delivery": "Warm, unhurried, even when busy.",
+  "deliveryBy": "Vanessa Van Edwards (video)"
  }
 ]
