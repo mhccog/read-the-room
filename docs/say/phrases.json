@@ -11083,5 +11083,35 @@
   "basis": "adapted",
   "delivery": "Calm, unhurried, a short pause first.",
   "deliveryBy": "Vinh Giang (video)"
+ },
+ {
+  "id": "p770",
+  "need": "acceptance",
+  "feeling": "close",
+  "situation": "close",
+  "sources": [
+   "VGYT-Hzin6fzWTQI@0:00:00"
+  ],
+  "text": "I miss you. Dinner soon?",
+  "technique": "Say what you feel",
+  "why": "Vinh channel clip: \"I miss you\" lands more than \"We should catch up\".",
+  "basis": "adapted",
+  "delivery": "Warm and sincere, only with someone close.",
+  "deliveryBy": "Vinh Giang's channel (video)"
+ },
+ {
+  "id": "p771",
+  "need": "significance",
+  "feeling": "seen",
+  "situation": "rapport",
+  "sources": [
+   "VGYT-8NgvDNiyCk0@0:00:00"
+  ],
+  "text": "When you said that, you lit up. What comes to mind?",
+  "technique": "Pull the thread",
+  "why": "Vinh: return to the moment someone lit up and invite them to say more.",
+  "basis": "adapted",
+  "delivery": "Warm, curious, unhurried.",
+  "deliveryBy": "Vinh Giang (video)"
  }
 ]
