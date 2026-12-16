@@ -23,8 +23,8 @@ const weekN=()=>Math.floor((dayN()+3)/7);
 
 /* ---------- Areas: which tab belongs where ---------- */
 const AREA={};D.areas.forEach(a=>a.tabs.forEach(t=>AREA[t]=a));
-const areaOf=id=>id&&id.startsWith('r-')?AREA.research:AREA[id];
-const tabLabel=id=>{if(id==='home')return 'Home';if(id&&id.startsWith('r-')){const t=BYSLUG[id.slice(2)];return t?t.short:id}
+const areaOf=id=>id==='hands'?AREA.cues:id&&id.startsWith('r-')?AREA.research:AREA[id];
+const tabLabel=id=>{if(id==='hands')return 'Hands';if(id==='home')return 'Home';if(id&&id.startsWith('r-')){const t=BYSLUG[id.slice(2)];return t?t.short:id}
   const b=$(`button[data-tab="${id}"]`,nav);return b?b.textContent.trim():id};
 const pageKey=id=>id.startsWith('r-')?'r:'+id.slice(2):'tab:'+id;
 const pageLabel=id=>id.startsWith('r-')?'Research · '+tabLabel(id):tabLabel(id);

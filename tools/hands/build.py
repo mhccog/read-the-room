@@ -1,0 +1,209 @@
+#!/usr/bin/env python3
+"""Hands section data (Friday's research package, 16 Dec 2026).
+
+Reads tools/hands/hands-cards.json, hands-quiz.json and hands-guide.md, checks them,
+turns the guide's settings / crowds / culture / own-hands / myths parts into
+structured hands-guide.json, links cards to matching Body cues, and writes
+docs/hands/{hands-cards.json,hands-quiz.json,hands-guide.json}.
+Called from tools/build.py. Every check fails loudly.
+"""
+import os, re, json, html
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+SETTING_TILES = [  # the 10 tiles, in order
+    ('one-to-one', 'One-to-one', 'One-to-one conversation', '🤝'),
+    ('first-meetings', 'First meetings', 'First meetings', '👋'),
+    ('dates', 'Dates', 'Dates', '💬'),
+    ('sales-negotiation', 'Sales', 'Sales and negotiation', '📈'),
+    ('interviews', 'Interviews', 'Job interviews', '🗂️'),
+    ('meetings', 'Meetings', 'Meetings and teams', '🧑‍🤝‍🧑'),
+    ('video-calls', 'Video calls', 'Phone and video calls', '💻'),
+    ('presenting', 'Presenting', 'Presenting and public speaking', '🎤'),
+    ('teaching', 'Teaching', 'Teaching', '🍎'),
+    ('conflict', 'Conflict', 'Conflict', '🕊️'),
+]
+GROUPS = ['Open hands & palms', 'Illustrators', 'Regulators', 'Self-touch & adaptors', 'Power & display',
+          'Touch', 'Objects', 'Emblems', 'Crowd & group']
+
+# Hands card -> existing Body cue with the same meaning (Body cue names exactly as on the Body tab)
+BODY_MATCH = {
+    'palm-up-open': 'Palms open', 'palm-down': 'Palms turn down', 'shrug-palms': 'Both shoulders shrug',
+    'self-point-chest': 'Hand to chest', 'face-touch': 'Hushing (mouth cover, cough, nose scratch)',
+    'hand-to-mouth': 'Hushing (mouth cover, cough, nose scratch)', 'hand-to-neck': 'Back of neck rub',
+    'fidget-fingers': 'Fidgeting / tapping', 'self-hug': 'Self-hug (palms on body)',
+    'crossed-arms': 'Arms crossed (relaxed fingers)', 'steepling': 'Steepled fingers',
+    'hands-behind-head': 'Hands behind head', 'hands-behind-back': 'Hands behind back',
+    'cup-barrier': 'Arm or object as a barrier', 'cuff-watch': 'Jewellery or cuff play',
+    'hair-touch': 'Grooming (hair, lint, straighten up)', 'beats': 'Gestures land on the key words',
+}
+
+
+def rd(p): return open(p, encoding='utf-8').read()
+
+
+def inline(s):
+    """Markdown inline -> safe HTML, with citation links kept."""
+    s = html.escape(s.strip(), quote=False)
+    s = re.sub(r'\[([^\]]+)\]\((https?://[^)\s]+)\)',
+               lambda m: '<a href="%s" target="_blank" rel="noopener">%s</a>' % (html.escape(m.group(2), quote=True), m.group(1)), s)
+    s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
+    for _ in range(2):
+        s = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r'<i>\1</i>', s)
+    return s
+
+
+def plain(s):
+    s = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', s)
+    return re.sub(r'[*_]', '', s).strip()
+
+
+def section(md, title):
+    m = re.search(r'^## ' + re.escape(title) + r'.*?$', md, re.M)
+    assert m, 'guide section missing: ' + title
+    rest = md[m.end():]
+    n = re.search(r'^## ', rest, re.M)
+    return rest[:n.start()] if n else rest
+
+
+def table(block):
+    rows = [l for l in block.splitlines() if l.strip().startswith('|')]
+    out = []
+    for l in rows:
+        cells = [c.strip() for c in l.strip().strip('|').split('|')]
+        if all(re.fullmatch(r':?-+:?', c) for c in cells): continue
+        out.append(cells)
+    return out
+
+
+def blocks_of(lines):
+    out = []
+    for l in lines:
+        s = l.strip()
+        if not s or s == '---' or s.startswith('|'): continue
+        if s.startswith('- '):
+            body = s[2:]
+            m = re.match(r'\*\*(.+?)[:.]?\*\*[:.]?\s*(.*)', body)
+            out.append({'t': 'li', 'h': inline(body), 'k': plain(m.group(1)) if m else ''})
+        else:
+            out.append({'t': 'p', 'h': inline(s)})
+    return out
+
+
+def build(out_dir, bo_dir=None):
+    cards_d = json.loads(rd(os.path.join(HERE, 'hands-cards.json')))
+    quiz_d = json.loads(rd(os.path.join(HERE, 'hands-quiz.json')))
+    md = rd(os.path.join(HERE, 'hands-guide.md'))
+    cards = cards_d['cards']
+    assert len(cards) == 78 == cards_d['count'], 'expected 78 cards'
+    ids = {c['id'] for c in cards}
+    assert len(ids) == 78, 'duplicate card ids'
+    for c in cards:
+        for k in ('id', 'name', 'category', 'settings', 'looks_like', 'signals', 'confidence', 'respond', 'say_first', 'sources'):
+            assert k in c, 'card %s missing %s' % (c.get('id'), k)
+        assert c['category'] in GROUPS, 'unknown group ' + c['category']
+        assert c['confidence'] in ('strong', 'moderate', 'weak'), 'bad confidence ' + c['id']
+    qs = quiz_d['questions']
+    assert len(qs) == 26 == quiz_d['count'], 'expected 26 quiz questions'
+    for q in qs:
+        assert len(q['options']) == 4 and 0 <= q['answer'] < 4, 'bad quiz ' + q['id']
+        for i in q['card_ids']: assert i in ids, 'quiz %s links missing card %s' % (q['id'], i)
+
+    body = {}
+    if bo_dir:
+        dj = rd(os.path.join(bo_dir, 'data.js'))
+        names = set(re.findall(r'\bn:"((?:[^"\\]|\\.)*)"', dj))
+        for cid, cue in BODY_MATCH.items():
+            assert cid in ids, 'body match for unknown card ' + cid
+            if cue in names:
+                slug = re.sub(r'^-|-$', '', re.sub(r'[^a-z0-9]+', '-', cue.lower()))
+                body[cid] = {'name': cue, 'cue': slug}
+            else:
+                print('hands: body cue not found, skipping link:', cue)
+
+    rule_m = re.search(r'^> \*\*The one rule\.\*\*(.*)$', md, re.M)
+    rule = inline(rule_m.group(1)) if rule_m else ''
+
+    why = blocks_of(section(md, '1. Why hands matter').splitlines())
+    fam_sec = section(md, '2. The gesture families')
+    fam_rows = table(fam_sec)
+    families = {'intro': [b for b in blocks_of(fam_sec.splitlines()) if b['t'] == 'p'],
+                'head': [inline(x) for x in fam_rows[0]],
+                'rows': [[inline(x) for x in r] for r in fam_rows[1:]]}
+
+    sec4 = section(md, '4. By setting')
+    paras = [p.strip() for p in re.split(r'\n\s*\n', sec4) if p.strip() and p.strip() != '---']
+    settings = []
+    for sid, tile, head, emoji in SETTING_TILES:
+        p = next((x for x in paras if x.startswith('**' + head + '.**')), None)
+        assert p, 'setting text missing: ' + head
+        body_txt = p[len('**' + head + '.**'):].strip()
+        best = []
+        m = re.search(r'\*(?:Best c|C)ards:\*\s*(.+?)\.?\s*$', body_txt)
+        if m:
+            best = [x.strip() for x in m.group(1).split(',') if x.strip()]
+            body_txt = body_txt[:m.start()].strip()
+        for b in best: assert b in ids, 'setting %s names unknown card %s' % (sid, b)
+        n = sum(1 for c in cards if sid in c['settings'])
+        settings.append({'id': sid, 'tile': tile, 'title': head, 'emoji': emoji, 'html': inline(body_txt), 'best': best, 'n': n})
+
+    sec5 = section(md, '5. By group size')
+    parts = re.split(r'^\*\*(Pairs\.|Small groups \(3–10\)\.|Audiences and crowds\.)\*\*\s*', sec5, flags=re.M)
+    got = {parts[i]: parts[i + 1] for i in range(1, len(parts) - 1, 2)}
+    assert len(got) == 3, 'crowd parts missing: ' + ', '.join(got)
+    crowds = {
+        'pairs': blocks_of(got['Pairs.'].splitlines()),
+        'small': blocks_of(got['Small groups (3–10).'].splitlines()),
+        'audience': blocks_of(got['Audiences and crowds.'].splitlines()),
+        'cards': [c['id'] for c in cards if c['category'] == 'Crowd & group'],
+    }
+    assert len(crowds['cards']) == 7
+
+    sec6 = section(md, '6. Culture: same hands, different meanings')
+    crows = table(sec6)
+    b6 = blocks_of(sec6.splitlines())
+    intro = [b for b in b6 if b['t'] == 'p' and not b['h'].startswith('<b>Rule of thumb')]
+    rule6 = next((b['h'] for b in b6 if b['h'].startswith('<b>Rule of thumb')), '')
+    culture = {'intro': intro, 'head': crows[0],
+               'rows': [{'gesture': plain(r[0]), 'here': inline(r[1]), 'there': inline(r[2]),
+                         'q': plain(' '.join(r)).lower()} for r in crows[1:]],
+               'rule': rule6}
+    assert len(culture['rows']) >= 12, 'culture table too short'
+
+    sec7 = section(md, '7. Using your own hands')
+    rules = []
+    for m in re.finditer(r'^(\d+)\.\s+(.*)$', sec7, re.M):
+        t = m.group(2).strip()
+        tm = re.match(r'\*\*(.+?)\*\*\s*(.*)', t)
+        title, rest = (tm.group(1), tm.group(2)) if tm else ('', t)
+        conf = ''
+        cm = re.search(r'\*([^*]+)\*\s*$', rest)
+        if cm:
+            conf = cm.group(1).strip().rstrip('.'); rest = rest[:cm.start()].strip()
+        rules.append({'n': int(m.group(1)), 'title': inline(title), 'html': inline(rest), 'conf': conf})
+    assert len(rules) == 10, 'expected 10 rules, got %d' % len(rules)
+    hm = re.search(r"\*\*Chase Hughes' view \(labelled as his\)\.\*\*\s*(.+)$", sec7, re.M)
+    assert hm, 'Hughes box missing'
+    hughes = inline(hm.group(1))
+
+    mrows = table(section(md, '8. Myths and misreads'))
+    myths = [{'myth': inline(r[0]), 'reality': inline(r[1])} for r in mrows[1:]]
+    assert len(myths) >= 10
+
+    guide = {'version': cards_d.get('version'), 'rule': rule, 'why': why, 'families': families,
+             'settings': settings, 'crowds': crowds, 'culture': culture,
+             'yours': {'rules': rules, 'hughes': hughes}, 'myths': myths}
+
+    for c in cards:
+        if c['id'] in body: c['body'] = body[c['id']]
+    dst = os.path.join(out_dir, 'hands'); os.makedirs(dst, exist_ok=True)
+    for name, obj in (('hands-cards.json', cards_d), ('hands-quiz.json', quiz_d), ('hands-guide.json', guide)):
+        with open(os.path.join(dst, name), 'w', encoding='utf-8') as f:
+            json.dump(obj, f, ensure_ascii=False, separators=(',', ':'))
+    return '%d cards, %d questions, %d settings, %d culture rows, %d Body links' % (
+        len(cards), len(qs), len(settings), len(culture['rows']), len(body))
+
+
+if __name__ == '__main__':
+    import sys
+    print(build(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else '/workspace/behavior-ops/site'))

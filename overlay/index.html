@@ -28,6 +28,7 @@
 <link rel="stylesheet" href="home/home.css">
 <link rel="stylesheet" href="listen/listen.css">
 <link rel="stylesheet" href="play/play.css">
+<link rel="stylesheet" href="hands/hands.css">
 <script>window.RTR_HASH0=location.hash;/* Generator: #generator is the tab's link; the tab id stays "ask" inside, and old #ask links still work */if(/^#generator$/.test(location.hash))history.replaceState(null,"","#ask");</script>
 <!-- three.js is only fetched when a 3D figure is opened -->
 <script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/jsm/"}}</script>
@@ -204,6 +205,8 @@
   <!-- PLAY (practise reading people with everyday scenes; data in play/scenes.js, built by tools/play/build.py) -->
   <section id="tab-play" class="tab" aria-label="Play"></section>
 
+  <!-- HANDS (under Body: Body cues / Hands switch; data in hands/*.json, built by tools/hands/build.py) -->
+  <section id="tab-hands" class="tab" aria-label="Hands"></section>
   <!-- PEOPLE -->
   <section id="tab-people" class="tab">
     <div class="row-between"><h2 class="sec">People</h2><button class="ghost" id="newProfile">+ New</button></div>
@@ -259,6 +262,7 @@
 <script src="search.js"></script>
 <script src="play/scenes.js"></script>
 <script src="play/play.js"></script>
+<script src="hands/hands.js"></script>
 <script src="home/data.js"></script>
 <script src="home/home.js"></script>
 <script src="audio/manifest.js"></script>
