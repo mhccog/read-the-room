@@ -106,6 +106,66 @@ def blocks_of(lines):
     return out
 
 
+def point_of(block):
+    """The '**The point:** ...' lead line of a guide section (learning voice, 16 Dec 2026), or ''."""
+    m = re.search(r'^\*\*The point:\*\*\s*(.+)$', block, re.M)
+    return inline(m.group(1)) if m else ''
+
+
+def unquote(text):
+    """Lines with a leading blockquote '> ' removed."""
+    return [re.sub(r'^>\s?', '', l).rstrip() for l in text.splitlines()]
+
+
+def parse_start_here(md):
+    ls = unquote(md)
+    i = next((n for n, l in enumerate(ls) if l.startswith('**Start here')), None)
+    assert i is not None, 'Start here box missing'
+    m = re.match(r'\*\*(Start here[^*]*)\*\*\s*(.*)', ls[i])
+    out = {'title': m.group(1).strip().rstrip('.'), 'intro': inline(m.group(2)), 'steps': [], 'note': ''}
+    for l in ls[i + 1:]:
+        if not l.strip(): continue
+        if l.startswith('---') or l.startswith('## '): break
+        sm = re.match(r'\d+\.\s+(.*)', l)
+        if sm:
+            t = sm.group(1)
+            tm = re.match(r'\*\*(.+?)\*\*\s*(.*)', t)
+            out['steps'].append({'title': inline(tm.group(1)) if tm else '', 'html': inline(tm.group(2) if tm else t)})
+        else:
+            out['note'] = (out['note'] + ' ' + inline(l)).strip()
+    assert len(out['steps']) == 3, 'Start here should have 3 steps, got %d' % len(out['steps'])
+    return out
+
+
+def parse_say_better(md):
+    sec = section(md, '11. Say it better')
+    boxes = []
+    keymap = {'Quick version': 'quick', 'Clearer version': 'clearer', 'Why': 'why'}
+    for chunk in re.split(r'^> \*\*Say it better\*\*\s*$', sec, flags=re.M)[1:]:
+        d = {}
+        for l in unquote(chunk):
+            if not l.strip():
+                if d: break
+                continue
+            mm = re.match(r'\*\*(Quick version|Clearer version|Why):\*\*\s*(.*)', l)
+            assert mm, 'unexpected line in a Say it better box: ' + l
+            d[keymap[mm.group(1)]] = inline(mm.group(2))
+        assert set(d) == {'quick', 'clearer', 'why'}, 'incomplete Say it better box: %r' % d
+        boxes.append(d)
+    assert len(boxes) >= 1, 'no Say it better boxes'
+    words = []
+    for l in section(md, 'Words to own').splitlines():
+        l = l.strip()
+        if not l.startswith('- '): continue
+        wm = re.match(r'- \*\*(.+?):\*\*\s*(.+?)\s*\*Say it:\*\s*(.+)$', l)
+        assert wm, 'unexpected Words to own line: ' + l
+        say = wm.group(3).strip()
+        if len(say) > 1 and say[0] in '"\u201c' and say[-1] in '"\u201d': say = say[1:-1]
+        words.append({'term': inline(wm.group(1)), 'meaning': inline(wm.group(2)), 'say': inline(say)})
+    assert len(words) >= 1, 'no Words to own'
+    return {'point': point_of(sec), 'boxes': boxes}, words
+
+
 def build(out_dir, bo_dir=None):
     cards_d = json.loads(rd(os.path.join(HERE, 'hands-cards.json')))
     quiz_d = json.loads(rd(os.path.join(HERE, 'hands-quiz.json')))
@@ -163,11 +223,13 @@ def build(out_dir, bo_dir=None):
         n = sum(1 for c in cards if sid in c['settings'])
         settings.append({'id': sid, 'tile': tile, 'title': head, 'emoji': emoji, 'html': inline(body_txt), 'best': best, 'n': n})
 
+    settings_point = point_of(sec4)
     sec5 = section(md, '5. By group size')
     parts = re.split(r'^\*\*(Pairs\.|Small groups \(3–10\)\.|Audiences and crowds\.)\*\*\s*', sec5, flags=re.M)
     got = {parts[i]: parts[i + 1] for i in range(1, len(parts) - 1, 2)}
     assert len(got) == 3, 'crowd parts missing: ' + ', '.join(got)
     crowds = {
+        'point': point_of(sec5),
         'pairs': blocks_of(got['Pairs.'].splitlines()),
         'small': blocks_of(got['Small groups (3–10).'].splitlines()),
         'audience': blocks_of(got['Audiences and crowds.'].splitlines()),
@@ -205,10 +267,18 @@ def build(out_dir, bo_dir=None):
     mrows = table(section(md, '8. Myths and misreads'))
     myths = [{'myth': inline(r[0]), 'reality': inline(r[1])} for r in mrows[1:]]
     assert len(myths) >= 10
+    myths_point = point_of(section(md, '8. Myths and misreads'))
+    yours = {'point': point_of(sec7), 'rules': rules, 'hughes': hughes}
 
-    guide = {'version': cards_d.get('version'), 'rule': rule, 'why': why, 'families': families,
-             'settings': settings, 'crowds': crowds, 'culture': culture,
-             'yours': {'rules': rules, 'hughes': hughes}, 'myths': myths}
+    start_here = parse_start_here(md)
+    say_it_better, words_to_own = parse_say_better(md)
+    guide = {'version': cards_d.get('version'), 'rule': rule, 'start_here': start_here, 'why': why, 'families': families,
+             'settings_point': settings_point, 'settings': settings, 'crowds': crowds, 'culture': culture,
+             'yours': yours, 'myths_point': myths_point, 'myths': myths,
+             'say_it_better': say_it_better, 'words_to_own': words_to_own}
+    # no raw markdown may leak into the rendered guide
+    leak = re.findall(r'"[^"]*[*][*]?[^"]*"', json.dumps(guide, ensure_ascii=False))
+    assert not leak, 'raw markdown in guide json: %r' % leak[:3]
 
     for c in cards:
         if c['id'] in body: c['body'] = body[c['id']]
@@ -249,8 +319,9 @@ def build(out_dir, bo_dir=None):
     for name, obj in (('hands-cards.json', cards_d), ('hands-quiz.json', quiz_d), ('hands-guide.json', guide)):
         with open(os.path.join(dst, name), 'w', encoding='utf-8') as f:
             json.dump(obj, f, ensure_ascii=False, separators=(',', ':'))
-    return '%d cards, %d questions, %d settings, %d culture rows, %d Body links, %d photos' % (
-        len(cards), len(qs), len(settings), len(culture['rows']), len(body), len(used))
+    return '%d cards, %d questions, %d settings, %d culture rows, %d Body links, %d photos, %d Say it better, %d Words to own' % (
+        len(cards), len(qs), len(settings), len(culture['rows']), len(body), len(used),
+        len(say_it_better['boxes']), len(words_to_own))
 
 
 if __name__ == '__main__':

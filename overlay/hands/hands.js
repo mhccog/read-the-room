@@ -9,6 +9,8 @@
 const $=(s,r)=>(r||document).querySelector(s), $$=(s,r)=>[...(r||document).querySelectorAll(s)];
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const APP=window.HUB_APP||{};
+/* card text is plain today, but if it ever carries **bold** or *italic*, render it (after escaping) */
+const md=s=>{let t=esc(s);t=t.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');t=t.replace(/(^|[^*\w])\*(?!\s)([^*]+?)(?<!\s)\*(?![*\w])/g,'$1<i>$2</i>');return t.replace(/\*\*/g,'')};
 const sec=$('#tab-hands'), body=$('#tab-cues');
 if(!sec||!body)return;
 const get=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}};
@@ -83,9 +85,9 @@ function cardHTML(c){
   '<div class="hn-meta"><span class="hn-grp">'+esc(c.category)+'</span>'+confDot(c.confidence)+'</div>'+
   photoHTML(c)+
   '<dl class="hn-dl">'+
-    '<dt>Looks like</dt><dd>'+esc(c.looks_like)+'</dd>'+
-    '<dt>Signals</dt><dd>'+esc(c.signals)+' <span class="hn-poss">A possibility to check by listening, not a label.</span></dd>'+
-    '<dt>Respond</dt><dd>'+esc(c.respond)+'</dd>'+
+    '<dt>Looks like</dt><dd>'+md(c.looks_like)+'</dd>'+
+    '<dt>Signals</dt><dd>'+md(c.signals)+' <span class="hn-poss">A possibility to check by listening, not a label.</span></dd>'+
+    '<dt>Respond</dt><dd>'+md(c.respond)+'</dd>'+
   '</dl>'+
   '<details class="hn-more"><summary>Settings &amp; sources</summary><div class="hn-tags">'+sets+'</div>'+(src?'<ul class="hn-srcs">'+src+'</ul>':'<p class="hn-small">No source listed.</p>')+'</details>'+
   (c.body?'<button type="button" class="hn-link hn-bodylink" data-hn-body="'+esc(c.body.cue)+'" data-hn-bodyq="'+esc(c.body.name)+'">Also in Body: '+esc(c.body.name)+' →</button>':'')+
@@ -103,6 +105,29 @@ function match(c){
 function chips(kind,items,cur,allLabel){
   return '<div class="hn-chips" role="group" aria-label="'+esc(kind)+'"><button type="button" class="hn-chip '+(!cur?'on':'')+'" data-hn-f="'+kind+'" data-v="">'+esc(allLabel)+'</button>'+items.map(x=>'<button type="button" class="hn-chip '+(cur===x[0]?'on':'')+'" data-hn-f="'+kind+'" data-v="'+esc(x[0])+'">'+esc(x[1])+'</button>').join('')+'</div>';
 }
+/* ---------- learning voice (16 Dec 2026): Start here, Say it better, Words to own ---------- */
+let startOpen=false;
+function startHere(){
+  const S=D.g.start_here; if(!S) return '';
+  return '<details class="hn-start" id="hnStart"'+(startOpen?' open':'')+'><summary><span class="hn-start-ico" aria-hidden="true">\u25b6</span><span class="hn-start-t"><b>'+esc(S.title)+'</b><small>'+S.intro+'</small></span></summary>'+
+  '<div class="hn-start-b" data-lsn><ol class="hn-start-steps">'+S.steps.map((st,i)=>'<li><span class="hn-sn" aria-hidden="true">'+(i+1)+'</span><div><b>'+st.title+'</b> '+st.html+'</div></li>').join('')+'</ol>'+
+  (S.note?'<p class="hn-start-note">'+S.note+'</p>':'')+
+  '<button type="button" class="hn-start-link" data-hn-sayjump>Say it better &amp; Words to own \u2192</button></div></details>';
+}
+function point(t){return t?'<p class="hn-point" data-lsn><b>The point:</b> '+t+'</p>':''}
+function sayBetter(){
+  const B=D.g.say_it_better, W=D.g.words_to_own||[];
+  if(!B&&!W.length) return '';
+  return '<section class="hn-say-sec" id="hnSayBetter">'+
+  (B?'<h3 class="hn-h3">Say it better <small>talking about hands</small></h3>'+point(B.point)+
+    '<div class="hn-sibs">'+B.boxes.map(b=>'<div class="hn-sib" data-lsn><p class="hn-sib-k">Say it better</p>'+
+      '<p class="hn-sib-q"><span>Quick version</span>'+b.quick+'</p>'+
+      '<p class="hn-sib-c"><span>Clearer version</span>'+b.clearer+'</p>'+
+      '<p class="hn-sib-w"><b>Why:</b> '+b.why+'</p></div>').join('')+'</div>':'')+
+  (W.length?'<h3 class="hn-h3" id="hnWords">Words to own <small>'+W.length+' words</small></h3>'+
+    '<div class="hn-words">'+W.map(w=>'<div class="hn-word" data-lsn><b class="hn-word-t">'+w.term+'</b><p class="hn-word-m">'+w.meaning+'</p><p class="hn-word-s"><span>Say it</span>\u201c'+w.say+'\u201d</p></div>').join('')+'</div>':'')+
+  '</section>';
+}
 function banner(){return '<p class="hn-banner" role="note"><span aria-hidden="true">✋</span> <b>'+esc(BANNER)+'</b></p>'}
 
 function catalogue(){
@@ -110,7 +135,7 @@ function catalogue(){
   const anyF=F.q||F.group||F.setting||F.conf;
   const setOpts=Object.entries(D.settingsMap);
   const g=D.g;
-  return banner()+
+  return banner()+startHere()+
   '<div class="hn-search"><input id="hnQ" type="search" placeholder="Search hands… e.g. neck, handshake, wave" aria-label="Search hand behaviours" autocomplete="off" value="'+esc(F.q)+'"></div>'+
   '<p class="hn-lbl">Group</p>'+chips('group',D.groups.map(x=>[x,x+' · '+D.cards.filter(c=>c.category===x).length]),F.group,'All groups')+
   '<p class="hn-lbl">Setting</p>'+chips('setting',setOpts,F.setting,'All settings')+
@@ -124,6 +149,7 @@ function catalogue(){
   '</details>'+
   '<p class="hn-foot">Confidence: <b>strong</b> = '+esc(D.scale.strong)+'; <b>moderate</b> = '+esc(D.scale.moderate)+'; <b>weak</b> = '+esc(D.scale.weak)+'.</p>';
 }
+sec.addEventListener('toggle',e=>{if(e.target&&e.target.id==='hnStart')startOpen=e.target.open},true);
 function refreshCards(){
   const box=$('#hnCards');if(!box)return;
   const list=D.cards.filter(match);
@@ -148,7 +174,7 @@ function settingsView(){
       '<div class="hn-cards">'+list.map(cardHTML).join('')+'</div>';
     }
   }
-  return '<h2 class="hn-h">Hands by setting</h2><p class="hn-sub">Tap a place to see what to watch for there, and the cards that fit it.</p>'+
+  return '<h2 class="hn-h">Hands by setting</h2>'+point(D.g.settings_point)+'<p class="hn-sub">Tap a place to see what to watch for there, and the cards that fit it.</p>'+
   '<div class="hn-tiles">'+S.map(s=>'<button type="button" class="hn-tile" data-hn-set="'+esc(s.id)+'"><span class="hn-tile-e" aria-hidden="true">'+s.emoji+'</span><b>'+esc(s.tile)+'</b><small>'+s.n+' cards</small></button>').join('')+'</div>';
 }
 function bestBtn(c){return '<button type="button" class="hn-bestbtn" data-hn-card="'+esc(c.id)+'"><b>'+esc(c.say_first)+'</b><span>'+esc(c.name)+'</span></button>'}
@@ -157,7 +183,7 @@ function crowds(){
   const C=D.g.crowds, list=C.cards.map(id=>D.byId[id]).filter(Boolean);
   const items=C.audience.filter(b=>b.t==='li'), paras=C.audience.filter(b=>b.t!=='li');
   const TITLE={'Applause':'Applause contagion','Raised hands':'Raised hands','Waving and the Mexican wave':'Waves and synchrony','Protest gestures':'Protest gestures','Sport':'Sport','Leaders working a crowd':'Leaders working a crowd'};
-  return '<h2 class="hn-h">Hands in groups and crowds</h2>'+
+  return '<h2 class="hn-h">Hands in groups and crowds</h2>'+point(C.point)+
   '<div class="hn-prose hn-block" data-lsn><h3>Pairs</h3>'+blocks(C.pairs)+'</div>'+
   '<div class="hn-prose hn-block" data-lsn><h3>Small groups (3–10)</h3>'+blocks(C.small)+'</div>'+
   '<h3 class="hn-h3">Audiences and crowds</h3>'+
@@ -192,11 +218,12 @@ function confLabel(c){
 }
 function yours(){
   const Y=D.g.yours;
-  return '<h2 class="hn-h">Using your own hands</h2><p class="hn-sub">Ten rules, each with how solid the evidence is.</p>'+
+  return '<h2 class="hn-h">Using your own hands</h2>'+point(Y.point)+'<p class="hn-sub">Ten rules, each with how solid the evidence is.</p>'+
   '<ol class="hn-rules">'+Y.rules.map(r=>'<li class="hn-rule-i" data-lsn><span class="hn-rn">'+r.n+'</span><div><b>'+r.title+'</b> <span class="hn-rtext">'+r.html+'</span><div class="hn-rconf">'+confLabel(r.conf)+'</div></div></li>').join('')+'</ol>'+
   '<div class="hn-hughes" data-lsn><p class="hn-hk">Chase Hughes’ view <span>(his view, not tested research)</span></p><p>'+Y.hughes+'</p></div>'+
-  '<h3 class="hn-h3">Myths and misreads</h3>'+
-  '<div class="hn-myths">'+D.g.myths.map(m=>'<div class="hn-myth" data-lsn><p class="hn-m">Myth: '+m.myth+'</p><p class="hn-re"><b>Reality:</b> '+m.reality+'</p></div>').join('')+'</div>';
+  '<h3 class="hn-h3">Myths and misreads</h3>'+point(D.g.myths_point)+
+  '<div class="hn-myths">'+D.g.myths.map(m=>'<div class="hn-myth" data-lsn><p class="hn-m">Myth: '+m.myth+'</p><p class="hn-re"><b>Reality:</b> '+m.reality+'</p></div>').join('')+'</div>'+
+  sayBetter();
 }
 
 /* ---------- quiz ---------- */
@@ -257,11 +284,12 @@ function openBodyCue(slug,name){
 
 /* ---------- events ---------- */
 document.addEventListener('click',e=>{
-  const t=e.target.closest('[data-hn-go],[data-hn-seg],[data-hn-f],[data-hn-clear],[data-hn-set],[data-hn-setback],[data-hn-card],[data-hn-body],[data-hn-qpick],[data-hn-qprev],[data-hn-qnext],[data-hn-qgo],[data-hn-qreset]');
+  const t=e.target.closest('[data-hn-sayjump],[data-hn-go],[data-hn-seg],[data-hn-f],[data-hn-clear],[data-hn-set],[data-hn-setback],[data-hn-card],[data-hn-body],[data-hn-qpick],[data-hn-qprev],[data-hn-qnext],[data-hn-qgo],[data-hn-qreset]');
   if(!t)return;
   const d=t.dataset;
   if(d.hnGo){if(d.hnGo==='hands'){showHands();render();setHash(hashFor(),true);window.scrollTo(0,0)}else{APP.show('cues');window.scrollTo(0,0)}return}
   if(!D)return;
+  if('hnSayjump' in d){goSeg('yours');setTimeout(()=>scrollToEl($('#hnSayBetter',sec)),60);return}
   if(d.hnSeg){if(d.hnSeg==='settings')openSetting=null;goSeg(d.hnSeg);return}
   if(d.hnF){F[d.hnF]=F[d.hnF]===d.v?'':d.v;refreshCards();return}
   if('hnClear' in d){F={q:'',group:'',setting:'',conf:''};render();return}
@@ -285,6 +313,7 @@ document.addEventListener('input',e=>{
 function parse(h){
   h=(h||'').replace(/^#/,'');
   if(h==='hands')return {seg:'catalogue'};
+  if(h==='hands-say')return {seg:'yours',say:true};
   let m=h.match(/^hands-card-([a-z0-9-]+)$/);if(m)return {card:m[1]};
   m=h.match(/^hands-settings-([a-z0-9-]+)$/);if(m)return {seg:'settings',setting:m[1]};
   m=h.match(/^hands-([a-z]+)$/);if(m&&SEGS.some(x=>x[0]===m[1]))return {seg:m[1]};
@@ -294,6 +323,7 @@ function parse(h){
 function apply(r){
   const run=()=>{
     if(r.card){openCard(r.card);return}
+    if(r.say){seg='yours';openSetting=null;showHands();render();setHash('#hands-say',false);setTimeout(()=>scrollToEl($('#hnSayBetter',sec)),60);return}
     if(r.setting){seg='settings';openSetting=r.setting}else{seg=r.seg;if(r.seg!=='settings')openSetting=null}
     showHands();render();
   };
