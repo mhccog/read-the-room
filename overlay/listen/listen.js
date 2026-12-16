@@ -65,6 +65,7 @@ const RULES=[
   {s:'#askLog .msg.bot, #blLog .msg.bot',host:'.bub',at:'start',g:'Ask'},
   {s:'#lxCard',host:'.lx-pills',at:'end',g:'Learn'},
   {s:'#sayApp .say-first, #sayApp .result',at:'start',g:'Say'},
+  {s:'#tab-play [data-lsn]',at:'start',g:'Play'},
   {s:'#tab-home .hm-card[data-lsn]',at:'start',g:'Home'},
   {s:'#tab-home [data-lsn]',at:'end',g:'Home'}
 ];

@@ -17,6 +17,7 @@ One phone-first app that combines two earlier sites (both still live and unchang
 | **Ask** | A switch with two separate knowledge bases: **Hughes only** (strictly his book, videos and site) and **Blend · 3 teachers**. They never share notes. | Both |
 | **Watch** | Real-life profiling videos, Hughes first, with a switch for other analysts. | Read & Connect |
 | **People** | Saved reads (this device only), export and import. **✦ Lines** opens Say tuned for that person. | Read & Connect |
+| **Play** | Practise reading people: 34 everyday scenes (work, family, friends, dating, community, out and about; easy to hard). Read the moment and the clues (some are red herrings), call their need, what changed, their state and the best line, then get a reveal with how to say it. Score and streak on this device. See notes/play.md. | Read the Room (tools/play/, overlay/play/) |
 
 ## How it's built
 The site is *generated* from the two source repos so it stays in step with them:

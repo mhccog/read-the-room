@@ -377,6 +377,22 @@ def index_static(items, counts):
         go={'tab': 'people'})
 
 
+def index_play(items, counts, out):
+    """Play: the tab itself and every scene (title, who, setting, difficulty, the likely need and what to listen for)."""
+    js = os.path.join(out, 'play', 'scenes.js')
+    if not os.path.exists(js): return
+    d = load_json_js(js, 'window.RTR_PLAY=')
+    sets = {s['id']: s['n'] for s in d['settings']}; diffs = {x['id']: x['n'] for x in d['diffs']}
+    needs = {n['id']: n['n'] for n in d['needs']}
+    add(items, counts, 'play', id='play', tab='play', area='Play', title='Play: practise reading people',
+        text='Everyday scenes to profile: read the moment, make your calls (need, change, state, what to say), then see which clues mattered.',
+        extra=hay('play', 'game', 'practice', 'practise', 'scenario', 'scenes', 'quiz', 'test yourself', 'profile', 'score', 'streak'), go={'tab': 'play', 'play': ''})
+    for s in d['scenes']:
+        add(items, counts, 'play', id='play-' + s['id'], tab='play', area='Play · ' + sets.get(s['set'], ''), title=s['t'],
+            text=s['who'] + ' · ' + diffs.get(s['diff'], '') + '. ' + s['moment'][0],
+            extra=hay('scene', 'play', sets.get(s['set'], ''), diffs.get(s['diff'], ''), ' '.join(needs.get(n, '') for n in s['need']['best']), s['test'], ' '.join(c['t'] for c in s['clues'])),
+            go={'tab': 'play', 'play': s['id']})
+
 def build(out, over=None):
     items, counts = [], {}
     bo = load_bo(os.path.join(out, 'data.js'))
@@ -390,6 +406,7 @@ def build(out, over=None):
     index_generator(items, counts, out)
     index_watch(items, counts, out)
     index_home(items, counts, out)
+    index_play(items, counts, out)
     index_research(items, counts, out)
     index_framework(items, counts, out)
     index_static(items, counts)

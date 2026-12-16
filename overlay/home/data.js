@@ -9,7 +9,7 @@ window.RTR_HOME = {
 areas: [
   {id:'home', name:'Home', tabs:['home']},
   {id:'speak', name:'Speak', blurb:'What to say and how to say it', tabs:['say','ask','talk']},
-  {id:'read', name:'Read', blurb:'Notice and understand people', tabs:['profile','cues','people']},
+  {id:'read', name:'Read', blurb:'Notice and understand people', tabs:['profile','cues','people','play']},
   {id:'study', name:'Study', blurb:'Cards, research and real examples', tabs:['learn','research','watch']}
 ],
 path: [
@@ -81,6 +81,7 @@ path: [
   steps:[
    {k:'gen:hughes::', t:'Generator · Lines', why:'Connected lines with body, tone, melody, pitch, pace and pause notes.'},
    {k:'tab:say', t:'Say · One line', why:'A word to start with and a line you can say right now.'},
+   {k:'play:', t:'Play · Read a scene', why:'Everyday scenes to practise on: make your calls, then see which clues mattered and what to say.'},
    {k:'r:influence', t:'Research · Influence (defensive)', why:'How to spot pressure and manipulation, so you can protect people.'},
    {k:'learn:practice', t:'Learn · Practice & habits', why:'Ways to turn ideas into habits.'},
    {k:'home:practise', t:'Practise this week', why:'One small real-world challenge, with a short reflection.'},
@@ -90,10 +91,10 @@ path: [
 hubs: [
  {id:'first', emoji:'👋', title:'First impressions & openers', sub:'Meeting someone new',
   intro:'Everything on meeting someone for the first time: how impressions form, how to open, and lines for a first meeting.',
-  links:['r:impressions','learn:openers','learn:warmth','talk:talk-goal-rapport','gen:hughes:c-impressions:first','gen:blend:c-impressions:first','say:any:opener','watch:impressions']},
+  links:['r:impressions','learn:openers','learn:warmth','talk:talk-goal-rapport','gen:hughes:c-impressions:first','gen:blend:c-impressions:first','say:any:opener','watch:impressions','play:platform-chat']},
  {id:'needs', emoji:'👑', title:'Needs & motivation', sub:'The six needs as listening prompts',
   intro:'What people may be looking for in a conversation, always as a hunch you test by listening, never a label.',
-  links:['scroll:profile:needsGuide','r:six-needs','learn:needs','scroll:talk:needList','say-needs','gen:hughes:n-sig:','gen:blend:n-sig:','watch:needs']},
+  links:['scroll:profile:needsGuide','r:six-needs','learn:needs','scroll:talk:needList','say-needs','gen:hughes:n-sig:','gen:blend:n-sig:','watch:needs','play:']},
  {id:'face', emoji:'👀', title:'Face & eyes', sub:'Expressions, gaze and blinking',
   intro:'Reading the face and eyes, with the evidence for each cue and real examples.',
   links:['r:face-eyes','cues:Eyes','cues:Face','learn:body','watch:face','watch:eyes']},
@@ -102,19 +103,19 @@ hubs: [
   links:['r:body-movement','cues:Arms & hands','cues:Neck & shoulders','cues:Torso & breathing','cues:Legs & feet','cues:Objects','watch:body','watch:posture']},
  {id:'voice', emoji:'🎙️', title:'Voice, pitch & words', sub:'How things are said',
   intro:'Pitch, melody, pace and pauses, what words can suggest, and how to use your own voice well.',
-  links:['r:voice','r:prosody','r:words','r:lisp','learn:voice','cues:Voice & words','gen:hughes:c-voice:','gen:blend:c-voice:','watch:voice','watch:words']},
+  links:['r:voice','r:prosody','r:words','r:lisp','learn:voice','cues:Voice & words','gen:hughes:c-voice:','gen:blend:c-voice:','watch:voice','watch:words','play:client-call']},
  {id:'stress', emoji:'🌡️', title:'Stress, emotion & honesty', sub:'Change, clusters and credibility',
   intro:'How stress and emotion show, why they aren’t proof of lying, and what research says about credibility.',
-  links:['r:baseline','r:stress-emotion','r:deception','talk:talk-goal-truth','gen:hughes:c-stress:','gen:blend:c-stress:','watch:stress','watch:emotion','watch:deception','watch:clusters']},
+  links:['r:baseline','r:stress-emotion','r:deception','talk:talk-goal-truth','gen:hughes:c-stress:','gen:blend:c-stress:','watch:stress','watch:emotion','watch:deception','watch:clusters','play:meeting-quiet']},
  {id:'rapport', emoji:'🤝', title:'Rapport & conversation', sub:'Listening, warmth and going deeper',
   intro:'Building trust and liking: listening, warmth, stories and going a level deeper.',
-  links:['r:rapport','learn:listening','learn:deeper','learn:warmth','learn:groups','learn:stories','talk:talk-goal-rapport','talk:talk-goal-open','gen:hughes:c-rapport:','gen:blend:c-rapport:','say:any:rapport','watch:rapport']},
+  links:['r:rapport','learn:listening','learn:deeper','learn:warmth','learn:groups','learn:stories','talk:talk-goal-rapport','talk:talk-goal-open','gen:hughes:c-rapport:','gen:blend:c-rapport:','say:any:rapport','watch:rapport','play:first-date']},
  {id:'conflict', emoji:'🛟', title:'Conflict & tough moments', sub:'Disagreeing, calming and pressure',
   intro:'Staying calm, disagreeing well, and spotting pressure tactics so you can protect yourself and others.',
-  links:['r:conflict','r:influence','learn:tough','talk:talk-goal-calm','talk:talk-goal-argue','talk:talk-goal-challenge','gen:hughes:c-conflict:disagree','gen:blend:c-conflict:disagree','say:any:disagree','watch:conflict','watch:influence']},
+  links:['r:conflict','r:influence','learn:tough','talk:talk-goal-calm','talk:talk-goal-argue','talk:talk-goal-challenge','gen:hughes:c-conflict:disagree','gen:blend:c-conflict:disagree','say:any:disagree','watch:conflict','watch:influence','play:kettle-return']},
  {id:'people', emoji:'🧩', title:'Personality & background', sub:'Who someone is',
   intro:'Personality, decision style, values, age, origin and family, all as prompts to ask about.',
-  links:['r:personality','r:background-cues','r:parents','scroll:talk:decList','scroll:talk:valList','scroll:profile:groups','gen:hughes:c-personality:','gen:blend:c-personality:','watch:personality','watch:background','tab:people']},
+  links:['r:personality','r:background-cues','r:parents','scroll:talk:decList','scroll:talk:valList','scroll:profile:groups','gen:hughes:c-personality:','gen:blend:c-personality:','watch:personality','watch:background','tab:people','play:interview-we']},
  {id:'appearance', emoji:'👔', title:'Appearance', sub:'Clothes, grooming and style',
   intro:'What clothes, grooming and style can suggest, and the limits of reading them.',
   links:['r:appearance','ap:all','gen:hughes:c-appearance:','gen:blend:c-appearance:','watch:appearance']},
@@ -123,7 +124,7 @@ hubs: [
   links:['learn:presence','learn:practice','r:prosody','gen:hughes:n-pow:lead','gen:blend:n-pow:lead','home:practise']},
  {id:'care', emoji:'💚', title:'Wellbeing & care', sub:'When someone may not be OK',
   intro:'Signs someone may be struggling, and how to respond with care. It’s always worth gently suggesting a GP, never a diagnosis.',
-  links:['r:wellbeing','r:lisp','gen:hughes:c-care:comfort','gen:blend:c-care:comfort','watch:care']}
+  links:['r:wellbeing','r:lisp','gen:hughes:c-care:comfort','gen:blend:c-care:comfort','watch:care','play:night-shift']}
 ],
 practise: [
  {id:'p1', t:'Baseline three people', do:'In three ordinary chats this week, notice how each person normally sits, speaks and moves before you read anything into it.', why:'You can only see a change if you know their normal.', reflect:'What changed when the topic changed?'},

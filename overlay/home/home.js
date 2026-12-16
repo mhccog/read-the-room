@@ -54,6 +54,7 @@ function info(k){
     case 'say-needs':return {g:'Say',l:'The six needs panel',m:'Listening prompts, never labels',ok:1};
     case 'fw':return {g:'Guide',l:'The listening framework',m:'Opens its own page',ok:1};
     case 'home':return {g:'Practice',l:a==='review'?'Daily review':'Practise this week',m:'',ok:1};
+    case 'play':{const P=window.PLAY_UI;const s=a&&P&&P.scene(a);if(a&&!s)return {g:'',l:k,m:'',ok:0};return s?{g:'Play',l:'Play · '+s.t,m:s.who+' · '+P.meta(s),ok:1}:{g:'Play',l:'Play · Practise reading people',m:'Everyday scenes to read, with a reveal',ok:1}}
   }
   return {g:'',l:k,m:'',ok:0};
 }
@@ -76,6 +77,7 @@ function go(k){
     case 'say-needs':APP.show('say');setTimeout(()=>{const b=$('#needsBtn');if(b&&b.getAttribute('aria-expanded')!=='true')b.click()},80);return;
     case 'fw':location.href='framework.html';return;
     case 'home':view(a);return;
+    case 'play':if(window.PLAY_UI){a?PLAY_UI.open(a):PLAY_UI.list()}else APP.show('play');return;
     case 'hub':view('hub-'+a);return;
     case 'path':view('path-'+a);return;
   }
@@ -160,6 +162,7 @@ function homeView(){
     <button type="button" class="hm-tile hm-today" data-hm-view="review"><span class="hm-g">Daily review</span><b>${due==null?'A few cards, spaced to stick':due?due+' card'+(due===1?'':'s')+' ready':'All done for today'}</b><small>${R.streak?R.streak+'-day streak · ':''}About 3 minutes</small></button>
     <button type="button" class="hm-tile hm-today" data-hm-view="practise"><span class="hm-g">Practise this week</span><b>${esc(w.t)}</b><small>${wd?wd+' of 3 days done':'One small real-world challenge'}</small></button>
   </div></section>
+  ${playTiles()}
   <section class="hm-sec"><div class="hm-hrow"><h3 class="hm-h">Your learning path</h3><button type="button" class="hm-play" data-lsn-pl="path:${m.id}" aria-label="Listen to level ${m.n}">▶ Listen to level ${m.n}</button></div>
     <div class="hm-prog">${ring(p,52)}<div><b>${done} of ${steps.length} steps</b><small>${done?`Next: Level ${m.n} · ${esc(m.title)}`:'Start with Level 1 · Foundations'}</small></div></div>
     <ol class="hm-path">${D.path.map(x=>{const n=modDone(x),all=x.steps.length,on=x===m;return `<li class="hm-mod${n===all?' is-done':''}${on?' is-cur':''}"><button type="button" data-hm-view="path-${x.id}"><span class="hm-n">${n===all?'✓':x.n}</span><span class="hm-mt"><b>${esc(x.title)}</b><small>${esc(x.sub)}</small><i class="hm-bar"><i style="width:${Math.round(n/all*100)}%"></i></i></span><span class="hm-chev">${chev}</span></button></li>`}).join('')}</ol>
@@ -175,6 +178,11 @@ function homeView(){
   <p class="caveat hm-foot">Progress, saved items, notes and listening position stay in this browser only. <button type="button" class="link" data-hm-reset>Reset progress</button></p>
   </div>`;
 }
+function playTiles(){const P=window.PLAY_UI;if(!P)return '';const d=P.daily(),st=P.stats();
+  return `<section class="hm-sec hm-playsec"><div class="hm-hrow"><h3 class="hm-h">Play a scene</h3><button type="button" class="link" data-hm-go="play:">All ${st.total}</button></div><div class="hm-row2">
+    <button type="button" class="hm-tile hm-today" data-hm-go="play:${esc(d.id)}"><span class="hm-g">Today’s scene</span><b>${d.em} ${esc(d.t)}</b><small>${esc(P.meta(d))}${P.isPlayed(d.id)?' · ✓ played':''}</small></button>
+    <button type="button" class="hm-tile" data-hm-go="play:"><span class="hm-g">Practise reading people</span><b>${st.played?st.played+' of '+st.total+' scenes played':'Everyday scenes, real clues'}</b><small>${st.streak?st.streak+'-scene streak · ':''}${st.pts?st.pts+' points':'Make your calls, then see what mattered'}</small></button>
+  </div></section>`}
 function savedRow(x){return `<li class="hm-link" data-lsn data-lsn-text="${esc(x.l+'. '+(x.s||''))}"><button type="button" class="hm-go" data-hm-saved="${esc(x.k)}"><span class="hm-g">${esc(x.g||'Saved')}</span><b>${esc(x.l)}</b>${x.s?`<small>${esc(x.s)}</small>`:''}</button><button type="button" class="hm-x" data-hm-unsave="${esc(x.k)}" aria-label="Remove from Saved">×</button></li>`}
 const backBtn='';
 function pathView(m){
@@ -316,6 +324,10 @@ function back(){STACK.pop();const k=STACK.pop();try{sessionStorage.setItem('rtr.
 function groupNav(){const vis=$$('button[data-tab]',nav).filter(b=>!b.hidden);let prev=null;vis.forEach(b=>{const a=(areaOf(b.dataset.tab)||{}).id;b.classList.toggle('grp-start',!!prev&&a!==prev);b.dataset.area=a||'';prev=a})}
 new MutationObserver(()=>{clearTimeout(groupNav.t);groupNav.t=setTimeout(groupNav,30)}).observe(nav,{childList:true,subtree:false,attributes:true,attributeFilter:['hidden']});
 groupNav();
+// keep the active tab visible when the tab bar scrolls sideways on a phone
+function showActiveTab(){const b=nav.querySelector('button[data-tab].active');if(!b||nav.scrollWidth<=nav.clientWidth+2)return;const l=b.offsetLeft,r=l+b.offsetWidth;
+  if(l<nav.scrollLeft+8||r>nav.scrollLeft+nav.clientWidth-8)nav.scrollTo({left:Math.max(0,l-(nav.clientWidth-b.offsetWidth)/2),behavior:'smooth'})}
+document.addEventListener('tabshow',()=>setTimeout(showActiveTab,60));
 
 const hb=$('button[data-tab="home"]',nav);if(hb)hb.addEventListener('click',()=>{VIEW='home'},true);
 /* ---------- Routing: tab changes, hash links and the browser's back button ---------- */
@@ -351,6 +363,7 @@ async function contentFor(k,deep){
   if(kind==='learn'){await loadLearn().catch(()=>{});const L=window.LEARN_DATA;out.push({label:'Learn · '+x.l,text:'Learn cards: '+x.l+'.'});if(L)L.cards.filter(c=>c.tp===a).slice(0,deep?5:3).forEach(c=>out.push({label:c.ti,text:c.ti+'. '+c.mv+' Try it: '+c.tr}));return out}
   if(kind==='cues'){out.push({label:'Body · '+a,text:'Body cues: '+a+'.'});(window.BO&&BO.cues||[]).filter(c=>c.r===a).slice(0,deep?12:8).forEach(c=>out.push({label:c.n,text:c.n+'. '+c.m}));return out}
   if(kind==='scroll'||kind==='talk'){const id=kind==='talk'?a:a.split(':')[1];const el=document.getElementById(id);out.push({label:x.l,text:x.l+'. '+(el&&window.RTR_LISTEN?RTR_LISTEN.textOf(el).slice(0,1600):''),go:k});return out}
+  if(kind==='play'){const P=window.PLAY_UI;const s=a&&P&&P.scene(a);if(s){out.push({label:'Play · '+s.t,text:'Play a scene: '+s.t+'. '+s.who+'. '+s.moment.join(' ')+' Open it in Play to make your calls.',go:k})}else{out.push({label:'Play',text:'Play: everyday scenes to practise reading people. Read the moment, make four calls (their need, what changed, how they are doing, and what to say), then see which clues mattered.',go:k})}return out}
   if(kind==='tab'&&a==='cues'){out.push({label:'Body',text:'The Body section has over a hundred cues, sorted by region: eyes, face, neck and shoulders, arms and hands, torso, legs and feet, objects, and voice. Each one has a 3D figure, and many have real photos.'});return out}
   out.push({label:x.l,text:x.l+'. '+(x.m||'')});return out;
 }

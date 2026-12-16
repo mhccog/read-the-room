@@ -47,7 +47,7 @@ a = sub(a, "out.push(`<div class=\"blk\"><h4>Things to say</h4>${x.say.map(copyB
 a = sub(a, '<button class="ghost" data-view="${p.id}">How to talk to them</button>',
         '<button class="ghost" data-view="${p.id}">How to talk to them</button>${P.needs[0]?`<button class="ghost" data-tosay="${P.needs[0]}|${P.stress>P.comfort?1:0}" data-who="${esc(p.name)}">✦ Lines</button>`:\'\'}', where=W)
 a = sub(a, "const h=location.hash.slice(1);if(['profile','cues','talk','ask','watch','people'].includes(h))show(h);",
-        "const h=location.hash.slice(1);show(['home','say','learn','profile','cues','talk','ask','watch','people'].includes(h)?h:'home');\nwindow.HUB_APP={show,compute,people,dialog,toast};", where=W)
+        "const h=location.hash.slice(1);show(['home','say','learn','profile','cues','talk','ask','watch','people','play'].includes(h)?h:'home');\nwindow.HUB_APP={show,compute,people,dialog,toast};", where=W)
 a = sub(a, "if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});",
         "if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});", where=W)
 a = sub(a, "Everything works except playing Watch videos.", "Everything works except playing Watch videos.", where=W)
@@ -237,6 +237,11 @@ sys.path.insert(0, HERE)
 import learn_build
 st = learn_build.build(BO, RA, OUT)
 print('learn cards', st['total'], st['by_teacher'], 'with versions', st['with_versions'])
+
+# ---------- 5c2. Play scenes (tools/play/: scene data, checked, written to play/scenes.js) ----------
+_pspec = importlib.util.spec_from_file_location('play_build', os.path.join(HERE, 'play', 'build.py'))
+play_build = importlib.util.module_from_spec(_pspec); _pspec.loader.exec_module(play_build)
+print('play', play_build.build(OUT, OVER))
 
 # ---------- 5d. Research sections (tools/research_build.py + overlay/research/*.json) ----------
 import research_build
