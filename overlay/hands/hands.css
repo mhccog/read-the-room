@@ -133,3 +133,13 @@
 .hn-qdot.ok{background:#e3f5e8;color:#1f7a3a}.hn-qdot.no{background:#fde7e7;color:#a12a2a}
 .hn-qdot.cur{box-shadow:0 0 0 2px var(--acc)}
 @media (min-width:700px){.hn-tiles{grid-template-columns:repeat(5,1fr)}.hn-cards{grid-template-columns:1fr 1fr}.hn-cult{grid-template-columns:1fr 1fr}}
+
+/* Real video stills on cards (48 of 78). Width/height attributes reserve the space, so nothing jumps while loading. */
+.hn-photo{margin:4px 0 10px}
+.hn-photo-box{border-radius:14px;overflow:hidden;background:var(--fill2);box-shadow:0 0 0 .5px var(--line)}
+.hn-photo-box img{display:block;width:100%;height:auto}
+.hn-photo-box.is-tall{display:flex;justify-content:center;background:#f0f0f3}
+.hn-photo-box.is-tall img{width:auto;max-width:100%;max-height:420px}
+.hn-photo figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:6px 2px 0;font-size:12.5px;line-height:1.35;color:var(--mute)}
+.hn-cap{flex:1 1 200px;min-width:0}
+.hn-vid{flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;background:var(--acc-t);color:var(--acc-ink);font-weight:600;font-size:12.5px;text-decoration:none;white-space:nowrap}

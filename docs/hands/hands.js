@@ -60,6 +60,20 @@ function hashFor(){
 
 /* ---------- cards ---------- */
 function confDot(c){return '<span class="hn-conf hn-c-'+esc(c)+'"><i aria-hidden="true"></i>'+esc(CONF[c]||c)+'</span>'}
+/* photo: a real video still, only on cards that have one (no empty frame otherwise) */
+function tsShort(t){t=String(t||'');const m=t.match(/^(?:(\d+):)?(\d+):(\d+)(?:\.(\d+))?$/);if(!m)return t;
+  const h=m[1]?+m[1]:0, mi=+m[2], se=+m[3];return (h?h+':'+String(mi).padStart(2,'0'):String(mi))+':'+String(se).padStart(2,'0')}
+function photoHTML(c){
+  if(!c.image)return '';
+  const s=c.image_source||{};
+  const w=+c.image_w||800, h=+c.image_h||450;
+  const cap=c.image_caption||'';
+  const ts=tsShort(s.timestamp);
+  const link=s.video_url?'<a class="hn-vid" href="'+esc(s.video_url)+'" target="_blank" rel="noopener" aria-label="Watch the video'+(ts?' from '+esc(ts):'')+'">\u25b6 From video'+(ts?' at '+esc(ts):'')+' \u2197</a>':'';
+  return '<figure class="hn-photo">'+(
+    '<div class="hn-photo-box'+(h>w?' is-tall':'')+'"><img src="'+esc(c.image)+'" alt="'+esc(c.name+(cap?'. '+cap:''))+'" width="'+w+'" height="'+h+'" loading="lazy" decoding="async"></div>')+
+    ((cap||link)?'<figcaption>'+(cap?'<span class="hn-cap">'+esc(cap)+'</span>':'')+link+'</figcaption>':'')+'</figure>';
+}
 function cardHTML(c){
   const sets=c.settings.map(s=>'<span class="hn-tag">'+esc(D.settingsMap[s]||s)+'</span>').join('');
   const src=(c.sources||[]).map(s=>'<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.label)+'</a> <span class="hn-rate hn-r-'+esc(String(s.rating).toLowerCase())+'">'+esc(s.rating)+'</span></li>').join('');
@@ -67,6 +81,7 @@ function cardHTML(c){
   '<div class="hn-say"><span class="hn-say-k">Say first</span><span class="hn-say-w">'+esc(c.say_first)+'</span></div>'+
   '<h3 class="hn-name">'+esc(c.name)+'</h3>'+
   '<div class="hn-meta"><span class="hn-grp">'+esc(c.category)+'</span>'+confDot(c.confidence)+'</div>'+
+  photoHTML(c)+
   '<dl class="hn-dl">'+
     '<dt>Looks like</dt><dd>'+esc(c.looks_like)+'</dd>'+
     '<dt>Signals</dt><dd>'+esc(c.signals)+' <span class="hn-poss">A possibility to check by listening, not a label.</span></dd>'+

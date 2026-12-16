@@ -7,7 +7,7 @@ structured hands-guide.json, links cards to matching Body cues, and writes
 docs/hands/{hands-cards.json,hands-quiz.json,hands-guide.json}.
 Called from tools/build.py. Every check fails loudly.
 """
-import os, re, json, html
+import os, re, json, html, shutil
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -37,6 +37,22 @@ BODY_MATCH = {
     'cup-barrier': 'Arm or object as a barrier', 'cuff-watch': 'Jewellery or cuff play',
     'hair-touch': 'Grooming (hair, lint, straighten up)', 'beats': 'Gestures land on the key words',
 }
+
+
+def jpeg_size(fp):
+    """Width and height from a JPEG header (no Pillow needed)."""
+    import struct
+    with open(fp, 'rb') as f: d = f.read()
+    i = 2
+    while i < len(d):
+        if d[i] != 0xFF: i += 1; continue
+        m = d[i + 1]
+        if m in (0xD8, 0x01) or 0xD0 <= m <= 0xD7: i += 2; continue
+        ln = struct.unpack('>H', d[i + 2:i + 4])[0]
+        if m in (0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF):
+            h, w = struct.unpack('>HH', d[i + 5:i + 9]); return w, h
+        i += 2 + ln
+    raise AssertionError('no JPEG size in ' + fp)
 
 
 def rd(p): return open(p, encoding='utf-8').read()
@@ -196,12 +212,45 @@ def build(out_dir, bo_dir=None):
 
     for c in cards:
         if c['id'] in body: c['body'] = body[c['id']]
+
+    # ---- photos: real video stills (Friday, 16 Dec 2026) ----
+    # Card data stores 'images/<id>.jpg' (relative to the research folder). The site serves the page from
+    # the site root, so the built JSON uses 'hands/images/<id>.jpg'. Captions come from images-manifest.json.
+    man = json.loads(rd(os.path.join(HERE, 'images-manifest.json')))
+    img_dir = os.path.join(HERE, 'images')
+    used = []
+    for c in cards:
+        if not c.get('image'):
+            assert not c.get('image_source'), 'image_source without image on ' + c['id']
+            continue
+        fn = os.path.basename(c['image'])
+        assert fn == c['id'] + '.jpg', 'unexpected image name %s for %s' % (fn, c['id'])
+        fp = os.path.join(img_dir, fn)
+        assert os.path.isfile(fp), 'missing image ' + fn
+        with open(fp, 'rb') as f:
+            assert f.read(3) == b'\xff\xd8\xff', 'not a JPEG: ' + fn
+        src = c.get('image_source') or {}
+        assert src.get('video_url', '').startswith('https://'), 'bad video url on ' + c['id']
+        m = man.get(c['id'])
+        assert m and m['image'] == c['image'], 'manifest mismatch for ' + c['id']
+        c['image'] = 'hands/images/' + fn
+        c['image_caption'] = m.get('caption') or ''
+        if m.get('source_channel'): c['image_source'] = dict(src, channel=m['source_channel'])
+        c['image_w'], c['image_h'] = jpeg_size(fp)
+        used.append(fn)
+    assert len(used) == 48, 'expected 48 card photos, got %d' % len(used)
+    extra = sorted(set(os.listdir(img_dir)) - set(used))
+    assert not extra, 'unused images in tools/hands/images: ' + ', '.join(extra)
     dst = os.path.join(out_dir, 'hands'); os.makedirs(dst, exist_ok=True)
+    dst_img = os.path.join(dst, 'images'); os.makedirs(dst_img, exist_ok=True)
+    for f in os.listdir(dst_img):
+        if f not in used: os.remove(os.path.join(dst_img, f))
+    for fn in used: shutil.copyfile(os.path.join(img_dir, fn), os.path.join(dst_img, fn))
     for name, obj in (('hands-cards.json', cards_d), ('hands-quiz.json', quiz_d), ('hands-guide.json', guide)):
         with open(os.path.join(dst, name), 'w', encoding='utf-8') as f:
             json.dump(obj, f, ensure_ascii=False, separators=(',', ':'))
-    return '%d cards, %d questions, %d settings, %d culture rows, %d Body links' % (
-        len(cards), len(qs), len(settings), len(culture['rows']), len(body))
+    return '%d cards, %d questions, %d settings, %d culture rows, %d Body links, %d photos' % (
+        len(cards), len(qs), len(settings), len(culture['rows']), len(body), len(used))
 
 
 if __name__ == '__main__':
