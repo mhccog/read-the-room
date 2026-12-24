@@ -109,7 +109,17 @@
           "url": "https://www.cambridge.org/core/books/gesture/8D13E32E474A10800DAAC09DE6CF320D",
           "rating": "High"
         }
-      ]
+      ],
+      "image": "images/palm-down.jpg",
+      "image_source": {
+        "source_type": "commons",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Gesture_hand_straight_out_palm_down_then_curl_fingers_down.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Gesture_hand_straight_out_palm_down_then_curl_fingers_down.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_title": "File:Gesture hand straight out palm down then curl fingers down.jpg",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gesture_hand_straight_out_palm_down_then_curl_fingers_down.jpg",
+        "site": "Wikimedia Commons"
+      }
     },
     {
       "id": "palm-out-stop",
@@ -188,7 +198,17 @@
           "url": "https://jordanharbinger.com/wp-content/uploads/2018/10/The-Behavioral-Table-of-Elements-2018.pdf",
           "rating": "Low"
         }
-      ]
+      ],
+      "image": "images/open-visible-hands.jpg",
+      "image_source": {
+        "source_type": "wikimedia",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Secretary_Clinton_Delivers_%22Opportunity_in_the_Americas%22_Speech_(4685886175)_(cropped).jpg",
+        "image_url": "",
+        "source_title": "File:Secretary Clinton Delivers \"Opportunity in the Americas\" Speech (4685886175) (cropped).jpg",
+        "license": "Public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Secretary_Clinton_Delivers_%22Opportunity_in_the_Americas%22_Speech_(4685886175)_(cropped).jpg",
+        "site": "Wikimedia Commons"
+      }
     },
     {
       "id": "truth-plane",
@@ -217,7 +237,17 @@
           "url": "https://www.youtube.com/watch?v=1zpf8H_Dd40",
           "rating": "Low"
         }
-      ]
+      ],
+      "image": "images/truth-plane.jpg",
+      "image_source": {
+        "source_type": "wikimedia",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Mike_Dias_Speaks_Keynote.jpg",
+        "image_url": "",
+        "source_title": "File:Mike Dias Speaks Keynote.jpg",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mike_Dias_Speaks_Keynote.jpg",
+        "site": "Wikimedia Commons"
+      }
     },
     {
       "id": "give-offer",
@@ -333,7 +363,13 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/21355631/",
           "rating": "High"
         }
-      ]
+      ],
+      "image": "images/size-shape.jpg",
+      "image_source": {
+        "video_url": "https://www.youtube.com/watch?v=f60IU-tQxMA&t=90s",
+        "timestamp": "1:30.00",
+        "source_title": "Best Hand Gestures For Public Speaking (What Each One Says)"
+      }
     },
     {
       "id": "tracing-trend",
@@ -363,7 +399,17 @@
           "url": "https://www.tandfonline.com/doi/full/10.1080/01690960802159929",
           "rating": "High"
         }
-      ]
+      ],
+      "image": "images/tracing-trend.jpg",
+      "image_source": {
+        "source_type": "pexels",
+        "page_url": "https://www.pexels.com/photo/a-businesswoman-pointing-at-a-graph-on-a-whiteboard-9034974/",
+        "image_url": "https://images.pexels.com/photos/9034974/pexels-photo-9034974.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "source_title": "tracing-trend__pexels-9034974",
+        "license": "Pexels License",
+        "source_url": "https://www.pexels.com/photo/a-businesswoman-pointing-at-a-graph-on-a-whiteboard-9034974/",
+        "site": "Pexels"
+      }
     },
     {
       "id": "counting-fingers",
@@ -394,7 +440,17 @@
           "url": "https://www.cambridge.org/core/books/gesture/8D13E32E474A10800DAAC09DE6CF320D",
           "rating": "High"
         }
-      ]
+      ],
+      "image": "images/counting-fingers.jpg",
+      "image_source": {
+        "source_type": "wikimedia",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Finger-counting_to_5_from_pointer.png",
+        "image_url": "",
+        "source_title": "File:Finger-counting to 5 from pointer.png",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Finger-counting_to_5_from_pointer.png",
+        "site": "Wikimedia Commons"
+      }
     },
     {
       "id": "beats",
@@ -425,7 +481,17 @@
           "url": "https://www.mdpi.com/2226-471X/9/4/145",
           "rating": "Medium"
         }
-      ]
+      ],
+      "image": "images/beats.jpg",
+      "image_source": {
+        "source_type": "wikimedia",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Mark_Turin_lecturing.jpg",
+        "image_url": "",
+        "source_title": "File:Mark Turin lecturing.jpg",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mark_Turin_lecturing.jpg",
+        "site": "Wikimedia Commons"
+      }
     },
     {
       "id": "cyclic-rolling",
@@ -455,7 +521,17 @@
           "url": "https://doi.org/10.1111/j.1467-9280.1996.tb00364.x",
           "rating": "High"
         }
-      ]
+      ],
+      "image": "images/cyclic-rolling.jpg",
+      "image_source": {
+        "source_type": "commons",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Alistair_Cooke,_head-and-shoulders_portrait,_facing_front,_gesturing_with_left_hand,_during_interview,_March_18,_1974.jpg",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Alistair_Cooke%2C_head-and-shoulders_portrait%2C_facing_front%2C_gesturing_with_left_hand%2C_during_interview%2C_March_18%2C_1974.jpg/960px-Alistair_Cooke%2C_head-and-shoulders_portrait%2C_facing_front%2C_gesturing_with_left_hand%2C_during_interview%2C_March_18%2C_1974.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_title": "File:Alistair Cooke, head-and-shoulders portrait, facing front, gesturing with left hand, during interview, March 18, 1974.jpg",
+        "license": "Public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alistair_Cooke,_head-and-shoulders_portrait,_facing_front,_gesturing_with_left_hand,_during_interview,_March_18,_1974.jpg",
+        "site": "Wikimedia Commons"
+      }
     },
     {
       "id": "ring-precision",
@@ -568,7 +644,17 @@
           "url": "https://www.cambridge.org/core/books/gesture/8D13E32E474A10800DAAC09DE6CF320D",
           "rating": "High"
         }
-      ]
+      ],
+      "image": "images/pointing-ideas.jpg",
+      "image_source": {
+        "source_type": "wikimedia",
+        "page_url": "",
+        "image_url": "https://live.staticflickr.com/5190/5623346982_e7d83359d0_b.jpg",
+        "source_title": "Pointing Fingers",
+        "license": "by-nc-nd",
+        "source_url": "https://live.staticflickr.com/5190/5623346982_e7d83359d0_b.jpg",
+        "site": "Flickr"
+      }
     },
     {
       "id": "self-point-chest",
@@ -598,7 +684,17 @@
           "url": "https://press.uchicago.edu/ucp/books/book/chicago/G/bo3633713.html",
           "rating": "High"
         }
-      ]
+      ],
+      "image": "images/self-point-chest.jpg",
+      "image_source": {
+        "source_type": "wikimedia",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Lizzie_Doron_(4).jpg",
+        "image_url": "",
+        "source_title": "File:Lizzie Doron (4).jpg",
+        "license": "CC BY-SA 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lizzie_Doron_(4).jpg",
+        "site": "Wikimedia Commons"
+      }
     },
     {
       "id": "brush-away",
@@ -628,7 +724,13 @@
           "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110302028.1575/html",
           "rating": "High"
         }
-      ]
+      ],
+      "image": "images/brush-away.jpg",
+      "image_source": {
+        "video_url": "https://www.youtube.com/watch?v=f60IU-tQxMA&t=222s",
+        "timestamp": "3:42.00",
+        "source_title": "Best Hand Gestures For Public Speaking (What Each One Says)"
+      }
     },
     {
       "id": "chop",
@@ -694,7 +796,17 @@
           "url": "https://www.mpi.nl/publications/item3071921/multimodal-language-processing-human-communication",
           "rating": "High"
         }
-      ]
+      ],
+      "image": "images/raised-finger-interrupt.jpg",
+      "image_source": {
+        "source_type": "wikimedia",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Laotian_man_with_deadpan_smile_pointing_his_index.jpg",
+        "image_url": "",
+        "source_title": "File:Laotian man with deadpan smile pointing his index.jpg",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Laotian_man_with_deadpan_smile_pointing_his_index.jpg",
+        "site": "Wikimedia Commons"
+      }
     },
     {
       "id": "hand-raise",
@@ -762,9 +874,13 @@
       ],
       "image": "images/beckon.jpg",
       "image_source": {
-        "video_url": "https://www.youtube.com/watch?v=fuU8cC3joQw&t=6s",
-        "timestamp": "0:06.50",
-        "source_title": "Side view of a man's hand beckoning | Stock Footage - Envato elements"
+        "source_type": "openverse",
+        "page_url": "https://www.flickr.com/photos/73344134@N00/3290849555",
+        "image_url": "https://live.staticflickr.com/3205/3290849555_dd6da11b66_b.jpg",
+        "source_title": "ShadyBuisness",
+        "license": "by-sa 2.0",
+        "source_url": "https://www.flickr.com/photos/73344134@N00/3290849555",
+        "site": "Flickr"
       }
     },
     {
@@ -794,7 +910,13 @@
           "url": "https://www.paulekman.com/wp-content/uploads/2013/07/The-Repertoire-Of-Nonverbal-Behavior-Categories-Origins-.pdf",
           "rating": "High"
         }
-      ]
+      ],
+      "image": "images/go-on-roll.jpg",
+      "image_source": {
+        "video_url": "https://www.youtube.com/watch?v=f60IU-tQxMA&t=183s",
+        "timestamp": "3:03.00",
+        "source_title": "Best Hand Gestures For Public Speaking (What Each One Says)"
+      }
     },
     {
       "id": "wave",
@@ -1100,7 +1222,17 @@
           "url": "https://www.jnforensics.com/post/body-language-of-the-hands",
           "rating": "Low"
         }
-      ]
+      ],
+      "image": "images/thigh-rub.jpg",
+      "image_source": {
+        "source_type": "pexels",
+        "page_url": "https://www.pexels.com/photo/person-sitting-with-hands-on-knee-6874432/",
+        "image_url": "https://images.pexels.com/photos/6874432/pexels-photo-6874432.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "source_title": "thigh-rub__pexels-6874432",
+        "license": "Pexels License",
+        "source_url": "https://www.pexels.com/photo/person-sitting-with-hands-on-knee-6874432/",
+        "site": "Pexels"
+      }
     },
     {
       "id": "fidget-fingers",
@@ -1131,7 +1263,17 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/12555795/",
           "rating": "High"
         }
-      ]
+      ],
+      "image": "images/fidget-fingers.jpg",
+      "image_source": {
+        "source_type": "openverse",
+        "page_url": "https://www.flickr.com/photos/34580986@N03/4028007217",
+        "image_url": "https://live.staticflickr.com/2459/4028007217_52196278e5_b.jpg",
+        "source_title": "fingers",
+        "license": "by-nc 2.0",
+        "source_url": "https://www.flickr.com/photos/34580986@N03/4028007217",
+        "site": "Flickr"
+      }
     },
     {
       "id": "nail-biting",
@@ -1198,9 +1340,13 @@
       ],
       "image": "images/hair-touch.jpg",
       "image_source": {
-        "video_url": "https://www.youtube.com/watch?v=yQf7quCP0lI&t=10s",
-        "timestamp": "0:10.64",
-        "source_title": "Portrait of cute student girl winding hair around finger smiling flirting"
+        "source_type": "openverse",
+        "page_url": "https://www.flickr.com/photos/74288833@N00/2286129291",
+        "image_url": "https://live.staticflickr.com/3072/2286129291_5365542738_b.jpg",
+        "source_title": "Playing with hair...",
+        "license": "by-nc-nd 2.0",
+        "source_url": "https://www.flickr.com/photos/74288833@N00/2286129291",
+        "site": "Flickr"
       }
     },
     {
@@ -1457,7 +1603,17 @@
           "url": "https://www.jnforensics.com/post/body-language-of-the-hands",
           "rating": "Low"
         }
-      ]
+      ],
+      "image": "images/hands-behind-head.jpg",
+      "image_source": {
+        "source_type": "wikimedia",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Eugen_Sandow,_full-length_portrait,_seated,_facing_right,_hands_behind_head)_-_Sarony,_37_Union_Sqr.,_N.Y_LCCN90715341.tif",
+        "image_url": "",
+        "source_title": "File:Eugen Sandow, full-length portrait, seated, facing right, hands behind head) - Sarony, 37 Union Sqr., N.Y LCCN90715341.tif",
+        "license": "Public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eugen_Sandow,_full-length_portrait,_seated,_facing_right,_hands_behind_head)_-_Sarony,_37_Union_Sqr.,_N.Y_LCCN90715341.tif",
+        "site": "Wikimedia Commons"
+      }
     },
     {
       "id": "hands-behind-back",
@@ -1490,9 +1646,13 @@
       ],
       "image": "images/hands-behind-back.jpg",
       "image_source": {
-        "video_url": "https://www.youtube.com/watch?v=kqa6PddIiok&t=6s",
-        "timestamp": "0:06.08",
-        "source_title": "Businessman walking and looking around holding hands behind | Stock Footage - Videohive"
+        "source_type": "wikimedia",
+        "page_url": "",
+        "image_url": "https://live.staticflickr.com/2651/5740789062_d0b8606713_b.jpg",
+        "source_title": "hands behind back.",
+        "license": "by-nc-nd",
+        "source_url": "https://live.staticflickr.com/2651/5740789062_d0b8606713_b.jpg",
+        "site": "Flickr"
       }
     },
     {
@@ -1641,7 +1801,17 @@
           "url": "https://www.nbcnews.com/id/wbna15609023",
           "rating": "Medium"
         }
-      ]
+      ],
+      "image": "images/clinton-thumb.jpg",
+      "image_source": {
+        "source_type": "openverse",
+        "page_url": "https://www.flickr.com/photos/15237218@N00/5433529091",
+        "image_url": "https://live.staticflickr.com/5291/5433529091_5b0bf70a7f_b.jpg",
+        "source_title": "Bill Clinton - World Economic Forum Annual Meeting 2011",
+        "license": "by-nc-sa 2.0",
+        "source_url": "https://www.flickr.com/photos/15237218@N00/5433529091",
+        "site": "Flickr"
+      }
     },
     {
       "id": "hands-spread-table",
@@ -1664,7 +1834,17 @@
           "url": "https://www.jnforensics.com/post/body-language-of-the-hands",
           "rating": "Low"
         }
-      ]
+      ],
+      "image": "images/hands-spread-table.jpg",
+      "image_source": {
+        "source_type": "openverse",
+        "page_url": "https://www.flickr.com/photos/195788208@N07/52623178319",
+        "image_url": "https://live.staticflickr.com/65535/52623178319_b83d8b0e48_b.jpg",
+        "source_title": "Chilbolton Atmospheric Observatory Control Room",
+        "license": "by-nc-sa 2.0",
+        "source_url": "https://www.flickr.com/photos/195788208@N07/52623178319",
+        "site": "Flickr"
+      }
     },
     {
       "id": "victory-arms",
@@ -1714,7 +1894,17 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/25810452/",
           "rating": "High"
         }
-      ]
+      ],
+      "image": "images/power-pose.jpg",
+      "image_source": {
+        "source_type": "openverse",
+        "page_url": "https://www.flickr.com/photos/29487672@N07/14691314051",
+        "image_url": "https://live.staticflickr.com/5561/14691314051_aedfe4c4dc_b.jpg",
+        "source_title": "Hands on your hips",
+        "license": "by 2.0",
+        "source_url": "https://www.flickr.com/photos/29487672@N07/14691314051",
+        "site": "Flickr"
+      }
     },
     {
       "id": "handshake-firm",
@@ -1859,7 +2049,17 @@
           "url": "https://www.nbcnews.com/id/wbna15609023",
           "rating": "Medium"
         }
-      ]
+      ],
+      "image": "images/handshake-double.jpg",
+      "image_source": {
+        "source_type": "openverse",
+        "page_url": "https://www.flickr.com/photos/48450255@N08/5188623575",
+        "image_url": "https://live.staticflickr.com/1016/5188623575_f24d37b3d9.jpg",
+        "source_title": "two businessmen shaking hands",
+        "license": "by-nc-sa 2.0",
+        "source_url": "https://www.flickr.com/photos/48450255@N08/5188623575",
+        "site": "Flickr"
+      }
     },
     {
       "id": "touch-arm",
@@ -1990,7 +2190,17 @@
           "url": "https://greatergood.berkeley.edu/dacherkeltner/docs/hertenstein.2006.pdf",
           "rating": "High"
         }
-      ]
+      ],
+      "image": "images/guiding-hand.jpg",
+      "image_source": {
+        "source_type": "wikimedia",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Barack_Obama_puts_his_arm_around_Phil_Schiliro,_2009.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Barack_Obama_puts_his_arm_around_Phil_Schiliro%2C_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_title": "File:Barack Obama puts his arm around Phil Schiliro, 2009.jpg",
+        "license": "Public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Barack_Obama_puts_his_arm_around_Phil_Schiliro,_2009.jpg",
+        "site": "Wikimedia Commons"
+      }
     },
     {
       "id": "pen-clicking",
@@ -2049,7 +2259,17 @@
           "url": "https://www.bps.org.uk/research-digest/how-mere-presence-mobile-phone-harms-face-face-conversations",
           "rating": "Medium"
         }
-      ]
+      ],
+      "image": "images/phone-on-table.jpg",
+      "image_source": {
+        "source_type": "wikimedia",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Woman_sits_at_yellow_table_using_smartphone_in_outdoor_cafe.jpg",
+        "image_url": "",
+        "source_title": "File:Woman sits at yellow table using smartphone in outdoor cafe.jpg",
+        "license": "CC BY 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Woman_sits_at_yellow_table_using_smartphone_in_outdoor_cafe.jpg",
+        "site": "Wikimedia Commons"
+      }
     },
     {
       "id": "cup-barrier",
@@ -2172,7 +2392,17 @@
           "url": "https://www.jnforensics.com/post/body-language-of-the-hands",
           "rating": "Low"
         }
-      ]
+      ],
+      "image": "images/object-grip.jpg",
+      "image_source": {
+        "source_type": "pexels",
+        "page_url": "https://www.pexels.com/photo/close-up-of-hand-gripping-car-steering-wheel-39701237/",
+        "image_url": "https://images.pexels.com/photos/39701237/pexels-photo-39701237.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "source_title": "object-grip__pexels-39701237",
+        "license": "Pexels License",
+        "source_url": "https://www.pexels.com/photo/close-up-of-hand-gripping-car-steering-wheel-39701237/",
+        "site": "Pexels"
+      }
     },
     {
       "id": "thumbs-up",
@@ -2252,9 +2482,13 @@
       ],
       "image": "images/ok-ring.jpg",
       "image_source": {
-        "video_url": "https://www.youtube.com/watch?v=qAPh9_nUraY&t=7s",
-        "timestamp": "0:07.50",
-        "source_title": "Business Man Showing Okay Sign - Stock Footage | VideoHive 15534936"
+        "source_type": "wikimedia",
+        "page_url": "https://commons.wikimedia.org/wiki/File:OK_Sign.jpg",
+        "image_url": "",
+        "source_title": "File:OK Sign.jpg",
+        "license": "CC BY 2.5",
+        "source_url": "https://commons.wikimedia.org/wiki/File:OK_Sign.jpg",
+        "site": "Wikimedia Commons"
       }
     },
     {
@@ -2286,9 +2520,13 @@
       ],
       "image": "images/v-sign.jpg",
       "image_source": {
-        "video_url": "https://www.youtube.com/watch?v=8rK_jVQI2Uc&t=3s",
-        "timestamp": "0:03.04",
-        "source_title": "Beautiful Young Dark Haired Woman Smiling Showing Peace Sign | Stock Footage - Videohive"
+        "source_type": "wikimedia",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Smiling_adolescent_girl_giving_V-sign.jpg",
+        "image_url": "",
+        "source_title": "File:Smiling adolescent girl giving V-sign.jpg",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Smiling_adolescent_girl_giving_V-sign.jpg",
+        "site": "Wikimedia Commons"
       }
     },
     {
@@ -2313,7 +2551,17 @@
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3904064/",
           "rating": "Medium"
         }
-      ]
+      ],
+      "image": "images/hand-on-heart.jpg",
+      "image_source": {
+        "source_type": "wikimedia",
+        "page_url": "https://commons.wikimedia.org/wiki/File:DanielBennett-anthem-20080326.jpg",
+        "image_url": "",
+        "source_title": "File:DanielBennett-anthem-20080326.jpg",
+        "license": "Public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DanielBennett-anthem-20080326.jpg",
+        "site": "Wikimedia Commons"
+      }
     },
     {
       "id": "prayer-hands",
@@ -2411,9 +2659,13 @@
       ],
       "image": "images/crossed-fingers.jpg",
       "image_source": {
-        "video_url": "https://www.youtube.com/watch?v=JOiPkvrNOZ0&t=6s",
-        "timestamp": "0:06.00",
-        "source_title": "A Lady With Her Fingers Crossed | Stock Footage - Videohive"
+        "source_type": "openverse",
+        "page_url": "https://www.flickr.com/photos/56380734@N05/6905728412",
+        "image_url": "https://live.staticflickr.com/5343/6905728412_53a486c7bf_b.jpg",
+        "source_title": "TP150 'Fingers crossed'",
+        "license": "by-sa 2.0",
+        "source_url": "https://www.flickr.com/photos/56380734@N05/6905728412",
+        "site": "Flickr"
       }
     },
     {
@@ -2441,7 +2693,17 @@
           "url": "https://archive.org/details/gesturestheirori00morr",
           "rating": "High"
         }
-      ]
+      ],
+      "image": "images/moutza.jpg",
+      "image_source": {
+        "source_type": "wikimedia",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Double_Moutza.jpg",
+        "image_url": "",
+        "source_title": "File:Double Moutza.jpg",
+        "license": "Public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Double_Moutza.jpg",
+        "site": "Wikimedia Commons"
+      }
     },
     {
       "id": "left-hand",
@@ -2470,7 +2732,17 @@
           "url": "https://www.dw.com/en/common-gestures-with-different-meanings-around-the-world/a-64016836",
           "rating": "Medium"
         }
-      ]
+      ],
+      "image": "images/left-hand.jpg",
+      "image_source": {
+        "source_type": "pexels",
+        "page_url": "https://www.pexels.com/photo/a-person-handing-money-to-a-person-10400717/",
+        "image_url": "https://images.pexels.com/photos/10400717/pexels-photo-10400717.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "source_title": "left-hand__pexels-10400717",
+        "license": "Pexels License",
+        "source_url": "https://www.pexels.com/photo/a-person-handing-money-to-a-person-10400717/",
+        "site": "Pexels"
+      }
     },
     {
       "id": "applause",
@@ -2548,9 +2820,13 @@
       ],
       "image": "images/raised-fist.jpg",
       "image_source": {
-        "video_url": "https://www.youtube.com/watch?v=gLbAcI5yvcw&t=7s",
-        "timestamp": "0:07.50",
-        "source_title": "A clenched fist raised in the air as a sign of protest, activism and solidarity."
+        "source_type": "wikimedia",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Indian_Farmers%27_Protest_by_Ravan_Khosa_37_(ed_RE1).jpg",
+        "image_url": "",
+        "source_title": "File:Indian Farmers' Protest by Ravan Khosa 37 (ed RE1).jpg",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Indian_Farmers%27_Protest_by_Ravan_Khosa_37_(ed_RE1).jpg",
+        "site": "Wikimedia Commons"
       }
     },
     {
@@ -2605,7 +2881,17 @@
           "url": "https://doi.org/10.30674/scripta.67384",
           "rating": "Medium"
         }
-      ]
+      ],
+      "image": "images/worship-hands.jpg",
+      "image_source": {
+        "source_type": "openverse",
+        "page_url": "https://www.flickr.com/photos/7964450@N08/4044177929",
+        "image_url": "https://live.staticflickr.com/2600/4044177929_8f70bc4722_b.jpg",
+        "source_title": "MercyMe",
+        "license": "by 2.0",
+        "source_url": "https://www.flickr.com/photos/7964450@N08/4044177929",
+        "site": "Flickr"
+      }
     },
     {
       "id": "crowd-wave",
@@ -2638,7 +2924,17 @@
           "url": "https://doi.org/10.1016/j.jesp.2017.03.009",
           "rating": "High"
         }
-      ]
+      ],
+      "image": "images/crowd-wave.jpg",
+      "image_source": {
+        "source_type": "wikimedia",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Mexican_wave_in_the_volleyball_crowd_(7725425892).jpg",
+        "image_url": "",
+        "source_title": "File:Mexican wave in the volleyball crowd (7725425892).jpg",
+        "license": "CC BY 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mexican_wave_in_the_volleyball_crowd_(7725425892).jpg",
+        "site": "Wikimedia Commons"
+      }
     },
     {
       "id": "mirroring",
@@ -2674,7 +2970,17 @@
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9987344/",
           "rating": "High"
         }
-      ]
+      ],
+      "image": "images/mirroring.jpg",
+      "image_source": {
+        "source_type": "openverse",
+        "page_url": "https://www.flickr.com/photos/72098626@N00/21952520912",
+        "image_url": "https://live.staticflickr.com/592/21952520912_a5b7fda3a9_b.jpg",
+        "source_title": "Sometimes, conversations can get really boring",
+        "license": "by-nc-sa 2.0",
+        "source_url": "https://www.flickr.com/photos/72098626@N00/21952520912",
+        "site": "Flickr"
+      }
     },
     {
       "id": "hands-point-group",
@@ -2703,7 +3009,17 @@
           "url": "https://www.cambridge.org/core/books/gesture/8D13E32E474A10800DAAC09DE6CF320D",
           "rating": "High"
         }
-      ]
+      ],
+      "image": "images/hands-point-group.jpg",
+      "image_source": {
+        "source_type": "openverse",
+        "page_url": "https://www.flickr.com/photos/38824110@N00/4992455554",
+        "image_url": "https://live.staticflickr.com/4124/4992455554_9256c36d75_b.jpg",
+        "source_title": "boardroom",
+        "license": "by-nc-nd 2.0",
+        "source_url": "https://www.flickr.com/photos/38824110@N00/4992455554",
+        "site": "Flickr"
+      }
     }
   ]
 }

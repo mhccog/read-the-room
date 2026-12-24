@@ -283,7 +283,7 @@ def build(out_dir, bo_dir=None):
     for c in cards:
         if c['id'] in body: c['body'] = body[c['id']]
 
-    # ---- photos: real video stills (Friday, 16 Dec 2026) ----
+    # ---- photos: real video stills and photos, one per card (Friday, 16 Dec 2026; all 78 on 24 Dec 2026) ----
     # Card data stores 'images/<id>.jpg' (relative to the research folder). The site serves the page from
     # the site root, so the built JSON uses 'hands/images/<id>.jpg'. Captions come from images-manifest.json.
     man = json.loads(rd(os.path.join(HERE, 'images-manifest.json')))
@@ -300,7 +300,8 @@ def build(out_dir, bo_dir=None):
         with open(fp, 'rb') as f:
             assert f.read(3) == b'\xff\xd8\xff', 'not a JPEG: ' + fn
         src = c.get('image_source') or {}
-        assert src.get('video_url', '').startswith('https://'), 'bad video url on ' + c['id']
+        # video stills link to the video at its timestamp; photo sources (Wikimedia, Flickr, Pexels) link to the photo's page
+        assert src.get('video_url', '').startswith('https://') or src.get('source_url', '').startswith('https://'), 'bad source url on ' + c['id']
         m = man.get(c['id'])
         assert m and m['image'] == c['image'], 'manifest mismatch for ' + c['id']
         c['image'] = 'hands/images/' + fn
@@ -308,7 +309,7 @@ def build(out_dir, bo_dir=None):
         if m.get('source_channel'): c['image_source'] = dict(src, channel=m['source_channel'])
         c['image_w'], c['image_h'] = jpeg_size(fp)
         used.append(fn)
-    assert len(used) == 48, 'expected 48 card photos, got %d' % len(used)
+    assert len(used) == 78, 'expected 78 card photos, got %d' % len(used)
     extra = sorted(set(os.listdir(img_dir)) - set(used))
     assert not extra, 'unused images in tools/hands/images: ' + ', '.join(extra)
     dst = os.path.join(out_dir, 'hands'); os.makedirs(dst, exist_ok=True)

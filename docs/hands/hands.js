@@ -62,7 +62,7 @@ function hashFor(){
 
 /* ---------- cards ---------- */
 function confDot(c){return '<span class="hn-conf hn-c-'+esc(c)+'"><i aria-hidden="true"></i>'+esc(CONF[c]||c)+'</span>'}
-/* photo: a real video still, only on cards that have one (no empty frame otherwise) */
+/* photo: a real video still or photo, on every card (no empty frame if one is ever missing) */
 function tsShort(t){t=String(t||'');const m=t.match(/^(?:(\d+):)?(\d+):(\d+)(?:\.(\d+))?$/);if(!m)return t;
   const h=m[1]?+m[1]:0, mi=+m[2], se=+m[3];return (h?h+':'+String(mi).padStart(2,'0'):String(mi))+':'+String(se).padStart(2,'0')}
 function photoHTML(c){
@@ -71,7 +71,8 @@ function photoHTML(c){
   const w=+c.image_w||800, h=+c.image_h||450;
   const cap=c.image_caption||'';
   const ts=tsShort(s.timestamp);
-  const link=s.video_url?'<a class="hn-vid" href="'+esc(s.video_url)+'" target="_blank" rel="noopener" aria-label="Watch the video'+(ts?' from '+esc(ts):'')+'">\u25b6 From video'+(ts?' at '+esc(ts):'')+' \u2197</a>':'';
+  let link=s.video_url?'<a class="hn-vid" href="'+esc(s.video_url)+'" target="_blank" rel="noopener" aria-label="Watch the video'+(ts?' from '+esc(ts):'')+'">\u25b6 From video'+(ts?' at '+esc(ts):'')+' \u2197</a>':'';
+  if(!link&&s.source_url)link='<a class="hn-vid hn-src" href="'+esc(s.source_url)+'" target="_blank" rel="noopener" aria-label="See the photo source'+(s.site?' on '+esc(s.site):'')+'">Photo source'+(s.site?' on '+esc(s.site):'')+' \u2197</a>';
   return '<figure class="hn-photo">'+(
     '<div class="hn-photo-box'+(h>w?' is-tall':'')+'"><img src="'+esc(c.image)+'" alt="'+esc(c.name+(cap?'. '+cap:''))+'" width="'+w+'" height="'+h+'" loading="lazy" decoding="async"></div>')+
     ((cap||link)?'<figcaption>'+(cap?'<span class="hn-cap">'+esc(cap)+'</span>':'')+link+'</figcaption>':'')+'</figure>';
