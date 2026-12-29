@@ -120,6 +120,19 @@ areas: {
    {t:'Twist', m:'new information that changes the picture.', s:'The twist changed my read completely.'}
   ]
  },
+ playLive: {
+  point: 'Watch and listen to the whole person. Notice the words, the voice and the body, then compare with how they started.',
+  say: [
+   {q:'she looked down so she is hiding something', c:'Her eyes were lowered while she remembered. People often do that when they picture a memory, so it is a hunch I would check by listening.', w:'Honest hedging. Say what you noticed, then hold it as a possibility, not a verdict.'}
+  ],
+  words: [
+   {t:'Baseline', m:'how someone looks and sounds at the start, before anything changes.', s:'Her hands were clasped at the start, so that is her baseline.'},
+   {t:'Pace', m:'how fast someone speaks.', s:'His pace picked up in the middle, so I listened for what changed.'},
+   {t:'Pause', m:'a short silence between words or sentences.', s:'There was a pause of about two seconds before she went on.'},
+   {t:'Word choice', m:'the particular words someone picks.', s:'His word choice was warm. He called it pretty cool.'},
+   {t:'Hunch', m:'a careful guess you check by listening, never a label.', s:'That is only a hunch. I would ask her about it.'}
+  ]
+ },
  research: {
   point: 'Research tells you what is likely across many people, not what is true for this one person.',
   say: [
