@@ -70,8 +70,10 @@ function listView(){
 /* ---------- Clip ---------- */
 function videoBox(c){
   if(!online())return '<div class="lv-off lv-offbox" role="status"><b>You’re offline.</b> This clip plays from its original site, so it needs a connection. You can still read the questions, or come back when you’re online.</div>';
-  return '<div class="lv-vwrap"><video class="lv-video" id="lvVideo" playsinline controls preload="metadata" src="'+esc(c.src)+'#t='+c.start+','+c.end+'"></video></div>'+
-  '<div class="lv-vctl"><button type="button" class="primary" data-lv-play>▶ Play the clip</button><button type="button" class="ghost" data-lv-replay>↺ Watch again</button><span class="lv-len">'+fmt(c.end-c.start)+' · normal speed</span></div>'+
+  const len=c.end-c.start;
+  return '<div class="lv-vwrap"><video class="lv-video" id="lvVideo" playsinline disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noremoteplayback" aria-label="'+esc(c.t)+'" preload="metadata" src="'+esc(c.src)+'#t='+c.start+','+c.end+'"></video></div>'+
+  '<div class="lv-progress"><input type="range" class="lv-seek" id="lvSeek" min="0" max="'+len+'" step="0.1" value="0" aria-label="Position in this clip" aria-valuetext="0:00 of '+fmt(len)+'" style="--lv-p:0%"><span class="lv-time" id="lvTime">0:00 / '+fmt(len)+'</span></div>'+
+  '<div class="lv-vctl"><button type="button" class="primary" data-lv-play aria-label="Play the clip">▶ Play the clip</button><button type="button" class="ghost" data-lv-replay>↺ Replay clip</button><span class="lv-len">Normal speed</span></div>'+
   '<p class="lv-verr" id="lvErr" hidden>The clip didn’t load. Check your connection, or <a href="'+esc(c.page)+'" target="_blank" rel="noopener">watch it at the source</a>.</p>';
 }
 function credit(c){
@@ -114,15 +116,25 @@ function clipView(){
   return '<div class="hm pl pl-scene lv lv-clip">'+
   '<div class="pl-bar"><button type="button" class="pl-back" data-lv-list>'+back+'All clips</button><span class="pl-dots" aria-label="Progress">'+c.qs.map((q,j)=>'<i class="'+(V.picks[j]!=null?'on g'+(q.opts[V.picks[j]].s===2?2:0):j===V.n&&V.started?'cur':'')+'"></i>').join('')+'</span></div>'+
   '<header class="pl-head"><div class="hm-kicker">'+c.em+' '+DIFFN[c.diff]+' · Clip '+(i+1)+' of '+L.clips.length+'</div><h2 class="hm-title">'+esc(c.t)+'</h2><p class="pl-who">'+esc(c.who)+' · '+esc(c.set)+'</p></header>'+
-  '<article class="pl-card lv-player"><p class="lv-about">'+esc(c.about)+'</p>'+videoBox(c)+credit(c)+'</article>'+
+  '<article class="pl-card lv-player" data-lv-clip="'+esc(c.id)+'"><p class="lv-about">'+esc(c.about)+'</p>'+videoBox(c)+credit(c)+'</article>'+
   (V.started?'':'<button type="button" class="primary lv-ready" data-lv-ready>I’ve watched it · start the questions</button><p class="lv-tip">Watch once at normal speed first. You can replay any moment later.</p>')+
   shown.map(j=>stepCard(c,j)).join('')+
   (allDone?reveal(c):'')+'</div>';
 }
 
-function draw(){busy=true;sec.innerHTML=cur?clipView():listView();busy=false;if(cur)wireVideo()}
+function draw(){
+  // Keep the same player while answering questions, so the clip doesn't reload.
+  const old=vid&&vid.isConnected?vid.closest('.lv-player'):null;
+  const keep=!!(old&&cur&&old.dataset.lvClip===cur.id&&online());
+  if(keep){try{vid.pause()}catch(e){}}else stopVideo();
+  busy=true;sec.innerHTML=cur?clipView():listView();
+  const next=cur?$('.lv-player',sec):null;
+  if(keep&&next){const tmp=$('video',next);if(tmp){tmp.removeAttribute('src');try{tmp.load()}catch(e){}}next.replaceWith(old);}
+  else{if(keep)stopVideo();if(cur)wireVideo()}
+  busy=false;
+}
 function showList(push){mode='live';cur=null;V=null;stopVideo();draw();setHash('#play-live',!!push);window.scrollTo(0,0)}
-function openClip(id,push){const c=CL[id];if(!c)return showList();mode='live';cur=c;V={picks:{},n:0,started:false,scored:false};if(!sec.classList.contains('active'))APP.show('play');draw();setHash('#play-'+id,!!push);window.scrollTo(0,0);fitOpen(true)}
+function openClip(id,push){const c=CL[id];if(!c)return showList();mode='live';cur=c;V={picks:{},n:0,started:false,scored:false};if(!sec.classList.contains('active'))APP.show('play');draw();if(vid&&vid._lv)vid._lv.reset();setHash('#play-'+id,!!push);window.scrollTo(0,0);fitOpen(true)}
 function toScenes(){mode='scenes';cur=null;V=null;stopVideo();setHash('#play',false);if(window.PLAY_UI)window.PLAY_UI.list();injectSwitch();window.scrollTo(0,0)}
 
 /* If the whole video and the Play button don't both fit when a clip opens,
@@ -132,7 +144,7 @@ function fitOpen(start){
   if(start)openFit=true;
   const run=()=>{
     if(!openFit||!cur)return;
-    const v=$('#lvVideo',sec), btn=$('[data-lv-play]',sec); if(!v||!btn)return;
+    const v=$('#lvVideo',sec), btn=$('.lv-vctl',sec); if(!v||!btn)return;
     const hd=document.querySelector('header.top'), tb=document.querySelector('.tabs');
     const top=(hd?hd.getBoundingClientRect().bottom:0)+8;
     const bot=(tb?tb.getBoundingClientRect().top:window.innerHeight)-2;
@@ -145,20 +157,116 @@ function fitOpen(start){
 }
 
 /* ---------- Video ---------- */
-let vid=null, stopAt=null;
+let vid=null;
+const mediaTime=Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype,'currentTime');
+const clock=s=>{s=Math.max(0,Math.floor(s+1e-6));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 function stopVideo(){if(vid){try{vid.pause()}catch(e){}}vid=null}
 function wireVideo(){
   vid=$('#lvVideo',sec);if(!vid||!cur)return;
-  const c=cur;stopAt=c.end;
-  const seekStart=()=>{if(vid&&vid.currentTime<c.start-0.5)try{vid.currentTime=c.start}catch(e){}};
-  if(vid.readyState>=1)seekStart();else vid.addEventListener('loadedmetadata',seekStart,{once:true});
-  vid.addEventListener('play',()=>{if(vid.currentTime>=c.end-0.2||vid.currentTime<c.start-0.5){try{vid.currentTime=c.start}catch(e){}stopAt=c.end}});
-  vid.addEventListener('timeupdate',()=>{if(stopAt!=null&&vid.currentTime>=stopAt){vid.pause();stopAt=null}});
-  vid.addEventListener('error',()=>{const e=$('#lvErr',sec);if(e)e.hidden=false});
-  const fit=()=>{if(vid&&vid.videoHeight>vid.videoWidth)vid.parentElement.classList.add('lv-portrait')};
-  const fit2=()=>{fit();fitOpen()};if(vid.readyState>=1)fit2();else vid.addEventListener('loadedmetadata',fit2,{once:true});
+  const v=vid,c=cur,len=c.end-c.start;
+  const bar=$('#lvSeek',sec),time=$('#lvTime',sec),btn=$('[data-lv-play]',sec);
+  let stopAt=c.end, frame=0, pos=c.start, initialized=v.readyState>=1;
+  const raw=()=>mediaTime.get.call(v);
+  const clamp=x=>Math.max(c.start,Math.min(c.end,Number.isFinite(+x)?+x:c.start));
+  const setRaw=x=>{pos=clamp(x);if(initialized){try{mediaTime.set.call(v,pos)}catch(e){}}};
+  const ui=()=>{
+    if(initialized)pos=clamp(raw());
+    const el=Math.max(0,Math.min(len,pos-c.start));
+    bar.value=String(el);
+    bar.style.setProperty('--lv-p',(len?el/len*100:0)+'%');
+    const now=el>=len-0.01?fmt(len):clock(el);
+    time.textContent=now+' / '+fmt(len);
+    bar.setAttribute('aria-valuetext',now+' of '+fmt(len));
+    const playing=!v.paused;
+    btn.textContent=playing?'❚❚ Pause':'▶ Play the clip';
+    btn.setAttribute('aria-label',playing?'Pause the clip':'Play the clip');
+  };
+  const check=()=>{
+    if(!initialized){ui();return}
+    const now=raw();
+    if(now<c.start-0.05){
+      setRaw(c.start);
+    }else if(now>=stopAt){
+      if(!v.paused||now>c.end){
+        v.pause();
+        const bound=Math.min(stopAt,c.end);
+        if(Math.abs(now-bound)>0.001)setRaw(bound);
+      }
+    }
+    ui();
+  };
+  const loop=()=>{frame=0;if(!v.isConnected)return;check();if(!v.paused)frame=requestAnimationFrame(loop)};
+  const startLoop=()=>{if(!frame)frame=requestAnimationFrame(loop)};
+  // All seeks, including keyboard and external media controls, stay inside this clip.
+  Object.defineProperty(v,'currentTime',{
+    configurable:true,
+    get(){return raw()},
+    set(x){
+      const n=+x;
+      if(!Number.isFinite(n))return;
+      if(n<c.start){setRaw(c.start)}
+      else if(n>=c.end){v.pause();setRaw(c.end)}
+      else {stopAt=c.end;setRaw(n)}
+      ui();
+    }
+  });
+  v.controls=false;
+  v.addEventListener('contextmenu',e=>e.preventDefault());
+  v.addEventListener('loadedmetadata',()=>{initialized=true;setRaw(pos);ui()});
+  if(v.readyState>=1){pos=raw()>=c.start&&raw()<=c.end?raw():c.start;setRaw(pos)}
+  v.addEventListener('play',()=>{
+    if(initialized){
+      if(raw()>=c.end-0.05){stopAt=c.end;setRaw(c.start)}
+      else if(raw()<c.start-0.05){setRaw(pos)}
+    }
+    ui();startLoop();
+  });
+  ['pause','playing','seeked','loadeddata','ended'].forEach(ev=>v.addEventListener(ev,check));
+  v.addEventListener('seeking',()=>{
+    if(!initialized)return;
+    const now=raw();
+    if(now<c.start-0.05)setRaw(c.start);
+    else if(now>c.end+0.05){v.pause();setRaw(c.end)}
+    ui();
+  });
+  v.addEventListener('timeupdate',check);
+  v.addEventListener('ratechange',()=>{if(v.playbackRate!==1)v.playbackRate=1});
+  v.addEventListener('error',()=>{const e=$('#lvErr',sec);if(e)e.hidden=false});
+  const onSeek=()=>{
+    const n=Math.max(0,Math.min(len,+bar.value||0));
+    stopAt=c.end;
+    if(n>=len){v.pause();setRaw(c.end)}
+    else setRaw(c.start+n);
+    ui();
+  };
+  bar.addEventListener('input',onSeek);
+  bar.addEventListener('change',onSeek);
+  const playAt=(t,until)=>{
+    stopAt=Math.min(c.end,until==null?c.end:until);
+    let at=clamp(t);
+    if(at>=c.end-0.05)at=c.start;
+    setRaw(at);
+    const p=v.play();if(p&&p.catch)p.catch(()=>{});
+    ui();
+  };
+  v._lv={
+    playAt,
+    reset(){v.pause();stopAt=c.end;setRaw(c.start);const e=$('#lvErr',sec);if(e)e.hidden=true;ui()},
+    toggle(){
+      if(!v.paused){v.pause();ui();return}
+      let at=initialized?clamp(raw()):pos;
+      if(at>=c.end-0.05)at=c.start;
+      stopAt=c.end;
+      setRaw(at);
+      const p=v.play();if(p&&p.catch)p.catch(()=>{});
+      ui();
+    }
+  };
+  const fit=()=>{if(v.isConnected&&v.videoHeight>v.videoWidth)v.parentElement.classList.add('lv-portrait')};
+  const fit2=()=>{fit();fitOpen()};if(v.readyState>=1)fit2();else v.addEventListener('loadedmetadata',fit2,{once:true});
+  ui();
 }
-function playFrom(t,until){if(!vid)return;stopAt=until==null?cur.end:until;try{vid.currentTime=t}catch(e){}const p=vid.play();if(p&&p.catch)p.catch(()=>{});}
+function playFrom(t,until){if(!vid||!vid._lv)return;vid._lv.playAt(t,until)}
 function finish(c){
   if(V.scored)return;V.scored=true;
   const p=c.qs.reduce((a,q,j)=>a+(q.opts[V.picks[j]]&&q.opts[V.picks[j]].s===2?1:0),0), m=c.qs.length;
@@ -179,7 +287,7 @@ sec.addEventListener('click',e=>{
   if('lvReset' in d){if(confirm('Reset your Watch & listen progress on this device?')){ST.done={};ST.notes={};save();draw()}return}
   if(!cur)return;
   const c=cur;
-  if('lvPlay' in d){playFrom(c.start);return}
+  if('lvPlay' in d){if(vid&&vid._lv)vid._lv.toggle();return}
   if('lvReplay' in d){playFrom(c.start);return}
   if('lvReady' in d){V.started=true;if(vid)vid.pause();draw();scrollTo($('#lv-step-0',sec));return}
   if(d.lvAt){const t=+d.lvAt;playFrom(Math.max(c.start,t-1.5),Math.min(c.end,t+6));const w=$('.lv-player',sec);if(w)w.scrollIntoView({behavior:'smooth',block:'start'});return}
