@@ -14,6 +14,7 @@ function keyFor(id){
     const m=h.match(/^path-(m\d+)$/); if(m) return V.path[m[1]]?'path:'+m[1]:'';
     return (!h||h==='home')?'home':'';
   }
+  if(id==='r-feelings'&&V.areas.researchFeelings) return 'researchFeelings';
   if(id==='research'||/^r-/.test(id)) return 'research';
   if(id==='play'&&document.querySelector('#tab-play .lv')&&V.areas.playLive) return 'playLive';
   return V.areas[id]?id:'';

@@ -133,6 +133,23 @@ areas: {
    {t:'Hunch', m:'a careful guess you check by listening, never a label.', s:'That is only a hunch. I would ask her about it.'}
   ]
  },
+ researchFeelings: {
+  point: 'No single cue tells you how someone feels. Notice changes from their normal, then ask kindly.',
+  say: [
+   {q:'she is smiling so she is happy', c:'She’s smiling, and her voice sounds lively too. I think she’s pleased, but I’ll ask how her news went.', w:'Observation, then question. Treat clues as a hunch, and let her tell you.'},
+   {q:'he seems upset, i will tell him it will be fine', c:'He seems disappointed rather than angry. I’ll say that sounds disappointing and give him room to talk.', w:'Name the specific thing. A precise feeling word, offered gently, shows you listened.'}
+  ],
+  words: [
+   {t:'Valence', m:'whether a feeling is pleasant or unpleasant.', s:'The valence seemed positive: she sounded pleased, even though she was quiet.'},
+   {t:'Arousal', m:'how calm or energised someone feels.', s:'He was talking fast and moving a lot, so his arousal seemed high.'},
+   {t:'Mood', m:'a more spread-out feeling that can last days to weeks, often with no clear cause.', s:'That might just be his mood today, not a reaction to me.'},
+   {t:'Emotional granularity', m:'how finely someone can tell their feelings apart.', s:'Was it annoyance or disappointment? Finding the exact word builds emotional granularity.'},
+   {t:'Alexithymia', m:'difficulty identifying and describing your own feelings. A dimension, never a label to put on someone.', s:'He said he struggles to name his feelings, which researchers study as alexithymia.'},
+   {t:'Reappraisal', m:'changing how you see a situation, which can change how you feel about it.', s:'She used reappraisal and saw her nerves as energy.'},
+   {t:'Suppression', m:'hiding the outward signs of a feeling.', s:'He stayed calm in the meeting, but that could have been suppression.'},
+   {t:'Emotional contagion', m:'catching another person’s feeling, often automatically.', s:'The whole room seemed tense, possibly through emotional contagion.'}
+  ]
+ },
  research: {
   point: 'Research tells you what is likely across many people, not what is true for this one person.',
   say: [

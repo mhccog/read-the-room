@@ -7,7 +7,7 @@
  "added": "2026-12-29",
  "updated": "2026-12-29",
  "asked": "Cyrus asked on 29 Dec 2026: “add how people feel and different ways people feel to research”. His standing rule: dig as deep as possible, including background and development, and organise it all into the page.",
- "summary": "How feelings work, the range of what people feel, and why people feel and show feelings so differently. The short answer: a feeling is information about how someone is taking what is happening, not a verdict on who they are. People differ in how strongly and how long they feel things, how finely they can name them, and whether they show them, hide them or rethink them. No single face, voice or gesture reliably reveals an emotion, so read changes from someone’s normal, in context, and check kindly. Background, from home and culture to sleep and stress, shapes feelings, but only as possibilities to listen for.",
+ "summary": "A feeling shows how someone is taking what’s happening. It isn’t a verdict on who they are. People differ in how they feel and show feelings, partly because of their background. No single cue reveals an emotion, so notice changes from their normal and ask kindly.",
  "parts": [
   {
    "id": "short",
@@ -29,8 +29,8 @@
     },
     {
      "id": "s2",
-     "text": "Emotion, feeling and mood are related but not the same. Emotions are usually tied to something that happened and pass in seconds to hours. Moods are more spread out and can last days to weeks.",
-     "tie": "“He’s in a mood” and “she’s upset about the news” are different reads. Ask what it’s about.",
+     "text": "Emotion, feeling and mood are different things. Emotions are usually tied to something that happened and pass in seconds to hours. Moods are more spread out and can last days to weeks.",
+     "tie": "Ask what the feeling is about.",
      "stream": "main",
      "strength": "moderate",
      "pc": [
@@ -111,8 +111,8 @@
    "items": [
     {
      "id": "w1",
-     "text": "In one common scientific usage, an emotion is a whole response to something: body changes, urges to act, expression and experience together. A feeling is the experience part, how it registers in the mind.",
-     "tie": "Someone can have a racing heart before they can say what they feel. Give them time.",
+     "text": "In one common scientific usage, an emotion is a whole response: body changes, urges to act, expression and experience. A feeling is how that experience registers in the mind.",
+     "tie": "Give someone time to name what they feel.",
      "stream": "main",
      "strength": "moderate",
      "pc": [
@@ -986,7 +986,7 @@
     },
     {
      "id": "g5",
-     "text": "Across experiments, changing how you see a situation worked better on average than trying to control the outward response. Suppressing expression did reduce outward signs, but suppressing the feeling itself did not help.",
+     "text": "Across experiments, seeing a situation differently worked better on average than controlling the outward response. Hiding expression did reduce outward signs. Trying to suppress the feeling itself did not help.",
      "tie": "Hiding a feeling is not the same as feeling less.",
      "stream": "main",
      "strength": "strong",
@@ -1430,7 +1430,7 @@
    "items": [
     {
      "id": "r1",
-     "text": "A large review found that people do smile more when happy and frown more when sad than chance, but the same movement often means something else, and it varies by person, culture and situation.",
+     "text": "A large review found people smile more when happy, and frown more when sad, than chance predicts. But the same movement often means something else. It varies by person, culture and situation.",
      "tie": "A face is a hint, not a readout.",
      "stream": "main",
      "strength": "strong",
@@ -1739,7 +1739,7 @@
     },
     {
      "id": "k6",
-     "text": "Some people want you to meet their energy; others want you to steady them. Try saying, on a calm day: “When you’re upset, do you want me to match you or calm things down?”",
+     "text": "Some people want you to meet their energy; others want you to steady them. On a calm day, try saying: “When you’re upset, should I match you or steady things?”",
      "tie": "Vinh Giang found a very calm reply can frustrate someone who wants to be met.",
      "stream": "non",
      "strength": "practice",
@@ -2065,7 +2065,7 @@
   {
    "id": "background",
    "title": "Background & development",
-   "blurb": "What may have shaped how someone feels and shows feelings: genes, home, early bonds, siblings, childhood, school, friends, culture and class, the era they grew up in, life events, work, life stage, family patterns, gender expectations and neurodivergence. Each angle is a hypothesis to listen for, never a label.",
+   "blurb": "What may have shaped how someone feels and shows it, from family and childhood to culture, work and life now. Each angle is a possibility to listen for, never a label.",
    "subs": [
     {
      "id": "bg-family",
@@ -2282,8 +2282,8 @@
       },
       {
        "id": "bs3",
-       "text": "In one small 2026 study of 167 children aged 5 to 6, birth order did not predict how children’s understanding of emotions developed over a year. The authors note the study may have been too small to detect an effect.",
-       "tie": "Evidence on birth order and feelings is thin.",
+       "text": "Birth order didn’t predict how emotion understanding developed in one small 2026 study of 167 children aged 5 to 6, followed for a year. The authors note it may have been too small to detect an effect.",
+       "tie": "Evidence on birth order is thin.",
        "stream": "main",
        "strength": "weak",
        "pc": [
