@@ -5563,6 +5563,73 @@
     "background",
     "impressions"
    ]
+  },
+  {
+   "fmt": "point",
+   "kind": "point",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "stream": "main",
+   "rtr": "feelings",
+   "rtrLabel": "Feelings",
+   "id": "p-feel-face",
+   "title": "If you’re trying to read how someone feels from their face… (feelings)",
+   "get": "No single facial movement reliably reveals an emotion. A meta-analysis found emotions and their predicted faces co-occurred only weakly, and context changes what a face means. Read face, voice, body and words together, compare with their normal, and check kindly.",
+   "strength": "strong",
+   "topics": [
+    "face",
+    "mind"
+   ],
+   "primary": "face",
+   "type": "research",
+   "sources": [
+    {
+     "t": "Durán and Fernández-Dols 2021",
+     "u": "https://doi.org/10.1037/emo0001015"
+    },
+    {
+     "t": "Barrett and colleagues 2019",
+     "u": "https://doi.org/10.1177/1529100619832930"
+    }
+   ],
+   "pcx": [
+    "face",
+    "emotion"
+   ]
+  },
+  {
+   "fmt": "point",
+   "kind": "point",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "stream": "main",
+   "rtr": "feelings",
+   "rtrLabel": "Feelings",
+   "id": "p-feel-differ",
+   "title": "If someone shows feelings very differently from you… (feelings)",
+   "get": "People differ in how strongly they feel, how finely they name feelings, and whether they show them, hide them or rethink them. A quiet face can be a managed face, and a big reaction can be someone’s usual intensity. Compare each person with their own normal.",
+   "strength": "moderate",
+   "topics": [
+    "mind"
+   ],
+   "primary": "mind",
+   "type": "research",
+   "sources": [
+    {
+     "t": "Larsen and Diener 1987",
+     "u": "https://doi.org/10.1016/0092-6566(87)90023-7"
+    },
+    {
+     "t": "Gross and John 2003",
+     "u": "https://doi.org/10.1037/0022-3514.85.2.348"
+    }
+   ],
+   "pcx": [
+    "emotion",
+    "personality"
+   ]
   }
  ]
 }

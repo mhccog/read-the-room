@@ -2595,6 +2595,42 @@
         "voice",
         "background"
       ]
+    },
+    {
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "stream": "main",
+      "rtr": "feelings",
+      "rtrLabel": "Feelings",
+      "id": "p-feel-baseline",
+      "title": "If you want to know how someone feels… (feelings)",
+      "heading": "communication",
+      "get": "No single cue or facial expression reliably reveals an emotion. Look for a change from their normal, in a cluster, in context, then check with a gentle question: “Sounds like that was frustrating?” Tiredness, hunger and stress change how feelings show.",
+      "strength": "strong",
+      "topics": [
+        "mood",
+        "baseline"
+      ],
+      "primary": "mood",
+      "type": "research",
+      "sources": [
+        {
+          "t": "Durán and Fernández-Dols 2021",
+          "u": "https://doi.org/10.1037/emo0001015"
+        },
+        {
+          "t": "Barrett and Kensinger 2010",
+          "u": "https://doi.org/10.1177/0956797610363547"
+        }
+      ],
+      "pcx": [
+        "emotion",
+        "baseline",
+        "clusters"
+      ]
     }
   ]
 }

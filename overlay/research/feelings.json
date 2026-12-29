@@ -1,0 +1,4114 @@
+{
+ "slug": "feelings",
+ "short": "Feelings",
+ "title": "How people feel and the different ways people feel",
+ "group": "Body & face",
+ "kicker": "Research",
+ "added": "2026-12-29",
+ "updated": "2026-12-29",
+ "asked": "Cyrus asked on 29 Dec 2026: “add how people feel and different ways people feel to research”. His standing rule: dig as deep as possible, including background and development, and organise it all into the page.",
+ "summary": "How feelings work, the range of what people feel, and why people feel and show feelings so differently. The short answer: a feeling is information about how someone is taking what is happening, not a verdict on who they are. People differ in how strongly and how long they feel things, how finely they can name them, and whether they show them, hide them or rethink them. No single face, voice or gesture reliably reveals an emotion, so read changes from someone’s normal, in context, and check kindly. Background, from home and culture to sleep and stress, shapes feelings, but only as possibilities to listen for.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "Six things to carry.",
+   "items": [
+    {
+     "id": "s1",
+     "text": "A feeling is information about how someone is taking what is happening. It is not a verdict on who they are.",
+     "tie": "Treat a feeling as a clue to ask about, never a label.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "russell2003"
+     ]
+    },
+    {
+     "id": "s2",
+     "text": "Emotion, feeling and mood are related but not the same. Emotions are usually tied to something that happened and pass in seconds to hours. Moods are more spread out and can last days to weeks.",
+     "tie": "“He’s in a mood” and “she’s upset about the news” are different reads. Ask what it’s about.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "stress"
+     ],
+     "src": [
+      "russell2003",
+      "dottone2026"
+     ]
+    },
+    {
+     "id": "s3",
+     "text": "Feelings vary along two broad lines: pleasant to unpleasant, and calm to energised. Scientists call these valence and arousal.",
+     "tie": "Sometimes the useful read is simply “unpleasant and keyed up” or “pleasant and calm”.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "russell1980",
+      "russell2003"
+     ]
+    },
+    {
+     "id": "s4",
+     "text": "Scientists still disagree about what emotions are. Basic-emotion, dimensional, appraisal and constructed-emotion views each explain part of the picture.",
+     "tie": "Be wary of anyone who says emotion science is settled.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "ekman1992b",
+      "moors2013",
+      "barrett2017"
+     ]
+    },
+    {
+     "id": "s5",
+     "text": "People differ in how strongly they feel, how long feelings last, how finely they name them, and whether they show them, hide them or rethink them.",
+     "tie": "A quiet person isn’t necessarily feeling less. A loud reaction isn’t necessarily feeling more.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "personality"
+     ],
+     "src": [
+      "larsen1987",
+      "barrett2001",
+      "gross2003"
+     ]
+    },
+    {
+     "id": "s6",
+     "text": "No single facial movement reliably reveals an emotion. In a meta-analysis, emotions and their “predicted” faces co-occurred only weakly.",
+     "tie": "Read face, voice, body, words and situation together, compare with their normal, then check.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "emotion"
+     ],
+     "src": [
+      "barrett",
+      "duran2021"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "what",
+   "title": "Emotion, feeling and mood",
+   "blurb": "The words scientists use, in plain English.",
+   "items": [
+    {
+     "id": "w1",
+     "text": "In one common scientific usage, an emotion is a whole response to something: body changes, urges to act, expression and experience together. A feeling is the experience part, how it registers in the mind.",
+     "tie": "Someone can have a racing heart before they can say what they feel. Give them time.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "russell2003",
+      "critchley2017"
+     ]
+    },
+    {
+     "id": "w2",
+     "text": "Core affect is the simple sense of feeling good or bad, and energised or flat, that sits underneath moods and emotions.",
+     "tie": "If you can’t name the emotion, you can still notice pleasant or unpleasant, calm or keyed up.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "russell2003",
+      "yik2011"
+     ]
+    },
+    {
+     "id": "w3",
+     "text": "A mood is core affect that feels free-floating, with no clear cause. An emotional episode starts when that feeling gets tied to something.",
+     "tie": "A grumpy mood may have nothing to do with you. Don’t take it personally too fast.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "russell2003"
+     ]
+    },
+    {
+     "id": "w4",
+     "text": "Emotional reactions to events often last from seconds to hours. Moods can last days to weeks, and reactions to events can shift the mood that follows.",
+     "tie": "One sharp reaction doesn’t mean a lasting mood. Look for whether it passes.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "dottone2026"
+     ]
+    },
+    {
+     "id": "w5",
+     "text": "The circumplex model places feelings on a circle: pleasant–unpleasant across, activated–calm up and down. Excited sits high and pleasant; sad sits low and unpleasant.",
+     "tie": "A simple map. Useful when words fail.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "russell1980"
+     ]
+    },
+    {
+     "id": "w6",
+     "text": "Positive feelings aren’t just “not negative”. Feeling good can broaden attention and, over time, help build skills and relationships.",
+     "tie": "Notice good feelings too: relief, pride, warmth. They’re part of the read.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "fredrickson2001"
+     ]
+    },
+    {
+     "id": "w7",
+     "text": "People can feel hunger as emotion. In daily reports, greater hunger went with more anger and irritability, and lab work suggests the setting matters.",
+     "tie": "A short temper before lunch may be hunger, not you. Offer a break.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "stress"
+     ],
+     "src": [
+      "maccormack2019",
+      "dicker2022"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "views",
+   "title": "Four views of emotion, and where scientists disagree",
+   "blurb": "Each view explains something. None has won.",
+   "items": [
+    {
+     "id": "v1",
+     "text": "Basic emotions view: a small set of emotions, such as anger, fear, disgust, sadness and happiness, are built-in systems with characteristic signals.",
+     "tie": "A useful starting list, not a complete map of what people feel.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "ekman1992",
+      "ekman1992b"
+     ]
+    },
+    {
+     "id": "v2",
+     "text": "Dimensional view: feelings are better described by a few continuous dimensions, mainly pleasantness and arousal, than by separate boxes.",
+     "tie": "Good for noticing shifts, like calm to tense, without naming an emotion.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "russell1980",
+      "russell2003"
+     ]
+    },
+    {
+     "id": "v3",
+     "text": "Appraisal view: emotions come from how a person evaluates a situation, such as whether it matters, who caused it, and whether they can cope.",
+     "tie": "The same event can feel different depending on what it means to them. Ask what it meant.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "moors2013"
+     ]
+    },
+    {
+     "id": "v4",
+     "text": "Constructed emotion view: the brain builds emotions from body signals, past experience and concepts, using emotion words and context.",
+     "tie": "People may learn to feel and name emotions partly through the words around them.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "barrett2017",
+      "hoemann2019"
+     ]
+    },
+    {
+     "id": "v5",
+     "text": "Data-driven work finds more than six emotions, with many states shading into each other rather than sitting in neat boxes.",
+     "tie": "Don’t force a feeling into one of six labels.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "cowen2023"
+     ]
+    },
+    {
+     "id": "v6",
+     "text": "Across 2,474 languages, emotion meanings vary, yet languages everywhere tend to separate emotions by pleasantness and by bodily activation.",
+     "tie": "Pleasantness and energy are a fair common ground across cultures.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "emotion",
+      "words",
+      "background"
+     ],
+     "src": [
+      "jackson2019"
+     ]
+    },
+    {
+     "id": "v7",
+     "text": "The disagreement is real. Reviews of facial expression find variation across people and cultures, and defenders of basic emotions argue the evidence still supports some built-in signals.",
+     "tie": "Hold popular “face reading” claims lightly.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "emotion"
+     ],
+     "src": [
+      "barrett",
+      "ekman1992b"
+     ]
+    },
+    {
+     "id": "v8",
+     "text": "Appraisal and construction views overlap: both say meaning and context shape emotion, and some researchers have tried to combine them.",
+     "tie": "Context is where the views agree. Use it.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "moors2013"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "families",
+   "title": "The range of feelings",
+   "blurb": "Basic feelings, social feelings, and feelings about ourselves.",
+   "items": [
+    {
+     "id": "f1",
+     "text": "The feelings most studied are happiness, sadness, anger, fear, disgust and surprise. Everyday life holds many more.",
+     "tie": "Listen for the less obvious ones: relief, envy, embarrassment, nostalgia.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "ekman1992b",
+      "cowen2023"
+     ]
+    },
+    {
+     "id": "f2",
+     "text": "Self-conscious emotions, such as pride, shame, guilt and embarrassment, involve judging yourself, often through other people’s eyes.",
+     "tie": "These feelings are about how someone sees themselves being seen. Be gentle.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "needs"
+     ],
+     "src": [
+      "tracy2004"
+     ]
+    },
+    {
+     "id": "f3",
+     "text": "Shame is often about the self (“I am bad”). Guilt is often about an act (“I did something bad”). Shame links more strongly with depressive symptoms than guilt does.",
+     "tie": "If someone sounds ashamed of who they are, warmth matters more than advice.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "care"
+     ],
+     "src": [
+      "kim2011"
+     ]
+    },
+    {
+     "id": "f4",
+     "text": "Embarrassment is a self-conscious feeling that often shows when someone is exposed in front of others.",
+     "tie": "Don’t draw attention to someone’s slip. Move the conversation on.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "tracy2004"
+     ]
+    },
+    {
+     "id": "f5",
+     "text": "Pride comes in different shades. The popular split into “authentic” and “hubristic” pride has been challenged, so treat it as one proposal.",
+     "tie": "Enjoy someone’s success with them. Don’t judge the pride.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "holbrook2014"
+     ]
+    },
+    {
+     "id": "f6",
+     "text": "Envy is about wanting what someone else has. Jealousy is about fearing the loss of a relationship to a rival. People often mix the words up.",
+     "tie": "Listen for which one it is before you respond.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "parrott1993"
+     ]
+    },
+    {
+     "id": "f7",
+     "text": "Researchers distinguish benign envy, which pushes people to improve themselves, from malicious envy, which aims to pull the other person down.",
+     "tie": "Admiration and envy can sit close together. Don’t assume the worst.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "vanderven2009"
+     ]
+    },
+    {
+     "id": "f8",
+     "text": "Gratitude is the feeling of appreciating kindness or good things, and it links with wellbeing and relationships.",
+     "tie": "A sincere thank-you can lift both people.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "wood2010"
+     ]
+    },
+    {
+     "id": "f9",
+     "text": "Awe is the feeling of meeting something vast that stretches what you can take in, such as nature, skill or beauty.",
+     "tie": "Shared awe, like a view or a performance, can be a warm moment to share.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "keltner2003"
+     ]
+    },
+    {
+     "id": "f10",
+     "text": "Nostalgia is a mostly positive, bittersweet feeling about the past. It is often triggered by low mood or loneliness, and it can strengthen a sense of connection.",
+     "tie": "When someone drifts into “remember when”, they may be reaching for connection.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "wildschut2006",
+      "hepper2024"
+     ]
+    },
+    {
+     "id": "f11",
+     "text": "Nostalgia is common across cultures, though how much people value it varies.",
+     "tie": "Stories about the past are a normal, often warm, part of conversation.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "background"
+     ],
+     "src": [
+      "hepper2024"
+     ]
+    },
+    {
+     "id": "f12",
+     "text": "Loneliness is the painful feeling that your connections fall short of what you want. It is linked with poorer health.",
+     "tie": "Someone can be surrounded by people and still feel lonely. A friendly check-in helps.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "emotion",
+      "care"
+     ],
+     "src": [
+      "hawkley2010"
+     ]
+    },
+    {
+     "id": "f13",
+     "text": "Boredom is an unpleasant feeling that attention isn’t engaged in something meaningful. It can push people to look for a new goal.",
+     "tie": "A bored look may mean the topic isn’t landing, not that they dislike you.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "westgate2018",
+      "bench2013"
+     ]
+    },
+    {
+     "id": "f14",
+     "text": "Being moved, sometimes called kama muta, is a warm social feeling, often with tears or goosebumps, when closeness suddenly intensifies.",
+     "tie": "Tears aren’t always sadness. They can be joy or being moved.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "zickfeld2019"
+     ]
+    },
+    {
+     "id": "f15",
+     "text": "Social emotions depend on other people: gratitude, envy, embarrassment, pride and loneliness all involve how we stand with others.",
+     "tie": "Ask yourself who else is in the picture.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "tracy2004",
+      "parrott1993"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mixed",
+   "title": "Mixed feelings, and feelings other languages name",
+   "blurb": "People often feel more than one thing at once.",
+   "items": [
+    {
+     "id": "m1",
+     "text": "People can feel happy and sad at the same time in bittersweet moments, such as graduations or endings.",
+     "tie": "“Bittersweet” is a real feeling. Don’t push someone to pick one side.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "larsen2011"
+     ]
+    },
+    {
+     "id": "m2",
+     "text": "Studies of mixed emotions across adulthood define them in different ways, and findings about age differences are mixed.",
+     "tie": "Don’t assume older people feel more mixed feelings.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "charles2017"
+     ]
+    },
+    {
+     "id": "m3",
+     "text": "Languages carve up feelings differently. Some languages use one word where English uses two, and some name feelings English has no single word for.",
+     "tie": "Someone speaking a second language may not have the English word for what they feel.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "emotion",
+      "background"
+     ],
+     "src": [
+      "jackson2019"
+     ]
+    },
+    {
+     "id": "m4",
+     "text": "Emotion words help shape how people perceive emotion. When a relevant word was made less accessible, people encoded the same face differently.",
+     "tie": "The words available to someone can shape what they notice.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "face"
+     ],
+     "src": [
+      "gendron2012"
+     ]
+    },
+    {
+     "id": "m5",
+     "text": "Dutch has separate words for benign and malicious envy, which helped researchers study the difference.",
+     "tie": "A language can make a distinction easier to notice.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "words",
+      "emotion"
+     ],
+     "src": [
+      "vanderven2009"
+     ]
+    },
+    {
+     "id": "m6",
+     "text": "Cultures differ in which feelings are valued. Some prize calm contentment, others excited happiness.",
+     "tie": "A calm person may be content, not bored. An excited person may be showing a valued feeling.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "background"
+     ],
+     "src": [
+      "tsai2007"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ways",
+   "title": "Different ways people feel",
+   "blurb": "Intensity, duration, sensitivity and reactivity.",
+   "items": [
+    {
+     "id": "y1",
+     "text": "People differ in affect intensity: some feel both pleasant and unpleasant emotions more strongly than others.",
+     "tie": "A big reaction may be someone’s usual intensity. Compare with their normal.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "personality"
+     ],
+     "src": [
+      "larsen1987"
+     ]
+    },
+    {
+     "id": "y2",
+     "text": "Emotional reactivity covers how intensely, how readily and how long someone responds emotionally. Research links it with personality, especially neuroticism, but the evidence is spread across measures.",
+     "tie": "Personality gives averages, not a read of this moment.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality",
+      "emotion"
+     ],
+     "src": [
+      "nguyen2026"
+     ]
+    },
+    {
+     "id": "y3",
+     "text": "Feelings differ in how long they last, and reactions to events can carry into later mood.",
+     "tie": "Notice whether a feeling fades or lingers.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "dottone2026"
+     ]
+    },
+    {
+     "id": "y4",
+     "text": "Sensory processing sensitivity is a trait of being more responsive to surroundings, both pleasant and unpleasant.",
+     "tie": "A sensitive person may notice tone, noise or tension others miss. That’s not fragility.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality",
+      "emotion"
+     ],
+     "src": [
+      "aron1997s",
+      "aron2012"
+     ]
+    },
+    {
+     "id": "y5",
+     "text": "Sensitivity raises the risk of stress problems in harsh settings, and brings more benefit from supportive ones.",
+     "tie": "A supportive tone matters more with someone who feels things deeply.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality",
+      "stress"
+     ],
+     "src": [
+      "greven2019"
+     ]
+    },
+    {
+     "id": "y6",
+     "text": "Sensitive people are not all introverts, though the two overlap.",
+     "tie": "Don’t read sensitivity as shyness.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality"
+     ],
+     "src": [
+      "aron1997s"
+     ]
+    },
+    {
+     "id": "y7",
+     "text": "Rejection sensitivity means anxiously expecting rejection, and it can make small signs feel bigger.",
+     "tie": "A short reply may land harder for someone who fears rejection. Be clear and warm.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "downey"
+     ]
+    },
+    {
+     "id": "y8",
+     "text": "Shy, inhibited temperament shows early in some children and has biological roots, but many children change.",
+     "tie": "A quiet child or adult isn’t fixed that way.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "personality",
+      "background"
+     ],
+     "src": [
+      "kagan"
+     ]
+    },
+    {
+     "id": "y9",
+     "text": "Under threat, some people turn to others for support rather than fighting or withdrawing.",
+     "tie": "Reaching out under stress is a coping style, not weakness.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "rapport"
+     ],
+     "src": [
+      "taylor2000"
+     ]
+    },
+    {
+     "id": "y10",
+     "text": "People differ in whether they prefer to handle feelings alone or with others, and in how much turning to others helps them.",
+     "tie": "Some people want company; others want space first. Ask.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "williams2018",
+      "zaki2013"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naming",
+   "title": "Naming feelings: finely, roughly, or with difficulty",
+   "blurb": "How precisely someone can tell feelings apart.",
+   "items": [
+    {
+     "id": "n1",
+     "text": "Emotion differentiation, or emotional granularity, is how specifically someone separates their feelings, such as annoyed versus disappointed versus hurt.",
+     "tie": "Some people say “bad”; others name the exact feeling. Both are normal.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "barrett2001",
+      "nook2018"
+     ]
+    },
+    {
+     "id": "n2",
+     "text": "People who differentiate negative emotions more finely tended to use emotion-regulation strategies more effectively, though not to choose different strategies.",
+     "tie": "Helping someone find the right word can help them handle the feeling.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "kalokerinos2019"
+     ]
+    },
+    {
+     "id": "n3",
+     "text": "Knowing what you’re feeling is linked with knowing what to do about it.",
+     "tie": "A gentle offer of words, “Is it more frustration or disappointment?”, can help, if it’s a question.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "barrett2001"
+     ]
+    },
+    {
+     "id": "n4",
+     "text": "Emotion differentiation dips in adolescence and rises again into adulthood.",
+     "tie": "Teenagers may feel a lot and still struggle to name it. Be patient.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "background"
+     ],
+     "src": [
+      "nook2018"
+     ]
+    },
+    {
+     "id": "n5",
+     "text": "Children may learn emotion categories partly through hearing emotion words used across different situations.",
+     "tie": "Feeling words are learned. Don’t judge someone’s vocabulary of feelings.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "words",
+      "background"
+     ],
+     "src": [
+      "hoemann2019"
+     ]
+    },
+    {
+     "id": "n6",
+     "text": "Putting feelings into words reduced the brain’s alarm response in a lab study.",
+     "tie": "Naming a feeling gently can calm it.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "stress"
+     ],
+     "src": [
+      "lieberman2007"
+     ]
+    },
+    {
+     "id": "n7",
+     "text": "Alexithymia means difficulty identifying and describing one’s own feelings. It is a dimension, not a yes-or-no type.",
+     "tie": "Someone may feel a lot and still struggle to say it.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "brewer2016",
+      "salminen1999"
+     ]
+    },
+    {
+     "id": "n8",
+     "text": "In a Finnish population sample, about 13% scored in the alexithymia range, men more often than women (17% vs 10%). In Germany, about 10% scored above the usual cut-off.",
+     "tie": "Common enough that you will meet it. Never diagnose it from conversation.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "salminen1999",
+      "franz2008"
+     ]
+    },
+    {
+     "id": "n9",
+     "text": "Alexithymia may involve difficulty reading body signals in general, not only emotions.",
+     "tie": "“I don’t know what I feel” can be honest, not evasive.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "body"
+     ],
+     "src": [
+      "brewer2016"
+     ]
+    },
+    {
+     "id": "n10",
+     "text": "Alexithymia was linked with male gender, older age, lower education and lower socioeconomic status in one population study.",
+     "tie": "Background may shape how easily people talk about feelings. Don’t stereotype.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "emotion",
+      "background"
+     ],
+     "src": [
+      "salminen1999"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "regulate",
+   "title": "Showing, hiding and handling feelings",
+   "blurb": "Suppression, reframing, masking and flexibility.",
+   "items": [
+    {
+     "id": "g1",
+     "text": "Emotion regulation is how people influence which emotions they have, when, and how they show them.",
+     "tie": "What you see is often a feeling plus how someone is managing it.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "gross1998"
+     ]
+    },
+    {
+     "id": "g2",
+     "text": "Expressive suppression means hiding the outward signs of a feeling. Reappraisal means changing how you see the situation.",
+     "tie": "A calm face can be a managed face.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "emotion",
+      "face"
+     ],
+     "src": [
+      "gross2003"
+     ]
+    },
+    {
+     "id": "g3",
+     "text": "People who habitually suppress expression reported less positive emotion and felt less close to others.",
+     "tie": "Suppression can look like distance. Don’t read it as dislike.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "gross2003"
+     ]
+    },
+    {
+     "id": "g4",
+     "text": "In experiments, suppressing expression made conversations less comfortable for both people.",
+     "tie": "If someone seems held back, ease the pressure rather than pushing.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "butler2003"
+     ]
+    },
+    {
+     "id": "g5",
+     "text": "Across experiments, changing how you see a situation worked better on average than trying to control the outward response. Suppressing expression did reduce outward signs, but suppressing the feeling itself did not help.",
+     "tie": "Hiding a feeling is not the same as feeling less.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "webb2012"
+     ]
+    },
+    {
+     "id": "g6",
+     "text": "No strategy works for everyone in every situation. Researchers call the ability to match the strategy to the situation regulatory flexibility.",
+     "tie": "Don’t label a coping style as good or bad without context.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "bonanno2013"
+     ]
+    },
+    {
+     "id": "g7",
+     "text": "Masking, or camouflaging, means hiding natural reactions to fit in. Autistic adults describe it as tiring, and it can hide distress.",
+     "tie": "Someone who looks fine may be working hard to look fine.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "care"
+     ],
+     "src": [
+      "hull2017"
+     ]
+    },
+    {
+     "id": "g8",
+     "text": "Relabelling nerves as excitement improved performance in experiments, compared with trying to calm down.",
+     "tie": "“Nerves can be energy” is kinder than “calm down”.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "emotion"
+     ],
+     "src": [
+      "brooks2014"
+     ]
+    },
+    {
+     "id": "g9",
+     "text": "Seeing bodily arousal as helpful, rather than harmful, changed responses to stress in experiments.",
+     "tie": "A racing heart can be readiness, not only fear.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress"
+     ],
+     "src": [
+      "jamieson2012"
+     ]
+    },
+    {
+     "id": "g10",
+     "text": "People often share emotional experiences with others. Sharing affects the sharer and the relationship, and it isn’t simply a release.",
+     "tie": "When someone tells you how they felt, they’re often seeking connection, not a fix.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "rime2020"
+     ]
+    },
+    {
+     "id": "g11",
+     "text": "People regularly use others to manage their feelings, called interpersonal emotion regulation.",
+     "tie": "Being the person someone turns to is normal and valuable.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "zaki2013",
+      "williams2018"
+     ]
+    },
+    {
+     "id": "g12",
+     "text": "Holding a partner’s hand reduced the brain’s threat response in a lab study, most with a close partner.",
+     "tie": "Presence can help more than words.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "rapport"
+     ],
+     "src": [
+      "coan2006"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "title": "In the body, and day to day",
+   "blurb": "Body signals, sleep, stress and hunger.",
+   "items": [
+    {
+     "id": "b1",
+     "text": "Interoception is sensing signals from inside the body, such as heartbeat and gut feelings. It contributes to emotional experience.",
+     "tie": "Some people notice feelings first in the body: tight chest, heavy stomach.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "body",
+      "emotion"
+     ],
+     "src": [
+      "critchley2017"
+     ]
+    },
+    {
+     "id": "b2",
+     "text": "Some people describe feelings in body terms, others in thought terms. Neither is more real.",
+     "tie": "Listen for body words: “it sat in my stomach”.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "body",
+      "words"
+     ],
+     "src": [
+      "critchley2017",
+      "brewer2016"
+     ]
+    },
+    {
+     "id": "b3",
+     "text": "Sleep loss has a moderate effect on negative mood and a large effect on reducing positive mood, across 64 studies.",
+     "tie": "A flat or irritable person may simply be short of sleep.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "stress",
+      "emotion"
+     ],
+     "src": [
+      "tomaso2021"
+     ]
+    },
+    {
+     "id": "b4",
+     "text": "Sleep and emotion regulation are closely linked, though studies often blur mood, emotion and regulation.",
+     "tie": "Tiredness changes how feelings show. Factor it in.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress"
+     ],
+     "src": [
+      "palmer2017"
+     ]
+    },
+    {
+     "id": "b5",
+     "text": "Ongoing poor sleep affects mood, concentration and health.",
+     "tie": "If poor sleep and low mood last, it may be worth suggesting a GP.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care",
+      "stress"
+     ],
+     "src": [
+      "nhs_stress"
+     ],
+     "care": "gp"
+    },
+    {
+     "id": "b6",
+     "text": "Stress prepares the body to cope, and it can show as speeding up or slowing down.",
+     "tie": "Stress is a change from normal, not a personality.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress"
+     ],
+     "src": [
+      "mcewen1998"
+     ]
+    },
+    {
+     "id": "b7",
+     "text": "Stress responses are strongest when a task feels uncontrollable and involves being judged.",
+     "tie": "Being watched or evaluated raises stress. Make it safe.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "stress"
+     ],
+     "src": [
+      "dickerson2004"
+     ]
+    },
+    {
+     "id": "b8",
+     "text": "Hunger went with more anger and irritability in daily reports over three weeks.",
+     "tie": "Check the basics: tired, hungry, rushed.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "dicker2022"
+     ]
+    },
+    {
+     "id": "b9",
+     "text": "Self-soothing touch, like rubbing the neck or hands, can go with stress and may help people cope.",
+     "tie": "Compare with their normal. It isn’t a lie sign.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "body"
+     ],
+     "src": [
+      "mohiyeddini2013"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "together",
+   "title": "Feelings between people",
+   "blurb": "Contagion, mimicry and work faces.",
+   "items": [
+    {
+     "id": "t1",
+     "text": "Emotional contagion is catching another person’s feeling through automatic copying of expression, voice and posture.",
+     "tie": "Moods spread. Your own calm or warmth is part of the room.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "hatfield1993"
+     ]
+    },
+    {
+     "id": "t2",
+     "text": "People tend to mimic others’ faces, voices and postures, and this mimicry may help feelings spread.",
+     "tie": "Copying can be automatic, not agreement.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "body",
+      "rapport"
+     ],
+     "src": [
+      "prochazkova2017",
+      "hess2013"
+     ]
+    },
+    {
+     "id": "t3",
+     "text": "On social media, reducing positive or negative posts changed the tone of what people posted themselves.",
+     "tie": "Online tone spreads too. The study was controversial because users didn’t consent.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "kramer2014"
+     ]
+    },
+    {
+     "id": "t4",
+     "text": "How accurately someone reads another’s feelings depends on both people: how clearly one expresses and how much the other shares the feeling.",
+     "tie": "Reading feelings is a two-way thing. Ask rather than assume.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "zaki2008"
+     ]
+    },
+    {
+     "id": "t5",
+     "text": "Emotional labour is managing feelings at work to meet job expectations. Surface acting, faking the display, links with poorer wellbeing.",
+     "tie": "A cheerful service manner may be part of the job, not their mood.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "emotion",
+      "background"
+     ],
+     "src": [
+      "hulsheger2011",
+      "grandey"
+     ]
+    },
+    {
+     "id": "t6",
+     "text": "People unconsciously copy postures and gestures, and this goes with liking and rapport.",
+     "tie": "Mirroring can signal ease, or just habit.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "body",
+      "rapport"
+     ],
+     "src": [
+      "chartrand1999"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neuro",
+   "title": "Neurodivergence, carefully",
+   "blurb": "Autism, ADHD and differences in feeling and showing.",
+   "items": [
+    {
+     "id": "u1",
+     "text": "Autistic people vary widely. Differences in expression or eye contact are part of how some people communicate, not a lack of feeling.",
+     "tie": "Don’t read a flat face or less eye contact as not caring.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "emotion",
+      "face"
+     ],
+     "src": [
+      "nhs_autism"
+     ]
+    },
+    {
+     "id": "u2",
+     "text": "Alexithymia is more common in autistic people, about half in one meta-analysis, compared with about 5% of non-autistic comparison groups. It is common, not universal.",
+     "tie": "Some autistic people find naming feelings hard. Others don’t.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "kinnaird2019"
+     ]
+    },
+    {
+     "id": "u3",
+     "text": "Difficulty recognising facial expressions was linked with alexithymia rather than autism itself.",
+     "tie": "Don’t assume autism means poor emotion reading.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "emotion"
+     ],
+     "src": [
+      "cook2013"
+     ]
+    },
+    {
+     "id": "u4",
+     "text": "Autistic adults describe camouflaging their natural responses in social situations, which can be exhausting.",
+     "tie": "Looking “fine” may take effort. Don’t assume ease.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "care"
+     ],
+     "src": [
+      "hull2017",
+      "hull2020"
+     ]
+    },
+    {
+     "id": "u5",
+     "text": "Autistic adults may be wrongly judged as deceptive or less credible because of differences in expression.",
+     "tie": "Judge honesty by evidence, never by eye contact or expression.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "deception",
+      "face"
+     ],
+     "src": [
+      "lim2022"
+     ]
+    },
+    {
+     "id": "u6",
+     "text": "Emotion dysregulation is increasingly described as a core feature of ADHD in adults, though it is not part of every diagnosis.",
+     "tie": "Big reactions may reflect how someone is wired, not intent. Stay calm and kind.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "personality"
+     ],
+     "src": [
+      "shaw2023"
+     ]
+    },
+    {
+     "id": "u7",
+     "text": "Neurodivergence is a difference, not an illness to fix or a sign of deception.",
+     "tie": "Ask what helps them, rather than guessing.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care"
+     ],
+     "src": [
+      "nhs_autism"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Reading feelings in others",
+   "blurb": "Face, voice, body, words, baseline and context.",
+   "items": [
+    {
+     "id": "r1",
+     "text": "A large review found that people do smile more when happy and frown more when sad than chance, but the same movement often means something else, and it varies by person, culture and situation.",
+     "tie": "A face is a hint, not a readout.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "emotion"
+     ],
+     "src": [
+      "barrett"
+     ]
+    },
+    {
+     "id": "r2",
+     "text": "A meta-analysis found weak co-occurrence between emotions and their predicted facial expressions (about .13 for full expressions, .23 including partial ones).",
+     "tie": "Don’t treat a frown as proof of anger.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "emotion"
+     ],
+     "src": [
+      "duran2021"
+     ]
+    },
+    {
+     "id": "r3",
+     "text": "People remember the surrounding context more when asked to name the emotion in a face, which suggests the face alone is often not enough.",
+     "tie": "Always ask: what just happened?",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "emotion"
+     ],
+     "src": [
+      "barrett2010"
+     ]
+    },
+    {
+     "id": "r4",
+     "text": "For intense positive and negative moments, body cues distinguished the feelings better than faces.",
+     "tie": "Look at the whole body, not just the face.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "body",
+      "emotion"
+     ],
+     "src": [
+      "aviezer"
+     ]
+    },
+    {
+     "id": "r5",
+     "text": "The body is an important channel for emotional expression, and context shapes how body signals are read.",
+     "tie": "Posture and movement add to the picture.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "body",
+      "emotion"
+     ],
+     "src": [
+      "degelder2015",
+      "degelder2006"
+     ]
+    },
+    {
+     "id": "r6",
+     "text": "Voice carries emotion through pitch, loudness, pace and tone, and listeners recognise some emotions from voice above chance.",
+     "tie": "Listen to how something is said, not only what.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "voice",
+      "emotion"
+     ],
+     "src": [
+      "juslin2003",
+      "banse1996"
+     ]
+    },
+    {
+     "id": "r7",
+     "text": "Face, voice and touch each carry emotional information in partly different ways.",
+     "tie": "Combine channels. One channel can mislead.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "voice"
+     ],
+     "src": [
+      "schirmer2017"
+     ]
+    },
+    {
+     "id": "r8",
+     "text": "People read others’ feelings more accurately from voice alone than from voice plus face in experiments.",
+     "tie": "Sometimes listening without watching helps.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "voice",
+      "emotion"
+     ],
+     "src": [
+      "kraus2017"
+     ]
+    },
+    {
+     "id": "r9",
+     "text": "Emotion recognition from voice is better within one’s own culture, though it works above chance across cultures.",
+     "tie": "Cross-cultural reads are harder. Check more.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "voice",
+      "background"
+     ],
+     "src": [
+      "laukka2021"
+     ]
+    },
+    {
+     "id": "r10",
+     "text": "Words carry feelings too: the feeling words people choose, and what they dwell on.",
+     "tie": "Listen for “I’m gutted” versus “I’m fine”.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "emotion"
+     ],
+     "src": [
+      "pennebaker1997"
+     ]
+    },
+    {
+     "id": "r11",
+     "text": "Compare with the person’s baseline, their normal. A change from normal matters more than any single cue.",
+     "tie": "A quiet person going quieter is different from a quiet person being quiet.",
+     "stream": "main",
+     "strength": "practice",
+     "pc": [
+      "baseline"
+     ],
+     "src": [
+      "ch-baseline"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "r12",
+     "text": "Look for clusters of signs that agree, in context, rather than one gesture.",
+     "tie": "One cue is a guess. Several together are a question worth asking.",
+     "stream": "main",
+     "strength": "practice",
+     "pc": [
+      "clusters",
+      "baseline"
+     ],
+     "src": [
+      "ch-baseline"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "r13",
+     "text": "Display rules are social rules about when to show or hide feelings, and they differ across cultures.",
+     "tie": "A polite smile may be courtesy, not happiness.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "background"
+     ],
+     "src": [
+      "matsumoto"
+     ]
+    },
+    {
+     "id": "r14",
+     "text": "Smiles that reach the eyes can be made on purpose, so they don’t prove what someone feels.",
+     "tie": "A warm smile is lovely and not proof.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face"
+     ],
+     "src": [
+      "krumhuber2009"
+     ]
+    },
+    {
+     "id": "r15",
+     "text": "Facial expressions of emotion are not read the same way in every culture.",
+     "tie": "Don’t apply one culture’s face rules everywhere.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "background"
+     ],
+     "src": [
+      "jack2012",
+      "gendron2014"
+     ]
+    },
+    {
+     "id": "r16",
+     "text": "Cultures with a history of migration from many countries tend to have more readable expressions.",
+     "tie": "Expressiveness can reflect cultural history.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "background"
+     ],
+     "src": [
+      "wood2016"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "Responding warmly",
+   "blurb": "What to say, and how to say it.",
+   "items": [
+    {
+     "id": "k1",
+     "text": "Name what you notice, softly and as a question, rather than telling someone to calm down. Try saying: “Sounds like that was frustrating?”",
+     "tie": "Then pause and let them answer.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "lieberman2007",
+      "all-label-feeling"
+     ]
+    },
+    {
+     "id": "k2",
+     "text": "Skip “It’ll all work out” when someone shares something hard. Try saying: “That’s tough. Do you want to talk about it?”",
+     "tie": "Van Edwards calls brushing past a real worry toxic positivity.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "emotion",
+      "care"
+     ],
+     "src": [
+      "vve-r-toxic-positivity"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "k3",
+     "text": "When someone shows strong feeling, ask follow-up questions before talking about yourself. Try saying: “What happened next?”",
+     "tie": "Vinh Giang suggests three follow-ups on strong emotion.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "emotion"
+     ],
+     "src": [
+      "vg-three-followups"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "k4",
+     "text": "When someone keeps venting, let them finish. Try saying: “What else is on your mind?”",
+     "tie": "Then ask what they think the main problem is.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "vg-m-complainer"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "k5",
+     "text": "Reflect what their day probably felt like. Try saying: “You must be shattered.”",
+     "tie": "Hughes’s sincere reaction statements. Say it, then stop and let them respond.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "ch-reaction"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "k6",
+     "text": "Some people want you to meet their energy; others want you to steady them. Try saying, on a calm day: “When you’re upset, do you want me to match you or calm things down?”",
+     "tie": "Vinh Giang found a very calm reply can frustrate someone who wants to be met.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "vg-m-calm-isnt-universal"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "k7",
+     "text": "Offer presence, not a fix. Try saying: “I’m here if you want to talk.”",
+     "tie": "Sitting with someone in the hard part is often the help.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "care"
+     ],
+     "src": [
+      "vve-r-toxic-positivity"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "k8",
+     "text": "Check your guess. Try saying: “I might be wrong, but you seem a bit flat today. How are you doing?”",
+     "tie": "A guess offered humbly invites correction.",
+     "stream": "main",
+     "strength": "practice",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "all-sincerity"
+     ]
+    },
+    {
+     "id": "k9",
+     "text": "For good news, respond with interest. Try saying: “That’s brilliant. How did it feel when you heard?”",
+     "tie": "Sharing someone’s good feelings builds closeness.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "rapport",
+      "emotion"
+     ],
+     "src": [
+      "zaki2013"
+     ]
+    },
+    {
+     "id": "k10",
+     "text": "If someone seems embarrassed, don’t spotlight it. Try saying: “Happens to all of us. Anyway…”",
+     "tie": "Let them save face.",
+     "stream": "main",
+     "strength": "practice",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "tracy2004"
+     ]
+    },
+    {
+     "id": "k11",
+     "text": "How to say it: slow down, soften your voice, and leave pauses. Don’t rush to fill silence.",
+     "tie": "Pace carries care.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "voice",
+      "rapport"
+     ],
+     "src": [
+      "vg-listening"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "k12",
+     "text": "If low mood, anxiety or withdrawal lasts and affects daily life, it may be worth gently suggesting a GP. If someone is in immediate danger, call 999. Samaritans are free on 116 123.",
+     "tie": "Support, never diagnose.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care"
+     ],
+     "src": [
+      "nhs_dep",
+      "nhs_gad"
+     ],
+     "care": "gp"
+    }
+   ]
+  },
+  {
+   "id": "teachers",
+   "title": "What the three teachers add",
+   "blurb": "Only where they genuinely teach something about feelings.",
+   "items": [
+    {
+     "id": "e1",
+     "text": "Vinh Giang teaches listening for the undercurrent, the feeling under the words, and naming it as a question.",
+     "tie": "“Sounds like that left you feeling a bit unseen?”",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "emotion",
+      "rapport"
+     ],
+     "src": [
+      "vg-undercurrent"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "e2",
+     "text": "Van Edwards and Vinh Giang both use naming feelings to help calm people, and advise against saying “calm down”.",
+     "tie": "Name it gently, then pause.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "emotion"
+     ],
+     "src": [
+      "all-label-feeling"
+     ]
+    },
+    {
+     "id": "e3",
+     "text": "Hughes says the most important people skill is making people feel heard and seen, without judging.",
+     "tie": "Before replying, check: have I shown I heard them?",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "emotion"
+     ],
+     "src": [
+      "ch-heard-seen"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "e4",
+     "text": "Hughes teaches noticing when words, face and voice stop matching, and treating it as a reason to look closer, compared with how they usually are.",
+     "tie": "A mismatch is a question, not proof.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "face",
+      "words"
+     ],
+     "src": [
+      "ch-m-incoherence"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "e5",
+     "text": "Van Edwards teaches listening with an “up face”: brows lifted, eyes open, small sounds like “mm” that show interest.",
+     "tie": "Keep it real. Show interest you actually feel.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "face",
+      "rapport"
+     ],
+     "src": [
+      "vve-r-encouraging-listener"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "e6",
+     "text": "Vanessa says mood comes through in a first hello on the phone, from a small informal test.",
+     "tie": "A small test, not a large study. Don’t fake cheer.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "voice",
+      "emotion"
+     ],
+     "src": [
+      "vve-m-phone-hello-mood"
+     ],
+     "who": "Vanessa Van Edwards"
+    },
+    {
+     "id": "e7",
+     "text": "Hughes teaches moving more slowly than the room to stay composed.",
+     "tie": "Your calm pace can help others settle.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "stress",
+      "body"
+     ],
+     "src": [
+      "ch-move-slower"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "e8",
+     "text": "Vinh Giang teaches that listening is the bigger half of connection.",
+     "tie": "After a conversation, ask: what seemed to matter most to them?",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport"
+     ],
+     "src": [
+      "vg-listening"
+     ],
+     "who": "Vinh Giang"
+    }
+   ]
+  },
+  {
+   "id": "needs",
+   "title": "The six needs, as listening prompts",
+   "blurb": "Hughes’s six needs, applied to feelings. Each is a hunch to test by listening, never a label.",
+   "items": [
+    {
+     "id": "nd1",
+     "text": "Significance: someone sharing an achievement with feeling may want their impact noticed.",
+     "tie": "Notice what they did. “That took real work.”",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "emotion"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "nd2",
+     "text": "Approval: someone who puts themselves down may be asking “Am I doing OK?”",
+     "tie": "Reassure them sincerely. Don’t tease.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "emotion"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "nd3",
+     "text": "Acceptance: someone who talks about “we” and belonging may want to feel included.",
+     "tie": "Include them. Don’t single them out.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "emotion"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "nd4",
+     "text": "Intelligence: someone who explains in detail may want their thinking respected.",
+     "tie": "Ask them to explain more.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "emotion"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "nd5",
+     "text": "Hardship: someone telling a run of bad-luck stories may want someone to see how hard it has been.",
+     "tie": "Acknowledge it, then pause. Don’t say “look on the bright side”.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "emotion"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "nd6",
+     "text": "Strength: someone who bristles when challenged may want their strength respected.",
+     "tie": "Show calm respect and give them options.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "emotion"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "What may have shaped how someone feels and shows feelings: genes, home, early bonds, siblings, childhood, school, friends, culture and class, the era they grew up in, life events, work, life stage, family patterns, gender expectations and neurodivergence. Each angle is a hypothesis to listen for, never a label.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Family history and genetics. Temperament and emotional reactivity are partly inherited.",
+     "read": "A hypothesis to listen for: some people may be built to feel things more strongly. Never assume what someone inherited.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bf1",
+       "text": "Personality traits, including neuroticism, the tendency to feel negative emotions, are moderately heritable, roughly 40 to 60% in biometric studies.",
+       "tie": "Emotional style is partly built in, and never wholly.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality",
+        "background"
+       ],
+       "src": [
+        "vukasovic"
+       ]
+      },
+      {
+       "id": "bf2",
+       "text": "Sensory processing sensitivity is described as a common, partly heritable trait.",
+       "tie": "Sensitivity may run in families. Ask, don’t assume.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "personality",
+        "background"
+       ],
+       "src": [
+        "greven2019"
+       ]
+      },
+      {
+       "id": "bf3",
+       "text": "Across twin studies, almost every trait shows some genetic influence, averaging about 49%, and none is fully inherited.",
+       "tie": "Genes set tendencies, not destinies.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "plomin2016"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "Parents and home. How parents respond to feelings teaches children what to do with them.",
+     "read": "A hypothesis to listen for: how someone shows or hides feelings may echo home. A possibility, not a fact about their parents.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "bh1",
+       "text": "Parents’ reactions to children’s emotions, such as comforting, dismissing or punishing, shape children’s emotional expression and regulation.",
+       "tie": "Someone who hides feelings may have learned that feelings weren’t welcome.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "eisenberg",
+        "morris2007"
+       ]
+      },
+      {
+       "id": "bh2",
+       "text": "Parents who see children’s emotions as chances to connect, rather than problems, tend to coach feelings: naming them and helping.",
+       "tie": "Some people grew up with feelings named out loud; others didn’t.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "gottman1996"
+       ]
+      },
+      {
+       "id": "bh3",
+       "text": "Parents’ own emotions and how they regulate them shape how they respond to their children’s feelings.",
+       "tie": "Family emotional climate is passed on through everyday moments.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "hajal2020",
+        "eisenberg2020"
+       ]
+      },
+      {
+       "id": "bh4",
+       "text": "When parents’ warmth depends on the child meeting conditions, children report emotional costs.",
+       "tie": "Don’t judge someone’s parents from how they handle feelings.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "assor"
+       ]
+      },
+      {
+       "id": "bh5",
+       "text": "Mothers responded differently to infant boys’ and girls’ expressions even in the first months, an early start to learning display rules.",
+       "tie": "Expectations about showing feelings can start very early.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "malatesta1982"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "Attachment and early caregiving. Early bonds relate to how people manage feelings later.",
+     "read": "A hypothesis to listen for: comfort with closeness varies and can change. Don’t guess attachment style from a reaction.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "ba1",
+       "text": "Attachment orientations, shaped by how available close others were, relate to different ways of regulating emotions.",
+       "tie": "Some people seek closeness when upset; others pull back. Both can be coping.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "rapport"
+       ],
+       "src": [
+        "mikulincer2019"
+       ]
+      },
+      {
+       "id": "ba2",
+       "text": "Attachment is moderately stable from infancy to adulthood, but it can change.",
+       "tie": "People can grow more comfortable with closeness.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport",
+        "background"
+       ],
+       "src": [
+        "fraley"
+       ]
+      },
+      {
+       "id": "ba3",
+       "text": "Holding a close partner’s hand reduced threat responses in a lab study.",
+       "tie": "Support from someone trusted calms the body.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "stress",
+        "rapport"
+       ],
+       "src": [
+        "coan2006"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "Birth order and siblings.",
+     "read": "A hypothesis to listen for: none from birth order. Each sibling is their own person.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "bs1",
+       "text": "Birth order shows no meaningful effect on Big Five personality, including neuroticism, in large samples.",
+       "tie": "Skip “eldest child” theories about feelings.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality",
+        "background"
+       ],
+       "src": [
+        "rohrer"
+       ]
+      },
+      {
+       "id": "bs2",
+       "text": "Siblings differ largely because of experiences unique to each child.",
+       "tie": "Brothers and sisters can handle feelings very differently.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality",
+        "background"
+       ],
+       "src": [
+        "plomin1987"
+       ]
+      },
+      {
+       "id": "bs3",
+       "text": "In one small 2026 study of 167 children aged 5 to 6, birth order did not predict how children’s understanding of emotions developed over a year. The authors note the study may have been too small to detect an effect.",
+       "tie": "Evidence on birth order and feelings is thin.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "birthorder2026"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Childhood development. Children learn to recognise, name and manage feelings over years.",
+     "read": "A hypothesis to listen for: feeling skills develop and can keep growing in adulthood.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bc1",
+       "text": "Emotion differentiation falls from childhood into adolescence and rises again into adulthood.",
+       "tie": "Teenagers may feel intensely and still find feelings hard to separate.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "nook2018"
+       ]
+      },
+      {
+       "id": "bc2",
+       "text": "Children may build emotion concepts partly by hearing the same emotion word used across different situations.",
+       "tie": "Feeling words are learned from the people around a child.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "words",
+        "background"
+       ],
+       "src": [
+        "hoemann2019"
+       ]
+      },
+      {
+       "id": "bc3",
+       "text": "In childhood and adolescence, some coping and regulation strategies link with fewer problems and others with more, with modest effects.",
+       "tie": "Coping habits can start young and can change.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "compasst2017"
+       ]
+      },
+      {
+       "id": "bc4",
+       "text": "Infants show distress when a caregiver suddenly goes blank and unresponsive, the “still-face” effect.",
+       "tie": "Babies already read faces for connection.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "face",
+        "background"
+       ],
+       "src": [
+        "tronick1978"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "Schooling and teachers.",
+     "read": "A hypothesis to listen for: school may have taught someone how feelings are handled, kindly or not.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bsc1",
+       "text": "School programmes that teach social and emotional skills improved students’ skills, behaviour and academic performance across 213 studies.",
+       "tie": "Some people learned feeling words and skills at school.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "durlak2011"
+       ]
+      },
+      {
+       "id": "bsc2",
+       "text": "Emotional support and expectations from teachers, parents and peers all predict teenagers’ competence at school.",
+       "tie": "Teachers shape emotional development alongside parents.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "wentzel2016"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Early friendships, peers and bullying.",
+     "read": "A hypothesis to listen for: friends, and unkind peers, may shape how someone handles feelings.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bp1",
+       "text": "In teenage girls, how friends responded to their feelings, as well as mothers, related to later emotional adjustment.",
+       "tie": "Friends teach feeling habits too.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "miller2020"
+       ]
+      },
+      {
+       "id": "bp2",
+       "text": "In adults looking back, involvement in school bullying, as victim, bully or bystander, was linked with emotion-regulation difficulties.",
+       "tie": "A retrospective link. Never guess that someone was bullied.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "camodeca2022"
+       ]
+      },
+      {
+       "id": "bp3",
+       "text": "One influential theory argues peers are the main environmental shapers of personality outside the genes. It is debated.",
+       "tie": "Friends matter, alongside family.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "personality",
+        "background"
+       ],
+       "src": [
+        "harris1995"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Culture, class and region.",
+     "read": "A hypothesis to listen for: how openly someone shows feelings may reflect culture and upbringing.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bcu1",
+       "text": "Cultures differ in whether emotions are seen as helpful or harmful, which shapes how people regulate them.",
+       "tie": "Holding feelings in may be a cultural value, not coldness.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "ford2015"
+       ]
+      },
+      {
+       "id": "bcu2",
+       "text": "The social costs of suppressing expression were smaller for people with more Asian cultural values than for Western-European Americans.",
+       "tie": "Suppression isn’t equally costly everywhere.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "butler2007"
+       ]
+      },
+      {
+       "id": "bcu3",
+       "text": "Across 23 countries, cultures that emphasised social order tended to report more suppression.",
+       "tie": "Expression norms vary by country.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "matsumoto2008b"
+       ]
+      },
+      {
+       "id": "bcu4",
+       "text": "Display rules about showing emotion differ across cultures.",
+       "tie": "A smile or a still face may follow local rules.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "face",
+        "background"
+       ],
+       "src": [
+        "matsumoto"
+       ]
+      },
+      {
+       "id": "bcu5",
+       "text": "Cultures differ in independent and interdependent views of the self, which shapes which emotions are valued.",
+       "tie": "Feelings about the group can matter as much as feelings about the self.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "markus"
+       ]
+      },
+      {
+       "id": "bcu6",
+       "text": "Reappraisal was linked with less depression more strongly for people from lower than higher socioeconomic backgrounds.",
+       "tie": "Coping skills can matter differently depending on circumstances.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "troy2017"
+       ]
+      },
+      {
+       "id": "bcu7",
+       "text": "Asian American and Malaysian students scored higher on alexithymia than European American students, and parental emotion socialisation helped explain cultural and gender differences.",
+       "tie": "Talking about feelings is shaped by culture and home. Don’t stereotype.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "le2002"
+       ]
+      },
+      {
+       "id": "bcu8",
+       "text": "Middle-class and working-class families tend to raise children differently, both with care.",
+       "tie": "Class shapes upbringing, not worth.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "lareau2002"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "The era they grew up in.",
+     "read": "A hypothesis to listen for: attitudes to showing feelings have changed across generations.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "be1",
+       "text": "Anxiety and neuroticism rose across US birth cohorts from the 1950s to the 1990s.",
+       "tie": "Era shapes averages, not individuals.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "stress"
+       ],
+       "src": [
+        "twenge2000"
+       ]
+      },
+      {
+       "id": "be2",
+       "text": "Mood disorder indicators rose among US adolescents and young adults in the 2010s.",
+       "tie": "Younger people today may talk about mental health more openly. Don’t assume why.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "twenge2019"
+       ]
+      },
+      {
+       "id": "be3",
+       "text": "Depression and anxiety rose worldwide during the COVID-19 pandemic.",
+       "tie": "The pandemic years shaped many people’s feelings.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care",
+        "background"
+       ],
+       "src": [
+        "santomauro2021"
+       ]
+      },
+      {
+       "id": "be4",
+       "text": "Norms like “boys don’t cry” link with men being less willing to seek help.",
+       "tie": "An older man may have grown up with little permission to show feelings.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "vogeldl2011",
+        "addis2003"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Big life events and ACEs (with care).",
+     "read": "A hypothesis to listen for: hardship may be part of someone’s story, and so may resilience. Never guess.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bl1",
+       "text": "Adverse childhood experiences predicted more interpersonal difficulties in adulthood, partly through emotion dysregulation.",
+       "tie": "Never infer someone’s history from their reactions.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "care",
+        "background"
+       ],
+       "src": [
+        "eder2018"
+       ]
+      },
+      {
+       "id": "bl2",
+       "text": "Childhood trauma is linked with later mood and anxiety difficulties.",
+       "tie": "If someone is struggling, it may be worth suggesting a GP.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "care"
+       ],
+       "src": [
+        "heim2001"
+       ],
+       "care": "gp"
+      },
+      {
+       "id": "bl3",
+       "text": "Most people show resilience after loss or trauma.",
+       "tie": "Don’t assume damage.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "care",
+        "background"
+       ],
+       "src": [
+        "bonanno2004"
+       ]
+      },
+      {
+       "id": "bl4",
+       "text": "Grief can be intense and comes in waves. A small number of people develop prolonged grief.",
+       "tie": "Let grieving people set the pace. Lasting difficulty is worth suggesting a GP.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "care",
+        "emotion"
+       ],
+       "src": [
+        "ewald2021"
+       ],
+       "care": "gp"
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Work and occupation.",
+     "read": "A hypothesis to listen for: a composed manner may be a work skill, not their private feeling.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bw1",
+       "text": "Emotional labour means managing feelings to meet the expectations of a job.",
+       "tie": "A service smile can be professional, not personal.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "grandey"
+       ]
+      },
+      {
+       "id": "bw2",
+       "text": "Surface acting, faking the outward display, links with poorer wellbeing; deep acting links less with harm.",
+       "tie": "People in caring or service jobs may carry hidden strain.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "emotion",
+        "care"
+       ],
+       "src": [
+        "hulsheger2011"
+       ]
+      },
+      {
+       "id": "bw3",
+       "text": "Taking on adult roles like work links with rising emotional stability.",
+       "tie": "Work can steady people.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "personality",
+        "background"
+       ],
+       "src": [
+        "bleidorn2013"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "Current life stage and stressors.",
+     "read": "A hypothesis to listen for: feelings change with age and life stage.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bst1",
+       "text": "Older adults tend to experience fewer negative emotions and focus more on positive information.",
+       "tie": "An older person may steer talk toward the positive on purpose.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "mather2005",
+        "carstensen"
+       ]
+      },
+      {
+       "id": "bst2",
+       "text": "On average, people become more emotionally stable with age.",
+       "tie": "Someone may be calmer than they once were.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "roberts2006"
+       ]
+      },
+      {
+       "id": "bst3",
+       "text": "Retirement is an emotional transition that couples manage together, through talking and through handling feelings alone.",
+       "tie": "Life transitions stir feelings. Ask how it’s going.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "ewertdal2021"
+       ]
+      },
+      {
+       "id": "bst4",
+       "text": "Life events are linked with small personality changes.",
+       "tie": "People change.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "bleidorn2018"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Passing patterns down the generations.",
+     "read": "A hypothesis to listen for: ways of handling feelings can echo across generations, and often don’t.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bi1",
+       "text": "Mothers’ emotion regulation related to their children’s emotion regulation, partly through the emotional climate at home.",
+       "tie": "Feeling habits can pass down, partly.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "trindade2019"
+       ]
+      },
+      {
+       "id": "bi2",
+       "text": "Attachment passes between generations moderately; much of the link is unexplained.",
+       "tie": "Patterns echo, partly.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "rapport",
+        "background"
+       ],
+       "src": [
+        "verhage2016"
+       ]
+      },
+      {
+       "id": "bi3",
+       "text": "Parenting styles pass from one generation to the next only modestly.",
+       "tie": "Many people handle feelings differently from their parents.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "geeraerts2025"
+       ]
+      },
+      {
+       "id": "bi4",
+       "text": "Evidence that trauma passes across generations through epigenetic changes in humans is limited and contested.",
+       "tie": "Hold “inherited trauma” claims lightly.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "care",
+        "background"
+       ],
+       "src": [
+        "horsthemke2018",
+        "zhou2023"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "Resilience and protective factors.",
+     "read": "A hypothesis to listen for: steadiness often reflects support, skills and practice.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "br1",
+       "text": "Resilience comes mostly from ordinary resources: caring relationships, skills and support.",
+       "tie": "A steady person may have had support, or built it.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "masten"
+       ]
+      },
+      {
+       "id": "br2",
+       "text": "Self-compassion, treating yourself kindly in hard moments, links with better mental health.",
+       "tie": "Kindness toward oneself helps people recover.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "care",
+        "emotion"
+       ],
+       "src": [
+        "neff2023",
+        "macbeth2012"
+       ]
+      },
+      {
+       "id": "br3",
+       "text": "Matching regulation strategies to the situation, regulatory flexibility, supports coping.",
+       "tie": "Flexibility beats any single “right” way to cope.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion"
+       ],
+       "src": [
+        "bonanno2013"
+       ]
+      },
+      {
+       "id": "br4",
+       "text": "Supportive settings bring more benefit to sensitive people.",
+       "tie": "Warmth helps most where someone feels things deeply.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion"
+       ],
+       "src": [
+        "greven2019"
+       ]
+      },
+      {
+       "id": "br5",
+       "text": "Adopted children show strong catch-up after leaving deprivation.",
+       "tie": "Early hardship doesn’t fix the future.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background"
+       ],
+       "src": [
+        "vanij2006"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-gender",
+     "blurb": "Gender and expectations about feelings",
+     "read": "A hypothesis to listen for: expectations about who may show which feelings differ, and they are averages, not rules.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bge1",
+       "text": "In children, gender differences in emotion expression are small on average and depend on age and context: girls show slightly more positive and internalising emotions, boys slightly more externalising ones.",
+       "tie": "Don’t read feelings through gender stereotypes.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "emotion",
+        "background"
+       ],
+       "src": [
+        "chaplin2013"
+       ]
+      },
+      {
+       "id": "bge2",
+       "text": "Men often seek help less, shaped by ideas about masculinity.",
+       "tie": "A man who says “fine” may still want to be asked.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "care",
+        "background"
+       ],
+       "src": [
+        "addis2003"
+       ]
+      },
+      {
+       "id": "bge3",
+       "text": "Men scored in the alexithymia range more often than women in a Finnish population sample.",
+       "tie": "Difficulty naming feelings is not only a “male” thing.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "emotion"
+       ],
+       "src": [
+        "salminen1999"
+       ]
+      }
+     ],
+     "title": "Gender and expectations about feelings",
+     "short": "Gender"
+    },
+    {
+     "id": "bg-neuro",
+     "blurb": "Neurodivergence and feeling differently",
+     "read": "A hypothesis to listen for: some people experience or show feelings differently because of autism, ADHD or sensory differences. Ask what helps.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "bn1",
+       "text": "Alexithymia is common, not universal, among autistic people.",
+       "tie": "Some autistic people find naming feelings hard; many don’t.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion"
+       ],
+       "src": [
+        "kinnaird2019"
+       ]
+      },
+      {
+       "id": "bn2",
+       "text": "Camouflaging natural responses is reported by many autistic adults and can be exhausting.",
+       "tie": "A calm surface may hide effort.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion",
+        "care"
+       ],
+       "src": [
+        "hull2017"
+       ]
+      },
+      {
+       "id": "bn3",
+       "text": "Emotion dysregulation is increasingly described as a core feature of adult ADHD.",
+       "tie": "Strong reactions may be part of how someone is wired.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "emotion"
+       ],
+       "src": [
+        "shaw2023"
+       ]
+      },
+      {
+       "id": "bn4",
+       "text": "Sensory sensitivity overlaps with, but is not the same as, clinical sensory differences.",
+       "tie": "Don’t diagnose from sensitivity.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "personality"
+       ],
+       "src": [
+        "greven2019"
+       ]
+      }
+     ],
+     "title": "Neurodivergence and feeling differently",
+     "short": "Neurodivergence"
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-r-stress-emotion",
+   "label": "Research · Stress & emotion",
+   "what": "Stress signs, naming feelings to calm them, and suppression versus reappraisal. Tap to open it. That page has a “See also: Research · Feelings” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "stress-emotion"
+   },
+   "anchor": "#tab-r-stress-emotion .rs-head"
+  },
+  {
+   "id": "x-r-face-eyes",
+   "label": "Research · Face & eyes",
+   "what": "Smiles, gaze and why a face alone doesn’t reveal an emotion. Tap to open it. That page has a “See also: Research · Feelings” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "face-eyes"
+   },
+   "anchor": "#tab-r-face-eyes .rs-head"
+  },
+  {
+   "id": "x-r-voice",
+   "label": "Research · Voice",
+   "what": "Voice, tone and accent, including hearing emotion in the voice. Tap to open it. That page has a “See also: Research · Feelings” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "voice"
+   },
+   "anchor": "#tab-r-voice .rs-head"
+  },
+  {
+   "id": "x-r-prosody",
+   "label": "Research · How to say it",
+   "what": "Pitch, melody, pace and pauses: how to say a caring line. Tap to open it. That page has a “See also: Research · Feelings” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "prosody"
+   },
+   "anchor": "#tab-r-prosody .rs-head"
+  },
+  {
+   "id": "x-r-words",
+   "label": "Research · Words",
+   "what": "Pronouns, words and language style, including feeling words. Tap to open it. That page has a “See also: Research · Feelings” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "words"
+   },
+   "anchor": "#tab-r-words .rs-head"
+  },
+  {
+   "id": "x-r-baseline",
+   "label": "Research · Baseline",
+   "what": "Reading change from someone’s normal, and clusters in context. Tap to open it. That page has a “See also: Research · Feelings” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "baseline"
+   },
+   "anchor": "#tab-r-baseline .rs-head"
+  },
+  {
+   "id": "x-r-personality",
+   "label": "Research · Personality",
+   "what": "Personality, values and decision style, including sensitivity and reactivity. Tap to open it. That page has a “See also: Research · Feelings” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "personality"
+   },
+   "anchor": "#tab-r-personality .rs-head"
+  },
+  {
+   "id": "x-r-rapport",
+   "label": "Research · Rapport",
+   "what": "Listening, follow-up questions and responding to what people share. Tap to open it. That page has a “See also: Research · Feelings” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "rapport"
+   },
+   "anchor": "#tab-r-rapport .rs-head"
+  },
+  {
+   "id": "x-r-conflict",
+   "label": "Research · Conflict",
+   "what": "Defensiveness and calming things down when feelings run high. Tap to open it. That page has a “See also: Research · Feelings” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "conflict"
+   },
+   "anchor": "#tab-r-conflict .rs-head"
+  },
+  {
+   "id": "x-r-wellbeing",
+   "label": "Research · Wellbeing & care",
+   "what": "Care signs, loneliness and when to gently suggest a GP. Tap to open it. That page has a “See also: Research · Feelings” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "wellbeing"
+   },
+   "anchor": "#tab-r-wellbeing .rs-head"
+  },
+  {
+   "id": "x-r-parents",
+   "label": "Research · Parents",
+   "what": "How emotion habits are learned at home and passed down. Tap to open it. That page has a “See also: Research · Feelings” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "parents"
+   },
+   "anchor": "#tab-r-parents .rs-head"
+  },
+  {
+   "id": "x-r-body-movement",
+   "label": "Research · Body & movement",
+   "what": "Posture, hands and movement as part of reading feelings. Tap to open it. That page has a “See also: Research · Feelings” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "body-movement"
+   },
+   "anchor": "#tab-r-body-movement .rs-head"
+  },
+  {
+   "id": "x-watch",
+   "label": "Watch · Appearance & movement",
+   "what": "2 new evidence cards: no single face reveals a feeling, and people differ in how they feel and show it.",
+   "mode": "content",
+   "go": {
+    "tab": "watch",
+    "ap": "feeling"
+   }
+  },
+  {
+   "id": "x-fw",
+   "label": "Listening framework · Mood",
+   "what": "1 new evidence card: read feelings from changes, clusters and context, then check kindly.",
+   "mode": "content",
+   "go": {
+    "href": "framework.html?q=feelings#fwLibBar"
+   }
+  },
+  {
+   "id": "x-play",
+   "label": "Play · Watch & listen",
+   "what": "Practise on short clips of real people: notice words, voice and body, and compare with how they started.",
+   "mode": "link",
+   "go": {
+    "tab": "play"
+   }
+  },
+  {
+   "id": "x-profile",
+   "label": "Profile · six-minute read",
+   "what": "Hughes only, so a “See also” link next to the read steps.",
+   "mode": "link",
+   "go": {
+    "tab": "profile"
+   },
+   "anchor": "#tab-profile .howto"
+  },
+  {
+   "id": "x-body",
+   "label": "Body · cues",
+   "what": "Hughes only, so a “See also” link under the cue caveat.",
+   "mode": "link",
+   "go": {
+    "tab": "cues"
+   },
+   "anchor": "#tab-cues .caveat"
+  },
+  {
+   "id": "x-ask",
+   "label": "Generator · Blend Ask",
+   "what": "Teachers only, so a “See also” link. Teacher notes used here open from the source list.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "blend"
+   },
+   "anchor": "#blendPane .lede"
+  },
+  {
+   "id": "x-people",
+   "label": "People categories",
+   "what": "Points tagged mainly Emotion, Stress, Rapport, Face & expressions, Voice & tone and Wellbeing & care.",
+   "mode": "content",
+   "go": {
+    "scroll": "rs-pc"
+   }
+  },
+  {
+   "id": "x-peopletab",
+   "label": "People · saved people",
+   "what": "A “See also” link: note feelings only as someone shows or tells them, never as a label.",
+   "mode": "link",
+   "go": {
+    "tab": "people"
+   },
+   "anchor": "#tab-people .caveat"
+  }
+ ],
+ "gaps": [
+  "Scientists still disagree on what emotions are. This page presents the main views side by side rather than picking a winner.",
+  "I found no reliable rule for how long each emotion lasts. Durations vary by person, emotion and situation.",
+  "Evidence on birth order and feelings is thin: one small 2026 study found no effect, and large studies find no meaningful birth-order effect on personality.",
+  "Human evidence that emotional patterns pass across generations through epigenetic changes is limited and contested.",
+  "Alexithymia prevalence figures come from Finland and Germany and depend on the questionnaire cut-off, so they are guides.",
+  "The social media contagion experiment was controversial because users were not told. Its effects were small.",
+  "Research on neurodivergence and feelings is growing and mixed. Autistic people and people with ADHD vary widely.",
+  "Some sources were read through their abstracts, including the self-conscious emotions model and the affect intensity review.",
+  "The three teachers talk about responding to feelings, not about emotion science. The science here is not attributed to them."
+ ],
+ "sources": {
+  "birthorder2026": {
+   "t": "Chichinina & Almazova 2026: Birth order and screen time as predictors of emotion comprehension development in 5- to 7-year-old boys and girls (Psychology in Russia)",
+   "u": "https://doi.org/10.11621/pir.2026.0204",
+   "kind": "study"
+  },
+  "vogeldl2011": {
+   "t": "Vogel et al. 2011: “Boys don’t cry”, masculine norms, self-stigma and help-seeking attitudes in men from diverse backgrounds (J Counseling Psychology)",
+   "u": "https://doi.org/10.1037/a0023688",
+   "kind": "study"
+  },
+  "russell2003": {
+   "t": "Russell 2003: Core affect and the psychological construction of emotion (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295x.110.1.145",
+   "kind": "review"
+  },
+  "yik2011": {
+   "t": "Yik, Russell & Steiger 2011: A 12-point circumplex structure of core affect (Emotion)",
+   "u": "https://doi.org/10.1037/a0023980",
+   "kind": "study"
+  },
+  "dottone2026": {
+   "t": "D’Ottone et al. 2026: Emotional reactions to real-world events predict shifts in longer term affective states (Emotion)",
+   "u": "https://doi.org/10.1037/emo0001721",
+   "kind": "study"
+  },
+  "ekman1992": {
+   "t": "Ekman 1992: An argument for basic emotions (Cognition and Emotion)",
+   "u": "https://doi.org/10.1080/02699939208411068",
+   "kind": "review"
+  },
+  "ekman1992b": {
+   "t": "Ekman 1992: Are there basic emotions? (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295x.99.3.550",
+   "kind": "review"
+  },
+  "moors2013": {
+   "t": "Moors et al. 2013: Appraisal theories of emotion, state of the art and future development (Emotion Review)",
+   "u": "https://doi.org/10.1177/1754073912468165",
+   "kind": "review"
+  },
+  "barrett2017": {
+   "t": "Barrett 2017: The theory of constructed emotion, an active inference account of interoception and categorization (SCAN)",
+   "u": "https://doi.org/10.1093/scan/nsx060",
+   "kind": "review"
+  },
+  "cowen2023": {
+   "t": "Cowen & Keltner 2023: Semantic space theory, data-driven insights into basic emotions (Current Directions in Psychological Science)",
+   "u": "https://doi.org/10.1177/09637214221150511",
+   "kind": "review"
+  },
+  "tracy2004": {
+   "t": "Tracy & Robins 2004: Putting the self into self-conscious emotions, a theoretical model (Psychological Inquiry)",
+   "u": "https://doi.org/10.1207/s15327965pli1502_01",
+   "kind": "review"
+  },
+  "kim2011": {
+   "t": "Kim, Thibodeau & Jorgensen 2011: Shame, guilt and depressive symptoms, a meta-analytic review (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/a0021466",
+   "kind": "review"
+  },
+  "holbrook2014": {
+   "t": "Holbrook, Piazza & Fessler 2014: Conceptual and empirical challenges to the “authentic” versus “hubristic” model of pride (Emotion)",
+   "u": "https://doi.org/10.1037/a0031711",
+   "kind": "study"
+  },
+  "parrott1993": {
+   "t": "Parrott & Smith 1993: Distinguishing the experiences of envy and jealousy (JPSP)",
+   "u": "https://doi.org/10.1037//0022-3514.64.6.906",
+   "kind": "study"
+  },
+  "vanderven2009": {
+   "t": "van de Ven, Zeelenberg & Pieters 2009: Leveling up and down, the experiences of benign and malicious envy (Emotion)",
+   "u": "https://doi.org/10.1037/a0015669",
+   "kind": "study"
+  },
+  "wood2010": {
+   "t": "Wood, Froh & Geraghty 2010: Gratitude and well-being, a review and theoretical integration (Clinical Psychology Review)",
+   "u": "https://doi.org/10.1016/j.cpr.2010.03.005",
+   "kind": "review"
+  },
+  "keltner2003": {
+   "t": "Keltner & Haidt 2003: Approaching awe, a moral, spiritual and aesthetic emotion (Cognition and Emotion)",
+   "u": "https://doi.org/10.1080/02699930302297",
+   "kind": "review"
+  },
+  "wildschut2006": {
+   "t": "Wildschut et al. 2006: Nostalgia, content, triggers, functions (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.91.5.975",
+   "kind": "study"
+  },
+  "hepper2024": {
+   "t": "Hepper et al. 2024: Pancultural nostalgia in action, prevalence, triggers and functions across cultures (JEP: General)",
+   "u": "https://doi.org/10.1037/xge0001521",
+   "kind": "study"
+  },
+  "bench2013": {
+   "t": "Bench & Lench 2013: On the function of boredom (Behavioral Sciences)",
+   "u": "https://doi.org/10.3390/bs3030459",
+   "kind": "review"
+  },
+  "westgate2018": {
+   "t": "Westgate & Wilson 2018: Boring thoughts and bored minds, the MAC model of boredom (Psychological Review)",
+   "u": "https://doi.org/10.1037/rev0000097",
+   "kind": "review"
+  },
+  "zickfeld2019": {
+   "t": "Zickfeld et al. 2019: Kama muta, the experience often labelled “being moved”, across 19 nations and 15 languages (Emotion)",
+   "u": "https://doi.org/10.1037/emo0000450",
+   "kind": "study"
+  },
+  "fredrickson2001": {
+   "t": "Fredrickson 2001: The role of positive emotions in positive psychology, the broaden-and-build theory (American Psychologist)",
+   "u": "https://doi.org/10.1037//0003-066x.56.3.218",
+   "kind": "review"
+  },
+  "larsen2011": {
+   "t": "Larsen & McGraw 2011: Further evidence for mixed emotions (JPSP)",
+   "u": "https://doi.org/10.1037/a0021846",
+   "kind": "study"
+  },
+  "charles2017": {
+   "t": "Charles, Piazza & Urban 2017: Mixed emotions across adulthood, when, where and why? (Current Opinion in Behavioral Sciences)",
+   "u": "https://doi.org/10.1016/j.cobeha.2017.05.007",
+   "kind": "review"
+  },
+  "jackson2019": {
+   "t": "Jackson et al. 2019: Emotion semantics show both cultural variation and universal structure (Science)",
+   "u": "https://doi.org/10.1126/science.aaw8160",
+   "kind": "study"
+  },
+  "gendron2012": {
+   "t": "Gendron et al. 2012: Emotion words shape emotion percepts (Emotion)",
+   "u": "https://doi.org/10.1037/a0026007",
+   "kind": "study"
+  },
+  "larsen1987": {
+   "t": "Larsen & Diener 1987: Affect intensity as an individual difference characteristic, a review (J Research in Personality)",
+   "u": "https://doi.org/10.1016/0092-6566(87)90023-7",
+   "kind": "review"
+  },
+  "nguyen2026": {
+   "t": "Nguyen et al. 2026: Individual differences in emotional reactivity, a multidimensional systematic review across the Big Five (PLoS ONE)",
+   "u": "https://doi.org/10.1371/journal.pone.0357470",
+   "kind": "review"
+  },
+  "aron1997s": {
+   "t": "Aron & Aron 1997: Sensory-processing sensitivity and its relation to introversion and emotionality (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.73.2.345",
+   "kind": "study"
+  },
+  "aron2012": {
+   "t": "Aron, Aron & Jagiellowicz 2012: Sensory processing sensitivity, a review in the light of the evolution of biological responsivity (PSPR)",
+   "u": "https://doi.org/10.1177/1088868311434213",
+   "kind": "review"
+  },
+  "greven2019": {
+   "t": "Greven et al. 2019: Sensory processing sensitivity in the context of environmental sensitivity, a critical review (Neuroscience & Biobehavioral Reviews)",
+   "u": "https://doi.org/10.1016/j.neubiorev.2019.01.009",
+   "kind": "review"
+  },
+  "barrett2001": {
+   "t": "Barrett et al. 2001: Knowing what you’re feeling and knowing what to do about it, emotion differentiation and emotion regulation (Cognition and Emotion)",
+   "u": "https://doi.org/10.1080/02699930143000239",
+   "kind": "study"
+  },
+  "kalokerinos2019": {
+   "t": "Kalokerinos et al. 2019: Differentiate to regulate, low negative emotion differentiation and emotion-regulation strategies (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797619838763",
+   "kind": "study"
+  },
+  "nook2018": {
+   "t": "Nook et al. 2018: The nonlinear development of emotion differentiation, granular emotional experience is low in adolescence (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797618773357",
+   "kind": "study"
+  },
+  "hoemann2019": {
+   "t": "Hoemann, Xu & Barrett 2019: Emotion words, emotion concepts and emotional development in children (Developmental Psychology)",
+   "u": "https://doi.org/10.1037/dev0000686",
+   "kind": "review"
+  },
+  "salminen1999": {
+   "t": "Salminen et al. 1999: Prevalence of alexithymia and its association with sociodemographic variables in the general population of Finland (J Psychosomatic Research)",
+   "u": "https://doi.org/10.1016/s0022-3999(98)00053-1",
+   "kind": "study"
+  },
+  "franz2008": {
+   "t": "Franz et al. 2008: Alexithymia in the German general population (Social Psychiatry and Psychiatric Epidemiology)",
+   "u": "https://doi.org/10.1007/s00127-007-0265-1",
+   "kind": "study"
+  },
+  "brewer2016": {
+   "t": "Brewer, Cook & Bird 2016: Alexithymia, a general deficit of interoception (Royal Society Open Science)",
+   "u": "https://doi.org/10.1098/rsos.150664",
+   "kind": "study"
+  },
+  "critchley2017": {
+   "t": "Critchley & Garfinkel 2017: Interoception and emotion (Current Opinion in Psychology)",
+   "u": "https://doi.org/10.1016/j.copsyc.2017.04.020",
+   "kind": "review"
+  },
+  "webb2012": {
+   "t": "Webb, Miles & Sheeran 2012: Dealing with feeling, a meta-analysis of the effectiveness of emotion regulation strategies (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/a0027600",
+   "kind": "review"
+  },
+  "bonanno2013": {
+   "t": "Bonanno & Burton 2013: Regulatory flexibility, an individual differences perspective on coping and emotion regulation (Perspectives on Psychological Science)",
+   "u": "https://doi.org/10.1177/1745691613504116",
+   "kind": "review"
+  },
+  "hull2017": {
+   "t": "Hull et al. 2017: “Putting on my best normal”, social camouflaging in adults with autism spectrum conditions (J Autism and Developmental Disorders)",
+   "u": "https://doi.org/10.1007/s10803-017-3166-5",
+   "kind": "study"
+  },
+  "hull2020": {
+   "t": "Hull et al. 2020: Gender differences in self-reported camouflaging in autistic and non-autistic adults (Autism)",
+   "u": "https://doi.org/10.1177/1362361319864804",
+   "kind": "study"
+  },
+  "kinnaird2019": {
+   "t": "Kinnaird, Stewart & Tchanturia 2019: Investigating alexithymia in autism, a systematic review and meta-analysis (European Psychiatry)",
+   "u": "https://doi.org/10.1016/j.eurpsy.2018.09.004",
+   "kind": "review"
+  },
+  "cook2013": {
+   "t": "Cook et al. 2013: Alexithymia, not autism, predicts poor recognition of emotional facial expressions (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797612463582",
+   "kind": "study"
+  },
+  "shaw2023": {
+   "t": "Soler-Gutiérrez, Pérez-González & Mayas 2023: Evidence of emotion dysregulation as a core symptom of adult ADHD, a systematic review (PLoS ONE)",
+   "u": "https://doi.org/10.1371/journal.pone.0280131",
+   "kind": "review"
+  },
+  "hatfield1993": {
+   "t": "Hatfield, Cacioppo & Rapson 1993: Emotional contagion (Current Directions in Psychological Science)",
+   "u": "https://doi.org/10.1111/1467-8721.ep10770953",
+   "kind": "review"
+  },
+  "kramer2014": {
+   "t": "Kramer, Guillory & Hancock 2014: Experimental evidence of massive-scale emotional contagion through social networks (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1320040111",
+   "kind": "study"
+  },
+  "prochazkova2017": {
+   "t": "Prochazkova & Kret 2017: Connecting minds and sharing emotions through mimicry, a neurocognitive model of emotional contagion (Neuroscience & Biobehavioral Reviews)",
+   "u": "https://doi.org/10.1016/j.neubiorev.2017.05.013",
+   "kind": "review"
+  },
+  "zaki2008": {
+   "t": "Zaki, Bolger & Ochsner 2008: It takes two, the interpersonal nature of empathic accuracy (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2008.02099.x",
+   "kind": "study"
+  },
+  "hulsheger2011": {
+   "t": "Hülsheger & Schewe 2011: On the costs and benefits of emotional labour, a meta-analysis of three decades of research (J Occupational Health Psychology)",
+   "u": "https://doi.org/10.1037/a0022876",
+   "kind": "review"
+  },
+  "palmer2017": {
+   "t": "Palmer & Alfano 2017: Sleep and emotion regulation, an organizing, integrative review (Sleep Medicine Reviews)",
+   "u": "https://doi.org/10.1016/j.smrv.2015.12.006",
+   "kind": "review"
+  },
+  "tomaso2021": {
+   "t": "Tomaso, Johnson & Nelson 2021: The effect of sleep deprivation and restriction on mood, emotion and emotion regulation, three meta-analyses in one (Sleep)",
+   "u": "https://doi.org/10.1093/sleep/zsaa289",
+   "kind": "review"
+  },
+  "maccormack2019": {
+   "t": "MacCormack & Lindquist 2019: Feeling hangry? When hunger is conceptualized as emotion (Emotion)",
+   "u": "https://doi.org/10.1037/emo0000422",
+   "kind": "study"
+  },
+  "dicker2022": {
+   "t": "Swami et al. 2022: Hangry in the field, an experience sampling study on hunger, anger and irritability (PLoS ONE)",
+   "u": "https://doi.org/10.1371/journal.pone.0269629",
+   "kind": "study"
+  },
+  "duran2021": {
+   "t": "Durán & Fernández-Dols 2021: Do emotions result in their predicted facial expressions? A meta-analysis (Emotion)",
+   "u": "https://doi.org/10.1037/emo0001015",
+   "kind": "review"
+  },
+  "barrett2010": {
+   "t": "Barrett & Kensinger 2010: Context is routinely encoded during emotion perception (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797610363547",
+   "kind": "study"
+  },
+  "schirmer2017": {
+   "t": "Schirmer & Adolphs 2017: Emotion perception from face, voice and touch, comparisons and convergence (Trends in Cognitive Sciences)",
+   "u": "https://doi.org/10.1016/j.tics.2017.01.001",
+   "kind": "review"
+  },
+  "degelder2015": {
+   "t": "de Gelder, de Borst & Watson 2015: The perception of emotion in body expressions (WIREs Cognitive Science)",
+   "u": "https://doi.org/10.1002/wcs.1335",
+   "kind": "review"
+  },
+  "rime2020": {
+   "t": "Rimé et al. 2020: Intrapersonal, interpersonal and social outcomes of the social sharing of emotion (Current Opinion in Psychology)",
+   "u": "https://doi.org/10.1016/j.copsyc.2019.08.024",
+   "kind": "review"
+  },
+  "williams2018": {
+   "t": "Williams et al. 2018: Interpersonal emotion regulation, implications for affiliation, perceived support, relationships and well-being (JPSP)",
+   "u": "https://doi.org/10.1037/pspi0000132",
+   "kind": "study"
+  },
+  "hajal2020": {
+   "t": "Hajal & Paley 2020: Parental emotion and emotion regulation, a critical target of study for research and intervention to promote child emotion socialization (Developmental Psychology)",
+   "u": "https://doi.org/10.1037/dev0000864",
+   "kind": "review"
+  },
+  "eisenberg2020": {
+   "t": "Eisenberg 2020: Findings, issues and new directions for research on emotion socialization (Developmental Psychology)",
+   "u": "https://doi.org/10.1037/dev0000906",
+   "kind": "review"
+  },
+  "mikulincer2019": {
+   "t": "Mikulincer & Shaver 2019: Attachment orientations and emotion regulation (Current Opinion in Psychology)",
+   "u": "https://doi.org/10.1016/j.copsyc.2018.02.006",
+   "kind": "review"
+  },
+  "verhage2016": {
+   "t": "Verhage et al. 2016: Narrowing the transmission gap, synthesis of three decades on intergenerational transmission of attachment (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/bul0000038",
+   "kind": "review"
+  },
+  "malatesta1982": {
+   "t": "Malatesta & Haviland 1982: Learning display rules, the socialization of emotion expression in infancy (Child Development)",
+   "u": "https://doi.org/10.1111/j.1467-8624.1982.tb01363.x",
+   "kind": "study"
+  },
+  "compasst2017": {
+   "t": "Compas et al. 2017: Coping, emotion regulation and psychopathology in childhood and adolescence, a meta-analysis and narrative review (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/bul0000110",
+   "kind": "review"
+  },
+  "durlak2011": {
+   "t": "Durlak et al. 2011: The impact of enhancing students’ social and emotional learning, a meta-analysis of school-based universal interventions (Child Development)",
+   "u": "https://doi.org/10.1111/j.1467-8624.2010.01564.x",
+   "kind": "review"
+  },
+  "wentzel2016": {
+   "t": "Wentzel, Russell & Baker 2016: Emotional support and expectations from parents, teachers and peers predict adolescent competence at school (J Educational Psychology)",
+   "u": "https://doi.org/10.1037/edu0000049",
+   "kind": "study"
+  },
+  "miller2020": {
+   "t": "Cui et al. 2020: Longitudinal links between maternal and peer emotion socialization and adolescent girls’ socioemotional adjustment (Developmental Psychology)",
+   "u": "https://doi.org/10.1037/dev0000861",
+   "kind": "study"
+  },
+  "camodeca2022": {
+   "t": "Camodeca & Nava 2022: The long-term effects of bullying, victimization and bystander behaviour on emotion regulation (J Interpersonal Violence)",
+   "u": "https://doi.org/10.1177/0886260520934438",
+   "kind": "study"
+  },
+  "ford2015": {
+   "t": "Ford & Mauss 2015: Culture and emotion regulation (Current Opinion in Psychology)",
+   "u": "https://doi.org/10.1016/j.copsyc.2014.12.004",
+   "kind": "review"
+  },
+  "butler2007": {
+   "t": "Butler, Lee & Gross 2007: Emotion regulation and culture, are the social consequences of emotion suppression culture-specific? (Emotion)",
+   "u": "https://doi.org/10.1037/1528-3542.7.1.30",
+   "kind": "study"
+  },
+  "matsumoto2008b": {
+   "t": "Matsumoto et al. 2008: Culture, emotion regulation and adjustment, reappraisal and suppression across 23 countries (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.94.6.925",
+   "kind": "study"
+  },
+  "troy2017": {
+   "t": "Troy et al. 2017: Change the things you can, emotion regulation is more beneficial for people from lower than from higher socioeconomic status (Emotion)",
+   "u": "https://doi.org/10.1037/emo0000210",
+   "kind": "study"
+  },
+  "le2002": {
+   "t": "Le, Berenbaum & Raghavan 2002: Culture and alexithymia, mean levels, correlates and the role of parental socialization of emotions (Emotion)",
+   "u": "https://doi.org/10.1037/1528-3542.2.4.341",
+   "kind": "study"
+  },
+  "lareau2002": {
+   "t": "Lareau 2002: Invisible inequality, social class and childrearing (American Sociological Review)",
+   "u": "https://doi.org/10.1177/000312240206700507",
+   "kind": "study"
+  },
+  "harris1995": {
+   "t": "Harris 1995: Where is the child’s environment? A group socialization theory of development (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.102.3.458",
+   "kind": "review"
+  },
+  "wood2016": {
+   "t": "Wood, Rychlowska & Niedenthal 2016: Heterogeneity of long-history migration predicts emotion recognition accuracy (Emotion)",
+   "u": "https://doi.org/10.1037/emo0000137",
+   "kind": "study"
+  },
+  "eder2018": {
+   "t": "Poole, Dobson & Pusch 2018: Do adverse childhood experiences predict adult interpersonal difficulties? The role of emotion dysregulation (Child Abuse & Neglect)",
+   "u": "https://doi.org/10.1016/j.chiabu.2018.03.006",
+   "kind": "study"
+  },
+  "horsthemke2018": {
+   "t": "Horsthemke 2018: A critical view on transgenerational epigenetic inheritance in humans (Nature Communications)",
+   "u": "https://doi.org/10.1038/s41467-018-05445-5",
+   "kind": "review"
+  },
+  "zhou2023": {
+   "t": "Zhou & Ryan 2023: Biological embedding of early-life adversity and intergenerational epigenetic transmission, scoping review (Genes)",
+   "u": "https://doi.org/10.3390/genes14081639",
+   "kind": "review"
+  },
+  "geeraerts2025": {
+   "t": "Geeraerts et al. 2025: Intergenerational stability in parenting across two generations, multilevel meta-analysis (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/bul0000494",
+   "kind": "review"
+  },
+  "vanij2006": {
+   "t": "van IJzendoorn & Juffer 2006: Adoption as intervention, meta-analytic evidence for massive catch-up (J Child Psychology and Psychiatry)",
+   "u": "https://doi.org/10.1111/j.1469-7610.2006.01675.x",
+   "kind": "review"
+  },
+  "mather2005": {
+   "t": "Mather & Carstensen 2005: Aging and motivated cognition, the positivity effect in attention and memory (Trends in Cognitive Sciences)",
+   "u": "https://doi.org/10.1016/j.tics.2005.08.005",
+   "kind": "review"
+  },
+  "ewertdal2021": {
+   "t": "Horn, Holzgang & Rosenberger 2021: Adjustment of couples to the transition to retirement, intra- and interpersonal emotion regulation in daily life (Frontiers in Psychology)",
+   "u": "https://doi.org/10.3389/fpsyg.2021.654255",
+   "kind": "study"
+  },
+  "ewald2021": {
+   "t": "Eisma & Stroebe 2021: Emotion regulatory strategies in complicated grief, a systematic review (Behavior Therapy)",
+   "u": "https://doi.org/10.1016/j.beth.2020.04.004",
+   "kind": "review"
+  },
+  "trindade2019": {
+   "t": "Tan & Smith 2019: Intergenerational transmission of maternal emotion regulation to child emotion regulation (Emotion)",
+   "u": "https://doi.org/10.1037/emo0000523",
+   "kind": "study"
+  },
+  "neff2023": {
+   "t": "Neff 2023: Self-compassion, theory, method, research and intervention (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev-psych-032420-031047",
+   "kind": "review"
+  },
+  "macbeth2012": {
+   "t": "MacBeth & Gumley 2012: Exploring compassion, a meta-analysis of the association between self-compassion and psychopathology (Clinical Psychology Review)",
+   "u": "https://doi.org/10.1016/j.cpr.2012.06.003",
+   "kind": "review"
+  },
+  "ch-reaction": {
+   "t": "Hughes: Sincere reaction statements (Generator Ask, Blend)",
+   "u": "ask:ch-reaction",
+   "kind": "teacher"
+  },
+  "pennebaker1997": {
+   "t": "Pennebaker 1997: Writing about emotional experiences as a therapeutic process (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.1997.tb00403.x",
+   "kind": "review"
+  },
+  "roberts2006": {
+   "t": "Roberts, Walton & Viechtbauer 2006: Patterns of mean-level change in personality traits across the life course (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.132.1.1",
+   "kind": "review"
+  },
+  "chartrand1999": {
+   "t": "Chartrand & Bargh 1999: The chameleon effect (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.76.6.893",
+   "kind": "study"
+  },
+  "vve-r-toxic-positivity": {
+   "t": "Van Edwards: Someone shares something hard? Swap 'It'll all work out' for 'That's tough, I'm (Generator Ask, Blend)",
+   "u": "ask:vve-r-toxic-positivity",
+   "kind": "teacher"
+  },
+  "barrett": {
+   "t": "Barrett et al. 2019: Emotional expressions reconsidered (Psychological Science in the Public Interest)",
+   "u": "https://doi.org/10.1177/1529100619832930",
+   "kind": "review"
+  },
+  "all-label-feeling": {
+   "t": "Van Edwards: Naming a feeling calms it (Generator Ask, Blend)",
+   "u": "ask:all-label-feeling",
+   "kind": "teacher"
+  },
+  "bleidorn2018": {
+   "t": "Bleidorn, Hopwood & Lucas 2018: Life events and personality trait change (Journal of Personality)",
+   "u": "https://doi.org/10.1111/jopy.12286",
+   "kind": "review"
+  },
+  "mcewen1998": {
+   "t": "McEwen 1998: Protective and damaging effects of stress mediators (NEJM)",
+   "u": "https://doi.org/10.1056/NEJM199801153380307",
+   "kind": "review"
+  },
+  "coan2006": {
+   "t": "Coan, Schaefer & Davidson 2006: Lending a hand, social regulation of the threat response (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2006.01832.x",
+   "kind": "study"
+  },
+  "assor": {
+   "t": "Assor, Roth & Deci 2004: The emotional costs of parents’ conditional regard (Journal of Personality)",
+   "u": "https://doi.org/10.1111/j.0022-3506.2004.00256.x",
+   "kind": "study"
+  },
+  "plomin2016": {
+   "t": "Plomin et al. 2016: Top 10 replicated findings from behavioral genetics (Perspectives on Psychological Science)",
+   "u": "https://doi.org/10.1177/1745691615617439",
+   "kind": "review"
+  },
+  "vg-three-followups": {
+   "t": "Vinh Giang: Three follow-ups on strong emotion (Generator Ask, Blend)",
+   "u": "ask:vg-three-followups",
+   "kind": "teacher"
+  },
+  "vukasovic": {
+   "t": "Vukasović & Bratko 2015: Heritability of personality, a meta-analysis of behaviour genetic studies",
+   "u": "https://doi.org/10.1037/bul0000017",
+   "kind": "review"
+  },
+  "chaplin2013": {
+   "t": "Chaplin & Aldao 2013: Gender differences in emotion expression in children, a meta-analysis (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/a0030737",
+   "kind": "review"
+  },
+  "lim2022": {
+   "t": "Lim, Young & Brewer 2022: Autistic adults may be erroneously perceived as deceptive and lacking credibility",
+   "u": "https://doi.org/10.1007/s10803-021-04963-4",
+   "kind": "study"
+  },
+  "matsumoto": {
+   "t": "Matsumoto et al. 2008: Mapping expressive differences around the world, display rules (JCCP)",
+   "u": "https://doi.org/10.1177/0022022107311854",
+   "kind": "study"
+  },
+  "vg-undercurrent": {
+   "t": "Vinh Giang: The undercurrent: hear what they mean (Generator Ask, Blend)",
+   "u": "ask:vg-undercurrent",
+   "kind": "teacher"
+  },
+  "gross2003": {
+   "t": "Gross & John 2003: Individual differences in two emotion regulation processes (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.85.2.348",
+   "kind": "study"
+  },
+  "ch-m-incoherence": {
+   "t": "Hughes: When the layers stop matching (Generator Ask, Blend)",
+   "u": "ask:ch-m-incoherence",
+   "kind": "teacher"
+  },
+  "zaki2013": {
+   "t": "Zaki & Williams 2013: Interpersonal emotion regulation (Emotion)",
+   "u": "https://doi.org/10.1037/a0033839",
+   "kind": "review"
+  },
+  "mohiyeddini2013": {
+   "t": "Mohiyeddini & Semple 2012: Displacement behaviour regulates the experience of stress in men (Stress)",
+   "u": "https://doi.org/10.3109/10253890.2012.707709",
+   "kind": "study"
+  },
+  "bleidorn2013": {
+   "t": "Bleidorn et al. 2013: Personality maturation around the world, social investment theory (Psychological Science)",
+   "u": "https://doi.org/10.1177/0956797613498396",
+   "kind": "study"
+  },
+  "vve-r-encouraging-listener": {
+   "t": "Van Edwards: show you’re listening with an ‘up face’ (Generator Ask, Blend)",
+   "u": "ask:vve-r-encouraging-listener",
+   "kind": "teacher"
+  },
+  "gendron2014": {
+   "t": "Gendron et al. 2014: Perceptions of emotion from facial expressions are not culturally universal, evidence from a remote culture (Emotion)",
+   "u": "https://doi.org/10.1037/a0036052",
+   "kind": "study"
+  },
+  "tronick1978": {
+   "t": "Tronick et al. 1978: The infant’s response to entrapment between contradictory messages, the still-face (J American Academy of Child Psychiatry)",
+   "u": "https://doi.org/10.1016/S0002-7138(09)62273-1",
+   "kind": "study"
+  },
+  "rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "nhs_stress": {
+   "t": "NHS: Stress",
+   "u": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/stress/",
+   "kind": "clinical"
+  },
+  "ch-heard-seen": {
+   "t": "Hughes: Make people feel heard and seen (Generator Ask, Blend)",
+   "u": "ask:ch-heard-seen",
+   "kind": "teacher"
+  },
+  "vg-m-calm-isnt-universal": {
+   "t": "Vinh Giang: staying calm isn’t always what they need (Generator Ask, Blend)",
+   "u": "ask:vg-m-calm-isnt-universal",
+   "kind": "teacher"
+  },
+  "all-six-needs": {
+   "t": "Hughes: the six needs as listening prompts (Generator Ask, Blend)",
+   "u": "ask:all-six-needs",
+   "kind": "teacher"
+  },
+  "brooks2014": {
+   "t": "Brooks 2014: Get excited, reappraising pre-performance anxiety as excitement (JEP: General)",
+   "u": "https://doi.org/10.1037/a0035325",
+   "kind": "study"
+  },
+  "morris2007": {
+   "t": "Morris et al. 2007: The role of the family context in the development of emotion regulation (Social Development)",
+   "u": "https://doi.org/10.1111/j.1467-9507.2007.00389.x",
+   "kind": "review"
+  },
+  "plomin1987": {
+   "t": "Plomin & Daniels 1987: Why are children in the same family so different from one another? (Behavioral and Brain Sciences)",
+   "u": "https://doi.org/10.1017/S0140525X00055941",
+   "kind": "review"
+  },
+  "eisenberg": {
+   "t": "Eisenberg, Cumberland & Spinrad 1998: Parental socialization of emotion (Psychological Inquiry)",
+   "u": "https://doi.org/10.1207/s15327965pli0904_1",
+   "kind": "review"
+  },
+  "gross1998": {
+   "t": "Gross 1998: The emerging field of emotion regulation (Review of General Psychology)",
+   "u": "https://doi.org/10.1037/1089-2680.2.3.271",
+   "kind": "review"
+  },
+  "santomauro2021": {
+   "t": "COVID-19 Mental Disorders Collaborators 2021: Global prevalence and burden of depressive and anxiety disorders due to COVID-19 (The Lancet)",
+   "u": "https://doi.org/10.1016/S0140-6736(21)02143-7",
+   "kind": "study"
+  },
+  "carstensen": {
+   "t": "Charles & Carstensen 2010: Social and emotional aging (Annual Review of Psychology)",
+   "u": "https://doi.org/10.1146/annurev.psych.093008.100448",
+   "kind": "review"
+  },
+  "vg-listening": {
+   "t": "Vinh Giang: listening is the bigger half (Generator Ask, Blend)",
+   "u": "ask:vg-listening",
+   "kind": "teacher"
+  },
+  "russell1980": {
+   "t": "Russell 1980: A circumplex model of affect (JPSP)",
+   "u": "https://doi.org/10.1037/h0077714",
+   "kind": "study"
+  },
+  "ch-baseline": {
+   "t": "Hughes: baseline and change (Generator Ask, Blend)",
+   "u": "ask:ch-baseline",
+   "kind": "teacher"
+  },
+  "heim2001": {
+   "t": "Heim & Nemeroff 2001: The role of childhood trauma in the neurobiology of mood and anxiety disorders (Biological Psychiatry)",
+   "u": "https://doi.org/10.1016/S0006-3223(01)01157-X",
+   "kind": "review"
+  },
+  "twenge2000": {
+   "t": "Twenge 2000: The age of anxiety? Birth cohort change in anxiety and neuroticism (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.79.6.1007",
+   "kind": "review"
+  },
+  "bonanno2004": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  },
+  "krumhuber2009": {
+   "t": "Krumhuber & Manstead 2009: Can Duchenne smiles be feigned? (Emotion)",
+   "u": "https://doi.org/10.1037/a0017844",
+   "kind": "study"
+  },
+  "vg-m-complainer": {
+   "t": "Vinh Giang: When someone keeps complaining: \"What else?\" (Generator Ask, Blend)",
+   "u": "ask:vg-m-complainer",
+   "kind": "teacher"
+  },
+  "dickerson2004": {
+   "t": "Dickerson & Kemeny 2004: Acute stressors and cortisol responses, a meta-analysis (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.130.3.355",
+   "kind": "review"
+  },
+  "vve-m-phone-hello-mood": {
+   "t": "Van Edwards: On the phone, your mood is in your hello (Generator Ask, Blend)",
+   "u": "ask:vve-m-phone-hello-mood",
+   "kind": "teacher"
+  },
+  "aviezer": {
+   "t": "Aviezer, Trope & Todorov 2012: Body cues, not facial expressions, discriminate intense positive and negative emotions (Science)",
+   "u": "https://doi.org/10.1126/science.1224313",
+   "kind": "study"
+  },
+  "jamieson2012": {
+   "t": "Jamieson et al. 2012: Mind over matter, reappraising arousal (JEP: General)",
+   "u": "https://doi.org/10.1037/a0025719",
+   "kind": "study"
+  },
+  "hess2013": {
+   "t": "Hess & Fischer 2013: Emotional mimicry as social regulation (PSPR)",
+   "u": "https://doi.org/10.1177/1088868312472607",
+   "kind": "review"
+  },
+  "masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "lieberman2007": {
+   "t": "Lieberman et al. 2007: Putting feelings into words, affect labelling (Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2007.01916.x",
+   "kind": "study"
+  },
+  "banse1996": {
+   "t": "Banse & Scherer 1996: Acoustic profiles in vocal emotion expression (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.70.3.614",
+   "kind": "study"
+  },
+  "all-sincerity": {
+   "t": "Read the Room: the sincerity test (Generator Ask, Blend)",
+   "u": "ask:all-sincerity",
+   "kind": "teacher"
+  },
+  "degelder2006": {
+   "t": "de Gelder 2006: Towards the neurobiology of emotional body language (Nature Reviews Neuroscience)",
+   "u": "https://doi.org/10.1038/nrn1872",
+   "kind": "review"
+  },
+  "markus": {
+   "t": "Markus & Kitayama 1991: Culture and the self (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.98.2.224",
+   "kind": "review"
+  },
+  "laukka2021": {
+   "t": "Laukka & Elfenbein 2021: Cross-cultural emotion recognition and in-group advantage in vocal expression, a meta-analysis (Emotion Review)",
+   "u": "https://doi.org/10.1177/1754073919897295",
+   "kind": "review"
+  },
+  "twenge2019": {
+   "t": "Twenge et al. 2019: Age, period and cohort trends in mood disorder indicators (J Abnormal Psychology)",
+   "u": "https://doi.org/10.1037/abn0000410",
+   "kind": "study"
+  },
+  "addis2003": {
+   "t": "Addis & Mahalik 2003: Men, masculinity and the contexts of help seeking (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.58.1.5",
+   "kind": "review"
+  },
+  "kagan": {
+   "t": "Kagan, Reznick & Snidman 1988: Biological bases of childhood shyness (Science)",
+   "u": "https://doi.org/10.1126/science.3353713",
+   "kind": "study"
+  },
+  "fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "hawkley2010": {
+   "t": "Hawkley & Cacioppo 2010: Loneliness matters (Annals of Behavioral Medicine)",
+   "u": "https://doi.org/10.1007/s12160-010-9210-8",
+   "kind": "review"
+  },
+  "butler2003": {
+   "t": "Butler et al. 2003: The social consequences of expressive suppression (Emotion)",
+   "u": "https://doi.org/10.1037/1528-3542.3.1.48",
+   "kind": "study"
+  },
+  "taylor2000": {
+   "t": "Taylor et al. 2000: Biobehavioral responses to stress in females, tend-and-befriend (Psychological Review)",
+   "u": "https://doi.org/10.1037/0033-295X.107.3.411",
+   "kind": "review"
+  },
+  "nhs_autism": {
+   "t": "NHS: Signs of autism in adults",
+   "u": "https://www.nhs.uk/conditions/autism/signs/adults/",
+   "kind": "clinical"
+  },
+  "juslin2003": {
+   "t": "Juslin & Laukka 2003: Communication of emotions in vocal expression and music performance (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/0033-2909.129.5.770",
+   "kind": "review"
+  },
+  "kraus2017": {
+   "t": "Kraus 2017: Voice-only communication enhances empathic accuracy (American Psychologist)",
+   "u": "https://doi.org/10.1037/amp0000147",
+   "kind": "study"
+  },
+  "nhs_dep": {
+   "t": "NHS: Symptoms of depression in adults",
+   "u": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/",
+   "kind": "clinical"
+  },
+  "ch-move-slower": {
+   "t": "Hughes: Move slower than the room (Generator Ask, Blend)",
+   "u": "ask:ch-move-slower",
+   "kind": "teacher"
+  },
+  "jack2012": {
+   "t": "Jack et al. 2012: Facial expressions of emotion are not culturally universal (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1200155109",
+   "kind": "study"
+  },
+  "gottman1996": {
+   "t": "Gottman, Katz & Hooven 1996: Parental meta-emotion philosophy and children’s emotional life (J Family Psychology)",
+   "u": "https://doi.org/10.1037/0893-3200.10.3.243",
+   "kind": "study"
+  },
+  "nhs_gad": {
+   "t": "NHS: Generalised anxiety disorder in adults, symptoms",
+   "u": "https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder/symptoms/",
+   "kind": "clinical"
+  },
+  "grandey": {
+   "t": "Grandey 2000: Emotion regulation in the workplace, emotional labour (J Occupational Health Psychology)",
+   "u": "https://doi.org/10.1037/1076-8998.5.1.95",
+   "kind": "review"
+  },
+  "downey": {
+   "t": "Downey & Feldman 1996: Rejection sensitivity in close relationships (JPSP)",
+   "u": "https://doi.org/10.1037/0022-3514.70.6.1327",
+   "kind": "study"
+  },
+  "tsai2007": {
+   "t": "Tsai 2007: Ideal affect, cultural causes and behavioural consequences (Perspectives on Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1745-6916.2007.00043.x",
+   "kind": "review"
+  }
+ },
+ "order": 42
+}
