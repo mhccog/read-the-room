@@ -1,0 +1,4866 @@
+{
+ "slug": "acne",
+ "short": "Acne",
+ "title": "Pimples and acne: what causes them and how to respond kindly",
+ "group": "Body & face",
+ "kicker": "Research",
+ "added": "2026-12-30",
+ "updated": "2026-12-30",
+ "asked": "Cyrus asked on 30 Dec 2026: “Add this to your research, people with pimples and what forms them. Fast food, poor sleep, or bedsheets, or anything along those lines, and more of your deep research.”",
+ "summary": "Acne starts when oil and dead skin cells block hair follicles. Hormones and genes are the main drivers, while some foods, stress, products and friction can make it worse. It isn’t caused by dirty skin and says nothing about a person’s character. Don’t comment on someone’s skin, but if they raise it, listen and respond warmly.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "The main things to remember.",
+   "items": [
+    {
+     "id": "short-1",
+     "text": "Pimples are acne, a very common skin condition that starts inside hair follicles. Oil, dead skin cells, normal skin bacteria and swelling all play a part.",
+     "tie": "Let them decide whether to raise it. If they do, listen.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "appearance",
+      "care"
+     ],
+     "src": [
+      "ac_nhs",
+      "ac_bad",
+      "ac007"
+     ]
+    },
+    {
+     "id": "short-2",
+     "text": "Hormones and genes are the strongest drivers. Diet, stress, products and friction may make acne worse for some people.",
+     "tie": "Don’t guess someone’s habits from their skin.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "appearance",
+      "care"
+     ],
+     "src": [
+      "ac_bad",
+      "ac046",
+      "ac_aad_causes"
+     ]
+    },
+    {
+     "id": "short-3",
+     "text": "Acne is not caused by dirt or poor hygiene. Blackheads are not trapped dirt, and acne isn’t contagious.",
+     "tie": "Drop any private assumption that someone’s spots say something about how clean they are.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "appearance",
+      "care"
+     ],
+     "src": [
+      "ac_bad",
+      "ac008",
+      "ac_aad_habits"
+     ]
+    },
+    {
+     "id": "short-4",
+     "text": "Sleep and fast food are often blamed, but the evidence is limited. For pillowcases and bedsheets, the clinical advice I found only concerns leftover hair products.",
+     "tie": "If they mention a suspected trigger, don’t pile on tips.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "appearance",
+      "care"
+     ],
+     "src": [
+      "ac095",
+      "ac404",
+      "ac695",
+      "ac_aad_hair"
+     ]
+    },
+    {
+     "id": "short-5",
+     "text": "How bad acne looks doesn’t reliably match how much it upsets someone. Mild acne can still hurt confidence.",
+     "tie": "Let the person tell you how much it matters to them.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "appearance",
+      "care"
+     ],
+     "src": [
+      "ac268",
+      "ac_derm_psych",
+      "ac_nice"
+     ]
+    },
+    {
+     "id": "short-6",
+     "text": "If they bring it up, respond to the feeling first. Try saying: “That sounds really annoying. How are you feeling about it?”",
+     "tie": "Then pause. Don’t jump to products or advice.",
+     "stream": "main",
+     "strength": "practice",
+     "pc": [
+      "appearance",
+      "care"
+     ],
+     "src": [
+      "ac823",
+      "ac_nice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "form",
+   "title": "How a pimple forms",
+   "blurb": "What happens under the skin.",
+   "items": [
+    {
+     "id": "form-1",
+     "text": "Acne starts in a hair follicle, the tiny opening that hair grows from. Each one can have an attached oil gland, and doctors call the pair a pilosebaceous unit.",
+     "tie": "A spot is usually something starting under the surface, not something sitting on dirty skin.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac007",
+      "ac_bad"
+     ]
+    },
+    {
+     "id": "form-2",
+     "text": "The skin makes its own oil, called sebum. In acne, the oil glands often produce too much of it.",
+     "tie": "Oily skin is a body process. It isn’t a sign that someone hasn’t washed.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac001",
+      "ac_bad",
+      "ac_aad_causes"
+     ]
+    },
+    {
+     "id": "form-3",
+     "text": "The mix of oils changes too. Some altered or oxidised fats can encourage swelling. A small study of young men found more oil, and especially more squalene, in those with acne.",
+     "tie": "Researchers are still working out why two oily faces can behave differently.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac020",
+      "ac024"
+     ]
+    },
+    {
+     "id": "form-4",
+     "text": "Dead skin cells can stick together and block the follicle. This build-up is called follicular hyperkeratinisation. The first tiny plug is a microcomedone, too small to see.",
+     "tie": "A visible spot usually began well before you noticed it.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac349",
+      "ac007"
+     ]
+    },
+    {
+     "id": "form-5",
+     "text": "Common bacteria live on almost everyone’s skin. The one linked to acne is Cutibacterium acnes, formerly called Propionibacterium acnes.",
+     "tie": "This bacterium also lives on clear skin, so its presence doesn’t mean infection from poor washing.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac009",
+      "ac_bad"
+     ]
+    },
+    {
+     "id": "form-6",
+     "text": "People with acne don’t simply have more of these bacteria. A study of 49 people with acne and 52 without found similar amounts, but different strains. Some strains are linked with acne and others with clear skin.",
+     "tie": "The balance of skin microbes matters more than cleanliness.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac738",
+      "ac045",
+      "ac013"
+     ]
+    },
+    {
+     "id": "form-7",
+     "text": "Swelling and tenderness come from the immune system. This is inflammation, and it can begin early, even before a spot is obvious.",
+     "tie": "Older descriptions treated inflammation as only the final step. Newer research sees it throughout.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac775",
+      "ac130",
+      "ac671"
+     ]
+    },
+    {
+     "id": "form-8",
+     "text": "Hormones called androgens, such as testosterone, make oil glands grow and produce more oil. Everyone makes androgens.",
+     "tie": "Most people with acne may still have normal hormone levels, because their glands are more sensitive.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac_bad",
+      "ac_aad_causes",
+      "ac773"
+     ]
+    },
+    {
+     "id": "form-9",
+     "text": "Skin itself can respond to hormones locally. Hormone blood tests therefore don’t explain every case, and acne alone doesn’t mean a hormone disorder.",
+     "tie": "Never guess that someone has a hormonal condition from their face.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac041",
+      "ac_bad",
+      "ac_nhs_pcos"
+     ]
+    },
+    {
+     "id": "form-10",
+     "text": "Genes strongly shape who gets acne. In a twin study of adult women, genetic differences explained about 81% of the variation.",
+     "tie": "Two people can eat and live alike and still have very different skin.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac046"
+     ]
+    },
+    {
+     "id": "form-11",
+     "text": "Scientists still don’t fully know why acne starts in some people and not others. Each factor adds to the others.",
+     "tie": "Hold any single explanation lightly.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac007",
+      "ac013",
+      "ac_aad_causes"
+     ]
+    },
+    {
+     "id": "form-12",
+     "text": "Acne is extremely common. A 2015 review estimated that 9.4% of the world’s population has it at a given time, and most people get some acne during their lives.",
+     "tie": "Prevalence figures vary a lot because surveys define acne differently.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac016",
+      "ac_bad",
+      "ac225"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "types",
+   "title": "Types of spots and where they appear",
+   "blurb": "Describing what acne looks like. This is not a way to assess anyone.",
+   "items": [
+    {
+     "id": "types-1",
+     "text": "Closed blocked pores are whiteheads. Open ones are blackheads, which look dark at the surface. The British Association of Dermatologists says blackheads are not due to poor washing.",
+     "tie": "If someone jokes about blackheads being dirt, you can gently correct the idea without making it personal.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac_nhs",
+      "ac_bad"
+     ]
+    },
+    {
+     "id": "types-2",
+     "text": "Raised inflamed bumps are papules. Their colour varies with skin tone, from pink or red to brown or purple.",
+     "tie": "Redness can be harder to see on darker skin. Don’t judge severity by colour.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac_nhs"
+     ]
+    },
+    {
+     "id": "types-3",
+     "text": "Pus-filled spots are pustules. Larger, deeper lumps are nodules and cysts, which can be painful and more likely to leave scars.",
+     "tie": "Pain may be invisible to you. If someone says a spot hurts, take that seriously.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac_nhs",
+      "ac_bad"
+     ]
+    },
+    {
+     "id": "types-4",
+     "text": "Acne usually appears on the face, chest and back, and can affect the neck and shoulders. These areas have many oil glands.",
+     "tie": "Body acne is often hidden by clothing, so you may never know someone has it.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac_nhs",
+      "ac_bad"
+     ]
+    },
+    {
+     "id": "types-5",
+     "text": "Acne on the chest and back is called truncal acne. Researchers say it is less studied, and patients don’t always mention it to doctors.",
+     "tie": "Never assume body acne comes from not showering after exercise.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac421"
+     ]
+    },
+    {
+     "id": "types-6",
+     "text": "Adult women often get inflamed spots on the lower face, chin, jaw and neck. This is a common pattern, not a rule.",
+     "tie": "Location alone can’t tell you which food, habit or hormone is involved.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac224"
+     ]
+    },
+    {
+     "id": "types-7",
+     "text": "A sudden rash of many similar-looking bumps can sometimes be linked to a medicine. Only a clinician can tell that apart from ordinary acne.",
+     "tie": "Don’t speculate about anyone’s medication.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac160",
+      "ac827"
+     ]
+    },
+    {
+     "id": "types-8",
+     "text": "Rosacea can also cause facial redness and bumps. The NHS acne page lists rosacea among causes, but doctors usually treat rosacea as a separate condition.",
+     "tie": "If someone is unsure what their skin condition is, leave the assessment to a GP.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac_nhs",
+      "ac_nhs_rosacea"
+     ]
+    },
+    {
+     "id": "types-9",
+     "text": "Rare, severe forms exist. NICE advises urgent same-day referral for acne fulminans, and specialist referral for deep nodular or cystic acne.",
+     "tie": "If someone describes sudden, severe, painful acne, it’s worth suggesting a GP promptly.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "face",
+      "appearance"
+     ],
+     "src": [
+      "ac_nice"
+     ],
+     "care": "gp"
+    }
+   ]
+  },
+  {
+   "id": "diet",
+   "title": "Food: fast food, sugar, dairy and chocolate",
+   "blurb": "Some foods are linked to acne, mostly in studies that can’t prove cause.",
+   "items": [
+    {
+     "id": "diet-1",
+     "text": "UK guidance is cautious. NICE and the British Association of Dermatologists say there isn’t enough evidence to support specific diets for treating acne, and they suggest a balanced diet.",
+     "tie": "You can’t read someone’s diet from their skin.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac_nice",
+      "ac_bad"
+     ]
+    },
+    {
+     "id": "diet-2",
+     "text": "Foods that raise blood sugar quickly are called high-glycaemic foods. Examples include white bread, sugary drinks, sweets and fries.",
+     "tie": "Fast food often includes these, but greasy food itself isn’t proven to cause acne.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac_aad_diet"
+     ]
+    },
+    {
+     "id": "diet-3",
+     "text": "A 2007 trial in 43 young men found that a low-glycaemic-load diet improved acne over 12 weeks. The group also lost more weight, which makes the result harder to separate out.",
+     "tie": "Weight change is another possible explanation in diet trials.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac058"
+     ]
+    },
+    {
+     "id": "diet-4",
+     "text": "A Korean trial with 32 patients also found fewer spots after 10 weeks on a low-glycaemic-load diet. Skin samples showed smaller oil glands and less inflammation.",
+     "tie": "Small trials like this suggest food can matter for some people.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac064"
+     ]
+    },
+    {
+     "id": "diet-5",
+     "text": "One proposed pathway: high-glycaemic food raises insulin and a growth signal called IGF-1. These can increase oil production and inflammation.",
+     "tie": "This explains a possible link. It doesn’t prove that one meal caused one spot.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac404",
+      "ac059",
+      "ac_aad_diet"
+     ]
+    },
+    {
+     "id": "diet-6",
+     "text": "The American Academy of Dermatology notes that fast food may be linked to acne, possibly through fast-rising blood sugar. It also notes that other studies found no connection.",
+     "tie": "If you see someone eating a takeaway, don’t connect it to their skin.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac_aad_diet"
+     ]
+    },
+    {
+     "id": "diet-7",
+     "text": "In a Turkish survey of 2,300 teenagers, eating more fat, sugar and fast food went along with more acne. The survey captured one moment in time, so it can’t show cause.",
+     "tie": "Direct evidence on fast food itself is weak.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac695"
+     ]
+    },
+    {
+     "id": "diet-8",
+     "text": "A 2026 systematic review found that diet trials were mostly small and short. All the randomised trials had some concerns or a high risk of bias. It didn’t support cutting out foods for everyone.",
+     "tie": "Avoid suggesting anyone cut out whole food groups.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac402"
+     ]
+    },
+    {
+     "id": "diet-9",
+     "text": "Dairy is linked to slightly higher odds of acne. A 2018 meta-analysis of 78,529 young people found any dairy was associated with odds about 1.25 times as high. These were observational studies.",
+     "tie": "An odds ratio compares groups. It doesn’t predict what will happen to one person.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac073"
+     ]
+    },
+    {
+     "id": "diet-10",
+     "text": "Skim and low-fat milk showed a link too. In that meta-analysis, the odds ratio was 1.32 for low-fat or skim milk and 1.22 for whole milk.",
+     "tie": "Low fat doesn’t seem to remove the association. The reason is still unknown.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac073",
+      "ac070"
+     ]
+    },
+    {
+     "id": "diet-11",
+     "text": "A prospective study of 4,273 teenage boys linked skim milk with acne. The boys reported their own diet and acne.",
+     "tie": "Remembering and reporting food is unreliable, which adds noise to these studies.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac070"
+     ]
+    },
+    {
+     "id": "diet-12",
+     "text": "Yogurt and cheese are less clear. The 2018 meta-analysis found links for both, though weaker for cheese. A 2019 meta-analysis found no significant link for yogurt or cheese, and the American Academy of Dermatology says there’s no evidence for them.",
+     "tie": "This is a good example of conflicting evidence. Say it’s uncertain.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac073",
+      "ac405",
+      "ac_aad_diet"
+     ]
+    },
+    {
+     "id": "diet-13",
+     "text": "In 20,416 Danish adults, a study using genes linked to milk digestion didn’t support a simple causal link between milk and adult acne.",
+     "tie": "Findings in teenagers may not apply to adults.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac730"
+     ]
+    },
+    {
+     "id": "diet-14",
+     "text": "Diet links may differ by sex and ethnicity. A 2022 systematic review of 34 studies on glycaemic food and dairy called for more randomised trials.",
+     "tie": "There is no single acne diet that fits everyone.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac404"
+     ]
+    },
+    {
+     "id": "diet-15",
+     "text": "Chocolate evidence is mixed. In two small studies, men prone to acne who ate dark chocolate or took cocoa capsules developed more spots. One had 25 men and no control group, and the other finished with 13.",
+     "tie": "Both studies were tiny. Don’t tease someone about chocolate because of their skin.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac076",
+      "ac078"
+     ]
+    },
+    {
+     "id": "diet-16",
+     "text": "A French survey linked daily chocolate and sweets with moderate-to-severe acne. Older research and reviews have disagreed about whether chocolate matters at all.",
+     "tie": "People’s own beliefs about food can be strong either way. Ask rather than correct.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac157",
+      "ac214",
+      "ac190"
+     ]
+    },
+    {
+     "id": "diet-17",
+     "text": "Whey is a protein from milk, often used in gym supplements. Small case reports described flares after starting whey. A 2024 study of 201 young men at gyms found whey use was more common among those with acne.",
+     "tie": "Case reports can’t rule out other gym products, such as steroids.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac762",
+      "ac763",
+      "ac417"
+     ]
+    },
+    {
+     "id": "diet-18",
+     "text": "A 2024 randomised trial complicates the whey story. Among men with acne, six months of whey did not make total spots or severity worse than a comparison supplement.",
+     "tie": "Overall, the whey link is mixed.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac760"
+     ]
+    },
+    {
+     "id": "diet-19",
+     "text": "Some foods may be linked with milder acne. A 2025 meta-analysis found Mediterranean-style eating went with less severe acne, but not clearly with whether people got acne. Vegetables were linked with lower odds.",
+     "tie": "These are associations. Don’t turn them into a meal plan for someone else.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac403"
+     ]
+    },
+    {
+     "id": "diet-20",
+     "text": "In an Italian study, eating fish went along with lower odds of moderate-to-severe acne. A small trial found omega-3 supplements reduced spots.",
+     "tie": "None of this is a reason to recommend supplements.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac052",
+      "ac086"
+     ]
+    },
+    {
+     "id": "diet-21",
+     "text": "Body weight and acne don’t have a consistent link. A 2020 systematic review linked higher body weight with acne, while a nationwide study of over 600,000 adolescents found the opposite.",
+     "tie": "Never comment on weight or skin as if they explained each other.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac012",
+      "ac355"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sleep",
+   "title": "Sleep and stress",
+   "blurb": "Both may worsen existing acne. The link can run both ways.",
+   "items": [
+    {
+     "id": "sleep-1",
+     "text": "Poor sleep is linked with acne, but it isn’t proven to cause it. A 2025 review of 18 studies described a two-way relationship.",
+     "tie": "Tiredness and acne can each contribute to the other.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "care"
+     ],
+     "src": [
+      "ac095"
+     ]
+    },
+    {
+     "id": "sleep-2",
+     "text": "A 2019 survey of adults linked poorer sleep quality with acne severity. It was a snapshot, so it couldn’t show which came first.",
+     "tie": "Don’t tell a tired-looking person that their skin shows they need sleep.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "stress",
+      "care"
+     ],
+     "src": [
+      "ac090"
+     ]
+    },
+    {
+     "id": "sleep-3",
+     "text": "Not every study agrees. A 2015 population study found people with acne reported more stress and more tiredness on waking, but no clear link with sleep disorders.",
+     "tie": "Keep sleep in the “possible, not proven” group.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "care"
+     ],
+     "src": [
+      "ac089"
+     ]
+    },
+    {
+     "id": "sleep-4",
+     "text": "A 2025 genetic study found no causal association between genetically predicted insomnia, chronotype or physical activity and acne. Genetic studies have limits, and this one had relatively few acne cases.",
+     "tie": "Conflicting methods are another reason to hedge.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "stress",
+      "care"
+     ],
+     "src": [
+      "ac439"
+     ]
+    },
+    {
+     "id": "sleep-5",
+     "text": "Stress can make existing acne worse. The American Academy of Dermatology says stress doesn’t cause acne, but can worsen it.",
+     "tie": "If someone mentions exams and a flare together, just acknowledge both.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "care"
+     ],
+     "src": [
+      "ac_aad_causes"
+     ]
+    },
+    {
+     "id": "sleep-6",
+     "text": "In a small study of 22 university students, acne became more severe during exams as stress rose.",
+     "tie": "The study was small, but it followed the same people over time.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "care"
+     ],
+     "src": [
+      "ac097"
+     ]
+    },
+    {
+     "id": "sleep-7",
+     "text": "In 94 Singaporean teenagers, higher stress went with slightly more inflamed spots. The amount of oil on the skin didn’t differ between high and low stress.",
+     "tie": "Stress may act through other routes than simply making more oil.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "care"
+     ],
+     "src": [
+      "ac099"
+     ]
+    },
+    {
+     "id": "sleep-8",
+     "text": "Oil glands have receptors for signals involved in stress. These signals may change oil production and inflammation.",
+     "tie": "This is a plausible mechanism, still mostly from laboratory work.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "care"
+     ],
+     "src": [
+      "ac098",
+      "ac795"
+     ]
+    },
+    {
+     "id": "sleep-9",
+     "text": "Acne can itself be stressful. People with acne may worry about how they look, and that worry can add to the strain.",
+     "tie": "Don’t tell someone their acne is because they’re stressed. It can sound like blame.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "care"
+     ],
+     "src": [
+      "ac089",
+      "ac_nhs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contact",
+   "title": "Bedding, phones, touching and friction",
+   "blurb": "Pressure and rubbing are established triggers. Bedding and phones have much less evidence.",
+   "items": [
+    {
+     "id": "contact-1",
+     "text": "Pillowcases and bedsheets pick up oil and leftover hair products. The American Academy of Dermatology suggests washing them when hair products are causing breakouts.",
+     "tie": "Washing bedding is a housekeeping step. It isn’t evidence that bedding causes acne.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "body",
+      "appearance"
+     ],
+     "src": [
+      "ac_aad_hair"
+     ]
+    },
+    {
+     "id": "contact-2",
+     "text": "I found no controlled trials showing that dirty pillowcases or bedsheets cause acne, or that changing them more often clears it.",
+     "tie": "Treat the bedding link as weak and mostly untested.",
+     "stream": "main",
+     "strength": "none",
+     "pc": [
+      "body",
+      "appearance"
+     ],
+     "src": [
+      "ac_aad_hair",
+      "ac190",
+      "ac793"
+     ]
+    },
+    {
+     "id": "contact-3",
+     "text": "Some acne treatments bleach fabrics. Benzoyl peroxide can leave marks on sheets, pillowcases and towels.",
+     "tie": "A faded pillowcase could simply come from a treatment someone is using. No need to comment.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "body",
+      "appearance"
+     ],
+     "src": [
+      "ac_aad_color"
+     ]
+    },
+    {
+     "id": "contact-4",
+     "text": "Phones press against the cheek. In a 2020 letter, doctors described 13 patients whose acne started or flared, mostly on one side, after longer phone use during lockdown.",
+     "tie": "This is a small set of case observations, not a trial.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "body",
+      "appearance"
+     ],
+     "src": [
+      "ac116"
+     ]
+    },
+    {
+     "id": "contact-5",
+     "text": "Phone screens do carry microorganisms. One 2025 study found bacteria on 200 samples from device screens, but it didn’t test whether this causes acne.",
+     "tie": "Finding germs on a phone isn’t the same as showing that phones cause pimples.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "body",
+      "appearance"
+     ],
+     "src": [
+      "ac425"
+     ]
+    },
+    {
+     "id": "contact-6",
+     "text": "Touching the face can make acne flare, according to the American Academy of Dermatology. Touching and picking can make existing spots worse.",
+     "tie": "Face touching also happens when people think, feel tired or concentrate. Don’t read it as a skin problem.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "body",
+      "appearance"
+     ],
+     "src": [
+      "ac_aad_tips",
+      "ac_aad_pop"
+     ]
+    },
+    {
+     "id": "contact-7",
+     "text": "Pressure, friction, heat and covering the skin can cause acne in one area. Doctors call this acne mechanica. Tight straps, sports padding and rubbing against a surface are classic examples.",
+     "tie": "If the spots follow where equipment sits, friction may be one possibility. Still, don’t point it out.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "body",
+      "appearance"
+     ],
+     "src": [
+      "ac121",
+      "ac125"
+     ]
+    },
+    {
+     "id": "contact-8",
+     "text": "Helmets, chin straps and backpack straps can rub the skin. The American Academy of Dermatology describes small rough bumps where the equipment touches.",
+     "tie": "Protective equipment is still important. Never suggest someone skip a helmet.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "body",
+      "appearance"
+     ],
+     "src": [
+      "ac_aad_sports",
+      "ac_aad_back"
+     ]
+    },
+    {
+     "id": "contact-9",
+     "text": "Face masks can worsen acne because they trap heat and moisture and rub the skin. During the pandemic this was nicknamed maskne.",
+     "tie": "A mask may also be something a person likes because it covers their skin. Don’t assume either reason.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "body",
+      "appearance"
+     ],
+     "src": [
+      "ac119",
+      "ac126"
+     ]
+    },
+    {
+     "id": "contact-10",
+     "text": "In a survey in Jeddah, Saudi Arabia, frequent and prolonged mask wearing was linked with new or worse acne. A prospective study of mask wearers also found reduced quality of life.",
+     "tie": "Most of this evidence is observational.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "body",
+      "appearance"
+     ],
+     "src": [
+      "ac832",
+      "ac119"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "products",
+   "title": "Cosmetics, sweat, weather and pollution",
+   "blurb": "Things on the skin and in the environment can add to acne.",
+   "items": [
+    {
+     "id": "products-1",
+     "text": "Some make-up and skin products block pores. Products labelled non-comedogenic are less likely to do this.",
+     "tie": "This label doesn’t guarantee that no one will react.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "appearance",
+      "background"
+     ],
+     "src": [
+      "ac_nice",
+      "ac_aad_habits",
+      "ac_aad_makeup"
+     ]
+    },
+    {
+     "id": "products-2",
+     "text": "Make-up itself isn’t forbidden. The American Academy of Dermatology says people with acne can wear it, and the NHS suggests removing it at the end of the day.",
+     "tie": "Don’t suggest that someone’s make-up is the cause of their acne.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "appearance",
+      "background"
+     ],
+     "src": [
+      "ac_aad_makeup",
+      "ac_nhs"
+     ]
+    },
+    {
+     "id": "products-3",
+     "text": "In a small study, women who learned how to use skin care and make-up from dermatologists reported better quality of life, without worsening their acne treatment.",
+     "tie": "Covering spots is a personal choice. Respect it either way.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "appearance",
+      "background"
+     ],
+     "src": [
+      "ac635"
+     ]
+    },
+    {
+     "id": "products-4",
+     "text": "Oily hair products, such as pomades, conditioner and styling products, can block pores along the hairline, forehead and back of the neck.",
+     "tie": "Hair care carries cultural and personal meaning. Don’t comment on someone’s products or hairstyle.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "appearance",
+      "background"
+     ],
+     "src": [
+      "ac_aad_hair",
+      "ac_nhs",
+      "ac_bad"
+     ]
+    },
+    {
+     "id": "products-5",
+     "text": "Sharing make-up or brushes can transfer oil and bacteria. Acne itself is not contagious.",
+     "tie": "A person with acne can’t pass it to you by touch.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "appearance",
+      "background"
+     ],
+     "src": [
+      "ac_aad_habits"
+     ]
+    },
+    {
+     "id": "products-6",
+     "text": "Sweat and heat can go along with flares, especially with tight clothing. The NHS suggests loose, breathable clothing for body acne, particularly when exercising.",
+     "tie": "Exercise is still good for health. Sweat isn’t dirt.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "appearance",
+      "background"
+     ],
+     "src": [
+      "ac_nhs",
+      "ac_aad_workouts"
+     ]
+    },
+    {
+     "id": "products-7",
+     "text": "A very small pilot study tested exercise and shower timing. It found no significant difference in back acne between not exercising, showering within an hour, or waiting at least four hours.",
+     "tie": "The evidence on sweat itself is weaker than often claimed.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "appearance",
+      "background"
+     ],
+     "src": [
+      "ac441"
+     ]
+    },
+    {
+     "id": "products-8",
+     "text": "Seasons affect people differently. In an Indian study of 452 patients, about half noticed seasonal changes, most often worse acne in summer.",
+     "tie": "Other people report improvement in summer, so don’t assume one pattern.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "appearance",
+      "background"
+     ],
+     "src": [
+      "ac141",
+      "ac139"
+     ]
+    },
+    {
+     "id": "products-9",
+     "text": "Air pollution may be linked with acne. In Beijing, days with more fine particles and nitrogen dioxide had more clinic visits for acne.",
+     "tie": "This shows association only. Many other things change with the weather too.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "appearance",
+      "background"
+     ],
+     "src": [
+      "ac147",
+      "ac145"
+     ]
+    },
+    {
+     "id": "products-10",
+     "text": "Moving to a hotter or more humid climate, or working in heat, may change someone’s skin. Researchers use the word exposome for all the outside factors that affect acne over a lifetime.",
+     "tie": "Ask about a move or a new job only as normal conversation.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "appearance",
+      "background"
+     ],
+     "src": [
+      "ac793",
+      "ac146"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medical",
+   "title": "Smoking, medicines, hormones and life stages",
+   "blurb": "Medical causes are for clinicians to assess.",
+   "items": [
+    {
+     "id": "medical-1",
+     "text": "Smoking and acne have mixed evidence. A German survey linked smoking with more acne. A study of young men and a French survey found the opposite for some groups.",
+     "tie": "An older epidemiology review suggested other factors may explain the link. Smoking is harmful for many other reasons.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac152",
+      "ac154",
+      "ac157",
+      "ac008"
+     ]
+    },
+    {
+     "id": "medical-2",
+     "text": "A 2009 study of adult women linked smoking with non-inflamed spots, such as whiteheads and blackheads.",
+     "tie": "Don’t use skin to guess whether someone smokes.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac153"
+     ]
+    },
+    {
+     "id": "medical-3",
+     "text": "Some medicines can trigger acne or acne-like spots. These include corticosteroids, some hormonal contraceptives and several other drug groups.",
+     "tie": "If they mention a new medicine and a flare, it’s worth suggesting they speak to their GP. Never advise them to stop a medicine.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac160",
+      "ac827",
+      "ac_bad",
+      "ac_aad_adult"
+     ],
+     "care": "gp"
+    },
+    {
+     "id": "medical-4",
+     "text": "A 2023 meta-analysis of trials found that JAK inhibitors, a type of immune-modifying medicine, increased the odds of acne.",
+     "tie": "The person and their doctor decide what to do about side effects.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac326"
+     ]
+    },
+    {
+     "id": "medical-5",
+     "text": "Anabolic steroids, sometimes used for bodybuilding, can cause severe acne. Testosterone treatment can also cause acne.",
+     "tie": "Never infer steroid use from someone’s skin or body.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac172",
+      "ac_bad",
+      "ac359"
+     ]
+    },
+    {
+     "id": "medical-6",
+     "text": "Combined contraceptive pills can reduce acne for some people. Starting or stopping contraception can also change the skin.",
+     "tie": "Contraception and fertility are private. Don’t ask about them.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac771",
+      "ac_bad",
+      "ac_aad_adult"
+     ]
+    },
+    {
+     "id": "medical-7",
+     "text": "Puberty is the most common time for acne to begin. Androgens rise, and oil glands become more active.",
+     "tie": "It’s a normal part of growing up, even when it feels awful.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac_aad_causes",
+      "ac_bad",
+      "ac288"
+     ]
+    },
+    {
+     "id": "medical-8",
+     "text": "Some people flare before their period. In a survey of 400 females, 44% reported premenstrual flares. A clinic study that counted spots found an increase in most participants.",
+     "tie": "Don’t connect someone’s spots or mood to a menstrual cycle out loud.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac183",
+      "ac186"
+     ]
+    },
+    {
+     "id": "medical-9",
+     "text": "PMOS, formerly called PCOS, is a hormone condition that can include acne. A meta-analysis found acne in 43% of women with the condition, compared with 21% of women without it.",
+     "tie": "Having acne alone doesn’t mean someone has PMOS. If someone mentions persistent acne alongside other symptoms they are worried about, it’s worth suggesting a GP.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac179",
+      "ac_nhs_pcos"
+     ],
+     "care": "gp"
+    },
+    {
+     "id": "medical-10",
+     "text": "During pregnancy, acne may improve or get worse. Some acne medicines can seriously harm a baby, so pregnancy or planning a pregnancy needs advice from a doctor.",
+     "tie": "Only respond if the person shares this themselves. Then it’s worth suggesting a GP or pharmacist.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac_derm_preg",
+      "ac_bad"
+     ],
+     "care": "gp"
+    },
+    {
+     "id": "medical-11",
+     "text": "Menopause can also bring changes in acne. NHS lists menopause among the hormonal changes that can cause acne.",
+     "tie": "Adult acne around menopause can feel surprising, especially if someone expected to have grown out of it.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care",
+      "background"
+     ],
+     "src": [
+      "ac_nhs",
+      "ac644"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "washing",
+   "title": "Washing, picking and sunlight",
+   "blurb": "Gentle care is better than scrubbing.",
+   "items": [
+    {
+     "id": "washing-1",
+     "text": "Myth: acne comes from dirt. A 2013 epidemiology review found no association between poor hygiene and acne. Blackheads form from oil and dead skin cells.",
+     "tie": "If you hear someone blame a person’s hygiene, you can calmly say acne doesn’t work that way.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "care",
+      "body"
+     ],
+     "src": [
+      "ac008",
+      "ac_bad"
+     ]
+    },
+    {
+     "id": "washing-2",
+     "text": "The NHS suggests washing twice a day with a gentle cleanser and not scrubbing. NICE recommends a gentle cleanser that is close to the skin’s natural pH.",
+     "tie": "General advice only. There’s no need to pass it on unasked.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care",
+      "body"
+     ],
+     "src": [
+      "ac_nhs",
+      "ac_nice"
+     ]
+    },
+    {
+     "id": "washing-3",
+     "text": "In a trial comparing washing once, twice or four times a day, differences between groups weren’t statistically significant. The authors found slight support for twice a day.",
+     "tie": "Washing more often doesn’t mean clearer skin.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "care",
+      "body"
+     ],
+     "src": [
+      "ac191"
+     ]
+    },
+    {
+     "id": "washing-4",
+     "text": "Washing too little can leave make-up, sweat or oily products on the skin. Washing many times a day or scrubbing can irritate skin and make acne worse.",
+     "tie": "Both extremes are about irritation or residue. Neither says anything about character.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care",
+      "body"
+     ],
+     "src": [
+      "ac_aad_habits",
+      "ac_nhs",
+      "ac_nice"
+     ]
+    },
+    {
+     "id": "washing-5",
+     "text": "Drying the skin out isn’t helpful. The American Academy of Dermatology says harsh drying products can irritate skin and lead to more breakouts.",
+     "tie": "Oily skin and irritated, dry skin can happen together.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care",
+      "body"
+     ],
+     "src": [
+      "ac_aad_habits"
+     ]
+    },
+    {
+     "id": "washing-6",
+     "text": "Picking and squeezing can make spots worse. It can push material deeper, increase inflammation and raise the risk of scars and dark marks.",
+     "tie": "If you see someone picking, don’t call attention to it.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care",
+      "body"
+     ],
+     "src": [
+      "ac_nhs",
+      "ac_nice",
+      "ac_aad_pop",
+      "ac_aad_tips"
+     ]
+    },
+    {
+     "id": "washing-7",
+     "text": "Some people pick repeatedly and find it hard to stop. A small study linked picking more with poor self-concept than with how severe the acne was.",
+     "tie": "If someone says picking is hard to control and upsetting them, it’s worth suggesting a GP.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "care",
+      "body"
+     ],
+     "src": [
+      "ac200",
+      "ac_nhs_picking"
+     ],
+     "care": "gp"
+    },
+    {
+     "id": "washing-8",
+     "text": "Sunlight is not a cure. Some people notice temporary improvement, but sunlight can darken marks, damage skin and trigger flares.",
+     "tie": "Don’t suggest tanning as a skin fix.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "care",
+      "body"
+     ],
+     "src": [
+      "ac442",
+      "ac_aad_tips"
+     ]
+    },
+    {
+     "id": "washing-9",
+     "text": "The American Academy of Dermatology advises avoiding tanning beds and using sunscreen that won’t clog pores. Some acne medicines make skin more sensitive to sunlight.",
+     "tie": "Evidence on sunlight is limited, but sun protection has clear general benefits.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care",
+      "body"
+     ],
+     "src": [
+      "ac_aad_tips",
+      "ac_bad",
+      "ac_nhs_sun"
+     ]
+    },
+    {
+     "id": "washing-10",
+     "text": "An older 2005 systematic review found the evidence on diet, face washing and sunlight too weak for strict rules.",
+     "tie": "Some popular beliefs have lasted because the research is mixed.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "care",
+      "body"
+     ],
+     "src": [
+      "ac190"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adult",
+   "title": "Adult acne",
+   "blurb": "Acne doesn’t always end with the teenage years.",
+   "items": [
+    {
+     "id": "adult-1",
+     "text": "Many adults still have acne. A 2013 review reported that acne persisted into the 20s for about 64% of people and into the 30s for about 43%.",
+     "tie": "Don’t tell an adult they should have grown out of it.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "background",
+      "care"
+     ],
+     "src": [
+      "ac008"
+     ]
+    },
+    {
+     "id": "adult-2",
+     "text": "Adult acne is often more common in women. In a US university survey, 35% of women and 20% of men aged 30 to 39 reported acne. People rated their own skin.",
+     "tie": "Men get adult acne too, even if they talk about it less.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "background",
+      "care"
+     ],
+     "src": [
+      "ac017"
+     ]
+    },
+    {
+     "id": "adult-3",
+     "text": "Some adults keep the acne they had as teenagers. Others develop it for the first time later. The American Academy of Dermatology estimates that about 20% to 40% of women with adult acne first get it as adults.",
+     "tie": "New acne can be confusing when someone had clear skin as a teen.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "background",
+      "care"
+     ],
+     "src": [
+      "ac_aad_causes",
+      "ac_aad_adult"
+     ]
+    },
+    {
+     "id": "adult-4",
+     "text": "In one study, adults of 20 and over reported more appearance-related distress from acne than 16 to 19-year-olds.",
+     "tie": "Don’t assume older people care less about their skin.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "background",
+      "care"
+     ],
+     "src": [
+      "ac357"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scars",
+   "title": "Scars and marks",
+   "blurb": "Flat colour changes differ from lasting changes in texture.",
+   "items": [
+    {
+     "id": "scars-1",
+     "text": "Acne can leave true scars, which change the texture of the skin. Dented scars are atrophic scars. Raised scars are hypertrophic or keloid scars.",
+     "tie": "These words are for understanding. Don’t describe someone’s scars to them.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "care"
+     ],
+     "src": [
+      "ac_bad",
+      "ac225",
+      "ac226"
+     ]
+    },
+    {
+     "id": "scars-2",
+     "text": "Acne can also leave flat marks. These may be red, darker or lighter than the surrounding skin. Dark marks after inflammation are called post-inflammatory hyperpigmentation.",
+     "tie": "Flat marks can fade over time, unlike deeper scars, but can still last a long while.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "care"
+     ],
+     "src": [
+      "ac_bad",
+      "ac296"
+     ]
+    },
+    {
+     "id": "scars-3",
+     "text": "In a clinic study of 324 people, 58% had dark marks after acne. For at least half of them, the marks lasted a year or more.",
+     "tie": "The original spot may be long gone while the mark remains.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "care"
+     ],
+     "src": [
+      "ac297"
+     ]
+    },
+    {
+     "id": "scars-4",
+     "text": "Scarring estimates vary widely. One Lancet review said facial scarring affects up to 20% of teenagers. A US clinic study found scars in 43% of patients, and older close examinations found some degree of scarring in many more.",
+     "tie": "Different studies count different things, from tiny marks to deep scars.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "care"
+     ],
+     "src": [
+      "ac007",
+      "ac648",
+      "ac227"
+     ]
+    },
+    {
+     "id": "scars-5",
+     "text": "The risk of scarring rises with more severe acne and with acne that lasts longer. Picking adds to the risk.",
+     "tie": "People may feel guilty about old picking. Don’t add to that guilt.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "face",
+      "care"
+     ],
+     "src": [
+      "ac_nice",
+      "ac648"
+     ]
+    },
+    {
+     "id": "scars-6",
+     "text": "Even people whose acne is mild or moderate can have scars. In that US clinic study, 69% of those with scars had mild or moderate acne at that visit.",
+     "tie": "Early help can matter. If they mention new scars, it’s worth suggesting a GP.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "face",
+      "care"
+     ],
+     "src": [
+      "ac648",
+      "ac_nhs"
+     ],
+     "care": "gp"
+    },
+    {
+     "id": "scars-7",
+     "text": "Scar treatments exist, but many aren’t routinely available on the NHS. Skin camouflage is one option some people choose.",
+     "tie": "Cost and access affect choices. Don’t imply that someone should fix their scars.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "face",
+      "care"
+     ],
+     "src": [
+      "ac_bad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "psycho",
+   "title": "Feelings, first impressions and hiding",
+   "blurb": "How acne can affect confidence and social life.",
+   "items": [
+    {
+     "id": "psycho-1",
+     "text": "Acne can affect mental health. The NHS names anxiety, depression and low self-esteem as possible effects.",
+     "tie": "Take it seriously even if the acne looks mild to you.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "emotion",
+      "impressions",
+      "care"
+     ],
+     "src": [
+      "ac_nhs",
+      "ac_bad"
+     ]
+    },
+    {
+     "id": "psycho-2",
+     "text": "A 2020 meta-analysis found acne was associated with depression and anxiety. The overall correlation with depression was modest, about 0.22.",
+     "tie": "An association across groups doesn’t mean this person is depressed.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "emotion",
+      "impressions",
+      "care"
+     ],
+     "src": [
+      "ac241"
+     ]
+    },
+    {
+     "id": "psycho-3",
+     "text": "A 2023 genetic study found no evidence that acne genetically causes depression or anxiety. The relationship is probably more complex than one causing the other.",
+     "tie": "Listen to the individual rather than relying on either headline.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "impressions",
+      "care"
+     ],
+     "src": [
+      "ac731"
+     ]
+    },
+    {
+     "id": "psycho-4",
+     "text": "Feeling judged adds to distress. In one study, perceived stigma predicted distress even after accounting for acne severity and location.",
+     "tie": "Stigma means being seen or treated as flawed because of a visible difference.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "impressions",
+      "care"
+     ],
+     "src": [
+      "ac262"
+     ]
+    },
+    {
+     "id": "psycho-5",
+     "text": "In a US survey, teenagers with acne reported lower confidence or shyness (71%), trouble finding dates (43%) and trouble making friends (24%).",
+     "tie": "Some may decline invitations without explaining why.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "impressions",
+      "care"
+     ],
+     "src": [
+      "ac631"
+     ]
+    },
+    {
+     "id": "psycho-6",
+     "text": "Acne can change first impressions. In an experiment, the same faces were photographed with clear skin and with simulated moderate acne. Viewers judged the acne versions less favourably, suggesting prejudice from observers.",
+     "tie": "Check your own first impression. It’s a bias in the viewer, not a fact about them.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "impressions",
+      "care"
+     ],
+     "src": [
+      "ac217"
+     ]
+    },
+    {
+     "id": "psycho-7",
+     "text": "Another blinded survey showed adults and teens photos of teenagers with or without acne. Acne negatively affected how those teenagers were perceived.",
+     "tie": "Give people time. A conversation tells you far more than skin does.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "impressions",
+      "care"
+     ],
+     "src": [
+      "ac631"
+     ]
+    },
+    {
+     "id": "psycho-8",
+     "text": "Scars can draw attention too. In a six-country online survey, 41% said skin was the first thing they noticed when viewing faces with acne scars, compared with 8% for clear skin. The survey was funded by a skincare company.",
+     "tie": "Keep your gaze relaxed and natural. Staring can make someone feel watched.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "impressions",
+      "care"
+     ],
+     "src": [
+      "ac652"
+     ]
+    },
+    {
+     "id": "psycho-9",
+     "text": "People often overestimate how much others notice their appearance. Psychologists call this the spotlight effect. The original experiments weren’t specifically about acne.",
+     "tie": "Don’t dismiss their worry by saying nobody notices. Some observers do judge.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "impressions",
+      "care"
+     ],
+     "src": [
+      "ac784",
+      "ac217"
+     ]
+    },
+    {
+     "id": "psycho-10",
+     "text": "Some people hide acne. DermNet describes people avoiding eye contact, growing hair to cover the face, or using heavy make-up.",
+     "tie": "Any of these can be a hairstyle, a habit or a preference. Only treat it as meaningful if they tell you.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "emotion",
+      "impressions",
+      "care"
+     ],
+     "src": [
+      "ac_derm_psych"
+     ]
+    },
+    {
+     "id": "psycho-11",
+     "text": "Back or chest acne may lead some people to avoid swimming or sports with shared changing rooms.",
+     "tie": "If they skip an activity, offer another option without asking for a reason.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "emotion",
+      "impressions",
+      "care"
+     ],
+     "src": [
+      "ac_derm_psych",
+      "ac357"
+     ]
+    },
+    {
+     "id": "psycho-12",
+     "text": "Some people with acne avoid social situations. In a study of young adults, social avoidance was linked most strongly with anxiety.",
+     "tie": "Ask before taking or posting someone’s photo, and accept a no without comment.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "impressions",
+      "care"
+     ],
+     "src": [
+      "ac681",
+      "ac306"
+     ]
+    },
+    {
+     "id": "psycho-13",
+     "text": "In a Singapore student survey, about 60% felt embarrassed or self-conscious because of acne.",
+     "tie": "Self-consciousness can be quiet. Someone may laugh along and still feel uncomfortable.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "impressions",
+      "care"
+     ],
+     "src": [
+      "ac306"
+     ]
+    },
+    {
+     "id": "psycho-14",
+     "text": "A clinical study found social anxiety was more common among acne patients than in a comparison group. Social anxiety is a strong fear of being judged in social situations.",
+     "tie": "Being quiet in a group has many possible explanations.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "impressions",
+      "care"
+     ],
+     "src": [
+      "ac791"
+     ]
+    },
+    {
+     "id": "psycho-15",
+     "text": "Comparing yourself with people who seem to have better skin can go along with feelings of stigma. In one study, these upward comparisons predicted stigma.",
+     "tie": "Avoid praising heavily filtered photos or flawless skin in front of others.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "emotion",
+      "impressions",
+      "care"
+     ],
+     "src": [
+      "ac717"
+     ]
+    },
+    {
+     "id": "psycho-16",
+     "text": "Many people with acne aren’t badly affected socially. In a Nigerian study, almost half of the students surveyed felt very unhappy about acne, yet more than 70% of those reporting acne said it didn’t interfere with family, friends or schoolwork.",
+     "tie": "Don’t assume someone with acne is unhappy or needs support.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "impressions",
+      "care"
+     ],
+     "src": [
+      "ac302"
+     ]
+    },
+    {
+     "id": "psycho-17",
+     "text": "Bullying about acne happens, often in adolescence. Interviews with people with skin conditions, including acne, described teasing mainly by other teenagers.",
+     "tie": "If you witness a joke at someone’s expense, don’t join in. Support them without making their skin the focus.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "impressions",
+      "care"
+     ],
+     "src": [
+      "ac628"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "Responding kindly",
+   "blurb": "What to say, and what to leave unsaid.",
+   "items": [
+    {
+     "id": "kind-1",
+     "text": "Never use skin as a clue to character. Acne doesn’t show whether someone is clean, what they eat, how they sleep or who they are.",
+     "tie": "If a thought like that comes up, correct it privately and return to what the person is saying.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "rapport",
+      "care"
+     ],
+     "src": [
+      "ac_bad",
+      "ac008",
+      "ac046"
+     ]
+    },
+    {
+     "id": "kind-2",
+     "text": "Don’t comment on someone’s skin, even as a compliment about it clearing. A comment can draw attention back to something they’d rather forget.",
+     "tie": "Skip lines like “Your skin looks better today” or “What’s that on your chin?”",
+     "stream": "main",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "care"
+     ],
+     "src": [
+      "ac262",
+      "ac_derm_psych"
+     ]
+    },
+    {
+     "id": "kind-3",
+     "text": "Let them bring it up. If they do, acknowledge the feeling and follow their lead. Try saying: “That sounds frustrating. Has it been on your mind a lot?”",
+     "tie": "Use a warm, ordinary tone. Don’t lower your voice as if it’s a secret.",
+     "stream": "main",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "care"
+     ],
+     "src": [
+      "ac_aad_emotional",
+      "ac_nice"
+     ]
+    },
+    {
+     "id": "kind-4",
+     "text": "Advice nobody asked for can feel unpleasant, even when it’s well meant. A study of unasked-for support found people of different ages found unwelcome support similarly unpleasant.",
+     "tie": "Avoid “Have you tried…”, “You should stop eating…”, or “My cousin used this cream”.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "rapport",
+      "care"
+     ],
+     "src": [
+      "ac823"
+     ]
+    },
+    {
+     "id": "kind-5",
+     "text": "Avoid brushing it off. Lines like “It’s just a few spots”, “Everyone gets it” or “You’ll grow out of it” can make them feel unheard. Try saying: “I can see this is bothering you.”",
+     "tie": "You don’t need to agree or disagree about how their skin looks.",
+     "stream": "main",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "care"
+     ],
+     "src": [
+      "ac268",
+      "ac790"
+     ]
+    },
+    {
+     "id": "kind-6",
+     "text": "Don’t deny reality with “I can’t see anything”. It can sound untrue or dismissive. Try saying: “Thanks for telling me. I’m glad you feel you can talk to me.”",
+     "tie": "Sincerity matters more than finding the perfect phrase.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "care"
+     ],
+     "src": [
+      "vg-vulnerability"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "kind-7",
+     "text": "If they’re bothered and you aren’t sure what would help, ask. Try saying: “Do you want to talk it through, or would you rather change the subject?”",
+     "tie": "Give them an easy way out.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "care"
+     ],
+     "src": [
+      "ac823",
+      "vg-listening"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "kind-8",
+     "text": "If they directly ask what you know, keep it general and give the choice back. Try saying: “I only know the basics. A pharmacist or GP would know much more than me.”",
+     "tie": "Don’t recommend products or treatments.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "rapport",
+      "care"
+     ],
+     "src": [
+      "ac_nhs",
+      "ac_nice"
+     ]
+    },
+    {
+     "id": "kind-9",
+     "text": "If they dislike being in photos, make it easy. Try saying: “No problem, we can skip the photo.”",
+     "tie": "Don’t ask why, and don’t announce their choice to the group.",
+     "stream": "main",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "care"
+     ],
+     "src": [
+      "ac681"
+     ]
+    },
+    {
+     "id": "kind-10",
+     "text": "If they talk about being teased, take their side. Try saying: “That wasn’t fair. You shouldn’t have to deal with comments like that.”",
+     "tie": "Keep the attention on the other person’s behaviour, not on their skin.",
+     "stream": "main",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "care"
+     ],
+     "src": [
+      "ac628"
+     ]
+    },
+    {
+     "id": "kind-11",
+     "text": "If they cover their face or avoid eye contact, carry on naturally. Don’t try to move their hair or ask them to look at you.",
+     "tie": "A relaxed, friendly manner gives them room to settle.",
+     "stream": "main",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "care"
+     ],
+     "src": [
+      "ac_derm_psych"
+     ]
+    },
+    {
+     "id": "kind-12",
+     "text": "If an adult or a parent dismisses a teenager’s acne, you can gently back the teenager. Try saying, privately to the teenager: “It makes sense that this matters to you.”",
+     "tie": "Parents and teenagers don’t always see the impact in the same way.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "rapport",
+      "care"
+     ],
+     "src": [
+      "ac271",
+      "ac215"
+     ]
+    },
+    {
+     "id": "kind-13",
+     "text": "How to say it: speak slowly, keep your voice warm, and look at their eyes as you normally would. Then leave a short pause so they can continue.",
+     "tie": "Match their energy. If they make a light joke, a light response is fine.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "care"
+     ],
+     "src": [
+      "vg-listening"
+     ],
+     "who": "Vinh Giang"
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "title": "General care and when to suggest a GP",
+   "blurb": "General NHS and NICE guidance. No products, diagnoses or treatment plans.",
+   "items": [
+    {
+     "id": "help-1",
+     "text": "For mild acne, the NHS suggests gentle washing, removing make-up, using products that don’t clog pores, and not picking or scrubbing. A pharmacist can advise.",
+     "tie": "Only share this if they ask.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care"
+     ],
+     "src": [
+      "ac_nhs"
+     ]
+    },
+    {
+     "id": "help-2",
+     "text": "It’s worth suggesting a GP if acne persists despite self-care, or if spots are deep, painful or causing scars. The NHS also advises seeing a GP if acne affects mental health.",
+     "tie": "Offer privately. Try saying: “It sounds like this has been really bothering you. Would you think about seeing your GP?”",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care"
+     ],
+     "src": [
+      "ac_nhs"
+     ],
+     "care": "gp"
+    },
+    {
+     "id": "help-3",
+     "text": "NICE says acne of any severity can cause psychological distress. Persistent distress is a reason to consider specialist care, whatever the skin looks like.",
+     "tie": "The person’s distress counts, even when you think the acne is minor.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care"
+     ],
+     "src": [
+      "ac_nice"
+     ],
+     "care": "gp"
+    },
+    {
+     "id": "help-4",
+     "text": "If the skin becomes hot, swollen or very painful, the NHS says to see a GP, as this can be a sign of infection.",
+     "tie": "Don’t examine or touch their skin.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care"
+     ],
+     "src": [
+      "ac_nhs"
+     ],
+     "care": "gp"
+    },
+    {
+     "id": "help-5",
+     "text": "Treatments usually take weeks to show an effect, and acne can come back. NICE describes an initial 12-week course of treatment.",
+     "tie": "Don’t comment on whether a treatment seems to be working.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care"
+     ],
+     "src": [
+      "ac_nice",
+      "ac_aad_habits"
+     ]
+    },
+    {
+     "id": "help-6",
+     "text": "GPs can offer prescription treatments or refer someone to a dermatologist, a doctor who specialises in skin.",
+     "tie": "Keep any offer simple and leave the decision with them.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care"
+     ],
+     "src": [
+      "ac_nhs"
+     ]
+    },
+    {
+     "id": "help-7",
+     "text": "If someone talks about ending their life or harming themselves, take it seriously and get urgent help. In the UK, call 999 if there is immediate danger, or call NHS 111 for urgent mental health help.",
+     "tie": "Stay with them and listen calmly.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care"
+     ],
+     "src": [
+      "ac_nhs_support",
+      "ac247"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "needs",
+   "title": "The six needs, as listening prompts",
+   "blurb": "Only listen for these if the person raises the subject. They are hunches, never labels.",
+   "items": [
+    {
+     "id": "needs-1",
+     "text": "Significance: someone may want to feel that their looks don’t define their worth. If they say so, notice a real contribution. Try saying: “The way you organised today really helped everyone.”",
+     "tie": "Only say it if it’s true and specific.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "rapport"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "needs-2",
+     "text": "Approval: someone may worry that others are judging their skin. Make it easy to talk or not talk. Try saying: “We can talk about this or not. Either is fine.”",
+     "tie": "Don’t tease, even gently.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "rapport"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "needs-3",
+     "text": "Acceptance: someone may fear being left out of photos or activities. Include them without fuss. Try saying: “We’re heading out for food. Come along if you fancy it.”",
+     "tie": "Invite them the same way you’d invite anyone.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "rapport"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "needs-4",
+     "text": "Intelligence: someone may have read a lot about their own skin already. Respect that. Try saying: “Sounds like you’ve looked into this carefully. What do you make of it all?”",
+     "tie": "Don’t lecture them about causes.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "rapport"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "needs-5",
+     "text": "Pity: here, pity means wanting someone to recognise that things have been hard. Try saying: “That sounds exhausting. Take your time.”",
+     "tie": "Then pause. Don’t rush to fix it.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "rapport"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "needs-6",
+     "text": "Strength: someone may want to stay in control of their choices. Try saying: “You know what you’re comfortable with. I’ll follow your lead.”",
+     "tie": "Avoid pressure or ultimatums about seeing a doctor.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "rapport"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "What may have shaped someone’s skin, and how they feel about it, from family and childhood to culture, work and life now. Each angle is a possibility to listen for, never a label.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Acne often runs in families, but not always.",
+     "read": "A hypothesis to listen for: someone may mention relatives who had similar skin. Never assume what they inherited.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "b-family-1",
+       "text": "In a 2020 systematic review, having parents with a history of acne was strongly linked with acne. The pooled odds were about 2.9 times those of people without that history.",
+       "tie": "Family history raises likelihood. It doesn’t decide the outcome.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac012"
+       ]
+      },
+      {
+       "id": "b-family-2",
+       "text": "A 2022 genetic study found 46 regions of the genome linked to acne. Many small genetic differences add up, and some are shared with hormone-related traits.",
+       "tie": "There is no single acne gene.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac050"
+       ]
+      },
+      {
+       "id": "b-family-3",
+       "text": "A UK study of severe acne identified genetic regions linked to severe cases. Most large genetic studies have focused on people of European ancestry.",
+       "tie": "Genetic findings may not transfer equally to every population.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac048",
+        "ac050"
+       ]
+      },
+      {
+       "id": "b-family-4",
+       "text": "Acne can skip or appear absent in a family’s memory. The British Association of Dermatologists notes that many people with acne have no affected relatives they know of.",
+       "tie": "If they say nobody in their family had it, that fits the evidence too.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac_bad"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "How parents and carers notice, explain and respond to acne.",
+     "read": "A hypothesis to listen for: someone may have learned at home either to talk openly about skin or to keep it private.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-home-1",
+       "text": "Parents may not fully see how acne affects a teenager. In one study, parents and teens agreed only partly about severity, and agreed less about its effect on quality of life.",
+       "tie": "Ask the young person themselves, and only if they raise it.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac271"
+       ]
+      },
+      {
+       "id": "b-home-2",
+       "text": "Acne can affect the whole household. A study of 100 adolescents with acne found their parents also reported a greater impact on family life than parents of adolescents without acne.",
+       "tie": "Family worry may be meant as care, even if it feels like pressure.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac478"
+       ]
+      },
+      {
+       "id": "b-home-3",
+       "text": "Parents hold different views about when to get help. In a small US survey, Hispanic and non-Hispanic parents differed in what they believed about treating mild acne and in whether they visited clinicians.",
+       "tie": "Beliefs and access can pull in different directions. Don’t stereotype any group.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac273"
+       ]
+      },
+      {
+       "id": "b-home-4",
+       "text": "NICE says parents or carers should be included in care if the person wants them, or when support is needed.",
+       "tie": "A young person may prefer privacy. Respect that.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac_nice"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "Early bonds relate to how people seek comfort. Direct research on acne is scarce.",
+     "read": "A hypothesis to listen for: someone who felt safe sharing worries early on may find it easier to talk about skin now.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "b-attach-1",
+       "text": "Early caregiving and gentle touch are linked with emotional development and attachment. This research is general and doesn’t show that caregiving causes or prevents acne.",
+       "tie": "Never suggest that a parent’s care caused acne.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac669"
+       ]
+      },
+      {
+       "id": "b-attach-2",
+       "text": "In a large population-based study, substantial acne in teenagers was linked with feeling less attached to friends. The study measured current friendships, not early attachment to parents.",
+       "tie": "Feeling disconnected is a possibility to listen for, not something to assume.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac247"
+       ]
+      },
+      {
+       "id": "b-attach-3",
+       "text": "NICE advises including parents or carers in acne care when the young person wants them involved. This supports giving young people a say in who helps them. It doesn’t show that early attachment causes acne.",
+       "tie": "Keep this angle especially tentative.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac_nice"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "Birth order has not been shown to cause acne.",
+     "read": "A hypothesis to listen for: a younger sibling may have watched how an older brother or sister handled acne. That’s a possibility, not a finding.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "b-sibs-1",
+       "text": "A family history among close relatives, including siblings, is linked with acne. Brothers and sisters share genes and often share a home.",
+       "tie": "Siblings can still have very different skin.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac052",
+        "ac_aad_adult"
+       ]
+      },
+      {
+       "id": "b-sibs-2",
+       "text": "In a study of adolescents with acne, the number of siblings wasn’t related to how much acne affected the young person’s quality of life.",
+       "tie": "Don’t infer distress from family size.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac656"
+       ]
+      },
+      {
+       "id": "b-sibs-3",
+       "text": "Twin studies separate genetic effects from the environment siblings share. In one large study, the non-genetic part came from experiences unique to each twin.",
+       "tie": "Even twins don’t always have identical skin.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac046"
+       ]
+      },
+      {
+       "id": "b-sibs-4",
+       "text": "Large studies in three countries found no meaningful birth-order effects on personality. I found no reliable evidence that birth order causes acne.",
+       "tie": "Avoid birth-order explanations for skin.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac819"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Acne can appear at different ages, and usually settles in early adulthood.",
+     "read": "A hypothesis to listen for: someone who got acne very early or had it for many years may have a long history with it.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-child-1",
+       "text": "Some newborns get small spots. The American Academy of Dermatology says neonatal acne affects around 20% of newborns and usually clears on its own. Some rashes called baby acne may involve a common yeast.",
+       "tie": "Baby spots aren’t caused by poor care from parents.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac_aad_causes",
+        "ac800"
+       ]
+      },
+      {
+       "id": "b-child-2",
+       "text": "Acne in children is classified by age, because different ages can have different causes. Children’s specialists advise checking acne that appears at unusual ages.",
+       "tie": "If a parent mentions acne in a young child with concern, it’s worth suggesting a GP.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "care"
+       ],
+       "src": [
+        "ac279"
+       ],
+       "care": "gp"
+      },
+      {
+       "id": "b-child-3",
+       "text": "In childhood skin, oil production rises before and during early puberty, and skin bacteria change with it.",
+       "tie": "Changes can begin before a child or parent expects them.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac280",
+        "ac288"
+       ]
+      },
+      {
+       "id": "b-child-4",
+       "text": "Most acne clears by the early to mid-twenties, but not all of it. Some people have acne for decades.",
+       "tie": "Don’t promise anyone that it will go away soon.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac_bad"
+       ]
+      },
+      {
+       "id": "b-child-5",
+       "text": "A study of Turkish teenage girls linked lower birth weight with more acne in adolescence. It’s a single study and doesn’t prove cause.",
+       "tie": "Early-life findings like this are tentative.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac512"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "School is where many people first experience acne around others.",
+     "read": "A hypothesis to listen for: someone may remember school photos, changing rooms or comments from classmates.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-school-1",
+       "text": "Acne is common in English schools. In a Nottingham study of pupils aged 14 to 16, half had acne, and acne was linked with emotional difficulties.",
+       "tie": "Many classmates may have had acne too, even if a teenager felt singled out.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac242"
+       ]
+      },
+      {
+       "id": "b-school-2",
+       "text": "In Scottish schoolchildren, about 11% of those surveyed reported that acne significantly affected their daily lives.",
+       "tie": "A small share can still mean several pupils in every class.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac255"
+       ]
+      },
+      {
+       "id": "b-school-3",
+       "text": "DermNet notes that some young people with acne avoid school, which can affect their studies.",
+       "tie": "Missing school has many causes. Never assume skin is the reason.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac_derm_psych"
+       ]
+      },
+      {
+       "id": "b-school-4",
+       "text": "How teachers respond to appearance-based bullying matters. A 2026 study found that inconsistent teacher responses were linked with students feeling less safe at school.",
+       "tie": "This study covered appearance in general, not only acne.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac574"
+       ]
+      },
+      {
+       "id": "b-school-5",
+       "text": "Exam stress can coincide with flares. A small study found worse acne during university exams.",
+       "tie": "If a student mentions both, acknowledge the pressure without commenting on their skin.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac097"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Early friendships and bullying can shape how acne is remembered.",
+     "read": "A hypothesis to listen for: an old nickname or joke may still matter to someone years later.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-peers-1",
+       "text": "Appearance-related teasing of people with skin conditions mostly happened in adolescence, according to interviews with patients.",
+       "tie": "If they mention an old hurt, listen without asking for details.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac628"
+       ]
+      },
+      {
+       "id": "b-peers-2",
+       "text": "Teenagers care strongly about fitting in with peers. DermNet notes this can make acne especially hard during the years when identity is forming.",
+       "tie": "Friends who treat them normally can be a quiet source of support.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac_derm_psych"
+       ]
+      },
+      {
+       "id": "b-peers-3",
+       "text": "In one survey, 24% of teenagers with acne said they had trouble making friends.",
+       "tie": "Other teenagers with acne have wide social circles. Don’t generalise.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac631"
+       ]
+      },
+      {
+       "id": "b-peers-4",
+       "text": "Teasing about looks can make young people more sensitive to rejection. A study of appearance teasing linked it with mental health through fear of rejection and worry about appearance.",
+       "tie": "Don’t bring up their appearance in group banter.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac577"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Beliefs, culture, money and region affect how acne is understood.",
+     "read": "A hypothesis to listen for: someone may carry beliefs about food, washing or skin from their family or community.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-culture-1",
+       "text": "Beliefs about acne vary and myths are widespread. Surveys of students in Greece, Nigeria, Saudi Arabia and Singapore found many beliefs about washing, sun and food.",
+       "tie": "Ask what they’ve heard only if they raise it. Don’t mock home remedies or family advice.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac303",
+        "ac302",
+        "ac305",
+        "ac306"
+       ]
+      },
+      {
+       "id": "b-culture-2",
+       "text": "In two non-Western communities, the Kitavan islanders of Papua New Guinea and the Aché of Paraguay, a 2002 study observed no acne. The authors proposed environmental causes, but the study couldn’t separate diet from other differences.",
+       "tie": "Environment may matter, but this finding doesn’t mean acne is caused by personal choices.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac776"
+       ]
+      },
+      {
+       "id": "b-culture-3",
+       "text": "Money affects specialist care. In Ontario, where health care is universal, young people from poorer neighbourhoods were less likely to see a dermatologist for acne.",
+       "tie": "Untreated acne doesn’t mean someone doesn’t care.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac307"
+       ]
+      },
+      {
+       "id": "b-culture-4",
+       "text": "In a Chinese study of young adults, higher income was linked with less social avoidance related to acne.",
+       "tie": "Practical resources can shape how people cope.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac681"
+       ]
+      },
+      {
+       "id": "b-culture-5",
+       "text": "Hair and skin routines differ across cultures and hair types. Oily hair products can contribute to spots near the hairline.",
+       "tie": "Never criticise cultural hair practices.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac_aad_hair",
+        "ac292"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "Ideas about acne and the treatments available have changed over time.",
+     "read": "A hypothesis to listen for: older adults may remember advice to scrub hard or blame themselves.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-era-1",
+       "text": "Dermatologists described acne as a disease of the hair follicle from the early 1800s. For a long time, inflammation was seen only as the final stage.",
+       "tie": "Today’s understanding is different from what some people were taught growing up.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac671"
+       ]
+      },
+      {
+       "id": "b-era-2",
+       "text": "Isotretinoin arrived in the 1970s and changed treatment of severe acne. Skin treatments called retinoids became widely used from 1971.",
+       "tie": "The era someone grew up in affects which help was available to them.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac671",
+        "ac347"
+       ]
+      },
+      {
+       "id": "b-era-3",
+       "text": "Decades ago, radiation was sometimes used for acne, a practice later linked with harm.",
+       "tie": "Older relatives may have had very different and sometimes harsh experiences.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac659"
+       ]
+      },
+      {
+       "id": "b-era-4",
+       "text": "The global burden of acne rose between 1990 and 2019, according to a study of 204 countries.",
+       "tie": "Population trends don’t explain any one person’s skin.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac779"
+       ]
+      },
+      {
+       "id": "b-era-5",
+       "text": "People growing up with smartphones and social media meet a flood of acne advice. A review of 100 TikTok acne videos rated their information quality poorly.",
+       "tie": "Younger and older people may trust very different sources.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac259",
+        "ac675"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Big changes and hard experiences, handled with care.",
+     "read": "A hypothesis to listen for: someone may connect a flare with a difficult period. Don’t probe into past hardship.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "b-life-1",
+       "text": "During the COVID-19 pandemic, a study found people with acne reported more probable post-traumatic stress symptoms than people without acne.",
+       "tie": "Disruptive events can add strain to existing worries.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac389"
+       ]
+      },
+      {
+       "id": "b-life-2",
+       "text": "Pregnancy, starting or stopping hormonal contraception, and menopause are life changes that can alter acne.",
+       "tie": "These are private matters. Let the person decide whether to mention them.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac_aad_adult",
+        "ac_derm_preg",
+        "ac_nhs"
+       ]
+      },
+      {
+       "id": "b-life-3",
+       "text": "Starting work can make some young adults seek help, because they feel acne is no longer acceptable at their age.",
+       "tie": "A new job, date or public event may make existing skin worries feel bigger.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac_derm_psych"
+       ]
+      },
+      {
+       "id": "b-life-4",
+       "text": "Acne in adolescence is linked with mental health difficulties, and those difficulties deserve care in their own right. I found no solid evidence that adverse childhood experiences directly cause acne.",
+       "tie": "Never infer trauma from skin.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac247",
+        "ac249"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Jobs and workplaces can affect skin and confidence.",
+     "read": "A hypothesis to listen for: someone may mention protective gear, oily materials or a public-facing job.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-work-1",
+       "text": "Workplace exposure to oils and certain chemicals can cause acne. This is called occupational acne.",
+       "tie": "Work-related acne isn’t a sign of poor personal hygiene.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac_bad",
+        "ac148"
+       ]
+      },
+      {
+       "id": "b-work-2",
+       "text": "A rare condition, chloracne, follows exposure to certain industrial chemicals such as dioxins. It’s very different from everyday acne.",
+       "tie": "It’s included for completeness. Don’t confuse it with ordinary spots.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac148"
+       ]
+      },
+      {
+       "id": "b-work-3",
+       "text": "Healthcare workers and others wearing masks or protective equipment for long periods reported mask-related flares during the pandemic.",
+       "tie": "If they mention it, acknowledge how tiring long shifts in protective gear can be.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac832",
+        "ac126"
+       ]
+      },
+      {
+       "id": "b-work-4",
+       "text": "Acne may affect confidence at work. DermNet describes some people avoiding public-facing jobs or taking time off.",
+       "tie": "Don’t assume acne affects someone’s ability to do a job.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac_derm_psych"
+       ]
+      },
+      {
+       "id": "b-work-5",
+       "text": "A 2025 study found that people with acne did not have worse long-term education, work or relationship outcomes overall. If anything, some outcomes were slightly better.",
+       "tie": "Early worries don’t mean a person’s future is limited.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac839"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "What’s happening now can change acne or how it feels.",
+     "read": "A hypothesis to listen for: listen for current changes in routine, stress, sleep or health that the person chooses to share.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-stage-1",
+       "text": "Adult acne may continue or begin later in life, often alongside hormonal changes.",
+       "tie": "Treat adult acne as normal, because it is common.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac017",
+        "ac_aad_adult",
+        "ac008"
+       ]
+      },
+      {
+       "id": "b-stage-2",
+       "text": "Current stress, such as exams or work pressure, may coincide with flares.",
+       "tie": "Respond to the stressor they name.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac097",
+        "ac099"
+       ]
+      },
+      {
+       "id": "b-stage-3",
+       "text": "Many young people manage acne themselves. In one adolescent survey, 57% treated their own acne and only 17% had sought medical care.",
+       "tie": "They may already have spent a lot of time and effort on it.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac320"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Families pass on genes and also beliefs about skin.",
+     "read": "A hypothesis to listen for: someone may repeat what a parent or grandparent told them about spots.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-inter-1",
+       "text": "Genes pass from grandparents through parents to children, along with many environmental influences.",
+       "tie": "A family story about skin may mix inherited traits with shared habits.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac046",
+        "ac050"
+       ]
+      },
+      {
+       "id": "b-inter-2",
+       "text": "In an Italian survey, 2,327 young people with acne and their mothers answered questions about acne beliefs and information. Only 8% of mothers said they regularly took their children to a dermatologist.",
+       "tie": "Families influence where young people turn for help.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac274"
+       ]
+      },
+      {
+       "id": "b-inter-3",
+       "text": "Misconceptions have been documented for decades. A 1983 survey found many patients and relatives held ideas about acne that could affect treatment.",
+       "tie": "Old beliefs can persist across generations without anyone meaning harm.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac213",
+        "ac215"
+       ]
+      },
+      {
+       "id": "b-inter-4",
+       "text": "Young people now also get information online, and parents may be learning alongside them. A UK interview study found young people valued online information while knowing some of it was misleading.",
+       "tie": "Don’t assume a young person believes everything they see online.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac277"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "What may help people cope and feel better.",
+     "read": "A hypothesis to listen for: notice what the person says already helps them, such as friends, humour or feeling accepted.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-resil-1",
+       "text": "Support from friends, family or support groups can help when acne affects confidence. The British Association of Dermatologists encourages people to reach out.",
+       "tie": "Offer company without insisting. Try saying: “I’m always happy to listen.”",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac_bad"
+       ]
+      },
+      {
+       "id": "b-resil-2",
+       "text": "Improving acne can improve emotional wellbeing. In a small study, patients treated for severe acne reported improvements in many psychological measures.",
+       "tie": "Better skin doesn’t remove every worry, and some people remain self-conscious.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac240"
+       ]
+      },
+      {
+       "id": "b-resil-3",
+       "text": "Being kinder to yourself may matter. In a study of 650 adults with acne, people with more self-compassion tended to report less stigma and fewer upward comparisons.",
+       "tie": "Don’t tell someone to “just love yourself”. That’s another kind of unasked advice.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac717"
+       ]
+      },
+      {
+       "id": "b-resil-4",
+       "text": "For repeated picking, a randomised trial found that talking therapy focused on thoughts and behaviour, called cognitive behavioural therapy, helped alongside usual care.",
+       "tie": "Mention professional help only if they say picking troubles them.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "care"
+       ],
+       "src": [
+        "ac588"
+       ]
+      },
+      {
+       "id": "b-resil-5",
+       "text": "Reducing stigma is itself a useful goal. Researchers found perceived stigma added to distress beyond the severity of acne.",
+       "tie": "Treating the person normally is a simple, sincere way to help.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac262"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-env",
+     "blurb": "The places people live and the surroundings they’re exposed to.",
+     "read": "A hypothesis to listen for: a person may mention a new climate, city or living situation.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-env-1",
+       "text": "Climate, pollution, work exposures and daily lifestyle together form the acne exposome. These factors may change how acne develops over time.",
+       "tie": "Environment is one influence among many.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac793"
+       ]
+      },
+      {
+       "id": "b-env-2",
+       "text": "Hot, humid weather is linked with flares for some people. Others notice little seasonal change.",
+       "tie": "Their own experience is the best guide to their pattern.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac139",
+        "ac141"
+       ]
+      },
+      {
+       "id": "b-env-3",
+       "text": "People living or working in more polluted areas may have more inflamed acne. A Lebanese study linked nitrogen dioxide exposure with inflammatory acne.",
+       "tie": "Don’t assume someone’s neighbourhood explains their skin.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac150"
+       ]
+      },
+      {
+       "id": "b-env-4",
+       "text": "Shared living can mean shared products or equipment. The American Academy of Dermatology advises not sharing make-up or protective sports equipment.",
+       "tie": "Keep this as general knowledge, not a comment on someone’s home.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac_aad_habits",
+        "ac_aad_workouts"
+       ]
+      }
+     ],
+     "title": "Surrounding environment",
+     "short": "Environment"
+    },
+    {
+     "id": "bg-puberty",
+     "blurb": "When puberty starts affects when acne starts.",
+     "read": "A hypothesis to listen for: someone who matured earlier or later than peers may remember acne as part of that experience.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-puberty-1",
+       "text": "Acne can be one of the earliest signs of puberty in girls, sometimes appearing before other visible changes.",
+       "tie": "A child with early spots may feel different from friends.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac286"
+       ]
+      },
+      {
+       "id": "b-puberty-2",
+       "text": "In boys, blackheads and whiteheads often appear early in puberty, and inflamed spots tend to come later.",
+       "tie": "The type of spots can change as someone grows.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac287"
+       ]
+      },
+      {
+       "id": "b-puberty-3",
+       "text": "The mix of bacteria on facial skin shifts during puberty as oil production increases.",
+       "tie": "This is a normal developmental change.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac288"
+       ]
+      },
+      {
+       "id": "b-puberty-4",
+       "text": "US visits for childhood acne shifted to younger ages between 1979 and 2007. The authors suggested earlier puberty might be one reason.",
+       "tie": "Timing differs between individuals and groups.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac290"
+       ]
+      },
+      {
+       "id": "b-puberty-5",
+       "text": "In a five-year study of girls, those who later had more severe acne already showed more blocked pores at age 10.",
+       "tie": "Early patterns are only statistical trends.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac393"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-gender",
+     "blurb": "Sex, gender and expectations shape acne and how people feel about it.",
+     "read": "A hypothesis to listen for: expectations about how men and women should look may affect whether someone talks about acne.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-gender-1",
+       "text": "A 2020 review found no clear overall difference between males and females in whether acne occurs. In adulthood, women report acne more often.",
+       "tie": "Age changes the picture, so avoid broad claims about sex.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac012",
+        "ac017"
+       ]
+      },
+      {
+       "id": "b-gender-2",
+       "text": "Women with acne reported greater self-consciousness about appearance than men in one study. Another clinic study also found worse quality-of-life scores in women.",
+       "tie": "Men may still be distressed and hide it because of expectations to seem unaffected.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac357",
+        "ac801",
+        "ac765"
+       ]
+      },
+      {
+       "id": "b-gender-3",
+       "text": "Testosterone taken as gender-affirming hormone therapy can cause acne. Transgender patients have described stigma and barriers to acne care.",
+       "tie": "Use the name and words the person uses for themselves. Keep medical details private.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac359",
+        "ac498"
+       ]
+      },
+      {
+       "id": "b-gender-4",
+       "text": "DermNet notes that boys sometimes say girls can hide acne with make-up, while people of any gender may feel unable to cover it.",
+       "tie": "Don’t assume who uses make-up or who wants to.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac_derm_psych"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-tone",
+     "blurb": "Skin tone changes how acne looks and what it leaves behind.",
+     "read": "A hypothesis to listen for: someone with darker skin may be more concerned about lasting marks than about current spots.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-tone-1",
+       "text": "Inflamed spots can look pink or red on lighter skin, and brown or purple on brown or black skin.",
+       "tie": "Don’t rely on redness to judge how much someone’s skin is affected.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac_nhs"
+       ]
+      },
+      {
+       "id": "b-tone-2",
+       "text": "Dark marks after acne can be especially common and distressing in darker skin. Sometimes the marks bother people more than the active spots.",
+       "tie": "Follow whichever concern the person names.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac296",
+        "ac297",
+        "ac_aad_color"
+       ]
+      },
+      {
+       "id": "b-tone-3",
+       "text": "A study of 2,895 women found differences in acne and its after-effects across skin types and ethnic groups. A 2013 review said it’s unclear whether ethnicity itself changes acne risk.",
+       "tie": "Avoid generalising about acne from someone’s ethnic background.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac222",
+        "ac008"
+       ]
+      },
+      {
+       "id": "b-tone-4",
+       "text": "Some people develop raised scars, including keloids. Sun exposure can make dark marks last longer or become more noticeable.",
+       "tie": "These are reasons to leave skin advice to professionals.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac_bad",
+        "ac442"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-access",
+     "blurb": "Getting help depends on money, knowledge, services and confidence.",
+     "read": "A hypothesis to listen for: someone may have delayed getting help because of cost, embarrassment or being told acne doesn’t matter.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-access-1",
+       "text": "Many people wait before seeking help. In a 2001 survey, 74% of patients waited more than a year before seeking medical attention.",
+       "tie": "Don’t judge someone for waiting.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac258"
+       ]
+      },
+      {
+       "id": "b-access-2",
+       "text": "In London schools and clinics, young people often didn’t seek help for acne, and clinicians rarely raised it themselves.",
+       "tie": "If they tell you it’s troubling them, a private, gentle suggestion can open the door.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "care"
+       ],
+       "src": [
+        "ac319"
+       ]
+      },
+      {
+       "id": "b-access-3",
+       "text": "In the US, Black patients were less likely than White patients to see a dermatologist or receive acne medication.",
+       "tie": "Unequal care can leave some people with fewer options.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac310"
+       ]
+      },
+      {
+       "id": "b-access-4",
+       "text": "A UK interview study of people with skin of colour found challenges in getting care for eczema, acne and psoriasis, and highlighted the need for culturally sensitive communication.",
+       "tie": "Listen to how they’ve been treated before, if they choose to share.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac530"
+       ]
+      },
+      {
+       "id": "b-access-5",
+       "text": "Some people believe acne is trivial. In a 2004 study, about half of patients and many family doctors considered it a minor, short-lived condition.",
+       "tie": "Taking their concern seriously is a form of respect.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "care"
+       ],
+       "src": [
+        "ac215"
+       ]
+      },
+      {
+       "id": "b-access-6",
+       "text": "In the UK, a pharmacist can help with mild acne, and a GP can offer further treatment or referral.",
+       "tie": "Offer this only if they ask or say they’re struggling.",
+       "stream": "main",
+       "strength": "clinical",
+       "pc": [
+        "care"
+       ],
+       "src": [
+        "ac_nhs"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-r-feelings",
+   "label": "Research · Feelings",
+   "what": "Shame, embarrassment and other feelings, and how to respond to them. Tap to open it. That page has a “See also: Research · Acne” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "feelings"
+   },
+   "anchor": "#tab-r-feelings .rs-head"
+  },
+  {
+   "id": "x-r-appearance",
+   "label": "Research · Appearance",
+   "what": "Clothes, grooming and why appearance doesn’t define character. Tap to open it. That page has a “See also: Research · Acne” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "appearance"
+   },
+   "anchor": "#tab-r-appearance .rs-head"
+  },
+  {
+   "id": "x-r-impressions",
+   "label": "Research · First impressions",
+   "what": "How first impressions form and how easily they mislead. Tap to open it. That page has a “See also: Research · Acne” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "impressions"
+   },
+   "anchor": "#tab-r-impressions .rs-head"
+  },
+  {
+   "id": "x-r-wellbeing",
+   "label": "Research · Wellbeing & care",
+   "what": "Care signs and when to gently suggest a GP. Tap to open it. That page has a “See also: Research · Acne” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "wellbeing"
+   },
+   "anchor": "#tab-r-wellbeing .rs-head"
+  },
+  {
+   "id": "x-r-stress-emotion",
+   "label": "Research · Stress & emotion",
+   "what": "Stress signs and changes from someone’s normal. Tap to open it. That page has a “See also: Research · Acne” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "stress-emotion"
+   },
+   "anchor": "#tab-r-stress-emotion .rs-head"
+  },
+  {
+   "id": "x-r-face-eyes",
+   "label": "Research · Face & eyes",
+   "what": "Gaze, eye contact and why a face alone doesn’t reveal a feeling. Tap to open it. That page has a “See also: Research · Acne” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "face-eyes"
+   },
+   "anchor": "#tab-r-face-eyes .rs-head"
+  },
+  {
+   "id": "x-r-parents",
+   "label": "Research · Parents",
+   "what": "What children take from parents, including inherited traits. Tap to open it. That page has a “See also: Research · Acne” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "parents"
+   },
+   "anchor": "#tab-r-parents .rs-head"
+  },
+  {
+   "id": "x-r-rapport",
+   "label": "Research · Rapport",
+   "what": "Listening and responding when someone shares something personal. Tap to open it. That page has a “See also: Research · Acne” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "rapport"
+   },
+   "anchor": "#tab-r-rapport .rs-head"
+  },
+  {
+   "id": "x-r-background-cues",
+   "label": "Research · Background cues",
+   "what": "Age, origin and background as averages, never verdicts. Tap to open it. That page has a “See also: Research · Acne” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "background-cues"
+   },
+   "anchor": "#tab-r-background-cues .rs-head"
+  },
+  {
+   "id": "x-r-lisp",
+   "label": "Research · Lisp",
+   "what": "Another visible or noticeable difference, including teasing and kindness. Tap to open it. That page has a “See also: Research · Acne” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "lisp"
+   },
+   "anchor": "#tab-r-lisp .rs-head"
+  },
+  {
+   "id": "x-r-baseline",
+   "label": "Research · Baseline",
+   "what": "Reading changes from someone’s normal in context. Tap to open it. That page has a “See also: Research · Acne” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "baseline"
+   },
+   "anchor": "#tab-r-baseline .rs-head"
+  },
+  {
+   "id": "x-r-body-movement",
+   "label": "Research · Body & movement",
+   "what": "Hands, posture and self-touching, which have many explanations. Tap to open it. That page has a “See also: Research · Acne” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "body-movement"
+   },
+   "anchor": "#tab-r-body-movement .rs-head"
+  },
+  {
+   "id": "x-watch",
+   "label": "Watch · Appearance & movement",
+   "what": "2 evidence cards: skin isn’t a clue to character, and covering up has many explanations.",
+   "mode": "content",
+   "go": {
+    "tab": "watch",
+    "ap": "acne"
+   }
+  },
+  {
+   "id": "x-fw",
+   "label": "Listening framework · Mood",
+   "what": "1 evidence card: if someone raises acne, respond to the feeling and skip unasked advice.",
+   "mode": "content",
+   "go": {
+    "href": "framework.html?q=acne#fwLibBar"
+   }
+  },
+  {
+   "id": "x-play",
+   "label": "Play · Watch & listen",
+   "what": "Practise listening to real people and watching behaviour, without judging anyone by appearance.",
+   "mode": "link",
+   "go": {
+    "tab": "play"
+   }
+  },
+  {
+   "id": "x-profile",
+   "label": "Profile · six-minute read",
+   "what": "Hughes only, so a “See also” link next to the read steps.",
+   "mode": "link",
+   "go": {
+    "tab": "profile"
+   },
+   "anchor": "#tab-profile .howto"
+  },
+  {
+   "id": "x-body",
+   "label": "Body · cues",
+   "what": "Hughes only, so a “See also” link under the cue caveat.",
+   "mode": "link",
+   "go": {
+    "tab": "cues"
+   },
+   "anchor": "#tab-cues .caveat"
+  },
+  {
+   "id": "x-people",
+   "label": "People categories",
+   "what": "Points tagged mainly Appearance, Face & expressions, Background, Rapport and Wellbeing & care.",
+   "mode": "content",
+   "go": {
+    "scroll": "rs-pc"
+   }
+  },
+  {
+   "id": "x-peopletab",
+   "label": "People · saved people",
+   "what": "A “See also” link: never label someone by their skin.",
+   "mode": "link",
+   "go": {
+    "tab": "people"
+   },
+   "anchor": "#tab-people .caveat"
+  }
+ ],
+ "gaps": [
+  "I found no controlled trials on whether changing pillowcases or bedsheets prevents acne. The bedding advice found here is about leftover hair products.",
+  "Evidence on phones is limited to a small case series and studies showing that devices carry microbes.",
+  "Studies of diet, sleep and stress are often small or observational. They show links more often than causes.",
+  "Fast food itself has been studied far less than high-glycaemic diets in general.",
+  "Findings conflict on yogurt and cheese, chocolate, whey, smoking, sunlight and body weight.",
+  "I found no reliable evidence for “face mapping”, the idea that where a spot appears reveals an internal organ problem.",
+  "I found little or no acne-specific research on birth order, early attachment or adverse childhood experiences. Those angles use indirect evidence and are marked weak.",
+  "Descriptions of covering the face with hair and avoiding eye contact come mainly from an older DermNet clinical page, last reviewed in 2014.",
+  "I found no good study measuring how often people with acne avoid photographs. The advice on photos here is general courtesy.",
+  "Prevalence estimates differ because studies define and count acne and scars differently.",
+  "Much of the genetics research studied people of European ancestry, and many access-to-care studies come from the US or Canada.",
+  "Many research findings were read through their published abstracts. Older studies are included where they remain the main evidence.",
+  "This page is general information, not medical advice. For persistent, painful or scarring acne, or for distress, it’s worth suggesting a GP."
+ ],
+ "sources": {
+  "ac_nhs": {
+   "t": "NHS 2026: Acne",
+   "u": "https://www.nhs.uk/conditions/acne/",
+   "kind": "clinical"
+  },
+  "ac_bad": {
+   "t": "British Association of Dermatologists 2024: Acne patient information leaflet",
+   "u": "https://www.bad.org.uk/pils/acne",
+   "kind": "clinical"
+  },
+  "ac007": {
+   "t": "Williams et al. 2012: Acne vulgaris (Lancet)",
+   "u": "https://doi.org/10.1016/s0140-6736(11)60321-8",
+   "kind": "review"
+  },
+  "ac046": {
+   "t": "Bataille et al. 2002: The influence of genetics and environmental factors in the pathogenesis of acne: a twin study of acne in women (J Invest Dermatol)",
+   "u": "https://doi.org/10.1046/j.1523-1747.2002.19621.x",
+   "kind": "study"
+  },
+  "ac_aad_causes": {
+   "t": "American Academy of Dermatology: Acne, who gets and causes",
+   "u": "https://www.aad.org/public/diseases/acne/causes/acne-causes",
+   "kind": "clinical"
+  },
+  "ac008": {
+   "t": "Bhate & Williams 2013: Epidemiology of acne vulgaris (Br J Dermatol)",
+   "u": "https://doi.org/10.1111/bjd.12149",
+   "kind": "review"
+  },
+  "ac_aad_habits": {
+   "t": "American Academy of Dermatology: 10 skin care habits that can worsen acne",
+   "u": "https://www.aad.org/public/diseases/acne/skin-care/habits-stop",
+   "kind": "clinical"
+  },
+  "ac095": {
+   "t": "Samaniego et al. 2025: Sleep Disturbances and Acne: A Comprehensive Review (Dermatol Pract Concept)",
+   "u": "https://doi.org/10.5826/dpc.1504a5530",
+   "kind": "review"
+  },
+  "ac404": {
+   "t": "Meixiong et al. 2022: Diet and acne: A systematic review (JAAD Int)",
+   "u": "https://doi.org/10.1016/j.jdin.2022.02.012",
+   "kind": "review"
+  },
+  "ac695": {
+   "t": "Aksu et al. 2012: Acne: prevalence and relationship with dietary habits in Eskisehir, Turkey (J Eur Acad Dermatol Venereol)",
+   "u": "https://doi.org/10.1111/j.1468-3083.2011.04329.x",
+   "kind": "study"
+  },
+  "ac_aad_hair": {
+   "t": "American Academy of Dermatology: Are your hair care products causing breakouts?",
+   "u": "https://www.aad.org/public/diseases/acne/causes/hair-products",
+   "kind": "clinical"
+  },
+  "ac268": {
+   "t": "Niemeier et al. 1998: Coping with acne vulgaris. Evaluation of the chronic skin disorder questionnaire in patients with acne (Dermatology)",
+   "u": "https://doi.org/10.1159/000017842",
+   "kind": "study"
+  },
+  "ac_derm_psych": {
+   "t": "DermNet 2014: Psychological effects of acne",
+   "u": "https://dermnetnz.org/topics/psychological-effects-of-acne",
+   "kind": "clinical"
+  },
+  "ac_nice": {
+   "t": "NICE 2021: Acne vulgaris, management (NG198)",
+   "u": "https://www.nice.org.uk/guidance/ng198/chapter/Recommendations",
+   "kind": "clinical"
+  },
+  "ac823": {
+   "t": "Smith & Goodnow 1999: Unasked-for support and unsolicited advice: age and the quality of social experience (Psychol Aging)",
+   "u": "https://doi.org/10.1037//0882-7974.14.1.108",
+   "kind": "study"
+  },
+  "ac001": {
+   "t": "Li et al. 2017: A review of the role of sebum in the mechanism of acne pathogenesis (J Cosmet Dermatol)",
+   "u": "https://doi.org/10.1111/jocd.12345",
+   "kind": "review"
+  },
+  "ac020": {
+   "t": "Zouboulis et al. 2014: Acne is an inflammatory disease and alterations of sebum composition initiate acne lesions (J Eur Acad Dermatol Venereol)",
+   "u": "https://doi.org/10.1111/jdv.12298",
+   "kind": "review"
+  },
+  "ac024": {
+   "t": "Pappas et al. 2009: Sebum analysis of individuals with and without acne (Dermatoendocrinol)",
+   "u": "https://doi.org/10.4161/derm.1.3.8473",
+   "kind": "study"
+  },
+  "ac349": {
+   "t": "Manfredini et al. 2019: The evolution of healthy skin to acne lesions: a longitudinal, in vivo evaluation with reflectance confocal microscopy and optical coherence tomography (J Eur Acad Dermatol Venereol)",
+   "u": "https://doi.org/10.1111/jdv.15641",
+   "kind": "study"
+  },
+  "ac009": {
+   "t": "Dréno et al. 2018: Cutibacterium acnes (Propionibacterium acnes) and acne vulgaris: a brief look at the latest updates (J Eur Acad Dermatol Venereol)",
+   "u": "https://doi.org/10.1111/jdv.15043",
+   "kind": "review"
+  },
+  "ac738": {
+   "t": "Fitz-Gibbon et al. 2013: Propionibacterium acnes strain populations in the human skin microbiome associated with acne (J Invest Dermatol)",
+   "u": "https://doi.org/10.1038/jid.2013.21",
+   "kind": "study"
+  },
+  "ac045": {
+   "t": "Lomholt & Kilian 2010: Population genetic analysis of Propionibacterium acnes identifies a subpopulation and epidemic clones associated with acne (PLoS One)",
+   "u": "https://doi.org/10.1371/journal.pone.0012277",
+   "kind": "study"
+  },
+  "ac013": {
+   "t": "O'Neill & Gallo 2018: Host-microbiome interactions and recent progress into understanding the biology of acne vulgaris (Microbiome)",
+   "u": "https://doi.org/10.1186/s40168-018-0558-5",
+   "kind": "review"
+  },
+  "ac775": {
+   "t": "Tanghetti 2013: The role of inflammation in the pathology of acne (J Clin Aesthet Dermatol)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/24062871/",
+   "kind": "review"
+  },
+  "ac130": {
+   "t": "Ingham et al. 1992: Pro-inflammatory levels of interleukin-1 alpha-like bioactivity are present in the majority of open comedones in acne vulgaris (J Invest Dermatol)",
+   "u": "https://doi.org/10.1111/1523-1747.ep12460324",
+   "kind": "study"
+  },
+  "ac671": {
+   "t": "Tilles 2014: Acne pathogenesis: history of concepts (Dermatology)",
+   "u": "https://doi.org/10.1159/000364860",
+   "kind": "review"
+  },
+  "ac773": {
+   "t": "Del Rosso & Kircik 2024: The cutaneous effects of androgens and androgen-mediated sebum production and their pathophysiologic and therapeutic importance in acne vulgaris (J Dermatolog Treat)",
+   "u": "https://doi.org/10.1080/09546634.2023.2298878",
+   "kind": "review"
+  },
+  "ac041": {
+   "t": "Thiboutot et al. 1999: Androgen metabolism in sebaceous glands from subjects with and without acne (Arch Dermatol)",
+   "u": "https://doi.org/10.1001/archderm.135.9.1041",
+   "kind": "study"
+  },
+  "ac_nhs_pcos": {
+   "t": "NHS 2026: Polyendocrine metabolic ovarian syndrome (PMOS, formerly PCOS)",
+   "u": "https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/",
+   "kind": "clinical"
+  },
+  "ac016": {
+   "t": "Tan & Bhate 2015: A global perspective on the epidemiology of acne (Br J Dermatol)",
+   "u": "https://doi.org/10.1111/bjd.13462",
+   "kind": "review"
+  },
+  "ac225": {
+   "t": "Jacob et al. 2001: Acne scarring: a classification system and review of treatment options (J Am Acad Dermatol)",
+   "u": "https://doi.org/10.1067/mjd.2001.113451",
+   "kind": "review"
+  },
+  "ac421": {
+   "t": "Del Rosso et al. 2019: Truncal Acne: A Neglected Entity (J Drugs Dermatol)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/31859617/",
+   "kind": "study"
+  },
+  "ac224": {
+   "t": "Dréno et al. 2013: Adult female acne: a new paradigm (J Eur Acad Dermatol Venereol)",
+   "u": "https://doi.org/10.1111/jdv.12061",
+   "kind": "review"
+  },
+  "ac160": {
+   "t": "Kazandjieva & Tsankov 2017: Drug-induced acne (Clin Dermatol)",
+   "u": "https://doi.org/10.1016/j.clindermatol.2016.10.007",
+   "kind": "study"
+  },
+  "ac827": {
+   "t": "Du-Thanh et al. 2011: Drug-induced acneiform eruption (Am J Clin Dermatol)",
+   "u": "https://doi.org/10.2165/11588900-000000000-00000",
+   "kind": "review"
+  },
+  "ac_nhs_rosacea": {
+   "t": "NHS: Rosacea",
+   "u": "https://www.nhs.uk/conditions/rosacea/",
+   "kind": "clinical"
+  },
+  "ac_aad_diet": {
+   "t": "American Academy of Dermatology: Can the right diet get rid of acne?",
+   "u": "https://www.aad.org/public/diseases/acne/causes/diet",
+   "kind": "clinical"
+  },
+  "ac058": {
+   "t": "Smith et al. 2007: A low-glycemic-load diet improves symptoms in acne vulgaris patients: a randomized controlled trial (Am J Clin Nutr)",
+   "u": "https://doi.org/10.1093/ajcn/86.1.107",
+   "kind": "study"
+  },
+  "ac064": {
+   "t": "Kwon et al. 2012: Clinical and histological effect of a low glycaemic load diet in treatment of acne vulgaris in Korean patients: a randomized, controlled trial (Acta Derm Venereol)",
+   "u": "https://doi.org/10.2340/00015555-1346",
+   "kind": "study"
+  },
+  "ac059": {
+   "t": "Melnik 2015: Linking diet to acne metabolomics, inflammation, and comedogenesis: an update (Clin Cosmet Investig Dermatol)",
+   "u": "https://doi.org/10.2147/ccid.s69135",
+   "kind": "review"
+  },
+  "ac402": {
+   "t": "Kelman et al. 2026: The Association Between Dietary Factors and Acne Vulgaris: A Systematic Review (Cureus)",
+   "u": "https://doi.org/10.7759/cureus.120247",
+   "kind": "review"
+  },
+  "ac073": {
+   "t": "Juhl et al. 2018: Dairy Intake and Acne Vulgaris: A Systematic Review and Meta-Analysis of 78,529 Children, Adolescents, and Young Adults (Nutrients)",
+   "u": "https://doi.org/10.3390/nu10081049",
+   "kind": "review"
+  },
+  "ac070": {
+   "t": "Adebamowo et al. 2008: Milk consumption and acne in teenaged boys (J Am Acad Dermatol)",
+   "u": "https://doi.org/10.1016/j.jaad.2007.08.049",
+   "kind": "study"
+  },
+  "ac405": {
+   "t": "Aghasi et al. 2019: Dairy intake and acne development: A meta-analysis of observational studies (Clin Nutr)",
+   "u": "https://doi.org/10.1016/j.clnu.2018.04.015",
+   "kind": "review"
+  },
+  "ac730": {
+   "t": "Juhl et al. 2018: Lactase Persistence, Milk Intake, and Adult Acne: A Mendelian Randomization Study of 20,416 Danish Adults (Nutrients)",
+   "u": "https://doi.org/10.3390/nu10081041",
+   "kind": "study"
+  },
+  "ac076": {
+   "t": "Vongraviopap & Asawanonda 2016: Dark chocolate exacerbates acne (Int J Dermatol)",
+   "u": "https://doi.org/10.1111/ijd.13188",
+   "kind": "study"
+  },
+  "ac078": {
+   "t": "Caperton et al. 2014: Double-blind, Placebo-controlled Study Assessing the Effect of Chocolate Consumption in Subjects with a History of Acne Vulgaris (J Clin Aesthet Dermatol)",
+   "u": "https://doi.org/10.1016/j.jaad.2012.12.061",
+   "kind": "study"
+  },
+  "ac157": {
+   "t": "Wolkenstein et al. 2015: Smoking and dietary factors associated with moderate-to-severe acne in French adolescents and young adults: results of a survey using a representative sample (Dermatology)",
+   "u": "https://doi.org/10.1159/000366195",
+   "kind": "study"
+  },
+  "ac214": {
+   "t": "Claudel et al. 2018: Acne and nutrition: hypotheses, myths and facts (J Eur Acad Dermatol Venereol)",
+   "u": "https://doi.org/10.1111/jdv.14998",
+   "kind": "review"
+  },
+  "ac190": {
+   "t": "Magin et al. 2005: A systematic review of the evidence for 'myths and misconceptions' in acne management: diet, face-washing and sunlight (Fam Pract)",
+   "u": "https://doi.org/10.1093/fampra/cmh715",
+   "kind": "review"
+  },
+  "ac762": {
+   "t": "Silverberg 2012: Whey protein precipitating moderate to severe acne flares in 5 teenaged athletes (Cutis)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/22988649/",
+   "kind": "study"
+  },
+  "ac763": {
+   "t": "Simonart 2012: Acne and whey protein supplementation among bodybuilders (Dermatology)",
+   "u": "https://doi.org/10.1159/000345102",
+   "kind": "study"
+  },
+  "ac417": {
+   "t": "Muhaidat et al. 2024: The Effect of Whey Protein Supplements on Acne Vulgaris among Male Adolescents and Young Adults: A Case-Control Study from North of Jordan (Dermatol Res Pract)",
+   "u": "https://doi.org/10.1155/2024/2158229",
+   "kind": "study"
+  },
+  "ac760": {
+   "t": "Sompochpruetikul et al. 2024: Whey protein and male acne: A double-blind, randomized controlled trial (J Dermatol)",
+   "u": "https://doi.org/10.1111/1346-8138.17109",
+   "kind": "study"
+  },
+  "ac403": {
+   "t": "Taha et al. 2025: The mediterranean diet and acne vulgaris: a systematic review and meta-analysis (Nutr Metab (Lond))",
+   "u": "https://doi.org/10.1186/s12986-025-01033-9",
+   "kind": "review"
+  },
+  "ac052": {
+   "t": "Di Landro et al. 2012: Family history, body mass index, selected dietary factors, menstrual history, and risk of moderate to severe acne in adolescents and young adults (J Am Acad Dermatol)",
+   "u": "https://doi.org/10.1016/j.jaad.2012.02.018",
+   "kind": "study"
+  },
+  "ac086": {
+   "t": "Jung et al. 2014: Effect of dietary supplementation with omega-3 fatty acid and gamma-linolenic acid on acne vulgaris: a randomised, double-blind, controlled trial (Acta Derm Venereol)",
+   "u": "https://doi.org/10.2340/00015555-1802",
+   "kind": "study"
+  },
+  "ac012": {
+   "t": "Heng & Chew 2020: Systematic review of the epidemiology of acne vulgaris (Sci Rep)",
+   "u": "https://doi.org/10.1038/s41598-020-62715-3",
+   "kind": "review"
+  },
+  "ac355": {
+   "t": "Snast et al. 2019: Acne and obesity: A nationwide study of 600,404 adolescents (J Am Acad Dermatol)",
+   "u": "https://doi.org/10.1016/j.jaad.2019.04.009",
+   "kind": "study"
+  },
+  "ac090": {
+   "t": "Schrom et al. 2019: Acne Severity and Sleep Quality in Adults (Clocks Sleep)",
+   "u": "https://doi.org/10.3390/clockssleep1040039",
+   "kind": "study"
+  },
+  "ac089": {
+   "t": "Misery et al. 2015: Consequences of acne on stress, fatigue, sleep disorders and sexual activity: a population-based study (Acta Derm Venereol)",
+   "u": "https://doi.org/10.2340/00015555-1998",
+   "kind": "study"
+  },
+  "ac439": {
+   "t": "Tian 2025: No Associations Between Genetically Predicted Chronotype, Insomnia, Daytime Sleepiness, or Physical Activity and Acne Vulgaris: A Two-Sample Mendelian Randomization Study (Clin Cosmet Investig Dermatol)",
+   "u": "https://doi.org/10.2147/ccid.s510739",
+   "kind": "study"
+  },
+  "ac097": {
+   "t": "Chiu et al. 2003: The response of skin disease to stress: changes in the severity of acne vulgaris as affected by examination stress (Arch Dermatol)",
+   "u": "https://doi.org/10.1001/archderm.139.7.897",
+   "kind": "study"
+  },
+  "ac099": {
+   "t": "Yosipovitch et al. 2007: Study of psychological stress, sebum production and acne vulgaris in adolescents (Acta Derm Venereol)",
+   "u": "https://doi.org/10.2340/00015555-0231",
+   "kind": "study"
+  },
+  "ac098": {
+   "t": "Zouboulis & Böhm 2004: Neuroendocrine regulation of sebocytes -- a pathogenetic link between stress and acne (Exp Dermatol)",
+   "u": "https://doi.org/10.1111/j.1600-0625.2004.00254.x",
+   "kind": "review"
+  },
+  "ac795": {
+   "t": "Ganceviciene et al. 2009: Involvement of the corticotropin-releasing hormone system in the pathogenesis of acne vulgaris (Br J Dermatol)",
+   "u": "https://doi.org/10.1111/j.1365-2133.2008.08959.x",
+   "kind": "study"
+  },
+  "ac793": {
+   "t": "Dréno et al. 2018: The influence of exposome on acne (J Eur Acad Dermatol Venereol)",
+   "u": "https://doi.org/10.1111/jdv.14820",
+   "kind": "review"
+  },
+  "ac_aad_color": {
+   "t": "American Academy of Dermatology: Acne in darker skin tones",
+   "u": "https://www.aad.org/public/diseases/acne/diy/skin-color",
+   "kind": "clinical"
+  },
+  "ac116": {
+   "t": "Singh et al. 2020: 'Cell-phone acne' epidemic during the COVID-19 pandemic (Clin Exp Dermatol)",
+   "u": "https://doi.org/10.1111/ced.14360",
+   "kind": "study"
+  },
+  "ac425": {
+   "t": "Ahmed et al. 2025: Exploring Multidrug-Resistant Gram-Positive Bacteria on Electronic Devices: A Comparative Experimental Study Based on the Gender of Healthcare and Nonhealthcare Workers (Can J Infect Dis Med Microbiol)",
+   "u": "https://doi.org/10.1155/cjid/8520827",
+   "kind": "study"
+  },
+  "ac_aad_tips": {
+   "t": "American Academy of Dermatology: Acne, tips for managing",
+   "u": "https://www.aad.org/public/diseases/acne/skin-care/tips",
+   "kind": "clinical"
+  },
+  "ac_aad_pop": {
+   "t": "American Academy of Dermatology: Why only a dermatologist should pop pimples",
+   "u": "https://www.aad.org/public/diseases/acne/skin-care/popping",
+   "kind": "clinical"
+  },
+  "ac121": {
+   "t": "Mills & Kligman 1975: Acne mechanica (Arch Dermatol)",
+   "u": "https://doi.org/10.1001/archderm.1975.01630160071007",
+   "kind": "study"
+  },
+  "ac125": {
+   "t": "Basler 1992: Acne mechanica in athletes (Cutis)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/1387355/",
+   "kind": "study"
+  },
+  "ac_aad_sports": {
+   "t": "American Academy of Dermatology: Is sports equipment causing your acne?",
+   "u": "https://www.aad.org/public/diseases/acne/causes/sports-equipment",
+   "kind": "clinical"
+  },
+  "ac_aad_back": {
+   "t": "American Academy of Dermatology: Back acne",
+   "u": "https://www.aad.org/public/diseases/acne/diy/back-acne",
+   "kind": "clinical"
+  },
+  "ac119": {
+   "t": "Damiani et al. 2021: COVID-19 related masks increase severity of both acne (maskne) and rosacea (mask rosacea): Multi-center, real-life, telemedical, and observational prospective study (Dermatol Ther)",
+   "u": "https://doi.org/10.1111/dth.14848",
+   "kind": "study"
+  },
+  "ac126": {
+   "t": "Teo 2021: The \"Maskne\" microbiome - pathophysiology and therapeutics (Int J Dermatol)",
+   "u": "https://doi.org/10.1111/ijd.15425",
+   "kind": "review"
+  },
+  "ac832": {
+   "t": "Bakhsh et al. 2022: Prevalence and Associated Factors of Mask-Induced Acne (Maskne) in the General Population of Jeddah During the COVID-19 Pandemic (Cureus)",
+   "u": "https://doi.org/10.7759/cureus.26394",
+   "kind": "study"
+  },
+  "ac_aad_makeup": {
+   "t": "American Academy of Dermatology: I have acne! Is it okay to wear makeup?",
+   "u": "https://www.aad.org/public/diseases/acne/causes/makeup",
+   "kind": "clinical"
+  },
+  "ac635": {
+   "t": "Matsuoka et al. 2006: Effects of skin care and makeup under instructions from dermatologists on the quality of life of female patients with acne vulgaris (J Dermatol)",
+   "u": "https://doi.org/10.1111/j.1346-8138.2006.00174.x",
+   "kind": "study"
+  },
+  "ac_aad_workouts": {
+   "t": "American Academy of Dermatology: Is your workout causing your acne?",
+   "u": "https://www.aad.org/public/diseases/acne/causes/workouts",
+   "kind": "clinical"
+  },
+  "ac441": {
+   "t": "Short et al. 2008: A single-blinded, randomized pilot study to evaluate the effect of exercise-induced sweat on truncal acne (Pediatr Dermatol)",
+   "u": "https://doi.org/10.1111/j.1525-1470.2007.00604.x",
+   "kind": "study"
+  },
+  "ac141": {
+   "t": "Sardana et al. 2002: Seasonal variation in acne vulgaris--myth or reality (J Dermatol)",
+   "u": "https://doi.org/10.1111/j.1346-8138.2002.tb00313.x",
+   "kind": "study"
+  },
+  "ac139": {
+   "t": "Narang et al. 2019: Seasonal aggravation of acne in summers and the effect of temperature and humidity in a study in a tropical setting (J Cosmet Dermatol)",
+   "u": "https://doi.org/10.1111/jocd.12777",
+   "kind": "study"
+  },
+  "ac147": {
+   "t": "Liu et al. 2018: A Time-Series Study of the Effect of Air Pollution on Outpatient Visits for Acne Vulgaris in Beijing (Skin Pharmacol Physiol)",
+   "u": "https://doi.org/10.1159/000484482",
+   "kind": "study"
+  },
+  "ac145": {
+   "t": "Krutmann et al. 2017: Pollution and acne: is there a link? (Clin Cosmet Investig Dermatol)",
+   "u": "https://doi.org/10.2147/ccid.s131323",
+   "kind": "review"
+  },
+  "ac146": {
+   "t": "Yang et al. 2020: A Review of Advancement on Influencing Factors of Acne: An Emphasis on Environment Characteristics (Front Public Health)",
+   "u": "https://doi.org/10.3389/fpubh.2020.00450",
+   "kind": "review"
+  },
+  "ac152": {
+   "t": "Schäfer et al. 2001: Epidemiology of acne in the general population: the risk of smoking (Br J Dermatol)",
+   "u": "https://doi.org/10.1046/j.1365-2133.2001.04290.x",
+   "kind": "study"
+  },
+  "ac154": {
+   "t": "Klaz et al. 2006: Severe acne vulgaris and tobacco smoking in young men (J Invest Dermatol)",
+   "u": "https://doi.org/10.1038/sj.jid.5700326",
+   "kind": "study"
+  },
+  "ac153": {
+   "t": "Capitanio et al. 2009: Acne and smoking (Dermatoendocrinol)",
+   "u": "https://doi.org/10.4161/derm.1.3.9638",
+   "kind": "review"
+  },
+  "ac_aad_adult": {
+   "t": "American Academy of Dermatology: Adult acne",
+   "u": "https://www.aad.org/public/diseases/acne/really-acne/adult-acne",
+   "kind": "clinical"
+  },
+  "ac326": {
+   "t": "Martinez et al. 2023: Janus Kinase Inhibitors and Adverse Events of Acne: A Systematic Review and Meta-Analysis (JAMA Dermatol)",
+   "u": "https://doi.org/10.1001/jamadermatol.2023.3830",
+   "kind": "review"
+  },
+  "ac172": {
+   "t": "Melnik et al. 2007: Abuse of anabolic-androgenic steroids and bodybuilding acne: an underestimated health problem (J Dtsch Dermatol Ges)",
+   "u": "https://doi.org/10.1111/j.1610-0387.2007.06176.x",
+   "kind": "review"
+  },
+  "ac359": {
+   "t": "Motosko et al. 2019: Acne: a side-effect of masculinizing hormonal therapy in transgender patients (Br J Dermatol)",
+   "u": "https://doi.org/10.1111/bjd.17083",
+   "kind": "review"
+  },
+  "ac771": {
+   "t": "Arowojolu et al. 2012: Combined oral contraceptive pills for treatment of acne (Cochrane Database Syst Rev)",
+   "u": "https://doi.org/10.1002/14651858.cd004425.pub5",
+   "kind": "review"
+  },
+  "ac288": {
+   "t": "Schneider et al. 2023: Evolution of the facial skin microbiome during puberty in normal and acne skin (J Eur Acad Dermatol Venereol)",
+   "u": "https://doi.org/10.1111/jdv.18616",
+   "kind": "study"
+  },
+  "ac183": {
+   "t": "Stoll et al. 2001: The effect of the menstrual cycle on acne (J Am Acad Dermatol)",
+   "u": "https://doi.org/10.1067/mjd.2001.117382",
+   "kind": "study"
+  },
+  "ac186": {
+   "t": "Lucky 2004: Quantitative documentation of a premenstrual flare of facial acne in adult women (Arch Dermatol)",
+   "u": "https://doi.org/10.1001/archderm.140.4.423",
+   "kind": "study"
+  },
+  "ac179": {
+   "t": "Ramezani Tehrani et al. 2021: Prevalence of acne vulgaris among women with polycystic ovary syndrome: a systemic review and meta-analysis (Gynecol Endocrinol)",
+   "u": "https://doi.org/10.1080/09513590.2020.1859474",
+   "kind": "review"
+  },
+  "ac_derm_preg": {
+   "t": "DermNet: Acne in pregnancy",
+   "u": "https://dermnetnz.org/topics/acne-in-pregnancy",
+   "kind": "clinical"
+  },
+  "ac644": {
+   "t": "Khunger & Mehrotra 2019: Menopausal Acne - Challenges And Solutions (Int J Womens Health)",
+   "u": "https://doi.org/10.2147/ijwh.s174292",
+   "kind": "review"
+  },
+  "ac191": {
+   "t": "Choi et al. 2006: A single-blinded, randomized, controlled clinical trial evaluating the effect of face washing on acne vulgaris (Pediatr Dermatol)",
+   "u": "https://doi.org/10.1111/j.1525-1470.2006.00276.x",
+   "kind": "study"
+  },
+  "ac200": {
+   "t": "Gupta et al. 1996: Psychological factors affecting self-excoriative behavior in women with mild-to-moderate facial acne vulgaris (Psychosomatics)",
+   "u": "https://doi.org/10.1016/s0033-3182(96)71578-5",
+   "kind": "study"
+  },
+  "ac_nhs_picking": {
+   "t": "NHS: Skin picking disorder",
+   "u": "https://www.nhs.uk/mental-health/conditions/skin-picking-disorder/",
+   "kind": "clinical"
+  },
+  "ac442": {
+   "t": "Piquero-Casals et al. 2023: Sun exposure, a relevant exposome factor in acne patients and how photoprotection can improve outcomes (J Cosmet Dermatol)",
+   "u": "https://doi.org/10.1111/jocd.15726",
+   "kind": "review"
+  },
+  "ac_nhs_sun": {
+   "t": "NHS: Sunscreen and sun safety",
+   "u": "https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/",
+   "kind": "clinical"
+  },
+  "ac017": {
+   "t": "Collier et al. 2008: The prevalence of acne in adults 20 years and older (J Am Acad Dermatol)",
+   "u": "https://doi.org/10.1016/j.jaad.2007.06.045",
+   "kind": "study"
+  },
+  "ac357": {
+   "t": "Hassan et al. 2009: The individual health burden of acne: appearance-related distress in male and female adolescents and adults with back, chest and facial acne (J Health Psychol)",
+   "u": "https://doi.org/10.1177/1359105309342470",
+   "kind": "study"
+  },
+  "ac226": {
+   "t": "Fabbrocini et al. 2010: Acne scars: pathogenesis, classification and treatment (Dermatol Res Pract)",
+   "u": "https://doi.org/10.1155/2010/893080",
+   "kind": "review"
+  },
+  "ac296": {
+   "t": "Elbuluk et al. 2021: The Pathogenesis and Management of Acne-Induced Post-inflammatory Hyperpigmentation (Am J Clin Dermatol)",
+   "u": "https://doi.org/10.1007/s40257-021-00633-4",
+   "kind": "review"
+  },
+  "ac297": {
+   "t": "Abad-Casintahan et al. 2016: Frequency and characteristics of acne-related post-inflammatory hyperpigmentation (J Dermatol)",
+   "u": "https://doi.org/10.1111/1346-8138.13263",
+   "kind": "study"
+  },
+  "ac648": {
+   "t": "Tan et al. 2017: Prevalence and Risk Factors of Acne Scarring Among Patients Consulting Dermatologists in the USA (J Drugs Dermatol)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/28300850/",
+   "kind": "study"
+  },
+  "ac227": {
+   "t": "Layton et al. 1994: A clinical evaluation of acne scarring and its incidence (Clin Exp Dermatol)",
+   "u": "https://doi.org/10.1111/j.1365-2230.1994.tb01200.x",
+   "kind": "study"
+  },
+  "ac241": {
+   "t": "Samuels et al. 2020: Acne vulgaris and risk of depression and anxiety: A meta-analytic review (J Am Acad Dermatol)",
+   "u": "https://doi.org/10.1016/j.jaad.2020.02.040",
+   "kind": "review"
+  },
+  "ac731": {
+   "t": "Liu et al. 2023: Acne and risk of mental disorders: A two-sample Mendelian randomization study based on large genome-wide association data (Front Public Health)",
+   "u": "https://doi.org/10.3389/fpubh.2023.1156522",
+   "kind": "study"
+  },
+  "ac262": {
+   "t": "Davern & O'Donnell 2018: Stigma predicts health-related quality of life impairment, psychological distress, and somatic symptoms in acne sufferers (PLoS One)",
+   "u": "https://doi.org/10.1371/journal.pone.0205009",
+   "kind": "study"
+  },
+  "ac631": {
+   "t": "Ritvo et al. 2011: Psychosocial judgements and perceptions of adolescents with acne vulgaris: A blinded, controlled comparison of adult and peer evaluations (Biopsychosoc Med)",
+   "u": "https://doi.org/10.1186/1751-0759-5-11",
+   "kind": "study"
+  },
+  "ac217": {
+   "t": "Timms 2013: Moderate acne as a potential barrier to social relationships: myth or reality? (Psychol Health Med)",
+   "u": "https://doi.org/10.1080/13548506.2012.726363",
+   "kind": "study"
+  },
+  "ac652": {
+   "t": "Dréno et al. 2016: How People with Facial Acne Scars are Perceived in Society: an Online Survey (Dermatol Ther (Heidelb))",
+   "u": "https://doi.org/10.1007/s13555-016-0113-x",
+   "kind": "study"
+  },
+  "ac784": {
+   "t": "Gilovich et al. 2000: The spotlight effect in social judgment: an egocentric bias in estimates of the salience of one's own actions and appearance (J Pers Soc Psychol)",
+   "u": "https://doi.org/10.1037//0022-3514.78.2.211",
+   "kind": "study"
+  },
+  "ac681": {
+   "t": "Xu et al. 2025: Exploring Social Avoidance and Psychosocial Factors in Young Adults with Acne in East China (Clin Cosmet Investig Dermatol)",
+   "u": "https://doi.org/10.2147/ccid.s549119",
+   "kind": "study"
+  },
+  "ac306": {
+   "t": "Su et al. 2015: Beliefs, perceptions and psychosocial impact of acne amongst Singaporean students in tertiary institutions (J Dtsch Dermatol Ges)",
+   "u": "https://doi.org/10.1111/ddg.12578",
+   "kind": "study"
+  },
+  "ac791": {
+   "t": "Bez et al. 2011: High social phobia frequency and related disability in patients with acne vulgaris (Eur J Dermatol)",
+   "u": "https://doi.org/10.1684/ejd.2011.1418",
+   "kind": "study"
+  },
+  "ac717": {
+   "t": "Adkins et al. 2023: Investigating the Role of Upward Comparisons and Self-compassion on Stigma in People With Acne: Cross-sectional Study (JMIR Dermatol)",
+   "u": "https://doi.org/10.2196/45368",
+   "kind": "study"
+  },
+  "ac302": {
+   "t": "Yahya 2009: Acne vulgaris in Nigerian adolescents--prevalence, severity, beliefs, perceptions, and practices (Int J Dermatol)",
+   "u": "https://doi.org/10.1111/j.1365-4632.2009.03922.x",
+   "kind": "study"
+  },
+  "ac628": {
+   "t": "Magin et al. 2008: Experiences of appearance-related teasing and bullying in skin diseases and their psychological sequelae: results of a qualitative study (Scand J Caring Sci)",
+   "u": "https://doi.org/10.1111/j.1471-6712.2007.00547.x",
+   "kind": "study"
+  },
+  "ac_aad_emotional": {
+   "t": "American Academy of Dermatology: Acne can affect more than your skin",
+   "u": "https://www.aad.org/public/diseases/acne/acne-emotional-effects",
+   "kind": "clinical"
+  },
+  "ac790": {
+   "t": "Mallon et al. 1999: The quality of life in acne: a comparison with general medical conditions using generic questionnaires (Br J Dermatol)",
+   "u": "https://doi.org/10.1046/j.1365-2133.1999.02768.x",
+   "kind": "study"
+  },
+  "ac271": {
+   "t": "Sadowsky et al. 2020: Comparing clinical acne vulgaris severity to adolescent and parent perceptions of acne severity and impact on quality of life (Pediatr Dermatol)",
+   "u": "https://doi.org/10.1111/pde.14034",
+   "kind": "study"
+  },
+  "ac215": {
+   "t": "Brajac et al. 2004: Acne vulgaris: myths and misconceptions among patients and family physicians (Patient Educ Couns)",
+   "u": "https://doi.org/10.1016/s0738-3991(03)00168-x",
+   "kind": "study"
+  },
+  "ac_nhs_support": {
+   "t": "NHS: Where to get urgent help for mental health",
+   "u": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/",
+   "kind": "clinical"
+  },
+  "ac247": {
+   "t": "Halvorsen et al. 2011: Suicidal ideation, mental health problems, and social impairment are increased in adolescents with acne: a population-based study (J Invest Dermatol)",
+   "u": "https://doi.org/10.1038/jid.2010.264",
+   "kind": "study"
+  },
+  "ac050": {
+   "t": "Mitchell et al. 2022: Genome-wide association meta-analysis identifies 29 new acne susceptibility loci (Nat Commun)",
+   "u": "https://doi.org/10.1038/s41467-022-28252-5",
+   "kind": "review"
+  },
+  "ac048": {
+   "t": "Navarini et al. 2014: Genome-wide association study identifies three novel susceptibility loci for severe Acne vulgaris (Nat Commun)",
+   "u": "https://doi.org/10.1038/ncomms5020",
+   "kind": "study"
+  },
+  "ac478": {
+   "t": "Tuğrul et al. 2023: An overlooked burden of acne in adolescents: the psychosocial well-being of their families (An Pediatr (Engl Ed))",
+   "u": "https://doi.org/10.1016/j.anpede.2023.06.009",
+   "kind": "study"
+  },
+  "ac273": {
+   "t": "Lopez et al. 2016: Acne Knowledge of Hispanic Parents of Teenagers with Mild to Moderate Acne (Pediatr Dermatol)",
+   "u": "https://doi.org/10.1111/pde.12934",
+   "kind": "study"
+  },
+  "ac669": {
+   "t": "Norholt 2020: Revisiting the roots of attachment: A review of the biological and psychological effects of maternal skin-to-skin contact and carrying of full-term infants (Infant Behav Dev)",
+   "u": "https://doi.org/10.1016/j.infbeh.2020.101441",
+   "kind": "review"
+  },
+  "ac656": {
+   "t": "Ozkoca et al. 2025: The impact of adolescent acne vulgaris on CDLQI and DFIS: What does it depend on? (North Clin Istanb)",
+   "u": "https://doi.org/10.14744/nci.2023.45336",
+   "kind": "study"
+  },
+  "ac819": {
+   "t": "Rohrer et al. 2015: Examining the effects of birth order on personality (Proc Natl Acad Sci U S A)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "ac800": {
+   "t": "Niamba et al. 1998: Is common neonatal cephalic pustulosis (neonatal acne) triggered by Malassezia sympodialis? (Arch Dermatol)",
+   "u": "https://doi.org/10.1001/archderm.134.8.995",
+   "kind": "study"
+  },
+  "ac279": {
+   "t": "Eichenfield et al. 2013: Evidence-based recommendations for the diagnosis and treatment of pediatric acne (Pediatrics)",
+   "u": "https://doi.org/10.1542/peds.2013-0490b",
+   "kind": "clinical"
+  },
+  "ac280": {
+   "t": "Mourelatos et al. 2007: Temporal changes in sebum excretion and propionibacterial colonization in preadolescent children with and without acne (Br J Dermatol)",
+   "u": "https://doi.org/10.1111/j.1365-2133.2006.07517.x",
+   "kind": "study"
+  },
+  "ac512": {
+   "t": "Hızlı et al. 2012: The impact of birth weight and maternal history on acne, hirsutism, and menstrual disorder symptoms in Turkish adolescent girls (Endocrine)",
+   "u": "https://doi.org/10.1007/s12020-011-9575-x",
+   "kind": "study"
+  },
+  "ac242": {
+   "t": "Smithard et al. 2001: Acne prevalence, knowledge about acne and psychological morbidity in mid-adolescence: a community-based study (Br J Dermatol)",
+   "u": "https://doi.org/10.1046/j.1365-2133.2001.04346.x",
+   "kind": "study"
+  },
+  "ac255": {
+   "t": "Walker & Lewis-Jones 2006: Quality of life and acne in Scottish adolescent schoolchildren: use of the Children's Dermatology Life Quality Index (CDLQI) and the Cardiff Acne Disability Index (CADI) (J Eur Acad Dermatol Venereol)",
+   "u": "https://doi.org/10.1111/j.1468-3083.2005.01344.x",
+   "kind": "study"
+  },
+  "ac574": {
+   "t": "Rodríguez-Pérez et al. 2026: Perceptions of School Safety and Teachers' Responses in the Context of Appearance-Based Bullying: A Short-Term Longitudinal Study (Aggress Behav)",
+   "u": "https://doi.org/10.1002/ab.70083",
+   "kind": "study"
+  },
+  "ac577": {
+   "t": "Schmidt & Martin 2019: Appearance Teasing and Mental Health: Gender Differences and Mediation Effects of Appearance-Based Rejection Sensitivity and Dysmorphic Concerns (Front Psychol)",
+   "u": "https://doi.org/10.3389/fpsyg.2019.00579",
+   "kind": "study"
+  },
+  "ac303": {
+   "t": "Rigopoulos et al. 2007: Coping with acne: beliefs and perceptions in a sample of secondary school Greek pupils (J Eur Acad Dermatol Venereol)",
+   "u": "https://doi.org/10.1111/j.1468-3083.2006.02091.x",
+   "kind": "study"
+  },
+  "ac305": {
+   "t": "Al-Hoqail 2003: Knowledge, beliefs and perception of youth toward acne vulgaris (Saudi Med J)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/12883611/",
+   "kind": "study"
+  },
+  "ac776": {
+   "t": "Cordain et al. 2002: Acne vulgaris: a disease of Western civilization (Arch Dermatol)",
+   "u": "https://doi.org/10.1001/archderm.138.12.1584",
+   "kind": "study"
+  },
+  "ac307": {
+   "t": "Haider et al. 2006: Socioeconomic status influences care of patients with acne in Ontario, Canada (J Am Acad Dermatol)",
+   "u": "https://doi.org/10.1016/j.jaad.2005.03.029",
+   "kind": "study"
+  },
+  "ac292": {
+   "t": "Taylor et al. 2002: Acne vulgaris in skin of color (J Am Acad Dermatol)",
+   "u": "https://doi.org/10.1067/mjd.2002.120791",
+   "kind": "review"
+  },
+  "ac347": {
+   "t": "Baldwin et al. 2021: 50 Years of Topical Retinoids for Acne: Evolution of Treatment (Am J Clin Dermatol)",
+   "u": "https://doi.org/10.1007/s40257-021-00594-8",
+   "kind": "review"
+  },
+  "ac659": {
+   "t": "Simon 1977: Breast cancer induced by radiation. Relation to mammography and treatment of acne (JAMA)",
+   "u": "https://doi.org/10.1001/jama.1977.03270350049020",
+   "kind": "study"
+  },
+  "ac779": {
+   "t": "Chen et al. 2022: Magnitude and temporal trend of acne vulgaris burden in 204 countries and territories from 1990 to 2019: an analysis from the Global Burden of Disease Study 2019 (Br J Dermatol)",
+   "u": "https://doi.org/10.1111/bjd.20882",
+   "kind": "study"
+  },
+  "ac259": {
+   "t": "Zheng et al. 2021: Acne and social media: A cross-sectional study of content quality on TikTok (Pediatr Dermatol)",
+   "u": "https://doi.org/10.1111/pde.14471",
+   "kind": "study"
+  },
+  "ac675": {
+   "t": "Yousaf et al. 2020: The influence of social media on acne treatment: A cross-sectional survey (Pediatr Dermatol)",
+   "u": "https://doi.org/10.1111/pde.14091",
+   "kind": "study"
+  },
+  "ac389": {
+   "t": "Sagaltici & Tas 2021: Mental health and psychological resilience among acne vulgaris patients during the pandemic: A cross-sectional controlled study (J Cosmet Dermatol)",
+   "u": "https://doi.org/10.1111/jocd.14531",
+   "kind": "study"
+  },
+  "ac249": {
+   "t": "Purvis et al. 2006: Acne, anxiety, depression and suicide in teenagers: a cross-sectional survey of New Zealand secondary school students (J Paediatr Child Health)",
+   "u": "https://doi.org/10.1111/j.1440-1754.2006.00979.x",
+   "kind": "study"
+  },
+  "ac148": {
+   "t": "Ju et al. 2009: Environmental pollution and acne: Chloracne (Dermatoendocrinol)",
+   "u": "https://doi.org/10.4161/derm.1.3.7862",
+   "kind": "review"
+  },
+  "ac839": {
+   "t": "Barbieri et al. 2025: Educational, labour market and relationship outcomes in people with acne (J Eur Acad Dermatol Venereol)",
+   "u": "https://doi.org/10.1111/jdv.20323",
+   "kind": "study"
+  },
+  "ac320": {
+   "t": "Corey et al. 2013: Self-reported help-seeking behaviors and treatment choices of adolescents regarding acne (Pediatr Dermatol)",
+   "u": "https://doi.org/10.1111/j.1525-1470.2012.01807.x",
+   "kind": "study"
+  },
+  "ac274": {
+   "t": "Tavecchio et al. 2020: What Italians think about acne: results of a survey on 2327 acne patients and their mothers (G Ital Dermatol Venereol)",
+   "u": "https://doi.org/10.23736/s0392-0488.18.05920-5",
+   "kind": "study"
+  },
+  "ac213": {
+   "t": "Rasmussen & Smith 1983: Patient concepts and misconceptions about acne (Arch Dermatol)",
+   "u": "https://doi.org/10.1001/archderm.1983.01650310032006",
+   "kind": "study"
+  },
+  "ac277": {
+   "t": "Easton et al. 2026: Views and experiences of young people and their parents of managing acne: qualitative interview study (Br J Dermatol)",
+   "u": "https://doi.org/10.1093/bjd/ljag284",
+   "kind": "study"
+  },
+  "ac240": {
+   "t": "Kellett & Gawkrodger 1999: The psychological and emotional impact of acne and the effect of treatment with isotretinoin (Br J Dermatol)",
+   "u": "https://doi.org/10.1046/j.1365-2133.1999.02662.x",
+   "kind": "study"
+  },
+  "ac588": {
+   "t": "Mashayekhi Goyonlo et al. 2022: Cognitive behavioral therapy as an adjuvant therapy in acne excoriée: a randomized controlled clinical trial (J Dermatolog Treat)",
+   "u": "https://doi.org/10.1080/09546634.2020.1776207",
+   "kind": "study"
+  },
+  "ac150": {
+   "t": "El Haddad et al. 2021: Association between exposure to ambient air pollution and occurrence of inflammatory acne in the adult population (BMC Public Health)",
+   "u": "https://doi.org/10.1186/s12889-021-11738-0",
+   "kind": "study"
+  },
+  "ac286": {
+   "t": "Lucky et al. 1994: Acne vulgaris in premenarchal girls. An early sign of puberty associated with rising levels of dehydroepiandrosterone (Arch Dermatol)",
+   "u": "https://doi.org/10.1001/archderm.130.3.308",
+   "kind": "study"
+  },
+  "ac287": {
+   "t": "Lucky et al. 1991: Acne vulgaris in early adolescent boys. Correlations with pubertal maturation and age (Arch Dermatol)",
+   "u": "https://doi.org/10.1001/archderm.1991.01680020078009",
+   "kind": "study"
+  },
+  "ac290": {
+   "t": "Goldberg et al. 2011: Changing age of acne vulgaris visits: another sign of earlier puberty? (Pediatr Dermatol)",
+   "u": "https://doi.org/10.1111/j.1525-1470.2011.01643.x",
+   "kind": "study"
+  },
+  "ac393": {
+   "t": "Lucky et al. 1997: Predictors of severity of acne vulgaris in young adolescent girls: results of a five-year longitudinal study (J Pediatr)",
+   "u": "https://doi.org/10.1016/s0022-3476(97)70307-x",
+   "kind": "study"
+  },
+  "ac801": {
+   "t": "Berg & Lindberg 2011: Possible gender differences in the quality of life and choice of therapy in acne (J Eur Acad Dermatol Venereol)",
+   "u": "https://doi.org/10.1111/j.1468-3083.2010.03907.x",
+   "kind": "study"
+  },
+  "ac765": {
+   "t": "Dalgard et al. 2008: Self-esteem and body satisfaction among late adolescents with acne: results from a population survey (J Am Acad Dermatol)",
+   "u": "https://doi.org/10.1016/j.jaad.2008.07.013",
+   "kind": "study"
+  },
+  "ac498": {
+   "t": "Gold et al. 2024: Lived Experience of Acne and Acne Treatment in Transgender Patients (JAMA Dermatol)",
+   "u": "https://doi.org/10.1001/jamadermatol.2023.5355",
+   "kind": "study"
+  },
+  "ac222": {
+   "t": "Perkins et al. 2011: Comparison of the epidemiology of acne vulgaris among Caucasian, Asian, Continental Indian and African American women (J Eur Acad Dermatol Venereol)",
+   "u": "https://doi.org/10.1111/j.1468-3083.2010.03919.x",
+   "kind": "study"
+  },
+  "ac258": {
+   "t": "Tan et al. 2001: Beliefs and perceptions of patients with acne (J Am Acad Dermatol)",
+   "u": "https://doi.org/10.1067/mjd.2001.111340",
+   "kind": "study"
+  },
+  "ac319": {
+   "t": "Desai et al. 2017: Help-seeking behaviours, opportunistic treatment and psychological implications of adolescent acne: cross-sectional studies in schools and hospital outpatient departments in the UK (BMJ Open)",
+   "u": "https://doi.org/10.1136/bmjopen-2017-016964",
+   "kind": "study"
+  },
+  "ac310": {
+   "t": "Rogers et al. 2018: Racial disparities in the management of acne: evidence from the National Ambulatory Medical Care Survey, 2005-2014 (J Dermatolog Treat)",
+   "u": "https://doi.org/10.1080/09546634.2017.1371836",
+   "kind": "study"
+  },
+  "ac530": {
+   "t": "Hutchison et al. 2026: Eczema, acne, and psoriasis in people with skin of colour: a qualitative UK-based study (Br J Gen Pract)",
+   "u": "https://doi.org/10.3399/bjgp.2025.0720",
+   "kind": "study"
+  },
+  "vg-vulnerability": {
+   "t": "Vinh Giang: vulnerability builds trust (Generator Ask, Blend)",
+   "u": "ask:vg-vulnerability",
+   "kind": "teacher"
+  },
+  "vg-listening": {
+   "t": "Vinh Giang: listening is the bigger half (Generator Ask, Blend)",
+   "u": "ask:vg-listening",
+   "kind": "teacher"
+  },
+  "all-six-needs": {
+   "t": "Hughes: the six needs as listening prompts (Generator Ask, Blend)",
+   "u": "ask:all-six-needs",
+   "kind": "teacher"
+  }
+ },
+ "order": 43
+}

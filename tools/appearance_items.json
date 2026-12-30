@@ -5630,6 +5630,74 @@
     "emotion",
     "personality"
    ]
+  },
+  {
+   "fmt": "point",
+   "kind": "point",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "stream": "main",
+   "rtr": "acne",
+   "rtrLabel": "Acne",
+   "type": "research",
+   "id": "p-acne-not-character",
+   "title": "If you notice someone’s acne… (acne)",
+   "get": "Acne is mainly driven by hormones, genes, oil and inflammation. It isn’t caused by poor hygiene, and it doesn’t reveal someone’s diet or character. Don’t comment on their skin.",
+   "strength": "strong",
+   "topics": [
+    "face",
+    "mind"
+   ],
+   "primary": "face",
+   "sources": [
+    {
+     "t": "British Association of Dermatologists 2024",
+     "u": "https://www.bad.org.uk/pils/acne"
+    },
+    {
+     "t": "Bataille et al. 2002",
+     "u": "https://doi.org/10.1046/j.1523-1747.2002.19621.x"
+    },
+    {
+     "t": "Bhate & Williams 2013",
+     "u": "https://doi.org/10.1111/bjd.12149"
+    }
+   ],
+   "pcx": [
+    "face",
+    "appearance"
+   ]
+  },
+  {
+   "fmt": "point",
+   "kind": "point",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "stream": "main",
+   "rtr": "acne",
+   "rtrLabel": "Acne",
+   "type": "research",
+   "id": "p-acne-covering",
+   "title": "If someone covers their face with hair or make-up… (acne)",
+   "get": "Some people with acne use hair or make-up to cover spots, or avoid eye contact. Each of these can also be a style or a habit. Don’t assume a reason, and don’t point it out.",
+   "strength": "clinical",
+   "topics": [
+    "hair",
+    "face"
+   ],
+   "primary": "hair",
+   "sources": [
+    {
+     "t": "DermNet 2014",
+     "u": "https://dermnetnz.org/topics/psychological-effects-of-acne"
+    }
+   ],
+   "pcx": [
+    "appearance",
+    "eyes"
+   ]
   }
  ]
 }

@@ -133,6 +133,23 @@ areas: {
    {t:'Hunch', m:'a careful guess you check by listening, never a label.', s:'That is only a hunch. I would ask her about it.'}
   ]
  },
+ researchAcne: {
+  point: 'Acne mainly comes from hormones, genes and blocked oil glands. It says nothing about who someone is.',
+  say: [
+   {q:'his skin is bad, he must eat badly', c:'Acne is mostly driven by hormones and genes, so I can’t tell anything about his habits from his skin.', w:'Separate what you see from the story you might invent about it.'},
+   {q:'have you tried washing more', c:'That sounds frustrating. Do you want to talk about it?', w:'If they raise it, respond to the feeling. Advice can wait until they ask.'}
+  ],
+  words: [
+   {t:'Sebum', m:'the natural oil made by glands in the skin.', s:'Acne can start when too much sebum and dead skin cells block a follicle.'},
+   {t:'Androgens', m:'hormones, such as testosterone, that increase oil production.', s:'Androgens rise during puberty, which is why acne often starts then.'},
+   {t:'Comedone', m:'a blocked pore, seen as a blackhead or a whitehead.', s:'A blackhead is an open comedone, not trapped dirt.'},
+   {t:'Inflammation', m:'the immune response that can make a spot swollen, tender or discoloured.', s:'Deeper inflammation is more likely to leave a scar.'},
+   {t:'Acne mechanica', m:'acne triggered by pressure, rubbing, heat or covering the skin.', s:'Spots under a helmet strap could be acne mechanica.'},
+   {t:'Non-comedogenic', m:'describes a product that is less likely to block pores.', s:'The NHS suggests non-comedogenic skin care and make-up for people with acne.'},
+   {t:'Post-inflammatory hyperpigmentation', m:'a darker flat mark left after inflammation.', s:'The spot has gone, but post-inflammatory hyperpigmentation can remain for months.'},
+   {t:'Association', m:'when two things occur together, without proving that one causes the other.', s:'Poor sleep has an association with acne, but that doesn’t prove it causes acne.'}
+  ]
+ },
  researchFeelings: {
   point: 'No single cue tells you how someone feels. Notice changes from their normal, then ask kindly.',
   say: [

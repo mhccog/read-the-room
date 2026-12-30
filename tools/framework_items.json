@@ -2631,6 +2631,44 @@
         "baseline",
         "clusters"
       ]
+    },
+    {
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "stream": "main",
+      "rtr": "acne",
+      "rtrLabel": "Acne",
+      "type": "research",
+      "id": "p-acne-listen",
+      "title": "If someone brings up their acne… (acne)",
+      "heading": "communication",
+      "get": "Respond to how they feel and skip unasked advice. Try saying: “That sounds frustrating. Do you want to talk about it?” If they say it’s persistent, painful, scarring or upsetting them, it’s worth gently suggesting a GP.",
+      "strength": "clinical",
+      "topics": [
+        "mood"
+      ],
+      "primary": "mood",
+      "sources": [
+        {
+          "t": "NHS 2026",
+          "u": "https://www.nhs.uk/conditions/acne/"
+        },
+        {
+          "t": "NICE 2021",
+          "u": "https://www.nice.org.uk/guidance/ng198/chapter/Recommendations"
+        },
+        {
+          "t": "Smith & Goodnow 1999",
+          "u": "https://doi.org/10.1037//0882-7974.14.1.108"
+        }
+      ],
+      "pcx": [
+        "rapport",
+        "care"
+      ]
     }
   ]
 }
