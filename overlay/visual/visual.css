@@ -1,0 +1,64 @@
+/* Read the Room · Picture rounds (Play) */
+.vd-switch{flex-wrap:wrap}
+.vd-hero{position:relative;border-radius:18px;overflow:hidden;margin:12px 0;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.vd-hero img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.vd-badge{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.92);color:#3a3a3c}
+.vd-hero .vd-badge{position:absolute;left:10px;bottom:10px}
+.vd-real{background:#eef4ff;color:#1d4f91}
+.vd-created{background:#f2f2f7;color:#3a3a3c}
+.vd-keys{list-style:none;padding:0;margin:10px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.vd-keys li{background:#fff;border-radius:14px;padding:10px 12px;font-size:15px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.vd-start{display:block;width:100%;margin:14px 0;padding:14px;font-size:17px;border-radius:14px}
+.vd-fold{background:#fff;border-radius:14px;margin:10px 0;padding:4px 14px}
+.vd-fold summary{cursor:pointer;padding:10px 0;font-weight:600}
+.vd-foldb{padding:0 0 10px;font-size:15px;line-height:1.45}
+.vd-credits{padding-left:18px}
+.vd-top{display:flex;justify-content:space-between;align-items:center;margin:6px 0}
+.vd-back{background:none;border:0;color:#007aff;font-size:16px;padding:6px 0;cursor:pointer}
+.vd-prog{font-size:14px;color:#6e6e73}
+.vd-dots{display:flex;gap:6px;margin:4px 0 10px}
+.vd-dots span{flex:1;height:5px;border-radius:3px;background:#e5e5ea}
+.vd-dots span.done{background:#34c759}.vd-dots span.now{background:#007aff}
+.vd-q{font-size:21px;line-height:1.25;margin:6px 0 12px}
+.vd-pics{display:grid;gap:8px}
+.vd-two{grid-template-columns:1fr 1fr}
+.vd-fig{margin:0}
+.vd-pic{position:relative;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.vd-pic img{display:block;width:100%;height:auto}
+.vd-round .vd-pic{cursor:pointer}
+.vd-lab{text-align:center;font-size:13px;font-weight:600;color:#6e6e73;margin-top:4px}
+.vd-hint{font-size:14px;color:#6e6e73;margin:6px 2px}
+.vd-meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 2px;font-size:13px;color:#6e6e73}
+.vd-credit a{color:#6e6e73}
+.vd-opts{display:grid;gap:8px;margin-top:12px}
+.vd-opt{text-align:left;background:#fff;border:1.5px solid #e5e5ea;border-radius:14px;padding:13px 14px;font-size:16px;cursor:pointer;color:inherit}
+.vd-opt.ok{border-color:#34c759;background:#eaf8ee}
+.vd-opt.bad{border-color:#ff3b30;background:#fdecea}
+.vd-opt:disabled{opacity:1}
+.vd-mark{position:absolute;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px rgba(0,0,0,.25);pointer-events:none}
+.vd-mark.ok{background:#34c759}.vd-mark.bad{background:#ff3b30}.vd-mark.sel{background:#007aff}
+.vd-ring{position:absolute;aspect-ratio:1;transform:translate(-50%,-50%);border:3px dashed #34c759;border-radius:50%;pointer-events:none;box-shadow:0 0 0 2px rgba(255,255,255,.8)}
+.vd-multi{display:flex;gap:8px;align-items:center;margin:10px 0}
+.vd-multi .primary{flex:1;padding:12px;border-radius:12px}
+.vd-clear{background:#fff;border:1px solid #e5e5ea;border-radius:12px;padding:12px 14px}
+.vd-count{font-size:14px;color:#6e6e73}
+.vd-fb{border-radius:16px;padding:14px;margin:12px 0;background:#fff;border-left:5px solid #34c759;outline:none}
+.vd-fb.miss{border-left-color:#ff9500}
+.vd-fb p{margin:6px 0;line-height:1.45}
+.vd-fbh{font-weight:700;font-size:17px}
+.vd-fb.good .vd-fbh{color:#248a3d}.vd-fb.miss .vd-fbh{color:#c93400}
+.vd-tip{font-size:15px}
+.vd-fbact .primary{width:100%;padding:13px;border-radius:12px;margin-top:6px}
+.vd-score{text-align:center;background:#fff;border-radius:18px;padding:18px;margin:10px 0}
+.vd-score b{font-size:44px}.vd-score span{font-size:22px;color:#6e6e73}.vd-score small{display:block;color:#6e6e73}
+.vd-review{list-style:none;padding:0}
+.vd-review li{background:#fff;border-radius:12px;padding:10px 12px;margin:6px 0}
+.vd-review .ok{color:#248a3d}.vd-review .bad{color:#c93400}
+.vd-note{color:#6e6e73;font-size:15px}
+@media (min-width:900px){.vd{max-width:760px;margin:0 auto}.vd-two{gap:14px}}
+
+/* Compare rounds: both pictures side by side on phones, so they can be compared without scrolling */
+@media (max-width:600px){.vd-two{grid-template-columns:1fr 1fr;gap:6px}.vd-two .vd-pic{border-radius:10px}.vd-two .vd-lab{font-size:12px}}
+/* While a picture round is open, the generic Play voice card moves below the round */
+#tab-play:has(.vd-round),#tab-play:has(.vd-end){display:flex;flex-direction:column}
+#tab-play:has(.vd-round) > .vx,#tab-play:has(.vd-end) > .vx{order:5;margin-top:14px}

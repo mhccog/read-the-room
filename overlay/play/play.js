@@ -211,7 +211,7 @@ addEventListener('hashchange',fromHash);
 document.addEventListener('tabshow',e=>{if(e.detail==='play'){render();if(V.id)setHash('#play-'+V.id,false)}});
 // first load: #play or #play-<id>
 const h0=(window.RTR_HASH0||'').slice(1);
-if(h0==='play'||/^play-/.test(h0)){setTimeout(()=>{if(/^play-/.test(h0)&&SC[h0.slice(5)]){APP.show('play');start(h0.slice(5),true);setHash('#play-'+h0.slice(5),false)}else{APP.show('play')}},0)}
+if(h0==='play'||/^play-/.test(h0)){setTimeout(()=>{if(/^play-/.test(h0)&&SC[h0.slice(5)]){APP.show('play');start(h0.slice(5),true);setHash('#play-'+h0.slice(5),false)}else if(!/^play-(visual|live)(-|$)/.test(h0)){APP.show('play')}},0)} /* picture rounds and Watch & listen links open themselves */
 render();
 
 window.PLAY_UI={open,list:()=>open(''),random,daily,scene:id=>SC[id],stats:()=>({pts:ST.pts,played:Object.keys(ST.done).length,total:D.scenes.length,streak:ST.streak,best:ST.best}),

@@ -20,6 +20,7 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="hub.css">
 <link rel="stylesheet" href="design.css">
+<link rel="stylesheet" href="visual/site.css">
 </head>
 <body class="fw-page">
 <header class="top">
@@ -165,6 +166,9 @@
 
 <script src="framework-data.js"></script>
 <script src="framework.js"></script>
+<script src="visual/visual-data.js"></script>
+<script src="visual/site-data.js"></script>
+<script src="visual/site.js"></script>
 <script>
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(function(){});
 window.addEventListener('scroll',function(){document.body.classList.toggle('scrolled',scrollY>4)},{passive:true});
