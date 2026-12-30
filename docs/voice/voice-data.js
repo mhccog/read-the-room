@@ -150,6 +150,58 @@ areas: {
    {t:'Association', m:'when two things occur together, without proving that one causes the other.', s:'Poor sleep has an association with acne, but that doesn’t prove it causes acne.'}
   ]
  },
+ researchReread: {
+ "point": "When you’re studying, a second read usually helps most. To remember for longer, leave a gap and try recalling without looking.",
+ "say": [
+  {
+   "q": "i read it like ten times still dont get it",
+   "c": "I’ve gone over your message several times. Could you explain the main point?",
+   "w": "One ask at a time. Say exactly what would help."
+  },
+  {
+   "q": "just read it again",
+   "c": "Let’s go through the first part together, so we can find where it stopped making sense.",
+   "w": "Finish the “so”. Offer help without suggesting the reader is at fault."
+  }
+ ],
+ "words": [
+  {
+   "t": "Massed rereading",
+   "m": "reading something again straight away.",
+   "s": "Massed rereading can help on a test taken soon afterwards."
+  },
+  {
+   "t": "Spaced rereading",
+   "m": "leaving a gap between reads.",
+   "s": "I used spaced rereading, reading the chapter on Monday and again on Friday."
+  },
+  {
+   "t": "Retrieval practice",
+   "m": "trying to remember something without looking.",
+   "s": "I closed the book and tried retrieval practice to see what I remembered."
+  },
+  {
+   "t": "Diminishing returns",
+   "m": "getting less from each extra attempt.",
+   "s": "There are diminishing returns when I reread the same page several times in one sitting."
+  },
+  {
+   "t": "Fluency illusion",
+   "m": "feeling that you know something because it seems familiar and easy.",
+   "s": "The page felt familiar, but that may have been a fluency illusion."
+  },
+  {
+   "t": "Regression",
+   "m": "a backward eye movement while reading.",
+   "s": "A regression is normal when a reader goes back to check a word."
+  },
+  {
+   "t": "Rumination",
+   "m": "going over the same upsetting thoughts again and again.",
+   "s": "If thinking about that message turns into rumination, I’m happy to listen."
+  }
+ ]
+},
  researchFeelings: {
   point: 'No single cue tells you how someone feels. Notice changes from their normal, then ask kindly.',
   say: [

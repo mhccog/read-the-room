@@ -81,7 +81,8 @@ window.RTR_SITE_VISUAL = {
     'parents': {diagram:'background', img:'c-pair', created:true, check:{q:"Someone resembles a parent in how they talk. What does that mean?",opts:["They will act just like that parent", "It is background, not destiny", 1, "Their family decides their character"],why:"Family shapes habits and speech. Treat it as background, not a label."}, keys:['Family shapes habits and speech.','Resemblance is not destiny.','Treat it as background, not a label.']},
     'lisp': {diagram:'speech', img:'c-men', created:true, check:{q:"Someone speaks with a lisp. What does it tell you about them?",opts:["They are less confident", "Nothing about their character; it is a way of speaking", 1, "They are nervous"],why:"A lisp is a way of speaking. Listen to the person, not the sound."}, keys:['A lisp is a way of speaking.','It says nothing about character.','Listen to the person, not the sound.']},
     'wellbeing': {img:'c-woman-a', created:true, check:{q:"You notice a change in someone that lasts. What comes first?",opts:["Analyse what it means", "Care, and suggest support kindly", 1, "Point it out in front of others"],why:"Notice changes that last. Care comes before analysis."}, keys:['Notice changes that last.','Care comes before analysis.','Suggest support kindly.']},
-    'acne': {img:'c-cafe-women', created:true, alt:'Two women talking warmly across a cafe table', check:{q:"A friend mentions their acne. What helps most?",opts:["Point out what might be causing it", "Listen, and respond warmly if they raise it", 1, "Tell them it is nothing to worry about"],why:"Acne says nothing about who someone is. Don't comment on someone's skin, but if they raise it, listen and respond warmly."}, keys:['Hormones and genes are the main drivers.','Acne says nothing about who someone is.','If they raise it, listen and respond warmly.']}
+    'acne': {img:'c-cafe-women', created:true, alt:'Two women talking warmly across a cafe table', check:{q:"A friend mentions their acne. What helps most?",opts:["Point out what might be causing it", "Listen, and respond warmly if they raise it", 1, "Tell them it is nothing to worry about"],why:"Acne says nothing about who someone is. Don't comment on someone's skin, but if they raise it, listen and respond warmly."}, keys:['Hormones and genes are the main drivers.','Acne says nothing about who someone is.','If they raise it, listen and respond warmly.']},
+    'reread': {diagram:'reread', img:'c-cafe-women', created:true, check:{q:"You want to remember a text next week. What is the best next step after reading it twice?",opts:["Read it several more times straight away", "Close it and try to recall the main points, then revisit it later", 1, "Read it faster so you save time"],why:"Further immediate rereads usually add less. Trying to recall without looking and spreading study out tend to help memory last."}, keys:['The second read usually gives most of the extra gain.','Spread reads out and try to recall.','Rereading a message can have many reasons.']}
   },
   homeViews: {
     path: {img:'c-man-a', created:true, alt:'A man listening and smiling across a table', keys:['One level at a time.','Tick a step when it has sunk in.','Listen to the level if you prefer.']},
@@ -90,5 +91,25 @@ window.RTR_SITE_VISUAL = {
     practise: {img:'c-open-hall', created:true, alt:'Four people talking in a bright hall', keys:['One small challenge for this week.','Try it in a real conversation.','Notice what happened, kindly.']},
     saved: {img:'r-reception', created:false, alt:'People talking at a reception', keys:['Your saved pages live here.','Saved only on this device.','Tap one to open it again.']}
   },
+  rereadDiagram: {
+      learn:{
+        title:'What can another read add?',
+        steps:[
+          {b:'1st read',h:'First read: find the main idea',p:'Notice what the text is about and what still feels unclear.',f:'Mark one passage to return to.'},
+          {b:'2nd read',h:'Second read: usually the biggest gain',p:'Most of the extra benefit over a single read seems to come from the second. The text often feels faster and easier.',f:'Familiarity alone doesn’t prove you remember it.'},
+          {b:'3rd +',h:'Further reads: usually smaller gains',p:'Reading again straight away usually adds less each time. Coming back after a gap can help the information last longer.',f:'If you’ll need it later, leave a gap.'},
+          {b:'Recall',h:'Close the page and recall',p:'Try to explain the main idea without looking. Then open the page and check what you missed.',f:'For lasting memory, recall usually beats more rereading.'}
+        ]
+      },
+      message:{
+        title:'Why might someone reread a message?',
+        steps:[
+          {b:'1st read',h:'First read: get the gist',p:'The reader looks for the main point, any action and any timing.',f:'Put your main point first.'},
+          {b:'2nd read',h:'Second read: check a detail',p:'They may be checking a time, an address or the meaning of a sentence.',f:'Rereading often has an ordinary reason.'},
+          {b:'3rd +',h:'More reads: several possibilities',p:'They might be enjoying the message, unsure about its tone, or worried about how to reply.',f:'The number of reads doesn’t tell you which.'},
+          {b:'Ask',h:'If it’s unclear, ask kindly',p:'“I wasn’t sure how you meant that. Could you explain?”',f:'If they say your message was unclear, restate your point warmly.'}
+        ]
+      }
+    },
   researchFallback: {img:'c-cafe-women', created:true, keys:['Read the picture, then the key points.','Open a section when you want more.','Every point is a prompt, not a label.']}
 };

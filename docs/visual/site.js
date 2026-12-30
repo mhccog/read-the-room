@@ -35,6 +35,16 @@ function diagram(kind){
   const box=(x,y,w,h,fill,stroke)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="12" fill="'+fill+'" stroke="'+stroke+'" stroke-width="1.5"/>';
   const t=(x,y,s,o)=>'<text x="'+x+'" y="'+y+'" text-anchor="'+(o&&o.a||'middle')+'" font-size="'+(o&&o.s||15)+'" font-weight="'+(o&&o.w||600)+'" fill="'+(o&&o.c||'#2b2826')+'">'+(o&&o.i?'<tspan font-style="italic">':'')+esc(s)+(o&&o.i?'</tspan>':'')+'</text>';
   const open=(label,h)=>'<svg class="vs-dg" viewBox="0 0 640 360" role="img" aria-label="'+esc(label)+'" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="vsgrain" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".6" fill="#d6c49f" opacity=".55"/></pattern></defs><rect width="640" height="360" fill="#f1e5cc"/><rect width="640" height="360" fill="url(#vsgrain)"/><rect x="7" y="7" width="626" height="346" fill="none" stroke="#f1e5cc" stroke-width="14"/>'+h+'</svg>';
+  if(kind==='reread'){
+    const RR=V.rereadDiagram;
+      let h='<div class="rr-dg"><h3 data-rr-title>'+esc(RR.learn.title)+'</h3><div class="rr-modes" role="group" aria-label="Choose what is being read"><button type="button" data-rr-mode="learn" aria-pressed="true">Studying a text</button><button type="button" data-rr-mode="message" aria-pressed="false">Reading a message</button></div>';
+      h+='<div class="rr-steps" role="group" aria-label="Choose a reading step">'+RR.learn.steps.map((s,i)=>'<button type="button" data-rr-step="'+i+'" aria-pressed="'+(i===0?'true':'false')+'"><span class="rr-num">'+(i+1)+'</span><span data-rr-label>'+esc(s.b)+'</span></button>').join('')+'</div>';
+      h+='<div class="rr-scene"><svg viewBox="0 0 120 100" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g data-rr-book><path d="M10 27 Q34 17 59 29 Q84 17 110 27 V84 Q84 74 59 87 Q34 74 10 84Z" fill="#22304a"/><path d="M15 21 Q37 14 59 26 Q82 14 105 21 V77 Q82 70 59 81 Q37 70 15 77Z" fill="#fbf5e7" stroke="#22304a" stroke-width="2"/><path d="M59 26 V81" stroke="#22304a" stroke-width="2"/><path d="M24 34H49 M24 44H49 M24 54H49 M24 64H43 M69 34H95 M69 44H95 M69 54H95 M69 64H88" stroke="#8a816e" stroke-width="2.5" stroke-linecap="round"/><path d="M24 34H49" stroke="#b85c3e" stroke-width="3" stroke-linecap="round"/></g><g data-rr-message style="display:none"><path d="M12 15H91 Q101 15 101 25V55 Q101 65 91 65H35L20 77V65H12Q4 65 4 55V25Q4 15 12 15Z" fill="#fbf5e7" stroke="#22304a" stroke-width="2"/><path d="M17 33H84 M17 47H65" stroke="#8a816e" stroke-width="3" stroke-linecap="round"/><path d="M49 71H108Q115 71 115 78V87Q115 94 108 94H98V99L87 94H49Q42 94 42 87V78Q42 71 49 71Z" fill="#a9b49a" stroke="#22304a" stroke-width="2"/></g></svg><div class="rr-dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div></div>';
+      const s=RR.learn.steps[0];
+      h+='<div class="rr-detail" aria-live="polite"><h4 data-rr-h>'+esc(s.h)+'</h4><p data-rr-p>'+esc(s.p)+'</p><p class="rr-foot" data-rr-f>'+esc(s.f)+'</p></div><p class="rr-hint">Tap a step to see what it can add.</p></div>';
+      return h;
+    }
+
   if(kind==='speech'){
     // lisp: the sound is one part of how someone speaks; the person is everything else
     let h=t(320,44,'Listen to the person, not the sound',{s:20,w:700});
@@ -336,6 +346,25 @@ addEventListener('hashchange',soon); addEventListener('popstate',soon);
 document.addEventListener('tabshow',soon);
 run();
 
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-rr-mode],[data-rr-step]'); if(!b)return;
+  const root=b.closest('.rr-dg'); if(!root)return;
+  let mode=root.dataset.mode||'learn';
+  let step=Number(root.dataset.step||0);
+  if(b.hasAttribute('data-rr-mode'))mode=b.getAttribute('data-rr-mode');
+  else step=Number(b.getAttribute('data-rr-step'));
+  root.dataset.mode=mode;root.dataset.step=String(step);
+  const d=V.rereadDiagram[mode],v=d.steps[step];
+  root.querySelector('[data-rr-title]').textContent=d.title;
+  root.querySelectorAll('[data-rr-mode]').forEach(x=>x.setAttribute('aria-pressed',String(x.getAttribute('data-rr-mode')===mode)));
+  root.querySelectorAll('[data-rr-step]').forEach((x,i)=>{x.setAttribute('aria-pressed',String(i===step));x.querySelector('[data-rr-label]').textContent=d.steps[i].b;});
+  root.querySelector('[data-rr-book]').style.display=mode==='learn'?'':'none';
+  root.querySelector('[data-rr-message]').style.display=mode==='message'?'':'none';
+  root.querySelectorAll('.rr-dots span').forEach((x,i)=>x.classList.toggle('on',i===step));
+  root.querySelector('[data-rr-h]').textContent=v.h;
+  root.querySelector('[data-rr-p]').textContent=v.p;
+  root.querySelector('[data-rr-f]').textContent=v.f;
+});
 document.addEventListener('click',e=>{
   const o=e.target.closest('[data-vs-opt]');
   if(o){

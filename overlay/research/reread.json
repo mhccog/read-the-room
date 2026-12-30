@@ -1,0 +1,4260 @@
+{
+ "slug": "reread",
+ "short": "Rereading",
+ "title": "Rereading: what each read adds, and why people reread messages",
+ "group": "Voice & words",
+ "kicker": "Research",
+ "added": "2026-12-30",
+ "updated": "2026-12-30",
+ "asked": "Cyrus asked on 30 Dec 2026: “I want research on when people read something once, twice, three times etc”.",
+ "summary": "Most of the learning gain from rereading seems to come from the second read, and further reads straight afterwards usually add less. To remember for longer, spreading reads out and trying to recall without looking tend to work better. People also reread books and messages for comfort, curiosity or worry, so the number of reads alone doesn’t tell you what someone feels.",
+ "parts": [
+  {
+   "id": "short",
+   "title": "The short version",
+   "blurb": "The main things to remember about reading once, twice or more.",
+   "items": [
+    {
+     "id": "short-1",
+     "text": "Most of the gain from rereading seems to come from the second read. A large 2013 review found that further immediate rereads usually bring smaller gains.",
+     "tie": "If someone says they only read things twice, that’s often a sensible choice.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr001"
+     ]
+    },
+    {
+     "id": "short-2",
+     "text": "Two reads aren’t a fixed rule. Difficult texts, new languages and reading for pleasure each give different reasons to go back.",
+     "tie": "Ask what they were reading and why, before judging how many times they read it.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr001",
+      "rr466",
+      "rr3390"
+     ]
+    },
+    {
+     "id": "short-3",
+     "text": "Rereading is useful, but Dunlosky and colleagues rated it low in overall usefulness for studying. Testing yourself and spreading study out were rated high.",
+     "tie": "Suggest a better study method only if they ask for one.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr001"
+     ]
+    },
+    {
+     "id": "short-4",
+     "text": "Familiar words feel easier to read. That ease can make you feel you know more than you can recall later.",
+     "tie": "Ask yourself, or them, to explain the point without looking.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr027",
+      "rr452"
+     ]
+    },
+    {
+     "id": "short-5",
+     "text": "People reread messages for many reasons: to check a detail, to enjoy it, or to work out the tone.",
+     "tie": "The number of reads doesn’t tell you which reason it is.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr472",
+      "rr1896"
+     ]
+    },
+    {
+     "id": "short-6",
+     "text": "If someone says they’ve reread your message ten times, clear it up kindly. Try saying: “Thanks for telling me. Here’s what I meant.”",
+     "tie": "Take some of the responsibility for making it clear.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "all-sincerity",
+      "rr472"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "passes",
+   "title": "What each reading pass can add",
+   "blurb": "First, second, third and later readings. These are typical possibilities, not fixed stages.",
+   "items": [
+    {
+     "id": "passes-1",
+     "text": "While reading, people keep track of the words, the ideas and the situation the text describes. A coherent picture of that situation helps tie everything together.",
+     "tie": "If they remember the main idea but not your exact words, that’s normal.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr2483",
+      "rr1401"
+     ]
+    },
+    {
+     "id": "passes-2",
+     "text": "Memory can hold both the broad meaning and the exact wording. Researchers call these gist and verbatim memory.",
+     "tie": "Don’t expect someone to remember a message word for word.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr864"
+     ]
+    },
+    {
+     "id": "passes-3",
+     "text": "There are two accounts of why rereading helps. One says it adds more information overall. The other says it helps mainly with the main ideas and how they’re organised.",
+     "tie": "Notice whether they repeat a main idea or a small detail when they retell something.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr001"
+     ]
+    },
+    {
+     "id": "passes-4",
+     "text": "The evidence is mixed, but it leans towards the second account. Several studies found bigger gains for main ideas than for details.",
+     "tie": "A second read can clarify the bigger picture even when some details are still missing.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr001",
+      "rr1154"
+     ]
+    },
+    {
+     "id": "passes-5",
+     "text": "A second read is usually faster. Eye-tracking shows readers spend less time pausing on words and skip more of them.",
+     "tie": "Finishing a second read quickly doesn’t mean they rushed carelessly.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr2480",
+      "rr2936"
+     ]
+    },
+    {
+     "id": "passes-6",
+     "text": "In a study of two poems, the second reading was more fluent. Readers also understood the poems more deeply.",
+     "tie": "Literature can reward a second look as much as factual writing does.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr2936"
+     ]
+    },
+    {
+     "id": "passes-7",
+     "text": "Rereading can also help readers judge how well they’ve understood. In two experiments, ratings of understanding matched test scores better after two reads than after one.",
+     "tie": "Their confidence after a second read may be a little better informed, but it’s still worth checking by recall.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr186"
+     ]
+    },
+    {
+     "id": "passes-8",
+     "text": "If their mind wandered, going back is a sensible repair. A meta-analysis linked mind wandering with weaker reading comprehension, with a modest correlation of about −0.21.",
+     "tie": "Everyone’s attention drifts sometimes. Don’t treat it as a lack of interest.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr830"
+     ]
+    },
+    {
+     "id": "passes-9",
+     "text": "Knowing something about the topic helps from the first read. A study found that teaching background knowledge improved understanding of an unfamiliar topic.",
+     "tie": "If a text is hard for them, offer the missing context rather than telling them to read it again.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr1745"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "returns",
+   "title": "How many reads help, and when gains shrink",
+   "blurb": "Evidence on comprehension, memory and diminishing returns.",
+   "items": [
+    {
+     "id": "returns-1",
+     "text": "In an early study from 1968, students read a text zero, one, two or four times in one sitting. Their scores rose with the number of readings.",
+     "tie": "More reads can add something, especially soon afterwards.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr001"
+     ]
+    },
+    {
+     "id": "returns-2",
+     "text": "The 2013 review concluded that most of the benefit over a single read comes from the second. Most studies testing further immediate rereads found diminishing returns.",
+     "tie": "Roughly speaking, try a second read, then switch to recalling or explaining.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr001"
+     ]
+    },
+    {
+     "id": "returns-3",
+     "text": "That review noted a limit. All the studies it discussed on extra reads used rereading done in one sitting.",
+     "tie": "Don’t claim that a third spaced read is always wasted.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr001"
+     ]
+    },
+    {
+     "id": "returns-4",
+     "text": "Four experiments with textbook chapters and a magazine article found little benefit from immediate rereading. With a few exceptions, students did no better on tests afterwards.",
+     "tie": "With long, realistic texts, one attentive read may be enough before trying another method.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr1157"
+     ]
+    },
+    {
+     "id": "returns-5",
+     "text": "That same study found no difference between readers with higher and lower comprehension ability.",
+     "tie": "Rereading straight away may not close the gap for someone who found the text hard.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr1157"
+     ]
+    },
+    {
+     "id": "returns-6",
+     "text": "Rereading helps most clearly when people have to recall information. Its effects on recognising answers, such as in multiple-choice questions, are less certain.",
+     "tie": "Check what kind of understanding they need.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr001"
+     ]
+    },
+    {
+     "id": "returns-7",
+     "text": "Effects on deeper understanding are also mixed. Some studies found better problem-solving or inference. Others found no effect, or an effect only for higher-ability readers.",
+     "tie": "If they need to use an idea, get them to try applying it.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr001"
+     ]
+    },
+    {
+     "id": "returns-8",
+     "text": "Not all text benefits equally. In one study of instructions, rereading improved recall of a list-like text but did little for a version told as a narrative.",
+     "tie": "The shape of a text can change what another read gives you.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr2931"
+     ]
+    },
+    {
+     "id": "returns-9",
+     "text": "Study purpose changes how we read. In an eye-tracking study, thorough reading took longer, involved more rereading and led to better comprehension than regular reading.",
+     "tie": "Slow, careful reading can be a choice, not a struggle.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr130"
+     ]
+    },
+    {
+     "id": "returns-10",
+     "text": "Older adults understood texts better after rereading them in a 2023 study. The benefit applied to the texts overall, not only to harder negative statements.",
+     "tie": "Rereading can help adults of different ages.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr927"
+     ]
+    },
+    {
+     "id": "returns-11",
+     "text": "Most early rereading studies involved university students. The 2013 review said this limited how far the findings could be generalised.",
+     "tie": "Be careful about applying a student study to every reader.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr001"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spacing",
+   "title": "Rereading straight away or later",
+   "blurb": "Why the gap between reads matters.",
+   "items": [
+    {
+     "id": "spacing-1",
+     "text": "Rereading immediately is called massed rereading. Leaving a gap is called spaced rereading.",
+     "tie": "Ask when they read it the first time.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "stress"
+     ],
+     "src": [
+      "rr001"
+     ]
+    },
+    {
+     "id": "spacing-2",
+     "text": "In two experiments with 423 college students, immediate rereading helped on an immediate test. Spaced rereading, a week apart, helped more on a test two days later.",
+     "tie": "If you need it today, an immediate reread may help. If you need it next week, leave a gap.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "stress"
+     ],
+     "src": [
+      "rr1154"
+     ]
+    },
+    {
+     "id": "spacing-3",
+     "text": "On the later test in that study, immediate rereading was no longer clearly better than reading once.",
+     "tie": "A second read now can feel useful and still fade quickly.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "stress"
+     ],
+     "src": [
+      "rr1154"
+     ]
+    },
+    {
+     "id": "spacing-4",
+     "text": "Another study tested gaps of four days and three and a half weeks. The four-day group remembered more than those who reread immediately. The longest gap brought no clear benefit.",
+     "tie": "Longer gaps aren’t always better.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "stress"
+     ],
+     "src": [
+      "rr3429"
+     ]
+    },
+    {
+     "id": "spacing-5",
+     "text": "A classroom study with 191 seventh-graders complicates the picture. The group that reread immediately did better at first. A week later, both groups did equally well, because the spaced group forgot less.",
+     "tie": "One classroom result doesn’t cancel the lab findings, but it shows results vary.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "stress"
+     ],
+     "src": [
+      "rr008"
+     ]
+    },
+    {
+     "id": "spacing-6",
+     "text": "Those schoolchildren read more slowly when rereading after a week. They also expected to have learned less.",
+     "tie": "Spaced rereading can feel harder even when it lasts longer.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "stress"
+     ],
+     "src": [
+      "rr008"
+     ]
+    },
+    {
+     "id": "spacing-7",
+     "text": "A review of 317 experiments found that the best gap depends on how long you need to remember. The longer the time until the test, the longer the best gap.",
+     "tie": "Match the gap to when you’ll need the information.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "stress"
+     ],
+     "src": [
+      "rr100"
+     ]
+    },
+    {
+     "id": "spacing-8",
+     "text": "A 2025 meta-analysis of classroom studies found a moderate benefit from spreading learning out rather than doing it all at once.",
+     "tie": "Spacing is useful beyond the laboratory.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "stress"
+     ],
+     "src": [
+      "rr1537"
+     ]
+    },
+    {
+     "id": "spacing-9",
+     "text": "A replication of Ebbinghaus’s forgetting curve broadly confirmed his classic pattern. The original work used lists learned by one person, so it isn’t a timetable for reading a book.",
+     "tie": "Don’t present any forgetting curve as the exact rate at which someone forgets.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "stress"
+     ],
+     "src": [
+      "rr1869"
+     ]
+    },
+    {
+     "id": "spacing-10",
+     "text": "Sleep helps consolidate memories. A small 2026 study with 34 students found that a one-minute reread, especially before sleep, helped later recall of a short text.",
+     "tie": "A very brief review can still be useful. The study was small, so treat it cautiously.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "words",
+      "stress"
+     ],
+     "src": [
+      "rr2474",
+      "rr254"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "testing",
+   "title": "Rereading versus testing yourself",
+   "blurb": "Why pulling information out of memory usually lasts longer.",
+   "items": [
+    {
+     "id": "testing-1",
+     "text": "In a 2006 study, students either restudied passages or tried to recall them from memory. Five minutes later, restudying did better.",
+     "tie": "Immediate confidence can mislead you about which method worked.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr027"
+     ]
+    },
+    {
+     "id": "testing-2",
+     "text": "Two days or a week later, the students who had tested themselves remembered substantially more. Repeated studying had still made students more confident.",
+     "tie": "Confidence isn’t the same as long-term memory.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr027"
+     ]
+    },
+    {
+     "id": "testing-3",
+     "text": "A 2017 meta-analysis found that practice tests helped learning more than restudying and the other comparison methods.",
+     "tie": "Trying to recall is a way of learning, not only a way of checking.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr1267",
+      "rr3895"
+     ]
+    },
+    {
+     "id": "testing-4",
+     "text": "Practising recall also beat making concept maps in a study using science texts. The advantage included questions that needed understanding and inference.",
+     "tie": "Recall can help with understanding, not just facts.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr451"
+     ]
+    },
+    {
+     "id": "testing-5",
+     "text": "In a vocabulary experiment, repeated study stopped helping after the student had given one correct answer. Repeated testing still produced a large gain a week later.",
+     "tie": "This was about word pairs, so don’t apply it exactly to whole books.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr3665"
+     ]
+    },
+    {
+     "id": "testing-6",
+     "text": "A review of classroom research mostly favoured retrieval practice. Some studies comparing it with other active methods found no advantage.",
+     "tie": "Testing yourself is a strong option, not the only useful one.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr786"
+     ]
+    },
+    {
+     "id": "testing-7",
+     "text": "In a middle-school social studies course, low-stakes quizzes improved later exam results compared with seeing the same material twice.",
+     "tie": "A friendly quiz can work better than another read.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr447"
+     ]
+    },
+    {
+     "id": "testing-8",
+     "text": "Testing yourself doesn’t always show you every gap. One study noted that judging what you know from whole texts can still be difficult after practice testing.",
+     "tie": "Check your recall against the original when accuracy matters.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr2906"
+     ]
+    },
+    {
+     "id": "testing-9",
+     "text": "Many students combine the two. In a survey of 261 university students in Singapore, most said they reread to understand first and tested themselves later to remember.",
+     "tie": "Read for understanding, then recall for memory.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr2475"
+     ]
+    },
+    {
+     "id": "testing-10",
+     "text": "Another study found that people mostly reread the parts they hadn’t understood, rather than repeating the whole text. They also moved towards self-testing later in learning.",
+     "tie": "If they only reread one paragraph, they may be targeting a problem.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr2775"
+     ]
+    },
+    {
+     "id": "testing-11",
+     "text": "Students can often recognise effective study methods without using them.",
+     "tie": "Knowing a method and sticking with it are different things. Avoid lecturing.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr010"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fluency",
+   "title": "Why familiar text feels well learned",
+   "blurb": "The illusion that comes from ease and familiarity.",
+   "items": [
+    {
+     "id": "fluency-1",
+     "text": "Processing fluency is how easily information goes through the mind. A review found that easier processing can make people judge information as more true.",
+     "tie": "Smooth reading isn’t proof that something is correct.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr3439"
+     ]
+    },
+    {
+     "id": "fluency-2",
+     "text": "While the text is in front of you, it’s easy to feel you know it. When you need the information later, the text is gone. This mismatch can create an illusion of competence.",
+     "tie": "Close the page and try to say it in your own words.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr452",
+      "rr453"
+     ]
+    },
+    {
+     "id": "fluency-3",
+     "text": "Rereading also has a helpful side for judging yourself. After two reads, people can become better at telling which texts they understood.",
+     "tie": "Familiarity can both help and mislead, depending on how you measure it.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr186",
+      "rr2070"
+     ]
+    },
+    {
+     "id": "fluency-4",
+     "text": "A meta-analysis confirmed that people are often poor at judging which texts they’ve learned well.",
+     "tie": "Most readers overestimate themselves sometimes. It’s not a personal flaw.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr2070"
+     ]
+    },
+    {
+     "id": "fluency-5",
+     "text": "Students often report relying heavily on rereading. In one survey cited by the 2013 review, 65% of college students said they reread to prepare for exams.",
+     "tie": "Rereading is common partly because it’s simple and needs no training.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr001"
+     ]
+    },
+    {
+     "id": "fluency-6",
+     "text": "Spaced rereading felt harder to schoolchildren, who predicted lower success. Harder study can therefore feel less effective than it is.",
+     "tie": "Don’t assume that feeling stuck means the method is failing.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "baseline"
+     ],
+     "src": [
+      "rr008"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eyes",
+   "title": "Looking back while reading",
+   "blurb": "What eye-tracking shows about small backward movements.",
+   "items": [
+    {
+     "id": "eyes-1",
+     "text": "Readers often move their eyes backwards to earlier words. These movements are called regressions.",
+     "tie": "Looking back is a normal part of reading.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "eyes",
+      "words"
+     ],
+     "src": [
+      "rr454",
+      "rr3726"
+     ]
+    },
+    {
+     "id": "eyes-2",
+     "text": "Researchers distinguish two kinds. Larger regressions go back to reinterpret earlier text. Smaller ones correct eye movements that landed inaccurately or too soon.",
+     "tie": "Not every backward glance means the reader is confused.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "eyes",
+      "words"
+     ],
+     "src": [
+      "rr3726"
+     ]
+    },
+    {
+     "id": "eyes-3",
+     "text": "In one set of experiments, readers looked back less often when they knew the earlier text was no longer available. This supports the idea that regressions allow rereading.",
+     "tie": "Readers often use backward glances to check something.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "eyes",
+      "words"
+     ],
+     "src": [
+      "rr454"
+     ]
+    },
+    {
+     "id": "eyes-4",
+     "text": "Sentences sometimes lead the reader down the wrong path. Eye-tracking studies show that readers revise their interpretation when a later word changes the meaning.",
+     "tie": "Write sentences that are unlikely to send the reader the wrong way.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "eyes",
+      "words"
+     ],
+     "src": [
+      "rr1287"
+     ]
+    },
+    {
+     "id": "eyes-5",
+     "text": "A study of children and adults found backward glances less clearly linked to comprehension skill than the length of pauses on words.",
+     "tie": "Don’t use eye movements as a test of reading ability.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "eyes",
+      "words"
+     ],
+     "src": [
+      "rr1501"
+     ]
+    },
+    {
+     "id": "eyes-6",
+     "text": "Skimming uses longer jumps of the eyes. Thorough reading involves more rereading and can produce better understanding.",
+     "tie": "Match your speed to what you need from the text.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "eyes",
+      "words"
+     ],
+     "src": [
+      "rr130"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "speed",
+   "title": "Reading speed and understanding",
+   "blurb": "Faster reading usually comes with a trade-off.",
+   "items": [
+    {
+     "id": "speed-1",
+     "text": "A major review found a trade-off between reading speed and accuracy. It concluded that doubling or tripling speed while keeping full understanding is unlikely.",
+     "tie": "If someone reads quickly, it doesn’t automatically mean they understood everything.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "eyes",
+      "words"
+     ],
+     "src": [
+      "rr455"
+     ]
+    },
+    {
+     "id": "speed-2",
+     "text": "The same review questioned claims made by speed-reading programmes and apps.",
+     "tie": "Curiosity about how they read is better than praising or criticising speed.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "eyes",
+      "words"
+     ],
+     "src": [
+      "rr455"
+     ]
+    },
+    {
+     "id": "speed-3",
+     "text": "A meta-analysis of 190 studies estimated average silent reading in English at 238 words a minute for non-fiction and 260 for fiction.",
+     "tie": "These are averages across many people, not targets.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "eyes",
+      "words"
+     ],
+     "src": [
+      "rr1142"
+     ]
+    },
+    {
+     "id": "speed-4",
+     "text": "Some apps show one word at a time, which prevents backward eye movements. A 2017 study found that normal static text gave better comprehension, and faster speeds hurt understanding.",
+     "tie": "Going back is part of understanding.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "eyes",
+      "words"
+     ],
+     "src": [
+      "rr2541"
+     ]
+    },
+    {
+     "id": "speed-5",
+     "text": "A 2018 meta-analysis compared print and digital versions of similar texts. Paper supported comprehension better overall. The advantage grew under time pressure and for informational texts.",
+     "tie": "If a long document matters, paper or fewer distractions may help.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "eyes",
+      "words"
+     ],
+     "src": [
+      "rr3416"
+     ]
+    },
+    {
+     "id": "speed-6",
+     "text": "For children’s books, a meta-analysis found that simply putting a book on a screen was linked with lower comprehension than reading it on paper.",
+     "tie": "The format is a small factor among many.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "eyes",
+      "words"
+     ],
+     "src": [
+      "rr1989"
+     ]
+    },
+    {
+     "id": "speed-7",
+     "text": "A later review of 23 studies found mixed results for screens and paper.",
+     "tie": "Some people read well on screens. Ask what works for them.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "eyes",
+      "words"
+     ],
+     "src": [
+      "rr2581"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pleasure",
+   "title": "Rereading books and rewatching films",
+   "blurb": "Why familiar stories can be comforting.",
+   "items": [
+    {
+     "id": "pleasure-1",
+     "text": "A review of rewatching found that people return to familiar stories mainly for comfort and managing their feelings. Social connection, identity and nostalgia also play a part.",
+     "tie": "Asking which book or film they return to can be a warm conversation starter.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "rapport",
+      "needs"
+     ],
+     "src": [
+      "rr3390"
+     ]
+    },
+    {
+     "id": "pleasure-2",
+     "text": "The same review found different results from repetition. Enjoyment can fade, grow, or turn into deeper appreciation.",
+     "tie": "Someone who never rereads isn’t missing anything they have to want.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "rapport",
+      "needs"
+     ],
+     "src": [
+      "rr3390"
+     ]
+    },
+    {
+     "id": "pleasure-3",
+     "text": "Diary reports from streaming viewers in Costa Rica described rewatching as a search for a steady, comfortable feeling in everyday life.",
+     "tie": "A familiar story may help someone settle after a demanding day.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "emotion",
+      "rapport",
+      "needs"
+     ],
+     "src": [
+      "rr1576"
+     ]
+    },
+    {
+     "id": "pleasure-4",
+     "text": "Repeated exposure often increases liking, up to a point. A meta-analysis of 81 articles found liking rose and then levelled off or fell with further exposure.",
+     "tie": "Even a favourite can lose its appeal if repeated too often.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "emotion",
+      "rapport",
+      "needs"
+     ],
+     "src": [
+      "rr520"
+     ]
+    },
+    {
+     "id": "pleasure-5",
+     "text": "Stories can remain interesting even when the reader knows the ending. Researchers have debated why suspense can survive a second reading or viewing.",
+     "tie": "Knowing the ending doesn’t spoil a story for everyone.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "emotion",
+      "rapport",
+      "needs"
+     ],
+     "src": [
+      "rr1033"
+     ]
+    },
+    {
+     "id": "pleasure-6",
+     "text": "A study of video rewatching combined a survey of 150 people with interviews. People rewatched several kinds of content, for different reasons and in different situations.",
+     "tie": "Rereading for pleasure doesn’t need a learning goal.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "emotion",
+      "rapport",
+      "needs"
+     ],
+     "src": [
+      "rr3387"
+     ]
+    },
+    {
+     "id": "pleasure-7",
+     "text": "Words and stories recur in a child’s early experience too. Sharing the same books is a common way for young children to learn words.",
+     "tie": "A child asking for the same story again is enjoying it as well as learning.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "rapport",
+      "needs"
+     ],
+     "src": [
+      "rr3397"
+     ]
+    },
+    {
+     "id": "pleasure-8",
+     "text": "Giving people a choice of book increased reading enjoyment in a 2026 study.",
+     "tie": "Let them choose whether to revisit an old favourite or start something new.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "emotion",
+      "rapport",
+      "needs"
+     ],
+     "src": [
+      "rr3062"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "readers",
+   "title": "Skilled, struggling and different readers",
+   "blurb": "How rereading differs with reading skill, dyslexia, ADHD and language.",
+   "items": [
+    {
+     "id": "readers-1",
+     "text": "Skilled and less skilled readers may gain different things from rereading. One study of children and adults found skilled readers benefited from having read the intact text. Less skilled readers also benefited from having seen its words in scrambled order.",
+     "tie": "For some readers, a repeat read mainly makes the words themselves easier.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "eyes",
+      "care"
+     ],
+     "src": [
+      "rr2840"
+     ]
+    },
+    {
+     "id": "readers-2",
+     "text": "Repeated reading is a specific teaching method: the learner reads the same passage several times to become more fluent. A meta-analysis found gains in fluency and comprehension for students with and without learning disabilities.",
+     "tie": "This is different from restudying a chapter to remember its content.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "eyes",
+      "care"
+     ],
+     "src": [
+      "rr1202"
+     ]
+    },
+    {
+     "id": "readers-3",
+     "text": "A 2017 meta-analysis covered 34 studies of students with reading disabilities. Repeated reading improved reading fluency, especially in primary school.",
+     "tie": "Offer patient time if they want it. Don’t suggest they read aloud unless they choose to.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "eyes",
+      "care"
+     ],
+     "src": [
+      "rr466"
+     ]
+    },
+    {
+     "id": "readers-4",
+     "text": "The same analysis suggested that hearing the passage read first, then repeating it, worked particularly well.",
+     "tie": "Listening along can support some readers.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "eyes",
+      "care"
+     ],
+     "src": [
+      "rr466"
+     ]
+    },
+    {
+     "id": "readers-5",
+     "text": "Results are less consistent for older students. A study of high-school students with severe reading disabilities found no overall significant differences between repeated reading, wider reading and usual teaching.",
+     "tie": "No single reading method works for everyone.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "eyes",
+      "care"
+     ],
+     "src": [
+      "rr467"
+     ]
+    },
+    {
+     "id": "readers-6",
+     "text": "In another study, poor readers in primary school improved with either repeated reading or continuous reading aloud to an adult. The two methods didn’t differ significantly.",
+     "tie": "Regular supported practice may matter more than repeating the exact same passage.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "eyes",
+      "care"
+     ],
+     "src": [
+      "rr1428"
+     ]
+    },
+    {
+     "id": "readers-7",
+     "text": "Rereading helped some readers judge their understanding, especially those with lower reading ability or working memory.",
+     "tie": "Going back over a passage can help someone notice what still doesn’t make sense.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "eyes",
+      "care"
+     ],
+     "src": [
+      "rr187"
+     ]
+    },
+    {
+     "id": "readers-8",
+     "text": "Dyslexia involves persistent reading difficulties. A review found that having a family history of dyslexia raises the chance of reading problems.",
+     "tie": "Don’t guess that someone is dyslexic because they reread. Let them tell you.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "eyes",
+      "care"
+     ],
+     "src": [
+      "rr1271",
+      "rr2522"
+     ]
+    },
+    {
+     "id": "readers-9",
+     "text": "A 2021 scoping review of 34 articles found that reading comprehension is often harder on average for people with ADHD. Results depended a lot on the task.",
+     "tie": "It’s a group average. Many people with ADHD are keen readers.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "eyes",
+      "care"
+     ],
+     "src": [
+      "rr829"
+     ]
+    },
+    {
+     "id": "readers-10",
+     "text": "In a study of children reading aloud, those with ADHD made more backward eye movements and read more slowly on average than children without ADHD.",
+     "tie": "Eye-movement patterns in a study can’t tell you about one person.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "eyes",
+      "care"
+     ],
+     "src": [
+      "rr1013"
+     ]
+    },
+    {
+     "id": "readers-11",
+     "text": "A study of adults found that participants with ADHD took longer to read and more often reread words more than twice.",
+     "tie": "They may simply have lost their place. Offer a short summary if it’s useful.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "eyes",
+      "care"
+     ],
+     "src": [
+      "rr1014"
+     ]
+    },
+    {
+     "id": "readers-12",
+     "text": "If attention has wandered, the cause can be ordinary. Mind wandering is linked with weaker comprehension across readers generally.",
+     "tie": "Never infer dyslexia or ADHD from rereading.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "eyes",
+      "care"
+     ],
+     "src": [
+      "rr830"
+     ]
+    },
+    {
+     "id": "readers-13",
+     "text": "For people learning a second language, both repeated reading with audio support and repeated reading alone helped vocabulary. The version with audio helped more.",
+     "tie": "Reading in another language can take more passes for perfectly ordinary reasons.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "eyes",
+      "care"
+     ],
+     "src": [
+      "rr3485"
+     ]
+    },
+    {
+     "id": "readers-14",
+     "text": "In a group of Japanese learners of English, assisted repeated reading and wider extensive reading both improved silent reading speed.",
+     "tie": "Fluency is only part of understanding. Background knowledge matters too.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "eyes",
+      "care"
+     ],
+     "src": [
+      "rr1207"
+     ]
+    },
+    {
+     "id": "readers-15",
+     "text": "A study of adult English learners found that timed reading increased reading speed more than repeated oral reading. The repeated-reading group’s comprehension gains didn’t last to a later test.",
+     "tie": "More repetition isn’t always the best language practice.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "words",
+      "eyes",
+      "care"
+     ],
+     "src": [
+      "rr3482"
+     ]
+    },
+    {
+     "id": "readers-16",
+     "text": "Working memory is moderately related to understanding texts in a second language. A meta-analysis found a correlation of about 0.30.",
+     "tie": "Keep written instructions short when someone may be reading in a second language.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "eyes",
+      "care"
+     ],
+     "src": [
+      "rr2101"
+     ]
+    },
+    {
+     "id": "readers-17",
+     "text": "Checking whether you’re following a text is a skill that carries across languages. A study of English and French readers found that better monitoring went with better reading in both.",
+     "tie": "Rereading can be a sign that someone is actively checking their understanding.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "eyes",
+      "care"
+     ],
+     "src": [
+      "rr1281"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "messages",
+   "title": "Why people reread texts and emails",
+   "blurb": "Checking tone, worry, rumination and old conversations.",
+   "items": [
+    {
+     "id": "messages-1",
+     "text": "Written messages leave out voice, emphasis and gesture. In five experiments, people overestimated how well they could convey tone by email.",
+     "tie": "If they reread your message, the tone may simply have been hard to judge.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "stress",
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "rr472"
+     ]
+    },
+    {
+     "id": "messages-2",
+     "text": "A 2025 study reached a more positive conclusion. It examined everyday conversations between people who knew each other and found that people could correctly interpret the emotional tone of texts and emails.",
+     "tie": "Don’t assume every message will be misunderstood. Familiar people often adapt.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "rr3376"
+     ]
+    },
+    {
+     "id": "messages-3",
+     "text": "Early research stressed how few cues online messages carry. Field studies found people can still build personal relationships through those messages over time.",
+     "tie": "The relationship behind the message changes how it’s read.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "rr3534",
+      "rr1935"
+     ]
+    },
+    {
+     "id": "messages-4",
+     "text": "Small punctuation can change the impression. In a 2016 study, short text replies ending in a full stop were rated as less sincere than the same replies without one.",
+     "tie": "Someone may reread a single full stop and wonder what it meant.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "rr1939"
+     ]
+    },
+    {
+     "id": "messages-5",
+     "text": "Another study found that a final full stop could make a text seem abrupt.",
+     "tie": "If you worry about sounding abrupt, add a few friendly words rather than relying on punctuation.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "rr1335"
+     ]
+    },
+    {
+     "id": "messages-6",
+     "text": "Emoji interpretations depend on who sent them. One study found affectionate emojis were judged differently depending on the sender’s gender.",
+     "tie": "An emoji doesn’t guarantee the tone will land as intended.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "rr1632"
+     ]
+    },
+    {
+     "id": "messages-7",
+     "text": "Age and relationship also affected how people read emoji in ambiguous messages.",
+     "tie": "Your usual tone may be clearer to a close friend than to a new contact.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "rr1626"
+     ]
+    },
+    {
+     "id": "messages-8",
+     "text": "In a collection of emails, senders used sarcasm less often than milder nonliteral language, and marked sarcasm more often.",
+     "tie": "Sarcasm is riskier in writing. Add a clear sign you’re joking, or skip it.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "rr1057"
+     ]
+    },
+    {
+     "id": "messages-9",
+     "text": "Rumination means going over the same upsetting thoughts again and again. A review linked it with more negative thinking and poorer problem-solving.",
+     "tie": "If someone keeps returning to a message and feels worse each time, another read may not settle it.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "stress",
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "rr1896"
+     ]
+    },
+    {
+     "id": "messages-10",
+     "text": "Some people replay social situations afterwards and focus on what they think they did wrong. This is called post-event processing and is well studied in social anxiety.",
+     "tie": "Rereading a sent message could be part of that replay, but it could also be a simple check.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "rr2616"
+     ]
+    },
+    {
+     "id": "messages-11",
+     "text": "Finding uncertainty hard to tolerate is linked with rumination. One study found rumination helped explain a link between that difficulty and later low mood.",
+     "tie": "Give clear answers when you can. Don’t pressure them to stop wondering.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "rr897"
+     ]
+    },
+    {
+     "id": "messages-12",
+     "text": "A practical reason to reread is to recover details, like a time or address. Studies of reading show people go back to earlier text to check and reinterpret it.",
+     "tie": "Start with ordinary explanations before assuming worry.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "rr3726"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "attachment",
+   "title": "Attachment, reassurance and old conversations",
+   "blurb": "Possible links, mostly from indirect research.",
+   "items": [
+    {
+     "id": "attachment-1",
+     "text": "After a breakup, rumination largely explained the link between attachment anxiety and poorer adjustment in a study of 231 young adults.",
+     "tie": "If they mention an old relationship, let them choose how much to revisit.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "needs",
+      "rapport",
+      "emotion"
+     ],
+     "src": [
+      "rr3405"
+     ]
+    },
+    {
+     "id": "attachment-2",
+     "text": "In the same study, brooding and regret went with worse adjustment. Reflecting on what happened went with better adjustment.",
+     "tie": "Going back over something can be useful reflection or a painful loop. Listen for which it seems to be.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "needs",
+      "rapport",
+      "emotion"
+     ],
+     "src": [
+      "rr3405"
+     ]
+    },
+    {
+     "id": "attachment-3",
+     "text": "A study of couples’ texting found that attachment anxiety went with valuing access to a partner and cues in messages when seeking support.",
+     "tie": "They may place more weight on small signals in a reply. That’s a possibility only.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "needs",
+      "rapport",
+      "emotion"
+     ],
+     "src": [
+      "rr847"
+     ]
+    },
+    {
+     "id": "attachment-4",
+     "text": "A cross-sectional study linked attachment anxiety with mobile phone dependence, partly through loneliness. Rumination affected the strength of that link.",
+     "tie": "These findings show associations. They don’t show that rereading reveals an attachment style.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "needs",
+      "rapport",
+      "emotion"
+     ],
+     "src": [
+      "rr3401"
+     ]
+    },
+    {
+     "id": "attachment-5",
+     "text": "Some people repeatedly ask others to confirm that things are all right. Research on excessive reassurance seeking links it with depression risk.",
+     "tie": "Answer a worry warmly once. If the same worry keeps returning, you can listen without pretending to know for certain.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "needs",
+      "rapport",
+      "emotion"
+     ],
+     "src": [
+      "rr1905"
+     ]
+    },
+    {
+     "id": "attachment-6",
+     "text": "Attachment patterns are moderately stable, but they can change over time.",
+     "tie": "Avoid fixed labels about someone’s relationships.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "needs",
+      "rapport",
+      "emotion"
+     ],
+     "src": [
+      "rr_fraley"
+     ]
+    },
+    {
+     "id": "attachment-7",
+     "text": "A small interview study of 19 young adults after breakups found that keeping digital traces could make recovery harder. For some, digital distance felt protective.",
+     "tie": "Rereading old conversations may bring comfort or reopen a hurt.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "needs",
+      "rapport",
+      "emotion"
+     ],
+     "src": [
+      "rr1951"
+     ]
+    },
+    {
+     "id": "attachment-8",
+     "text": "Nostalgia is often a mixed feeling, but usually more positive than negative. It can strengthen a sense of connection and continuity with your past.",
+     "tie": "Looking back at old chats can simply be a way of remembering good times.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "needs",
+      "rapport",
+      "emotion"
+     ],
+     "src": [
+      "rr3556"
+     ]
+    },
+    {
+     "id": "attachment-9",
+     "text": "Discussing problems repeatedly with friends can be close and supportive, but repeated focus on the negative is called co-rumination.",
+     "tie": "If a friend asks you to analyse a screenshot, you can respond kindly and then ask how they’re doing.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "needs",
+      "rapport",
+      "emotion"
+     ],
+     "src": [
+      "rr1903"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sending",
+   "title": "Checking your own message before sending",
+   "blurb": "Writing, revising and what happens after misreading tone.",
+   "items": [
+    {
+     "id": "sending-1",
+     "text": "Senders tend to hear their own intended tone in their writing. That’s one reason they overestimate how clearly it comes across.",
+     "tie": "Try reading your message as if you didn’t know what you meant.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "conflict",
+      "impressions"
+     ],
+     "src": [
+      "rr472"
+     ]
+    },
+    {
+     "id": "sending-2",
+     "text": "Careful reading catches different things from skimming. Eye-tracking shows that reading to check spelling produces its own pattern of eye movements.",
+     "tie": "One check for meaning and one for errors can be useful. You don’t need endless checks.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "words",
+      "conflict",
+      "impressions"
+     ],
+     "src": [
+      "rr130"
+     ]
+    },
+    {
+     "id": "sending-3",
+     "text": "People often adjust their texting style to match the other person. A study found moderate matching of informal texting features.",
+     "tie": "Notice their usual style without forcing yourself to copy it.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "conflict",
+      "impressions"
+     ],
+     "src": [
+      "rr2640"
+     ]
+    },
+    {
+     "id": "sending-4",
+     "text": "In eight experiments with 4,004 people, receivers overestimated how quickly senders expected replies to non-urgent work emails sent outside working hours.",
+     "tie": "A short note such as “No rush on this” can ease that pressure.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "conflict",
+      "impressions"
+     ],
+     "src": [
+      "rr1086"
+     ]
+    },
+    {
+     "id": "sending-5",
+     "text": "That study found the misunderstanding went with more stress. A brief note from the sender explaining when a reply was needed reduced it.",
+     "tie": "Say when you need something. It saves the other person rereading to guess.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "conflict",
+      "impressions"
+     ],
+     "src": [
+      "rr1086"
+     ]
+    },
+    {
+     "id": "sending-6",
+     "text": "If you realise your message was misread, clarify the meaning rather than blaming the reader.",
+     "tie": "Try saying: “I can see how that read badly. I meant something friendlier.”",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "words",
+      "conflict",
+      "impressions"
+     ],
+     "src": [
+      "rr472",
+      "all-sincerity"
+     ]
+    },
+    {
+     "id": "sending-7",
+     "text": "If you think you misread someone else, ask before reacting.",
+     "tie": "Try saying: “I read your message as a bit short. Did I get that wrong?”",
+     "stream": "main",
+     "strength": "practice",
+     "pc": [
+      "words",
+      "conflict",
+      "impressions"
+     ],
+     "src": [
+      "rr472",
+      "rr1939"
+     ]
+    },
+    {
+     "id": "sending-8",
+     "text": "For a sensitive or tangled issue, switching to a call or meeting restores voice and expression.",
+     "tie": "Offer the choice. Don’t insist if they prefer writing.",
+     "stream": "main",
+     "strength": "practice",
+     "pc": [
+      "words",
+      "conflict",
+      "impressions"
+     ],
+     "src": [
+      "rr472"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "worry",
+   "title": "Wondering how many times someone read your message",
+   "blurb": "Read receipts, waiting for replies and silence.",
+   "items": [
+    {
+     "id": "worry-1",
+     "text": "A read receipt tells the sender that a message has been opened. It doesn’t explain how the reader felt about it or why they haven’t replied.",
+     "tie": "A single “read” leaves plenty of room for ordinary explanations.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "stress",
+      "emotion",
+      "needs"
+     ],
+     "src": [
+      "rr_receipts",
+      "rr3383"
+     ]
+    },
+    {
+     "id": "worry-2",
+     "text": "A study of read receipts linked them with checking apps more often, avoiding replies and feeling anxious.",
+     "tie": "Turning read receipts off can be a personal preference, not a rejection.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "stress",
+      "emotion",
+      "needs"
+     ],
+     "src": [
+      "rr_receipts"
+     ]
+    },
+    {
+     "id": "worry-3",
+     "text": "In a survey of 213 female college students in Japan, negative feelings started sooner when waiting for a reply to a message marked as read than to an unread one.",
+     "tie": "Seeing “read” can make waiting feel longer.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "stress",
+      "emotion",
+      "needs"
+     ],
+     "src": [
+      "rr1043"
+     ]
+    },
+    {
+     "id": "worry-4",
+     "text": "Interviews with 25 instant-messaging users looked at messages that were read but not answered. People on both sides had their own ways of explaining and handling these situations.",
+     "tie": "A read message without a reply still leaves many possible explanations.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "stress",
+      "emotion",
+      "needs"
+     ],
+     "src": [
+      "rr3383"
+     ]
+    },
+    {
+     "id": "worry-5",
+     "text": "A 2025 study examined when waiting for a reply starts to feel like being ignored. Whether silence feels like ghosting depends on the person, the relationship and the situation.",
+     "tie": "Compare with how this person usually replies.",
+     "stream": "non",
+     "strength": "weak",
+     "pc": [
+      "stress",
+      "emotion",
+      "needs"
+     ],
+     "src": [
+      "rr3409",
+      "ch-baseline"
+     ]
+    },
+    {
+     "id": "worry-6",
+     "text": "Ghosting itself is defined differently by different people.",
+     "tie": "Treat one slow reply as one slow reply.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "stress",
+      "emotion",
+      "needs"
+     ],
+     "src": [
+      "rr1952"
+     ]
+    },
+    {
+     "id": "worry-7",
+     "text": "If waiting is bothering you and you’re close enough to ask, send one light message.",
+     "tie": "Try saying: “No rush, just checking this reached you.”",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "stress",
+      "emotion",
+      "needs"
+     ],
+     "src": [
+      "all-sincerity",
+      "rr1086"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Writing so people get it on the first read",
+   "blurb": "Lead with the point and keep sentences short.",
+   "items": [
+    {
+     "id": "writing-1",
+     "text": "Put the main point first. The reader then knows what everything after it is for.",
+     "tie": "Example: “Can we move Friday’s meeting to Monday? The room is booked on Friday.”",
+     "stream": "main",
+     "strength": "practice",
+     "pc": [
+      "words",
+      "rapport",
+      "impressions"
+     ],
+     "src": [
+      "rr083",
+      "rr3486"
+     ]
+    },
+    {
+     "id": "writing-2",
+     "text": "Plain language means writing people can understand the first time they read it and then use. Health researchers have promoted it because many written materials are harder than most adults need.",
+     "tie": "Plain writing respects busy readers. It doesn’t talk down to them.",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "rapport",
+      "impressions"
+     ],
+     "src": [
+      "rr3486"
+     ]
+    },
+    {
+     "id": "writing-3",
+     "text": "A tool for assessing written health information separates two questions: can people understand it, and can they act on it?",
+     "tie": "Check your message for both. What’s the point, and what should happen next?",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "rapport",
+      "impressions"
+     ],
+     "src": [
+      "rr083"
+     ]
+    },
+    {
+     "id": "writing-4",
+     "text": "A systematic review of plain-language summaries found many guidelines, but varied terms and research methods.",
+     "tie": "There isn’t one proven formula for every reader.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "rapport",
+      "impressions"
+     ],
+     "src": [
+      "rr3413"
+     ]
+    },
+    {
+     "id": "writing-5",
+     "text": "In a study of printed health leaflets, readers answered fewer than half of the questions about them correctly.",
+     "tie": "A writer’s sense that a text is clear isn’t enough.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "rapport",
+      "impressions"
+     ],
+     "src": [
+      "rr859"
+     ]
+    },
+    {
+     "id": "writing-6",
+     "text": "Readability scores only capture part of what makes writing easy. Researchers have long noted limits to readability formulas.",
+     "tie": "A short sentence can still be unclear if the idea is vague.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "rapport",
+      "impressions"
+     ],
+     "src": [
+      "rr3491"
+     ]
+    },
+    {
+     "id": "writing-7",
+     "text": "Use numbered steps for instructions. In one study, the structure of an instructional text affected how much rereading helped recall.",
+     "tie": "One ask at a time is easier to follow.",
+     "stream": "main",
+     "strength": "weak",
+     "pc": [
+      "words",
+      "rapport",
+      "impressions"
+     ],
+     "src": [
+      "rr2931"
+     ]
+    },
+    {
+     "id": "writing-8",
+     "text": "Give a little background if the topic is new to the reader. Background knowledge can improve understanding.",
+     "tie": "Don’t assume they remember the previous conversation as well as you do.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "rapport",
+      "impressions"
+     ],
+     "src": [
+      "rr1745"
+     ]
+    },
+    {
+     "id": "writing-9",
+     "text": "State the tone or urgency when it matters. Written messages lack the voice cues that usually carry them.",
+     "tie": "Example: “Just an idea, no pressure.”",
+     "stream": "main",
+     "strength": "strong",
+     "pc": [
+      "words",
+      "rapport",
+      "impressions"
+     ],
+     "src": [
+      "rr472",
+      "rr1086"
+     ]
+    },
+    {
+     "id": "writing-10",
+     "text": "If you’re joking, make it obvious. Email writers often marked sarcasm to reduce the risk of misunderstanding.",
+     "tie": "When in doubt, a plain statement is safer.",
+     "stream": "main",
+     "strength": "moderate",
+     "pc": [
+      "words",
+      "rapport",
+      "impressions"
+     ],
+     "src": [
+      "rr1057"
+     ]
+    },
+    {
+     "id": "writing-11",
+     "text": "Before sending, remove anything the reader doesn’t need. Then read the rest once as if you were them.",
+     "tie": "Keep the friendship in it. Clear doesn’t have to mean cold.",
+     "stream": "main",
+     "strength": "practice",
+     "pc": [
+      "words",
+      "rapport",
+      "impressions"
+     ],
+     "src": [
+      "rr472",
+      "rr3486"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "Responding kindly when someone rereads",
+   "blurb": "What to say if they tell you they’ve read your message many times.",
+   "items": [
+    {
+     "id": "kind-1",
+     "text": "Start by reassuring them and restating your point. Try saying: “No worries at all. The main thing is that I’d love you to come on Saturday.”",
+     "tie": "Say the point itself. Don’t just say you weren’t being confusing.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "all-sincerity",
+      "rr472"
+     ]
+    },
+    {
+     "id": "kind-2",
+     "text": "If they seem embarrassed, take the blame for unclear wording if that’s fair. Try saying: “That’s my fault, I crammed a lot into one message.”",
+     "tie": "Only apologise for something real.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "all-sincerity"
+     ]
+    },
+    {
+     "id": "kind-3",
+     "text": "Offer to explain another way. Try saying: “Want me to put it more simply, or would a quick call help?”",
+     "tie": "Give them an easy choice.",
+     "stream": "main",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "rr472"
+     ]
+    },
+    {
+     "id": "kind-4",
+     "text": "If they sound worried about your tone, name your intention. Try saying: “I’m not annoyed. I was just writing quickly.”",
+     "tie": "Say only what is true.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "rr472",
+      "all-sincerity"
+     ]
+    },
+    {
+     "id": "kind-5",
+     "text": "Avoid jokes about how long they took, or saying it was obvious.",
+     "tie": "Don’t say: “Didn’t you read it properly?” or “It’s really simple.”",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "vg-listening"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "kind-6",
+     "text": "If they’ve reread a message because they’re upset, listen before fixing it. Try saying: “It sounds like that message has been on your mind.”",
+     "tie": "Then pause. They may tell you what they need.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "vg-listening",
+      "rr1896"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "kind-7",
+     "text": "You can share your own experience if it’s true. Try saying: “I’ve done that too, especially with longer messages.”",
+     "tie": "Shared experience can make it feel ordinary.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "rapport",
+      "emotion",
+      "words"
+     ],
+     "src": [
+      "vg-vulnerability"
+     ],
+     "who": "Vinh Giang"
+    },
+    {
+     "id": "kind-8",
+     "text": "If repeated checking is taking over their days or causing real distress, it’s worth suggesting a GP gently.",
+     "tie": "Offer support without diagnosing them.",
+     "stream": "main",
+     "strength": "clinical",
+     "pc": [
+      "care"
+     ],
+     "src": [
+      "rr_nhs_stress"
+     ],
+     "care": "gp"
+    }
+   ]
+  },
+  {
+   "id": "needs",
+   "title": "The six needs, as listening prompts",
+   "blurb": "Only consider these if the person raises the subject. They are hunches, never labels.",
+   "items": [
+    {
+     "id": "needs-1",
+     "text": "Someone who wants to know they matter may say how carefully they read your message. It could be a way of showing they took you seriously.",
+     "tie": "Try saying: “I appreciate you taking the time over it.”",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "words"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "needs-2",
+     "text": "Someone seeking reassurance may ask whether they understood you correctly.",
+     "tie": "Make it easy to check. Try saying: “Yes, you’ve got it.”",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "words"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "needs-3",
+     "text": "Someone wanting to belong may reread a group chat to keep up. This is only one possibility.",
+     "tie": "Invite them into the conversation without pointing out what they missed.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "words"
+     ],
+     "src": [
+      "all-six-needs"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "needs-4",
+     "text": "Someone who enjoys understanding things deeply may reread to see how the ideas fit together.",
+     "tie": "Ask what they noticed. Let them explain.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "words"
+     ],
+     "src": [
+      "all-six-needs",
+      "rr2936"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "needs-5",
+     "text": "Someone having a hard time may return to a familiar book or an old conversation for comfort.",
+     "tie": "Acknowledge the feeling before offering a fix.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "words"
+     ],
+     "src": [
+      "all-six-needs",
+      "rr3390"
+     ],
+     "who": "Chase Hughes"
+    },
+    {
+     "id": "needs-6",
+     "text": "Someone who values control may prefer to read and reply in their own time.",
+     "tie": "Give them time. Say when a reply is actually needed.",
+     "stream": "non",
+     "strength": "practice",
+     "pc": [
+      "needs",
+      "words"
+     ],
+     "src": [
+      "all-six-needs",
+      "rr1086"
+     ],
+     "who": "Chase Hughes"
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background & development",
+   "blurb": "What may shape how someone reads, remembers and returns to text, from family and childhood to school, work and life now. Each angle is a possibility to listen for, never a label.",
+   "subs": [
+    {
+     "id": "bg-family",
+     "blurb": "Reading skills partly run in families, through both genes and home life.",
+     "read": "A hypothesis to listen for: someone may mention reading difficulties or a love of books among relatives. Never assume either.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-family-1",
+       "text": "Family history matters for dyslexia. Children with a family risk of dyslexia are more likely to have reading difficulties.",
+       "tie": "If they mention a relative, don’t assume the same applies to them.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr1271"
+       ]
+      },
+      {
+       "id": "b-family-2",
+       "text": "A 2026 genetic study found links between genetic liability to dyslexia and some measures of well-being. These are population-level links.",
+       "tie": "Avoid turning family history into a prediction about the person.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3196"
+       ]
+      },
+      {
+       "id": "b-family-3",
+       "text": "ADHD-related behaviour and reading comprehension overlap partly because of shared environmental influences, according to one genetic study.",
+       "tie": "Home and school matter alongside genes.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3479"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-home",
+     "blurb": "Early reading at home can shape language and feelings about books.",
+     "read": "A hypothesis to listen for: someone may recall favourite bedtime stories, or remember little reading at home.",
+     "strength": "strong",
+     "items": [
+      {
+       "id": "b-home-1",
+       "text": "A meta-analysis of 84 studies linked the home literacy environment with children’s vocabulary.",
+       "tie": "Ask about books they loved, if the conversation turns to childhood.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr890"
+       ]
+      },
+      {
+       "id": "b-home-2",
+       "text": "Informal shared reading at home predicted growth in vocabulary in a study following children from kindergarten into school.",
+       "tie": "Homes differ a lot, and people learn to read well through many routes.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr892"
+       ]
+      },
+      {
+       "id": "b-home-3",
+       "text": "A meta-analysis of 19 interventions found small improvements in children’s and parents’ social and emotional functioning from parent-child reading programmes.",
+       "tie": "Shared reading can be about closeness as well as learning.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3575"
+       ]
+      },
+      {
+       "id": "b-home-4",
+       "text": "Parents’ encouragement was linked with children’s reading motivation, partly through how children saw themselves as readers.",
+       "tie": "Remember how encouragement felt, and offer it without pressure.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr2584"
+       ]
+      },
+      {
+       "id": "b-home-5",
+       "text": "Families face practical barriers to shared reading, as a review of qualitative studies found.",
+       "tie": "Don’t judge a family for how often they read together.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3153"
+       ]
+      },
+      {
+       "id": "b-home-6",
+       "text": "A study linked highly controlling parenting with perfectionism. It didn’t study rereading messages.",
+       "tie": "If someone checks every word before sending, family expectations are only one possible influence.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr1055"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-attach",
+     "blurb": "Early bonds may relate to how people seek reassurance, but direct research on rereading is scarce.",
+     "read": "A hypothesis to listen for: someone may seek reassurance when a written message feels unclear.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "b-attach-1",
+       "text": "Attachment patterns are moderately stable from early life, and they can still change.",
+       "tie": "Listen to how they describe their relationships now.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr_fraley"
+       ]
+      },
+      {
+       "id": "b-attach-2",
+       "text": "Adult attachment anxiety has been linked with valuing access and cues when asking a partner for support by text.",
+       "tie": "This is about adults’ relationships. It doesn’t prove anything about their childhood.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr847"
+       ]
+      },
+      {
+       "id": "b-attach-3",
+       "text": "Parent-child reading programmes can improve social and emotional functioning a little.",
+       "tie": "Reading together may be one way families build closeness.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3575"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-sibs",
+     "blurb": "I found no good evidence that birth order affects rereading.",
+     "read": "A hypothesis to listen for: an older sibling may have read to a younger one, or listened while they practised.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "b-sibs-1",
+       "text": "Large samples in three countries found no meaningful birth-order effect on personality.",
+       "tie": "Don’t use birth order to guess someone’s reading habits.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr_rohrer"
+       ]
+      },
+      {
+       "id": "b-sibs-2",
+       "text": "In a large Indian survey, later birth order was linked with lower reading, writing and maths scores, especially among children whose growth had been stunted.",
+       "tie": "Family circumstances differ across countries and households.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3185"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-child",
+     "blurb": "Children move from learning to recognise words towards reading for meaning.",
+     "read": "A hypothesis to listen for: someone may remember reading aloud at home or finding early reading difficult.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-child-1",
+       "text": "Shared storybook reading helps young children learn words. A meta-analysis included 38 studies and found that talking about the story mattered.",
+       "tie": "Asking about a story can add to simply repeating it.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3397"
+       ]
+      },
+      {
+       "id": "b-child-2",
+       "text": "Reading and reading skill reinforce each other. Children who read better tend to read more, which further improves their skills.",
+       "tie": "A person who reads a lot now may have had an easier start, or may have built the habit later.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3467"
+       ]
+      },
+      {
+       "id": "b-child-3",
+       "text": "Less skilled readers may get most help with recognising words when they reread. Skilled readers tend to benefit from the whole message.",
+       "tie": "The same behaviour can serve different purposes.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr2840"
+       ]
+      },
+      {
+       "id": "b-child-4",
+       "text": "Repeated reading helped struggling readers most clearly at primary-school age.",
+       "tie": "Adults can still find repetition useful, but the evidence differs.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr466"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-school",
+     "blurb": "School shapes how people learn to study and how they feel about reading.",
+     "read": "A hypothesis to listen for: someone may recall a teacher who asked them to reread, or a time they dreaded reading aloud.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-school-1",
+       "text": "A meta-analysis found that reading anxiety was moderately linked with lower reading achievement.",
+       "tie": "If they seem uncomfortable reading something in front of you, give them privacy.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr577"
+       ]
+      },
+      {
+       "id": "b-school-2",
+       "text": "A study found a positive school climate went with better reading and fewer emotional difficulties.",
+       "tie": "Ask about a good teacher they remember, rather than their grades.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3170"
+       ]
+      },
+      {
+       "id": "b-school-3",
+       "text": "Support from teachers, parents and peers together predicted teenagers’ sense of competence at school.",
+       "tie": "Encouragement can come from several people.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr_wentzel"
+       ]
+      },
+      {
+       "id": "b-school-4",
+       "text": "Schools can use repeated reading to build fluency, including with poetry.",
+       "tie": "Some people may associate rereading with school drills.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr2210",
+        "rr1202"
+       ]
+      },
+      {
+       "id": "b-school-5",
+       "text": "Classroom research suggests spacing study and using low-stakes quizzes can help. Not every classroom study of rereading finds the same results.",
+       "tie": "Their own study habits may come from what worked at their school.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr1537",
+        "rr447",
+        "rr008"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-peers",
+     "blurb": "Friends can shape reading habits and help interpret messages.",
+     "read": "A hypothesis to listen for: someone may share book recommendations, or show friends a confusing text.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "b-peers-1",
+       "text": "Adolescents who repeatedly discussed problems with their mothers were also more likely to do so with friends.",
+       "tie": "Friends’ support is valuable. Joining an endless review of a message may keep the worry going.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr1903"
+       ]
+      },
+      {
+       "id": "b-peers-2",
+       "text": "Teenagers mainly use online communication to strengthen existing friendships and relationships.",
+       "tie": "A lot of rereading may simply reflect a close, active friendship.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr2973"
+       ]
+      },
+      {
+       "id": "b-peers-3",
+       "text": "Reading habits appear less similar within families than some other attitudes, and more influenced by friends and wider context.",
+       "tie": "A friend can spark a reading habit at any age.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3150"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-culture",
+     "blurb": "Money, education and culture affect access to books and how messages are read.",
+     "read": "A hypothesis to listen for: someone may have had limited access to books, or use different written conventions.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-culture-1",
+       "text": "Family socioeconomic status is linked with children’s reading ability. A meta-analysis found that vocabulary and awareness of speech sounds partly explain this link.",
+       "tie": "Don’t mistake access or opportunity for intelligence.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3578",
+        "rr3474"
+       ]
+      },
+      {
+       "id": "b-culture-2",
+       "text": "Studies found that emoji interpretations varied with age, gender and the relationship between sender and reader.",
+       "tie": "Ask what they meant if a message is unclear across different styles.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr1626",
+        "rr1632"
+       ]
+      },
+      {
+       "id": "b-culture-3",
+       "text": "Gender differences in reading ability were small in one study of schoolchildren. Differences in attitudes and how often children read were larger.",
+       "tie": "Don’t assume someone’s reading habits from their gender.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr2406"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-era",
+     "blurb": "The tools people grew up with change how they read and keep messages.",
+     "read": "A hypothesis to listen for: someone may compare letters and printed books with texts and screens.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-era-1",
+       "text": "Streaming has made it easy to return to familiar films and series. A review describes how repeated viewing moved from broadcast reruns to personal choice.",
+       "tie": "Older and younger people may have different versions of revisiting a favourite story.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3390"
+       ]
+      },
+      {
+       "id": "b-era-2",
+       "text": "Read receipts let the sender see that a message has been opened. Studies have linked this feature with anxiety while waiting for a reply.",
+       "tie": "People may have different habits around these signals, whatever their age.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr_receipts",
+        "rr1043"
+       ]
+      },
+      {
+       "id": "b-era-3",
+       "text": "Research comparing paper and screens has found mixed results, often favouring paper for comprehension.",
+       "tie": "Don’t assume younger readers always prefer or understand screens better.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3416",
+        "rr2581"
+       ]
+      },
+      {
+       "id": "b-era-4",
+       "text": "In one study, younger adults took the sender’s age and their relationship into account when reading emoji-based sarcasm. Older adults weren’t affected by sender age in the same way.",
+       "tie": "Emoji can carry different meanings across generations.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr1626",
+        "rr2586"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-life",
+     "blurb": "Hard experiences and big changes can affect how someone reads other people’s messages.",
+     "read": "A hypothesis to listen for: after a loss, breakup or difficult period, someone may return to old messages. Don’t probe.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "b-life-1",
+       "text": "A meta-analysis found a small link between childhood maltreatment and sensitivity to rejection.",
+       "tie": "If they share something painful, listen. Don’t ask for details.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr908"
+       ]
+      },
+      {
+       "id": "b-life-2",
+       "text": "After breakups, saved digital conversations can complicate recovery for some people.",
+       "tie": "Let them decide whether to keep, reread or delete old messages.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr1951"
+       ]
+      },
+      {
+       "id": "b-life-3",
+       "text": "Most people show resilience after very difficult events.",
+       "tie": "Don’t assume a hard past explains someone’s present habits.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr_bonanno"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-work",
+     "blurb": "Work affects how much text people read and how carefully they check it.",
+     "read": "A hypothesis to listen for: someone may reread work emails to avoid mistakes, or to manage a heavy inbox.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-work-1",
+       "text": "Heavy email loads were linked with later strain in a study of workplace emails.",
+       "tie": "If they’re busy, send one clear message instead of several fragments.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr567"
+       ]
+      },
+      {
+       "id": "b-work-2",
+       "text": "Reducing interruptions from notifications helped performance and reduced strain in a study of communication apps.",
+       "tie": "A reread may happen because they were interrupted, not because the message was unclear.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3493"
+       ]
+      },
+      {
+       "id": "b-work-3",
+       "text": "People receiving work emails outside hours may think a faster reply is expected than the sender intended.",
+       "tie": "Add the urgency, or say there’s none.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr1086"
+       ]
+      },
+      {
+       "id": "b-work-4",
+       "text": "Some jobs involve exact instructions. The structure of procedural writing affects recall.",
+       "tie": "Put steps in order and number them.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr2931"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-stage",
+     "blurb": "Age, stress and current demands can change reading and message checking.",
+     "read": "A hypothesis to listen for: someone may mention being tired, distracted, stressed or studying for an exam.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-stage-1",
+       "text": "Among older adults, strong reading habits were linked with better comprehension.",
+       "tie": "Don’t assume an older person needs everything repeated.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3099"
+       ]
+      },
+      {
+       "id": "b-stage-2",
+       "text": "Readers differ consistently in how they spend time on a text, and some adjust their reading to compensate for other difficulties.",
+       "tie": "Their pace may be a strategy that works for them.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr005"
+       ]
+      },
+      {
+       "id": "b-stage-3",
+       "text": "Stress before trying to recall information can affect memory retrieval.",
+       "tie": "If they’re under pressure, it’s fine to let them look back at the text.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr801"
+       ]
+      },
+      {
+       "id": "b-stage-4",
+       "text": "Anxiety and reading difficulties can occur together in some children, though the pattern varies.",
+       "tie": "Stay patient and don’t comment on how long they take.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3071"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-inter",
+     "blurb": "Families pass on some reading experiences, but reading habits also come from elsewhere.",
+     "read": "A hypothesis to listen for: someone may repeat a saying about books or studying that they heard from parents.",
+     "strength": "weak",
+     "items": [
+      {
+       "id": "b-inter-1",
+       "text": "Genetic and family risks for reading difficulties can pass across generations.",
+       "tie": "Talk about family patterns only if they bring them up.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr1271"
+       ]
+      },
+      {
+       "id": "b-inter-2",
+       "text": "A study across three generations found that reading habits and media use resembled those of family less strongly than religion or politics.",
+       "tie": "Someone can become a keen reader even if their parents weren’t.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3150"
+       ]
+      },
+      {
+       "id": "b-inter-3",
+       "text": "Parents’ encouragement can support children’s motivation to read.",
+       "tie": "The attitude passed on may be about pleasure, not just skill.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr2584"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-resil",
+     "blurb": "Enjoyment, choice and supportive people can make reading easier.",
+     "read": "A hypothesis to listen for: someone may describe a reading habit or a trusted person that helps them.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-resil-1",
+       "text": "Choosing what to read increased enjoyment in an experimental study.",
+       "tie": "Let people choose their own books and pace.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3062"
+       ]
+      },
+      {
+       "id": "b-resil-2",
+       "text": "Familiar stories can provide comfort and help people manage emotions.",
+       "tie": "Returning to a favourite book can be a healthy source of comfort.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3390"
+       ]
+      },
+      {
+       "id": "b-resil-3",
+       "text": "Resilience often comes from ordinary resources, such as close relationships and the ability to solve problems.",
+       "tie": "Being a steady, clear person to talk to can help.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr_masten"
+       ]
+      },
+      {
+       "id": "b-resil-4",
+       "text": "Wanting to understand a text can lead readers to use several methods together, such as rereading and self-testing.",
+       "tie": "Support whatever combination works for them.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr2475"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bg-env",
+     "blurb": "Noise, devices and interruptions change how easy it is to read.",
+     "read": "A hypothesis to listen for: someone may say they read your message on a busy train or between tasks.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-env-1",
+       "text": "A meta-analysis of 65 studies found that background noise, speech and music slightly reduced reading performance. Even so, the average effect was small.",
+       "tie": "They may need to reread because their surroundings were noisy.",
+       "stream": "main",
+       "strength": "strong",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr006"
+       ]
+      },
+      {
+       "id": "b-env-2",
+       "text": "A review also found better reading comprehension in quieter classrooms, based on a small number of studies.",
+       "tie": "Offer a quieter place if you need to read something together.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3103"
+       ]
+      },
+      {
+       "id": "b-env-3",
+       "text": "Notifications interrupt tasks. Reducing those interruptions improved performance and lowered strain in one study.",
+       "tie": "A delayed or repeated read may just mean their attention was pulled away.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr3493"
+       ]
+      }
+     ],
+     "title": "Surrounding environment",
+     "short": "Environment"
+    },
+    {
+     "id": "bg-lang",
+     "blurb": "The language of a text affects how many reads it takes.",
+     "read": "A hypothesis to listen for: someone may read more slowly in a language they learned later.",
+     "strength": "moderate",
+     "items": [
+      {
+       "id": "b-lang-1",
+       "text": "Repeated reading can help second-language learners build fluency and vocabulary.",
+       "tie": "Offer to clarify terms without making a fuss about their language.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr1207",
+        "rr3485"
+       ]
+      },
+      {
+       "id": "b-lang-2",
+       "text": "People with dyslexia or ADHD differ widely from one another. Study averages don’t describe every individual.",
+       "tie": "Ask what helps them, if they’ve chosen to tell you.",
+       "stream": "main",
+       "strength": "moderate",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr1271",
+        "rr829"
+       ]
+      },
+      {
+       "id": "b-lang-3",
+       "text": "Anxiety about reading in a foreign language has been studied, with varied findings.",
+       "tie": "Give people time to read in private when you can.",
+       "stream": "main",
+       "strength": "weak",
+       "pc": [
+        "background",
+        "words"
+       ],
+       "src": [
+        "rr2162",
+        "rr577"
+       ]
+      }
+     ],
+     "title": "Language and reading differences",
+     "short": "Language"
+    }
+   ]
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "x-r-words",
+   "label": "Research · Words",
+   "what": "Word choice, language style and what written messages leave out. Tap to open it. That page has a “See also: Research · Rereading” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "words"
+   },
+   "anchor": "#tab-r-words .rs-head"
+  },
+  {
+   "id": "x-r-prosody",
+   "label": "Research · How to say it",
+   "what": "How pitch, pace and pauses carry meaning that is easy to miss in writing. Tap to open it. That page has a “See also: Research · Rereading” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "prosody"
+   },
+   "anchor": "#tab-r-prosody .rs-head"
+  },
+  {
+   "id": "x-r-voice",
+   "label": "Research · Voice",
+   "what": "Tone and accent, and why a call can clear up a confusing message. Tap to open it. That page has a “See also: Research · Rereading” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "voice"
+   },
+   "anchor": "#tab-r-voice .rs-head"
+  },
+  {
+   "id": "x-r-feelings",
+   "label": "Research · Feelings",
+   "what": "Different feelings, and how to respond when someone shares them. Tap to open it. That page has a “See also: Research · Rereading” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "feelings"
+   },
+   "anchor": "#tab-r-feelings .rs-head"
+  },
+  {
+   "id": "x-r-stress-emotion",
+   "label": "Research · Stress & emotion",
+   "what": "Stress signs and changes from someone’s normal. Tap to open it. That page has a “See also: Research · Rereading” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "stress-emotion"
+   },
+   "anchor": "#tab-r-stress-emotion .rs-head"
+  },
+  {
+   "id": "x-r-personality",
+   "label": "Research · Personality",
+   "what": "Personality and decision styles, including why a label is never a verdict. Tap to open it. That page has a “See also: Research · Rereading” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "personality"
+   },
+   "anchor": "#tab-r-personality .rs-head"
+  },
+  {
+   "id": "x-r-rapport",
+   "label": "Research · Rapport",
+   "what": "Listening and responding when someone shares a worry. Tap to open it. That page has a “See also: Research · Rereading” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "rapport"
+   },
+   "anchor": "#tab-r-rapport .rs-head"
+  },
+  {
+   "id": "x-r-conflict",
+   "label": "Research · Conflict",
+   "what": "Clearing up misunderstandings and calming things down. Tap to open it. That page has a “See also: Research · Rereading” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "conflict"
+   },
+   "anchor": "#tab-r-conflict .rs-head"
+  },
+  {
+   "id": "x-r-baseline",
+   "label": "Research · Baselines",
+   "what": "Reading changes from someone’s normal in context. Tap to open it. That page has a “See also: Research · Rereading” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "baseline"
+   },
+   "anchor": "#tab-r-baseline .rs-head"
+  },
+  {
+   "id": "x-r-face-eyes",
+   "label": "Research · Face & eyes",
+   "what": "Gaze and eye contact, and why a glance alone doesn’t reveal a feeling. Tap to open it. That page has a “See also: Research · Rereading” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "face-eyes"
+   },
+   "anchor": "#tab-r-face-eyes .rs-head"
+  },
+  {
+   "id": "x-r-six-needs",
+   "label": "Research · Needs",
+   "what": "The six needs as listening prompts, never labels. Tap to open it. That page has a “See also: Research · Rereading” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "six-needs"
+   },
+   "anchor": "#tab-r-six-needs .rs-head"
+  },
+  {
+   "id": "x-r-wellbeing",
+   "label": "Research · Wellbeing & care",
+   "what": "Care signs and when to gently suggest a GP. Tap to open it. That page has a “See also: Research · Rereading” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "wellbeing"
+   },
+   "anchor": "#tab-r-wellbeing .rs-head"
+  },
+  {
+   "id": "x-r-background-cues",
+   "label": "Research · Age & origin",
+   "what": "Age, origin and background as averages, never verdicts. Tap to open it. That page has a “See also: Research · Rereading” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "background-cues"
+   },
+   "anchor": "#tab-r-background-cues .rs-head"
+  },
+  {
+   "id": "x-r-parents",
+   "label": "Research · Parents",
+   "what": "What children take from parents, at home and through genes. Tap to open it. That page has a “See also: Research · Rereading” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "parents"
+   },
+   "anchor": "#tab-r-parents .rs-head"
+  },
+  {
+   "id": "x-r-lisp",
+   "label": "Research · Lisps",
+   "what": "Listening patiently when communication takes more effort. Tap to open it. That page has a “See also: Research · Rereading” link back here.",
+   "mode": "content",
+   "go": {
+    "rs": "lisp"
+   },
+   "anchor": "#tab-r-lisp .rs-head"
+  },
+  {
+   "id": "x-watch",
+   "label": "Watch · Eyes & attention",
+   "what": "2 evidence cards: looking back while reading is normal, and a read receipt has many explanations.",
+   "mode": "content",
+   "go": {
+    "tab": "watch",
+    "ap": "reread"
+   }
+  },
+  {
+   "id": "x-fw",
+   "label": "Listening framework · Rereading",
+   "what": "2 evidence cards: how to respond kindly when someone rereads your message, and how to write more clearly.",
+   "mode": "content",
+   "go": {
+    "href": "framework.html?q=reread#fwLibBar"
+   }
+  },
+  {
+   "id": "x-ask",
+   "label": "Generator · Blend Ask",
+   "what": "Teachers only, so a “See also” link.",
+   "mode": "link",
+   "go": {
+    "tab": "ask",
+    "ask": "blend"
+   },
+   "anchor": "#blendPane .lede"
+  },
+  {
+   "id": "x-profile",
+   "label": "Profile · six-minute read",
+   "what": "Hughes only, so a “See also” link next to the read steps.",
+   "mode": "link",
+   "go": {
+    "tab": "profile"
+   },
+   "anchor": "#tab-profile .howto"
+  },
+  {
+   "id": "x-body",
+   "label": "Body · cues",
+   "what": "Hughes only, so a “See also” link under the cue caveat.",
+   "mode": "link",
+   "go": {
+    "tab": "cues"
+   },
+   "anchor": "#tab-cues .caveat"
+  },
+  {
+   "id": "x-people",
+   "label": "People categories",
+   "what": "Points tagged mainly Words, Stress, Rapport and Background.",
+   "mode": "content",
+   "go": {
+    "scroll": "rs-pc"
+   }
+  },
+  {
+   "id": "x-peopletab",
+   "label": "People · saved people",
+   "what": "A “See also” link: don’t guess why someone rereads.",
+   "mode": "link",
+   "go": {
+    "tab": "people"
+   },
+   "anchor": "#tab-people .caveat"
+  }
+ ],
+ "gaps": [
+  "There is no proven ideal number of reads. The 2013 review found that most gains over a single read come from the second, but the further-reading studies it discussed all used immediate rereads.",
+  "Many rereading studies involved university students. Longer, realistic texts sometimes show little benefit from reading again straight away.",
+  "I found little direct research on how often, or why, people reread personal texts and emails. The points on anxiety, attachment and rumination mostly use related evidence.",
+  "I found no good evidence about rereading and birth order, or about early attachment and rereading. Those background angles are indirect.",
+  "Research on reading with dyslexia or ADHD describes group averages. Rereading on its own can’t show that someone has either condition.",
+  "Studies disagree about how often tone is misread in messages. Older lab experiments and newer studies of people who know each other reached different conclusions.",
+  "Practical advice, such as how to respond to someone who has reread your message, draws on general research and good manners. Those exact replies haven’t been tested.",
+  "Many research findings were read through their published abstracts. One small sibling study without a DOI was left out.",
+  "If worrying over messages is causing real distress, it’s worth suggesting a GP."
+ ],
+ "sources": {
+  "rr001": {
+   "t": "Dunlosky et al. 2013: Improving Students' Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology (Psychol Sci Public Interest)",
+   "u": "https://doi.org/10.1177/1529100612453266",
+   "kind": "study"
+  },
+  "rr466": {
+   "t": "Lee & Yoon 2017: The Effects of Repeated Reading on Reading Fluency for Students With Reading Disabilities (J Learn Disabil)",
+   "u": "https://doi.org/10.1177/0022219415605194",
+   "kind": "review"
+  },
+  "rr3390": {
+   "t": "Shackleford et al. 2025: Choosing to Re‐Experience Movies and TV Episodes: Popularity, Motivations and Benefits of Volitional Reconsumption of Entertainment Media (Social and Personality Psychology Compass)",
+   "u": "https://doi.org/10.1111/spc3.70119",
+   "kind": "study"
+  },
+  "rr027": {
+   "t": "Roediger & Karpicke 2006: Test-enhanced learning: taking memory tests improves long-term retention (Psychol Sci)",
+   "u": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
+   "kind": "study"
+  },
+  "rr452": {
+   "t": "Koriat & Bjork 2005: Illusions of competence in monitoring one's knowledge during study (J Exp Psychol Learn Mem Cogn)",
+   "u": "https://doi.org/10.1037/0278-7393.31.2.187",
+   "kind": "study"
+  },
+  "rr472": {
+   "t": "Kruger et al. 2005: Egocentrism over e-mail: can we communicate as well as we think? (J Pers Soc Psychol)",
+   "u": "https://doi.org/10.1037/0022-3514.89.6.925",
+   "kind": "study"
+  },
+  "rr1896": {
+   "t": "Nolen-Hoeksema et al. 2008: Rethinking Rumination (Perspectives on Psychological Science)",
+   "u": "https://doi.org/10.1111/j.1745-6924.2008.00088.x",
+   "kind": "study"
+  },
+  "rr2483": {
+   "t": "Raney 2003: A context-dependent representation model for explaining text repetition effects (Psychon Bull Rev)",
+   "u": "https://doi.org/10.3758/bf03196466",
+   "kind": "review"
+  },
+  "rr1401": {
+   "t": "Collins & Levy 2007: Text repetition and text integration (Memory & Cognition)",
+   "u": "https://doi.org/10.3758/bf03193490",
+   "kind": "study"
+  },
+  "rr864": {
+   "t": "Blalock & Reyna 2016: Using fuzzy-trace theory to understand and improve health judgments, decisions, and behaviors: A literature review (Health Psychology)",
+   "u": "https://doi.org/10.1037/hea0000384",
+   "kind": "review"
+  },
+  "rr1154": {
+   "t": "Rawson & Kintsch 2005: Rereading Effects Depend on Time of Test (Journal of Educational Psychology)",
+   "u": "https://doi.org/10.1037/0022-0663.97.1.70",
+   "kind": "study"
+  },
+  "rr2480": {
+   "t": "Chamberland et al. 2013: The impact of text repetition on content and function words during reading: further evidence from eye movements (Can J Exp Psychol)",
+   "u": "https://doi.org/10.1037/a0028288",
+   "kind": "study"
+  },
+  "rr2936": {
+   "t": "Xue et al. 2020: What Is the Difference? Rereading Shakespeare's Sonnets -An Eye Tracking Study (Front Psychol)",
+   "u": "https://doi.org/10.3389/fpsyg.2020.00421",
+   "kind": "study"
+  },
+  "rr186": {
+   "t": "Rawson et al. 2000: The rereading effect: metacomprehension accuracy improves across reading trials (Mem Cognit)",
+   "u": "https://doi.org/10.3758/bf03209348",
+   "kind": "study"
+  },
+  "rr830": {
+   "t": "Bonifacci et al. 2022: The relationship between mind wandering and reading comprehension: A meta-analysis (Psychonomic Bulletin & Review)",
+   "u": "https://doi.org/10.3758/s13423-022-02141-w",
+   "kind": "review"
+  },
+  "rr1745": {
+   "t": "Stahl & Jacobson 1986: Vocabulary Difficulty, Prior Knowledge, and Text Comprehension (Journal of Reading Behavior)",
+   "u": "https://doi.org/10.1080/10862968609547578",
+   "kind": "study"
+  },
+  "rr1157": {
+   "t": "Callender & McDaniel 2009: The limited benefits of rereading educational texts (Contemporary Educational Psychology)",
+   "u": "https://doi.org/10.1016/j.cedpsych.2008.07.001",
+   "kind": "study"
+  },
+  "rr2931": {
+   "t": "Geiger & Downen 2021: The Effect of Structure on the Memory for Procedural Text (Psychol Rep)",
+   "u": "https://doi.org/10.1177/0033294120942915",
+   "kind": "study"
+  },
+  "rr130": {
+   "t": "Strukelj & Niehorster 2018: One page of text: Eye movements during regular and thorough reading, skimming, and spell checking (J Eye Mov Res)",
+   "u": "https://doi.org/10.16910/jemr.11.1.1",
+   "kind": "study"
+  },
+  "rr927": {
+   "t": "Margolin & Brackins 2023: The impact of rereading on older adults’ comprehension and metacomprehension of negative text (Educational Gerontology)",
+   "u": "https://doi.org/10.1080/03601277.2023.2222349",
+   "kind": "study"
+  },
+  "rr3429": {
+   "t": "Verkoeijen et al. 2007: Distributed rereading can hurt the spacing effect in text memory (Applied Cognitive Psychology)",
+   "u": "https://doi.org/10.1002/acp.1388",
+   "kind": "study"
+  },
+  "rr008": {
+   "t": "Greving & Richter 2018: Distributed Learning in the Classroom: Effects of Rereading Schedules Depend on Time of Test (Front Psychol)",
+   "u": "https://doi.org/10.3389/fpsyg.2018.02517",
+   "kind": "study"
+  },
+  "rr100": {
+   "t": "Cepeda et al. 2006: Distributed practice in verbal recall tasks: A review and quantitative synthesis (Psychol Bull)",
+   "u": "https://doi.org/10.1037/0033-2909.132.3.354",
+   "kind": "review"
+  },
+  "rr1537": {
+   "t": "Mawson & Kang 2025: The Distributed Practice Effect on Classroom Learning: A Meta-Analytic Review of Applied Research (Behavioral Sciences)",
+   "u": "https://doi.org/10.3390/bs15060771",
+   "kind": "review"
+  },
+  "rr1869": {
+   "t": "Murre & Dros 2015: Replication and Analysis of Ebbinghaus’ Forgetting Curve (PLOS ONE)",
+   "u": "https://doi.org/10.1371/journal.pone.0120644",
+   "kind": "study"
+  },
+  "rr2474": {
+   "t": "Malloggi et al. 2026: Brief re-reading boosts sleep-related prose memory consolidation (Sleep Med X)",
+   "u": "https://doi.org/10.1016/j.sleepx.2026.100192",
+   "kind": "study"
+  },
+  "rr254": {
+   "t": "Rasch & Born 2013: About sleep's role in memory (Physiol Rev)",
+   "u": "https://doi.org/10.1152/physrev.00032.2012",
+   "kind": "review"
+  },
+  "rr1267": {
+   "t": "Adesope et al. 2017: Rethinking the Use of Tests: A Meta-Analysis of Practice Testing (Review of Educational Research)",
+   "u": "https://doi.org/10.3102/0034654316689306",
+   "kind": "review"
+  },
+  "rr3895": {
+   "t": "Karpicke 2012: Retrieval-Based Learning (Current Directions in Psychological Science)",
+   "u": "https://doi.org/10.1177/0963721412443552",
+   "kind": "study"
+  },
+  "rr451": {
+   "t": "Karpicke & Blunt 2011: Retrieval practice produces more learning than elaborative studying with concept mapping (Science)",
+   "u": "https://doi.org/10.1126/science.1199327",
+   "kind": "study"
+  },
+  "rr3665": {
+   "t": "Karpicke & Roediger 2008: The Critical Importance of Retrieval for Learning (Science)",
+   "u": "https://doi.org/10.1126/science.1152408",
+   "kind": "study"
+  },
+  "rr786": {
+   "t": "Moreira et al. 2019: Retrieval Practice in Classroom Settings: A Review of Applied Research (Frontiers in Education)",
+   "u": "https://doi.org/10.3389/feduc.2019.00005",
+   "kind": "review"
+  },
+  "rr447": {
+   "t": "Roediger et al. 2011: Test-enhanced learning in the classroom: long-term improvements from quizzing (J Exp Psychol Appl)",
+   "u": "https://doi.org/10.1037/a0026252",
+   "kind": "study"
+  },
+  "rr2906": {
+   "t": "Little & McDaniel 2015: Metamemory monitoring and control following retrieval practice for text (Mem Cognit)",
+   "u": "https://doi.org/10.3758/s13421-014-0453-7",
+   "kind": "study"
+  },
+  "rr2475": {
+   "t": "Teo et al. 2026: University students' use of retrieval practice and re-reading: study strategy beliefs and coordination across learning contexts (Memory)",
+   "u": "https://doi.org/10.1080/09658211.2026.2739303",
+   "kind": "study"
+  },
+  "rr2775": {
+   "t": "Kuhbandner & Emmerdinger 2019: Do students really prefer repeated rereading over testing when studying textbooks? A reexamination (Memory)",
+   "u": "https://doi.org/10.1080/09658211.2019.1610177",
+   "kind": "study"
+  },
+  "rr010": {
+   "t": "Rea et al. 2022: Students Can (Mostly) Recognize Effective Learning, So Why Do They Not Do It? (J Intell)",
+   "u": "https://doi.org/10.3390/jintelligence10040127",
+   "kind": "study"
+  },
+  "rr3439": {
+   "t": "Alter & Oppenheimer 2009: Uniting the Tribes of Fluency to Form a Metacognitive Nation (Personality and Social Psychology Review)",
+   "u": "https://doi.org/10.1177/1088868309341564",
+   "kind": "study"
+  },
+  "rr453": {
+   "t": "Koriat & Bjork 2006: Illusions of competence during study can be remedied by manipulations that enhance learners' sensitivity to retrieval conditions at test (Mem Cognit)",
+   "u": "https://doi.org/10.3758/bf03193244",
+   "kind": "study"
+  },
+  "rr2070": {
+   "t": "Yang et al. 2022: Mind the Gap Between Comprehension and Metacomprehension: Meta-Analysis of Metacomprehension Accuracy and Intervention Effectiveness (Review of Educational Research)",
+   "u": "https://doi.org/10.3102/00346543221094083",
+   "kind": "review"
+  },
+  "rr454": {
+   "t": "Booth & Weger 2013: The function of regressions in reading: backward eye movements allow rereading (Mem Cognit)",
+   "u": "https://doi.org/10.3758/s13421-012-0244-y",
+   "kind": "study"
+  },
+  "rr3726": {
+   "t": "Inhoff et al. 2019: Regressions during Reading (Vision)",
+   "u": "https://doi.org/10.3390/vision3030035",
+   "kind": "study"
+  },
+  "rr1287": {
+   "t": "Meseguer et al. 2002: Overt reanalysis strategies and eye movements during the reading of mild garden path sentences (Memory & Cognition)",
+   "u": "https://doi.org/10.3758/bf03194956",
+   "kind": "study"
+  },
+  "rr1501": {
+   "t": "Underwood et al. 1990: Eye Fixations Predict Reading Comprehension: The Relationships between Reading Skill, Reading Speed, and Visual Inspection (Language and Speech)",
+   "u": "https://doi.org/10.1177/002383099003300105",
+   "kind": "study"
+  },
+  "rr455": {
+   "t": "Rayner et al. 2016: So Much to Read, So Little Time: How Do We Read, and Can Speed Reading Help? (Psychol Sci Public Interest)",
+   "u": "https://doi.org/10.1177/1529100615623267",
+   "kind": "review"
+  },
+  "rr1142": {
+   "t": "Brysbaert 2019: How many words do we read per minute? A review and meta-analysis of reading rate",
+   "u": "https://doi.org/10.31234/osf.io/xynwg",
+   "kind": "review"
+  },
+  "rr2541": {
+   "t": "Acklin & Papesh 2017: Modern Speed-Reading Apps Do Not Foster Reading Comprehension (Am J Psychol)",
+   "u": "https://doi.org/10.5406/amerjpsyc.130.2.0183",
+   "kind": "study"
+  },
+  "rr3416": {
+   "t": "Delgado et al. 2018: Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension (Educational Research Review)",
+   "u": "https://doi.org/10.1016/j.edurev.2018.09.003",
+   "kind": "review"
+  },
+  "rr1989": {
+   "t": "Furenes et al. 2021: A Comparison of Children’s Reading on Paper Versus Screen: A Meta-Analysis (Review of Educational Research)",
+   "u": "https://doi.org/10.3102/0034654321998074",
+   "kind": "review"
+  },
+  "rr2581": {
+   "t": "Peras et al. 2023: Digital versus Paper Reading: A Systematic Literature Review on Contemporary Gaps According to Gender, Socioeconomic Status, and Rurality (Eur J Investig Health Psychol Educ)",
+   "u": "https://doi.org/10.3390/ejihpe13100142",
+   "kind": "review"
+  },
+  "rr1576": {
+   "t": "Siles et al. 2025: Rewatching Content on Streaming Platforms: The Pursuit of Ontological Comfort (Media and Communication)",
+   "u": "https://doi.org/10.17645/mac.9338",
+   "kind": "study"
+  },
+  "rr520": {
+   "t": "Montoya et al. 2017: A re-examination of the mere exposure effect: The influence of repeated exposure on recognition, familiarity, and liking (Psychol Bull)",
+   "u": "https://doi.org/10.1037/bul0000085",
+   "kind": "review"
+  },
+  "rr1033": {
+   "t": "Grady 2020: Repeat Exposure, Rewatching, and the Paradox of Suspense (Wiley eBooks)",
+   "u": "https://doi.org/10.1002/9781119011071.iemp0306",
+   "kind": "study"
+  },
+  "rr3387": {
+   "t": "Bentley & Murray 2016: Understanding Video Rewatching Experiences (Proceedings of the ACM International Conference on Interactive Experiences for TV and Online Video)",
+   "u": "https://doi.org/10.1145/2932206.2932213",
+   "kind": "study"
+  },
+  "rr3397": {
+   "t": "Flack et al. 2018: The effects of shared storybook reading on word learning: A meta-analysis (Developmental Psychology)",
+   "u": "https://doi.org/10.1037/dev0000512",
+   "kind": "review"
+  },
+  "rr3062": {
+   "t": "Bains et al. 2026: Providing choice enhances reading motivation (Q J Exp Psychol (Hove))",
+   "u": "https://doi.org/10.1177/17470218251370916",
+   "kind": "study"
+  },
+  "rr2840": {
+   "t": "Faulkner & Levy 1999: Fluent and nonfluent forms of transfer in reading: words and their message (Psychon Bull Rev)",
+   "u": "https://doi.org/10.3758/bf03210817",
+   "kind": "study"
+  },
+  "rr1202": {
+   "t": "Therrien 2004: Fluency and Comprehension Gains as a Result of Repeated Reading (Remedial and Special Education)",
+   "u": "https://doi.org/10.1177/07419325040250040801",
+   "kind": "study"
+  },
+  "rr467": {
+   "t": "Wexler et al. 2010: The Efficacy of Repeated Reading and Wide Reading Practice for High School Students with Severe Reading Disabilities (Learn Disabil Res Pract)",
+   "u": "https://doi.org/10.1111/j.1540-5826.2009.00296.x",
+   "kind": "study"
+  },
+  "rr1428": {
+   "t": "O'Connor et al. 2007: Repeated Reading versus Continuous Reading: Influences on Reading Fluency and Comprehension (Exceptional Children)",
+   "u": "https://doi.org/10.1177/001440290707400102",
+   "kind": "study"
+  },
+  "rr187": {
+   "t": "Griffin et al. 2008: Individual differences, rereading, and self-explanation: concurrent processing and cue validity as constraints on metacomprehension accuracy (Mem Cognit)",
+   "u": "https://doi.org/10.3758/mc.36.1.93",
+   "kind": "study"
+  },
+  "rr1271": {
+   "t": "Hulme & Snowling 2016: Reading disorders and dyslexia (Current Opinion in Pediatrics)",
+   "u": "https://doi.org/10.1097/mop.0000000000000411",
+   "kind": "study"
+  },
+  "rr2522": {
+   "t": "Martinez-Perez et al. 2026: Visual and Oculomotor Function in Developmental Dyslexia: A Systematic Review and Meta-Analysis (Ophthalmic Physiol Opt)",
+   "u": "https://doi.org/10.1007/s44402-026-00044-0",
+   "kind": "review"
+  },
+  "rr829": {
+   "t": "Parks et al. 2021: The Task Matters: A Scoping Review on Reading Comprehension Abilities in ADHD (Journal of Attention Disorders)",
+   "u": "https://doi.org/10.1177/10870547211068047",
+   "kind": "review"
+  },
+  "rr1013": {
+   "t": "Molina et al. 2020: Children with Attention‐deficit/Hyperactivity Disorder Show an Altered Eye Movement Pattern during Reading (Optometry and Vision Science)",
+   "u": "https://doi.org/10.1097/opx.0000000000001498",
+   "kind": "study"
+  },
+  "rr1014": {
+   "t": "Stern et al. 2024: Unique Patterns of Eye Movements Characterizing Inattentive Reading in ADHD (Journal of Attention Disorders)",
+   "u": "https://doi.org/10.1177/10870547231223728",
+   "kind": "study"
+  },
+  "rr3485": {
+   "t": "Webb & Chang 2012: Vocabulary Learning through Assisted and Unassisted Repeated Reading (The Canadian Modern Language Review)",
+   "u": "https://doi.org/10.3138/cmlr.1204.1",
+   "kind": "study"
+  },
+  "rr1207": {
+   "t": "Taguchi et al. 2004: Developing reading fluency in EFL: How assisted repeated reading and extensive reading affect fluency development (Reading in a Foreign Language)",
+   "u": "https://doi.org/10.64152/10125/66783",
+   "kind": "study"
+  },
+  "rr3482": {
+   "t": "Chang 2012: Improving reading rate activities for EFL students: Timed reading and repeated oral reading (Reading in a Foreign Language)",
+   "u": "https://doi.org/10.64152/10125/66667",
+   "kind": "study"
+  },
+  "rr2101": {
+   "t": "Shin 2020: A meta-analysis of the relationship between working memory and second language reading comprehension: Does task type matter? (Applied Psycholinguistics)",
+   "u": "https://doi.org/10.1017/s0142716420000272",
+   "kind": "review"
+  },
+  "rr1281": {
+   "t": "Morrison 2004: Comprehension Monitoring in First and Second Language Reading (The Canadian Modern Language Review)",
+   "u": "https://doi.org/10.3138/cmlr.61.1.77",
+   "kind": "study"
+  },
+  "rr3376": {
+   "t": "Pollmann & Roos 2025: “I get u”. People correctly interpret the tone of text messages and emails (Computers in Human Behavior Reports)",
+   "u": "https://doi.org/10.1016/j.chbr.2025.100689",
+   "kind": "study"
+  },
+  "rr3534": {
+   "t": "Walther 1992: Interpersonal Effects in Computer-Mediated Interaction (Communication Research)",
+   "u": "https://doi.org/10.1177/009365092019001003",
+   "kind": "study"
+  },
+  "rr1935": {
+   "t": "Walther 1996: Computer-Mediated Communication (Communication Research)",
+   "u": "https://doi.org/10.1177/009365096023001001",
+   "kind": "study"
+  },
+  "rr1939": {
+   "t": "Gunraj et al. 2016: Texting insincerely: The role of the period in text messaging (Computers in Human Behavior)",
+   "u": "https://doi.org/10.1016/j.chb.2015.11.003",
+   "kind": "study"
+  },
+  "rr1335": {
+   "t": "Houghton et al. 2018: Punctuation in text messages may convey abruptness. Period (Computers in Human Behavior)",
+   "u": "https://doi.org/10.1016/j.chb.2017.10.044",
+   "kind": "study"
+  },
+  "rr1632": {
+   "t": "Butterworth et al. 2019: Sender Gender Influences Emoji Interpretation in Text Messages (Frontiers in Psychology)",
+   "u": "https://doi.org/10.3389/fpsyg.2019.00784",
+   "kind": "study"
+  },
+  "rr1626": {
+   "t": "Cui 2022: Respecting the Old and Loving the Young: Emoji-Based Sarcasm Interpretation Between Younger and Older Adults (Frontiers in Psychology)",
+   "u": "https://doi.org/10.3389/fpsyg.2022.897153",
+   "kind": "study"
+  },
+  "rr1057": {
+   "t": "Whalen et al. 2009: “Should Be Fun—Not!”: Incidence and Marking of Nonliteral Language in E-Mail (Journal of Language and Social Psychology)",
+   "u": "https://doi.org/10.1177/0261927x09335253",
+   "kind": "study"
+  },
+  "rr2616": {
+   "t": "Flynn & Yoon 2025: Post-event processing in social anxiety: A scoping review (J Anxiety Disord)",
+   "u": "https://doi.org/10.1016/j.janxdis.2024.102947",
+   "kind": "review"
+  },
+  "rr897": {
+   "t": "Huang et al. 2019: Intolerance of uncertainty fuels depressive symptoms through rumination: Cross-sectional and longitudinal studies (PLoS ONE)",
+   "u": "https://doi.org/10.1371/journal.pone.0224865",
+   "kind": "study"
+  },
+  "rr3405": {
+   "t": "Saffrey & Ehrenberg 2007: When thinking hurts: Attachment, rumination, and postrelationship adjustment (Personal Relationships)",
+   "u": "https://doi.org/10.1111/j.1475-6811.2007.00160.x",
+   "kind": "study"
+  },
+  "rr847": {
+   "t": "Chen et al. 2025: “Anyway, I Love You, Text Me Please”: Exploring Attachment, Affordances, and Support-Seeking via Texting (Journal of Media Psychology Theories Methods and Applications)",
+   "u": "https://doi.org/10.1027/1864-1105/a000469",
+   "kind": "study"
+  },
+  "rr3401": {
+   "t": "Liu et al. 2019: Attachment anxiety, loneliness, rumination and mobile phone dependence: A cross-sectional analysis of a moderated mediation model (Current Psychology)",
+   "u": "https://doi.org/10.1007/s12144-019-00464-x",
+   "kind": "study"
+  },
+  "rr1905": {
+   "t": "Joiner & Metalsky 2001: Excessive Reassurance Seeking: Delineating a Risk Factor Involved in the Development of Depressive Symptoms (Psychological Science)",
+   "u": "https://doi.org/10.1111/1467-9280.00369",
+   "kind": "study"
+  },
+  "rr_fraley": {
+   "t": "Fraley 2002: Attachment stability from infancy to adulthood, meta-analysis",
+   "u": "https://doi.org/10.1207/S15327957PSPR0602_03",
+   "kind": "review"
+  },
+  "rr1951": {
+   "t": "Güzel 2026: Digital Breakup: Emerging Adults’ Experiences of Ghosting, Digital Grief, and Romantic Relationship Dissolution (Emerging Adulthood)",
+   "u": "https://doi.org/10.1177/21676968261512174",
+   "kind": "study"
+  },
+  "rr3556": {
+   "t": "Sedikides & Wildschut 2018: Finding Meaning in Nostalgia (Review of General Psychology)",
+   "u": "https://doi.org/10.1037/gpr0000109",
+   "kind": "study"
+  },
+  "rr1903": {
+   "t": "Waller & Rose 2013: Brief report: Adolescents' co‐rumination with mothers, co‐rumination with friends, and internalizing symptoms (Journal of Adolescence)",
+   "u": "https://doi.org/10.1016/j.adolescence.2012.12.006",
+   "kind": "study"
+  },
+  "rr2640": {
+   "t": "Adams et al. 2018: Communication accommodation in text messages: Exploring liking, power, and sex as predictors of textisms (J Soc Psychol)",
+   "u": "https://doi.org/10.1080/00224545.2017.1421895",
+   "kind": "study"
+  },
+  "rr1086": {
+   "t": "Giurge & Bohns 2021: You don’t need to answer right away! Receivers overestimate how quickly senders expect responses to non-urgent work emails (Organizational Behavior and Human Decision Processes)",
+   "u": "https://doi.org/10.1016/j.obhdp.2021.08.002",
+   "kind": "study"
+  },
+  "rr_receipts": {
+   "t": "Lynden & Rasmussen 2017: Exploring the impact of 'read receipts' in Mobile Instant Messaging",
+   "u": "https://openalex.org/W2615075600",
+   "kind": "study"
+  },
+  "rr3383": {
+   "t": "Chou et al. 2022: Why Did You/I Read but Not Reply? IM Users’ Unresponded-to Read-receipt Practices and Explanations of Them (CHI Conference on Human Factors in Computing Systems)",
+   "u": "https://doi.org/10.1145/3491102.3517496",
+   "kind": "study"
+  },
+  "rr1043": {
+   "t": "Kato et al. 2019: Reply Speed as Nonverbal Cue in Text Messaging with a Read Receipt Display Function: Effects of Messaging Dependency on Times until Negative Emotions Occur While Waiting for a Reply (International Journal of Technology and Human Interaction)",
+   "u": "https://doi.org/10.4018/ijthi.2020010103",
+   "kind": "study"
+  },
+  "rr3409": {
+   "t": "Büttner & Lutz 2025: When does waiting for a reply turn into ghosting? Individual, relational, and situational predictors of feeling ignored in online messaging (Computers in Human Behavior)",
+   "u": "https://doi.org/10.1016/j.chb.2025.108774",
+   "kind": "study"
+  },
+  "rr1952": {
+   "t": "Kay & Courtice 2022: An empirical, accessible definition of “ghosting” as a relationship dissolution method (Personal Relationships)",
+   "u": "https://doi.org/10.1111/pere.12423",
+   "kind": "study"
+  },
+  "rr083": {
+   "t": "Shoemaker et al. 2014: Development of the Patient Education Materials Assessment Tool (PEMAT): a new measure of understandability and actionability for print and audiovisual patient information (Patient Educ Couns)",
+   "u": "https://doi.org/10.1016/j.pec.2014.05.027",
+   "kind": "study"
+  },
+  "rr3486": {
+   "t": "Stableford & Mettger 2007: Plain Language: A Strategic Response to the Health Literacy Challenge (Journal of Public Health Policy)",
+   "u": "https://doi.org/10.1057/palgrave.jphp.3200102",
+   "kind": "study"
+  },
+  "rr3413": {
+   "t": "Stoll et al. 2022: Plain language summaries: A systematic review of theory, guidelines and empirical research (PLOS ONE)",
+   "u": "https://doi.org/10.1371/journal.pone.0268789",
+   "kind": "review"
+  },
+  "rr859": {
+   "t": "Szabó et al. 2021: Readability and Comprehension of Printed Patient Education Materials (Frontiers in Public Health)",
+   "u": "https://doi.org/10.3389/fpubh.2021.725840",
+   "kind": "study"
+  },
+  "rr3491": {
+   "t": "Redish 2000: Readability formulas have even more limitations than Klare discusses (ACM Journal of Computer Documentation)",
+   "u": "https://doi.org/10.1145/344599.344637",
+   "kind": "study"
+  },
+  "rr_nhs_stress": {
+   "t": "NHS: Stress",
+   "u": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/stress/",
+   "kind": "clinical"
+  },
+  "rr3196": {
+   "t": "Admiraal et al. 2026: Dyslexia extends beyond reading difficulties: genetic links with social functioning and well-being",
+   "u": "https://doi.org/10.64898/2026.10.30.26366900",
+   "kind": "study"
+  },
+  "rr3479": {
+   "t": "Shero et al. 2021: The differential relations between ADHD and reading achievement: A quantile regression and quantile genetic approach",
+   "u": "https://doi.org/10.31234/osf.io/x97r2",
+   "kind": "study"
+  },
+  "rr890": {
+   "t": "Liu & Li 2022: Associations between home literacy environment and children’s receptive vocabulary: A meta-analysis (Advances in Psychological Science)",
+   "u": "https://doi.org/10.3724/sp.j.1042.2022.00556",
+   "kind": "review"
+  },
+  "rr892": {
+   "t": "Sénéchal & LeFevre 2014: Continuity and Change in the Home Literacy Environment as Predictors of Growth in Vocabulary and Reading (Child Development)",
+   "u": "https://doi.org/10.1111/cdev.12222",
+   "kind": "study"
+  },
+  "rr3575": {
+   "t": "Xie et al. 2018: Psychosocial Effects of Parent-Child Book Reading Interventions: A Meta-analysis (Pediatrics)",
+   "u": "https://doi.org/10.1542/peds.2017-2675",
+   "kind": "review"
+  },
+  "rr2584": {
+   "t": "Xia et al. 2019: Effect of Parents' Encouragement on Reading Motivation: The Mediating Effect of Reading Self-Concept and the Moderating Effect of Gender (Front Psychol)",
+   "u": "https://doi.org/10.3389/fpsyg.2019.00609",
+   "kind": "study"
+  },
+  "rr3153": {
+   "t": "Nan & Tian 2025: Parent-child shared book reading challenges and facilitators: a systematic review and meta synthesis (Front Psychol)",
+   "u": "https://doi.org/10.3389/fpsyg.2025.1635956",
+   "kind": "review"
+  },
+  "rr1055": {
+   "t": "Craddock et al. 2009: Family of origin characteristics as predictors of perfectionism (Australian Journal of Psychology)",
+   "u": "https://doi.org/10.1080/00049530802239326",
+   "kind": "study"
+  },
+  "rr_rohrer": {
+   "t": "Rohrer, Egloff & Schmukle 2015: Examining the effects of birth order on personality (PNAS)",
+   "u": "https://doi.org/10.1073/pnas.1506451112",
+   "kind": "study"
+  },
+  "rr3185": {
+   "t": "Chandna & Bhagowalia 2024: Birth order and children's health and learning outcomes in India (Econ Hum Biol)",
+   "u": "https://doi.org/10.1016/j.ehb.2023.101348",
+   "kind": "study"
+  },
+  "rr3467": {
+   "t": "Mol & Bus 2011: To read or not to read: A meta-analysis of print exposure from infancy to early adulthood (Psychological Bulletin)",
+   "u": "https://doi.org/10.1037/a0021890",
+   "kind": "review"
+  },
+  "rr577": {
+   "t": "Johnson et al. 2026: The association between reading anxiety and reading achievement: A meta-analysis and systematic review (Psychol Bull)",
+   "u": "https://doi.org/10.1037/bul0000517",
+   "kind": "review"
+  },
+  "rr3170": {
+   "t": "Ma et al. 2025: Positive school climate boosts children's reading achievement, mental health and cortical thinning (Brain Cogn)",
+   "u": "https://doi.org/10.1016/j.bandc.2025.106330",
+   "kind": "study"
+  },
+  "rr_wentzel": {
+   "t": "Wentzel, Russell & Baker 2016: Emotional support and expectations from parents, teachers and peers predict adolescent competence at school (J Educational Psychology)",
+   "u": "https://doi.org/10.1037/edu0000049",
+   "kind": "study"
+  },
+  "rr2210": {
+   "t": "Faver 2008: Repeated Reading of Poetry Can Enhance Reading Fluency (The Reading Teacher)",
+   "u": "https://doi.org/10.1598/rt.62.4.8",
+   "kind": "study"
+  },
+  "rr2973": {
+   "t": "Subrahmanyam & Greenfield 2008: Online communication and adolescent relationships (Future Child)",
+   "u": "https://doi.org/10.1353/foc.0.0006",
+   "kind": "review"
+  },
+  "rr3150": {
+   "t": "Tamariz et al. 2026: Cultural transmission of attitudes and behaviours from parents, peers and grandparents (PLoS One)",
+   "u": "https://doi.org/10.1371/journal.pone.0341433",
+   "kind": "study"
+  },
+  "rr3578": {
+   "t": "Li et al. 2023: How does family socioeconomic status influence children's reading ability? Evidence from meta-analytic structural equation modeling",
+   "u": "https://doi.org/10.31234/osf.io/7yv6r",
+   "kind": "study"
+  },
+  "rr3474": {
+   "t": "Sirin 2005: Socioeconomic Status and Academic Achievement: A Meta-Analytic Review of Research (Review of Educational Research)",
+   "u": "https://doi.org/10.3102/00346543075003417",
+   "kind": "review"
+  },
+  "rr2406": {
+   "t": "Logan & Johnston 2009: Gender differences in reading ability and attitudes: examining where these differences lie (Journal of Research in Reading)",
+   "u": "https://doi.org/10.1111/j.1467-9817.2008.01389.x",
+   "kind": "study"
+  },
+  "rr2586": {
+   "t": "Cui et al. 2026: A smile says it all: Intergenerational differences in the interpretation of smiley emoji in response to sarcasm (Acta Psychol (Amst))",
+   "u": "https://doi.org/10.1016/j.actpsy.2026.107245",
+   "kind": "study"
+  },
+  "rr908": {
+   "t": "Gao et al. 2023: Child Maltreatment as a Risk Factor for Rejection Sensitivity: A Three-Level Meta-Analytic Review (Trauma Violence & Abuse)",
+   "u": "https://doi.org/10.1177/15248380231162979",
+   "kind": "review"
+  },
+  "rr_bonanno": {
+   "t": "Bonanno 2004: Loss, trauma and human resilience (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.59.1.20",
+   "kind": "review"
+  },
+  "rr567": {
+   "t": "Kern et al. 2024: Drowning in emails: investigating email classes and work stressors as antecedents of high email load and implications for well-being (Front Psychol)",
+   "u": "https://doi.org/10.3389/fpsyg.2024.1439070",
+   "kind": "study"
+  },
+  "rr3493": {
+   "t": "Ohly & Bastin 2023: Effects of task interruptions caused by notifications from communication applications on strain and performance (Journal of Occupational Health)",
+   "u": "https://doi.org/10.1002/1348-9585.12408",
+   "kind": "study"
+  },
+  "rr3099": {
+   "t": "Riffo et al. 2024: Reading Comprehension in Older Adults-Effects of Age, Educational Level, and Reading Habits (J Intell)",
+   "u": "https://doi.org/10.3390/jintelligence13010004",
+   "kind": "study"
+  },
+  "rr005": {
+   "t": "Stine-Morrow et al. 2006: Aging and self-regulated language processing (Psychol Bull)",
+   "u": "https://doi.org/10.1037/0033-2909.132.4.582",
+   "kind": "review"
+  },
+  "rr801": {
+   "t": "Klier & Buratto 2020: Stress and long-term memory retrieval: a systematic review (Trends in Psychiatry and Psychotherapy)",
+   "u": "https://doi.org/10.1590/2237-6089-2019-0077",
+   "kind": "review"
+  },
+  "rr3071": {
+   "t": "Fishstrom et al. 2024: Understanding the relation between reading and anxiety among upper elementary students with reading difficulties (Ann Dyslexia)",
+   "u": "https://doi.org/10.1007/s11881-024-00299-7",
+   "kind": "study"
+  },
+  "rr_masten": {
+   "t": "Masten 2001: Ordinary magic, resilience processes in development (American Psychologist)",
+   "u": "https://doi.org/10.1037/0003-066X.56.3.227",
+   "kind": "review"
+  },
+  "rr006": {
+   "t": "Vasilev et al. 2018: Auditory Distraction During Reading: A Bayesian Meta-Analysis of a Continuing Controversy (Perspect Psychol Sci)",
+   "u": "https://doi.org/10.1177/1745691617747398",
+   "kind": "review"
+  },
+  "rr3103": {
+   "t": "Thompson et al. 2022: Noise pollution and human cognition: An updated systematic review and meta-analysis of recent evidence (Environ Int)",
+   "u": "https://doi.org/10.1016/j.envint.2021.106905",
+   "kind": "review"
+  },
+  "rr2162": {
+   "t": "Zhou 2017: Foreign language reading anxiety in a Chinese as a foreign language context (Reading in a Foreign Language)",
+   "u": "https://doi.org/10.64152/10125/66732",
+   "kind": "study"
+  },
+  "all-sincerity": {
+   "t": "Read the Room: the sincerity test (Generator Ask, Blend)",
+   "u": "ask:all-sincerity",
+   "kind": "teacher"
+  },
+  "all-six-needs": {
+   "t": "Hughes: the six needs as listening prompts (Generator Ask, Blend)",
+   "u": "ask:all-six-needs",
+   "kind": "teacher"
+  },
+  "vg-vulnerability": {
+   "t": "Vinh Giang: vulnerability builds trust (Generator Ask, Blend)",
+   "u": "ask:vg-vulnerability",
+   "kind": "teacher"
+  },
+  "vg-listening": {
+   "t": "Vinh Giang: listening is the bigger half (Generator Ask, Blend)",
+   "u": "ask:vg-listening",
+   "kind": "teacher"
+  },
+  "ch-baseline": {
+   "t": "Hughes: baseline and change (Generator Ask, Blend)",
+   "u": "ask:ch-baseline",
+   "kind": "teacher"
+  }
+ },
+ "order": 81
+}

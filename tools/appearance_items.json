@@ -5698,6 +5698,74 @@
     "appearance",
     "eyes"
    ]
+  },
+  {
+   "fmt": "point",
+   "kind": "point",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "stream": "main",
+   "rtr": "reread",
+   "rtrLabel": "Rereading",
+   "type": "research",
+   "id": "p-reread-eyes",
+   "title": "If someone’s eyes go back over a line… (rereading)",
+   "get": "Readers often move their eyes backwards. They may be rechecking an idea or correcting where their eyes landed. It doesn’t, by itself, show poor understanding or a reading difficulty.",
+   "strength": "strong",
+   "topics": [
+    "gaze",
+    "mind"
+   ],
+   "primary": "gaze",
+   "sources": [
+    {
+     "t": "Booth & Weger 2013",
+     "u": "https://doi.org/10.3758/s13421-012-0244-y"
+    },
+    {
+     "t": "Inhoff et al. 2019",
+     "u": "https://doi.org/10.3390/vision3030035"
+    }
+   ],
+   "pcx": [
+    "eyes",
+    "words"
+   ]
+  },
+  {
+   "fmt": "point",
+   "kind": "point",
+   "teacher": "",
+   "who": "",
+   "outlet": "Evidence note",
+   "stream": "main",
+   "rtr": "reread",
+   "rtrLabel": "Rereading",
+   "type": "research",
+   "id": "p-reread-receipt",
+   "title": "If your message shows as read but there’s no reply… (rereading)",
+   "get": "A read receipt only shows that a message was opened. The person may be busy, thinking about a reply or choosing to answer later. Wait and compare with their usual replies before drawing conclusions.",
+   "strength": "moderate",
+   "topics": [
+    "mind",
+    "talks"
+   ],
+   "primary": "mind",
+   "sources": [
+    {
+     "t": "Kato et al. 2019",
+     "u": "https://doi.org/10.4018/ijthi.2020010103"
+    },
+    {
+     "t": "Chou et al. 2022",
+     "u": "https://doi.org/10.1145/3491102.3517496"
+    }
+   ],
+   "pcx": [
+    "baseline",
+    "stress"
+   ]
   }
  ]
 }

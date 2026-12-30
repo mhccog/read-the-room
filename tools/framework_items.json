@@ -2669,6 +2669,79 @@
         "rapport",
         "care"
       ]
+    },
+    {
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "stream": "main",
+      "rtr": "reread",
+      "rtrLabel": "Rereading",
+      "type": "research",
+      "id": "p-reread-listen",
+      "title": "If someone says they’ve reread your message ten times… (rereading)",
+      "heading": "communication",
+      "get": "Reassure them and restate your point. Try saying: “No worries. The main thing is that I’d love you to come on Saturday.” Avoid joking about how many times they read it.",
+      "strength": "practice",
+      "topics": [
+        "mood",
+        "thinking"
+      ],
+      "primary": "mood",
+      "sources": [
+        {
+          "t": "Kruger et al. 2005",
+          "u": "https://doi.org/10.1037/0022-3514.89.6.925"
+        },
+        {
+          "t": "Nolen-Hoeksema et al. 2008",
+          "u": "https://doi.org/10.1111/j.1745-6924.2008.00088.x"
+        }
+      ],
+      "pcx": [
+        "rapport",
+        "words"
+      ]
+    },
+    {
+      "fmt": "point",
+      "kind": "point",
+      "teacher": "",
+      "who": "",
+      "outlet": "Evidence note",
+      "stream": "main",
+      "rtr": "reread",
+      "rtrLabel": "Rereading",
+      "type": "research",
+      "id": "p-reread-write",
+      "title": "If you want a message understood on the first read… (rereading)",
+      "heading": "communication",
+      "get": "Put the main point first. Keep each request separate, and say when you need a reply. If the tone could be misread, state it plainly and honestly, such as “Just an idea, no pressure.”",
+      "strength": "moderate",
+      "topics": [
+        "thinking"
+      ],
+      "primary": "thinking",
+      "sources": [
+        {
+          "t": "Stableford & Mettger 2007",
+          "u": "https://doi.org/10.1057/palgrave.jphp.3200102"
+        },
+        {
+          "t": "Giurge & Bohns 2021",
+          "u": "https://doi.org/10.1016/j.obhdp.2021.08.002"
+        },
+        {
+          "t": "Kruger et al. 2005",
+          "u": "https://doi.org/10.1037/0022-3514.89.6.925"
+        }
+      ],
+      "pcx": [
+        "words",
+        "rapport"
+      ]
     }
   ]
 }
